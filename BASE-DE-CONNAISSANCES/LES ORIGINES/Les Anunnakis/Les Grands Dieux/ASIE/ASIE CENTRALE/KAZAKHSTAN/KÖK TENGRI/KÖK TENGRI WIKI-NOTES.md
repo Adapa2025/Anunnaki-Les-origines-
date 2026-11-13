@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Kök Tengri** (Көк Тәңір, "Ciel Bleu" en kazakh — *kök* = bleu/ciel, *tengri* = ciel/dieu) est le principe divin suprême dans la tradition spirituelle kazakhe et, plus largement, dans l'ensemble des traditions turques des steppes. Il est la manifestation kazakhe et turque du même principe cosmique que le [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] mongol — le Ciel Bleu Éternel comme force divine impersonnelle et souveraine.
+**Kök Tengri** (Көк Тәңір, "Ciel Bleu" en kazakh — *kök* = bleu/ciel, *tengri* = ciel/dieu) est le principe divin suprême dans la tradition spirituelle kazakhe et, plus largement, dans l'ensemble des traditions turques des steppes. Il est la manifestation kazakhe et turque du même principe cosmique que le [[TENGRI WIKI-NOTES|TENGRI]] mongol — le Ciel Bleu Éternel comme force divine impersonnelle et souveraine.
 
 **Distinction avec Tengri mongol :** La forme kazakhe insiste davantage sur la couleur bleue (*kök*) comme attribut essentiel — le bleu du ciel des steppes est la manifestation visible de la divinité. Cette emphase sur le bleu céleste est commune à toutes les traditions turques et se retrouve dans le symbolisme du bleu dans la culture kazakhe contemporaine (drapeau national kazakh : fond bleu, soleil et aigle).
 
@@ -55,12 +55,12 @@ Depuis l'indépendance du Kazakhstan (1991), Kök Tengri et le tengriisme kazakh
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — forme mongole du même principe
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/UMAI ANA/UMAI ANA WIKI-NOTES|UMAI ANA WIKI-NOTES]] — pendant féminin maternel
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — souverain du monde souterrain
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — forme mongole du même principe
+- [[UMAI ANA WIKI-NOTES|UMAI ANA WIKI-NOTES]] — pendant féminin maternel
+- [[ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — souverain du monde souterrain
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KAZAKHS TENGRIISME\TENGRIISME KAZAKHE WIKI-NOTES|TENGRIISME KAZAKHE WIKI-NOTES]]
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
 
 ## SOURCES
 

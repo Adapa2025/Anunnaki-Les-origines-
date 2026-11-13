@@ -18,13 +18,13 @@ Sraosha est particulièrement important dans le contexte rituel et eschatologiqu
 
 ## FONCTIONS
 
-**Messager divin :** Sraosha est le messager entre [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] et les humains — celui qui apporte la révélation divine à [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]]. Dans cette fonction il est proche de Gabriel islamique ou de l'ange messager biblique.
+**Messager divin :** Sraosha est le messager entre [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] et les humains — celui qui apporte la révélation divine à [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]]. Dans cette fonction il est proche de Gabriel islamique ou de l'ange messager biblique.
 
 **Gardien du rite :** Sraosha surveille l'accomplissement correct des rites zoroastriens — prières, sacrifices, récitations de l'Avesta. Un rite mal accompli ne monte pas vers Ahura Mazda. Sraosha en est le gardien qualité.
 
 **Combattant nocturne :** Sraosha combat les démons pendant les heures de la nuit — particulièrement *Aeshma* (le démon de la colère et de la violence). Cette veille nocturne le rend particulièrement invoqué le soir et la nuit.
 
-**Psychopompe eschatologique :** Au moment du jugement de l'âme (*Chinvat Peretu* — le Pont du Séparateur), Sraosha accompagne l'âme du défunt aux côtés de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA]] et de Rashnu (dieu de la justice) — les trois juges du tribunal divin. Ce tribunal à trois est l'un des parallèles les plus discutés avec le christianisme.
+**Psychopompe eschatologique :** Au moment du jugement de l'âme (*Chinvat Peretu* — le Pont du Séparateur), Sraosha accompagne l'âme du défunt aux côtés de [[MITHRA WIKI-NOTES|MITHRA]] et de Rashnu (dieu de la justice) — les trois juges du tribunal divin. Ce tribunal à trois est l'un des parallèles les plus discutés avec le christianisme.
 
 ---
 
@@ -49,10 +49,10 @@ Sraosha est représenté comme un jeune homme noble et vigilant, debout, tenant 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — maître de Sraosha
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète à qui Sraosha apporte la révélation
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — co-juge des âmes au Pont Chinvat
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/AMESHA SPENTAS/AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] — cercle des esprits divins zoroastriens
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — maître de Sraosha
+- [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète à qui Sraosha apporte la révélation
+- [[MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — co-juge des âmes au Pont Chinvat
+- [[AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] — cercle des esprits divins zoroastriens
 - [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZOROASTRISME/ZOROASTRISME WIKI-NOTES|ZOROASTRISME WIKI-NOTES]]
 
 ## SOURCES

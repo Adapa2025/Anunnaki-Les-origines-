@@ -62,9 +62,9 @@ La forme la plus spectaculaire et la plus énigmatique de Mithra est le **mithra
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — Mithra comme Yazata suprême
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/ANAHITA/ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]] — triade Ahura Mazda/Mithra/Anahita
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — attesté avec Mitra dans le traité de Mitanni
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — Mithra comme Yazata suprême
+- [[ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]] — triade Ahura Mazda/Mithra/Anahita
+- [[INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — attesté avec Mitra dans le traité de Mitanni
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/SHAMASH|SHAMASH WIKI-NOTES]] — parallèle dieu solaire/justice
 - [[ORPHAN LINKS/EUROPE/ROME/MITHRAISME|MITHRAÏSME]] — culte à mystères romain
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le taureau/LE TAUREAU WIKI-NOTES|LE TAUREAU WIKI-NOTES]] — tauroctonie mithraïque

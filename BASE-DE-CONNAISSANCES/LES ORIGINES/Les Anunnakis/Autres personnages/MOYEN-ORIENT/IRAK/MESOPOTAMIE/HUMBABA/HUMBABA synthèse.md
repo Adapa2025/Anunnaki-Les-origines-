@@ -1,4 +1,4 @@
-﻿# HUMBABA — Synthèse
+# HUMBABA — Synthèse
 
 **Nature :** Fichier OUVERT — synthèse évolutive, reçoit toutes les sources ADAPA
 **Créé le :** 6 mars 2026
@@ -16,6 +16,7 @@
 - [[ANZÛ synthèse]] — autre gardien/monstre cosmique du corpus mésopotamien
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel
 - [[ENKI WIKI-NOTES]] — contexte du panthéon mésopotamien
+- [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/TRADUCTIONS ET OUTILS/TRADUCTIONS CUNEIFORME/IA ET CUNÉIFORME Analyse|IA ET CUNÉIFORME Analyse]] — lignes nouvelles rattachées par IA (Fragmentarium) : Enkidu tente de dissuader Gilgamesh de tuer Humbaba
 
 ---
 

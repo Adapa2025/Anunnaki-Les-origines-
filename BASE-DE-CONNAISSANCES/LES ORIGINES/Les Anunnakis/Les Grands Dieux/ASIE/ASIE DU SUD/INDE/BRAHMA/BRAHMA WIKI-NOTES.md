@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Brahma** (ब्रह्मा) est le dieu créateur de l'hindouisme, première personne de la **Trimurti** — la trinité hindoue qui réunit Brahma (création), [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU]] (conservation) et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]] (destruction).
+**Brahma** (ब्रह्मा) est le dieu créateur de l'hindouisme, première personne de la **Trimurti** — la trinité hindoue qui réunit Brahma (création), [[VISHNU WIKI-NOTES|VISHNU]] (conservation) et [[SHIVA WIKI-NOTES|SHIVA]] (destruction).
 
 **Distinction terminologique fondamentale :**
 - **Brahma** (ब्रह्मा) — le dieu créateur, personne de la Trimurti
@@ -35,7 +35,7 @@ Selon d'autres versions (textes shivaïtes), Brahma émerge de l'œuf cosmique (
 - **Quatre bras** tenant : le *Veda* (livre sacré), une louche sacrificielle (*sruk*), un chapelet (*akshamala*), une cruche d'eau (*kamandalu*)
 - **Barbe blanche** — sagesse et ancienneté ; **peau rouge** — énergie créatrice
 - **Monture (*vahana*) : le cygne blanc** (*hamsa*) — le cygne sépare le lait de l'eau, métaphore de la sagesse qui distingue le réel de l'illusoire
-- **Épouse :** [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI]] — déesse de la connaissance et des arts
+- **Épouse :** [[SARASVATI WIKI-NOTES|SARASVATI]] — déesse de la connaissance et des arts
 
 ---
 
@@ -65,10 +65,10 @@ Cette échelle temporelle anticipe de plusieurs millénaires les estimations sci
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — conservation, Trimurti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — destruction, Trimurti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — épouse de Brahma
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — dieu védique du feu
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — conservation, Trimurti
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — destruction, Trimurti
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — épouse de Brahma
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — dieu védique du feu
 - [[ORPHAN LINKS/INDE/YAJNA|YAJNA]] — sacrifice védique
 - [[ORPHAN LINKS/INDE/SOMA|SOMA]] — breuvage sacrificiel
 

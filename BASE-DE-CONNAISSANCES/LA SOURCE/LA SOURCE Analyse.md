@@ -93,7 +93,9 @@ Voir [[SPINOZA|SPINOZA]] et le stub [[SPINOZA ETHIQUE LIVRE I - SOURCES A EXPLOR
 
 <span style="color: #E65100;">« À travers les traditions — gnostique, hermétique, hindoue, spinozienne — nous voyons une réalisation commune : la création n'est pas un acte, mais une émanation éternelle. De l'Un, tous les êtres se déploient. De la Source, le cosmos surgit. Et dans cette vérité, l'impulsion d'adorer un idole singulier s'éteint — noyée par la conscience palpable que nous sommes déjà imprégnés de présence divine. »</span>
 
-<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Kern ne distingue pas systématiquement les couches doctrinales internes à chacune de ces traditions. Il prend la formulation la plus apophatique de chacune (Brahman nirguṇa de Śaṅkara, le Tout hermétique, *Deus sive Natura*, Source gnostique de Valentin ou des Séthiens) et établit l'équivalence. Cette lecture est typique de la *philosophia perennis*. Position académique majoritaire : prudence — convergence des structures formelles oui ; identité métaphysique sous-jacente à démontrer. Voir [[PERENNIALISME]] · [[GUENON]] · [[LA SOURCE WIKI-NOTES]] section "Réceptions contemporaines".</span>
+<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Kern ne distingue pas systématiquement les couches doctrinales internes à chacune de ces traditions. Il prend la formulation la plus apophatique de chacune (Brahman nirguṇa de Śaṅkara, le Tout hermétique, *Deus sive Natura*, Source gnostique de Valentin ou des Séthiens) et établit l'équivalence. Cette lecture est typique de la *philosophia perennis*. Position académique majoritaire : prudence — convergence des structures formelles oui ; identité métaphysique sous-jacente à démontrer.</span>
+
+Voir [[PERENNIALISME]] · [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]] · [[LA SOURCE WIKI-NOTES]] section "Réceptions contemporaines".
 
 ---
 
@@ -364,7 +366,7 @@ Voir [[ÂME - Analyse Harmonyum]] pour le développement complet.
 - [[BYTHOS]] · [[VALENTIN]] · [[PLEROME]]
 - [[SUNYATA]] · [[DHARMAKAYA]] · [[TATHATA]] · [[NAGARJUNA]]
 - [[APEIRON]] · [[ANAXIMANDRE]]
-- [[GUENON]] · [[PERENNIALISME]]
+- [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]] · [[PERENNIALISME]]
 
 **Nouveaux placeholders introduits par cette Analyse (cluster local) :**
 - [[THALES DE MILET]] · [[NUN]] · [[ATUM]] · [[HESIODE]] · [[CHAOS PRIMORDIAL]] · [[GAIA]] · [[HERMETISME]] · [[CORPUS HERMETICUM]] · [[HERMES TRISMEGISTE]] · [[ASTRAL LIGHT]] · [[GNOSTICISME PERATIQUE]]

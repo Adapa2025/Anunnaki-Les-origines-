@@ -370,6 +370,9 @@ Après la victoire de Marduk sur Tiamat, l'Abzu reste le domaine d'Enki/Ea, mais
 
 ## Notes de corrélation
 
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ Analyse|APSU ABZÛ Analyse]] - fiche Analyse compagnon (18 juillet 2026) : terminologie multiple (Apsû/Abzu/Abyssos/engur) et double échelle cosmique/locale à ne pas confondre lors de toute lecture des voyages d'Enki
+- [[L'EMBARCATION D'ADAPA WIKI-NOTES|L'EMBARCATION D'ADAPA]] — la submersion d'Adapa consécutive au Vent du Sud le plonge précisément dans l'Abzu (Milstein)
 - [[ENKI]] - Maître de l'Abzu après avoir tué Apsû
 - [[LA SOURCE/La science secrète - André Lefebvre]] (dans LA SOURCE) - Apsû comme principe primordial lié à Atman
 - [[ADAPA, Apkallu, Abgals]] - Les sept sages liés à l'Abzu et à Enki
+- [[ERIDU WIKI-NOTES|ERIDU]] - Le temple E-Abzu (« maison de l'Abzu »), sanctuaire d'Enki à Eridu, matérialise concrètement ce lieu cosmique

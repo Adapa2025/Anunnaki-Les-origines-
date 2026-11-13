@@ -135,8 +135,7 @@ Baal → Béelzébuth / Astarté → Astaroth / Moloch → démon / dieux greco-
 
 ## 🔗 NAVIGATION VAULT
 
-**Source principale interprétative :**
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre]]
+**Source principale interprétative :*[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre]]]]
 
 **Fiches divinités mésopotamiennes :**
 → LES ORIGINES/Les Anunnakis/Les Grands Dieux/MESOPOTAMIE/
@@ -146,6 +145,7 @@ Baal → Béelzébuth / Astarté → Astaroth / Moloch → démon / dieux greco-
 
 **Contexte hébraïque :**
 → HEBREUX, YAWHE/
+→ [[YHWH WIKI-NOTES]] · [[YHWH Analyse]] — YHWH comparé à Enlil, Enki et Ninurta, absorption d'El, de Baal et d'Ashéra
 
 **Parallèles inter-civilisations :**
 → Parallèles entre les civilisations, traditions/
@@ -159,6 +159,7 @@ Baal → Béelzébuth / Astarté → Astaroth / Moloch → démon / dieux greco-
 | 2 mars 2026 | Création v1.0 — 12 fonctions, 3 fiches Wikipedia existantes, 8 thèmes transversaux | Claude + Marc |
 | 3 mars 2026 | Session 5 — +10 fiches créées (TAUREAU, MITHRA, CONSTELLATIONS x2, VOIE LACTÉE, HATOR synthèse, DÉRIVES, TECHNOLOGIES ANCIENNES, DESTRUCTION DU SAVOIR). BAAL + MOLOCH mis à jour. Thème 9 ajouté (Taureau sacré/Nibiru). Excel déplacé dans ce dossier. | Claude + Marc |
 | 6 mars 2026 | Session 6 — +10 fiches synthèse Autres Personnages créées : GILGAMESH, ENKIDU, HUMBABA, ANZÛ, UTA-NAPISHTIM, ZUISUDRA, URSHANABI, SIDURI, GALZÛ, LAHMU. Connexions inter-vault complètes (NIBIRU, DÉLUGE, ADAPA, SOPHOS, TIAMAT, TECHNOLOGIES ANCIENNES, DESTRUCTION DU SAVOIR, DESTRUCTION DES BIBLIOTHÈQUES). Marc : mettre à jour MATRICE_DIVINITES_COMPAREE.xlsx. | Claude + Marc |
+| 9 octobre 2026 | Lien vers YHWH WIKI-NOTES et YHWH Analyse (navigation, contexte hébraïque) | Claude Opus 5.5 [Cowork] |
 
 ---
 

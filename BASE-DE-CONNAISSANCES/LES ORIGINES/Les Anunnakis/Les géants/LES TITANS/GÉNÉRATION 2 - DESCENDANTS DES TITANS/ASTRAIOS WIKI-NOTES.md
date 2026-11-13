@@ -53,4 +53,4 @@ L'union d'Astraios (ciel étoilé nocturne) et Éos (aurore, passage nuit/jour) 
 
 ## 🔗 Connexions dans le vault
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRIOS WIKI-NOTES|CRIOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ÉOS WIKI-NOTES|ÉOS]] (épouse)
+[[LES TITANS WIKI-NOTES|LES TITANS]] · [[CRIOS WIKI-NOTES|CRIOS]] (père) · [[ÉOS WIKI-NOTES|ÉOS]] (épouse)

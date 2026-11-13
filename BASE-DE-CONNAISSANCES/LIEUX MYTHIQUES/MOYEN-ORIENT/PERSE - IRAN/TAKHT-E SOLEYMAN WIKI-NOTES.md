@@ -93,4 +93,4 @@ Takht-e Soleyman s'inscrit dans un réseau de **montagnes et lieux sacrés** ass
 - [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB|Mont Horeb/Sinaï]] — montagne sacrée hébraïque, même motif de présence divine
 - [[AHURA MAZDA|AHURA MAZDA]] — divinité zoroastrienne associée au feu éternel d'Adur Gushnasp
 - [[ZARATHOUSTRA|ZARATHOUSTRA]] — prophète fondateur du zoroastrisme, doctrine du feu sacré
-- [[SALOMON|SALOMON]] — figure islamique/hébraïque associée au site
+- [[SALOMON WIKI-NOTES|SALOMON]] — figure islamique/hébraïque associée au site

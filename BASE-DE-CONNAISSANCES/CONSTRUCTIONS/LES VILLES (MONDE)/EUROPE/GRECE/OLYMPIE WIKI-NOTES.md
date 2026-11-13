@@ -51,8 +51,12 @@ Les **Jeux Olympiques** (*Ὀλύμπια*) sont le festival panhellénique le p
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (patron principal — temple et statue de Phidias) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉRA/HÉRA WIKI-NOTES|HÉRA]] (Héraion — temple antérieur à celui de Zeus)
+[[ZEUS WIKI-NOTES|ZEUS]] (patron principal — temple et statue de Phidias) · [[HÉRA WIKI-NOTES|HÉRA]] (Héraion — temple antérieur à celui de Zeus)
 
 **Lieux mythiques liés :**
 
 [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+
+**Fondation des jeux et figures liées :**
+
+[[ORPHAN LINKS/EUROPE/GRECE/HÉRACLÈS|HÉRACLÈS]] · [[ORPHAN LINKS/EUROPE/GRECE/COURÈTES|COURÈTES]] · [[ORPHAN LINKS/EUROPE/GRECE/NIKÉ|NIKÉ]]

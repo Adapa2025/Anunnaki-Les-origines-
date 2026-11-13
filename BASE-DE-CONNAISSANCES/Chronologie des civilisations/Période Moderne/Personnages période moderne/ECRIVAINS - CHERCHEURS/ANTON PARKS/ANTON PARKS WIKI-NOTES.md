@@ -133,3 +133,5 @@ Positionnement des auteurs voisins :
 
 - [[DÉMIURGE|DÉMIURGE]] — les Usumgal/Anunna comme démiurges locaux (cf. thèse gnostique)
 - [[BLAVATSKY WIKI-NOTES]] — doctrine des races-racines et races stellaires, convergences structurelles
+
+- [[TABLETCRAFT Analyse|TABLETCRAFT Analyse]] — outil de traduction automatique akkadien ↔ anglais, documenté dans le vault le 30 août 2026. Rapprochement de méthode, non de thèse : une traduction produite par apprentissage automatique et une lecture hétérodoxe du sumérien posent la même question sous deux formes — à quoi reconnaît-on qu'une lecture est fondée ? L'outil en question apporte sa propre réponse en refusant de rendre les signes quand sa confiance est basse. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*

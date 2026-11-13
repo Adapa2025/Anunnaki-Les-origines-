@@ -41,6 +41,15 @@
 |---------|---------|--------|
 | — | À créer | ☐ |
 
+### 📁 LISTES DES ROIS
+| Fichier | Contenu | Statut |
+|---------|---------|--------|
+| [[LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/LISTES DES ROIS/LISTES DES ROIS WIKI-NOTES\|LISTES DES ROIS WIKI-NOTES]] | Fiche hub : définition du genre, panorama Mésopotamie/Égypte/Italie/Éthiopie + pistes Perse/Inde/Chine/Genèse | ✅ Créée 20 juillet 2026 |
+|[[LISTE ROYALE MÉSOPOTAMIENNE WIKI-NOTES\|LISTE ROYALE MÉSOPOTAMIENNE WIKI-NOTES]]] (dossier `MÉSOPOTAMIE/`) | Liste sumérienne (renvoi ZIUSUDRA/UTUABZU), liste d'Uruk, liste assyrienne (rois « sous les tentes »), liste babylonienne A/B, Bérose | ✅ Créée 20 juillet 2026 |
+| [[LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/LISTES DES ROIS/ÉGYPTE/LISTES ROYALES ÉGYPTIENNES WIKI-NOTES\|LISTES ROYALES ÉGYPTIENNES WIKI-NOTES]] (dossier `ÉGYPTE/`) | Pierre de Palerme, listes d'Abydos/Karnak/Saqqara (canons sélectifs), Canon de Turin (chronographique), Manéthon et les 30 dynasties | ✅ Créée 20 juillet 2026 |
+| [[LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/LISTES DES ROIS/ITALIE/LISTE ROYALE ROMAINE WIKI-NOTES\|LISTE ROYALE ROMAINE WIKI-NOTES]] (dossier `ITALIE/`) | Les sept rois de Rome (Romulus à Tarquin le Superbe), sources Tite-Live/Denys d'Halicarnasse | ✅ Créée 20 juillet 2026 |
+| [[LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/LISTES DES ROIS/ÉTHIOPIE/LISTE ROYALE ÉTHIOPIENNE WIKI-NOTES\|LISTE ROYALE ÉTHIOPIENNE WIKI-NOTES]] (dossier `ÉTHIOPIE/`) | *Kebra Nagast*, dynastie salomonide, Yekouno Amlak 1270, Menelik Ier | ✅ Créée 20 juillet 2026 |
+
 ---
 
 ## FICHES À CRÉER
@@ -50,6 +59,8 @@
 | Nemrod | 🟡 | Mentionné dans le corpus |
 | Bilqîs (Reine de Saba) | 🟡 | Dossier créé, fiche manquante |
 | Khosrow II | 🟡 | Successeur de Khosrow Ier |
+| Salomon | 🟡 | Dossier créé, fiche manquante — concerné par le volet éthiopien de LISTES DES ROIS |
+| Listes royales Perse/Inde/Chine/Genèse | 🟡 | Pistes ouvertes dans LISTES DES ROIS WIKI-NOTES (20 juillet 2026), non développées en fiches dédiées |
 
 ---
 

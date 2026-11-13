@@ -12,7 +12,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 **Pattini** (පත්තිනි en cingalais, பத்தினி en tamoul) est une déesse unique à l'Inde du Sud et au Sri Lanka — divinité de la **chasteté**, de la **guérison**, de la **justice** et de la **fertilité**. Elle n'existe pas dans le panthéon hindou du nord de l'Inde, ce qui en fait une figure religieuse authentiquement locale, enracinée dans la culture dravidienne.
 
-Pattini est vénérée par les **bouddhistes cingalais** comme par les **hindous tamouls** — syncrétisme similaire à celui de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA]], bien que moins spectaculaire dans ses rituels.
+Pattini est vénérée par les **bouddhistes cingalais** comme par les **hindous tamouls** — syncrétisme similaire à celui de [[KATARAGAMA WIKI-NOTES|KATARAGAMA]], bien que moins spectaculaire dans ses rituels.
 
 ---
 
@@ -66,9 +66,9 @@ La structure commune : une femme mortelle ordinaire, par la force de sa vertu et
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — syncrétisme cingalais-tamoul similaire
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/NATHA DEVIYO/NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — panthéon gardien cingalais
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — déesse guerrière dont Pattini partage la puissance justicière
+- [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — syncrétisme cingalais-tamoul similaire
+- [[NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — panthéon gardien cingalais
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — déesse guerrière dont Pattini partage la puissance justicière
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/ISIS|ISIS]] — parallèle fidélité/puissance féminine
 
 ### Placeholders à créer

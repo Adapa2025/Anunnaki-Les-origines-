@@ -172,7 +172,7 @@ Selon le chercheur Saad D. Abulhab (*Adam and the Early Mesopotamian Creation My
 **Théorie d'Abulhab :**
 - Le dieu sumérien **IDIM** (autre nom d'Ea/[[ENKI WIKI-NOTES|Enki]]) serait **linguistiquement lié** au nom **[[ADAM WIKI-NOTES|ADAM]]**
 - IDIM et [[ADAM WIKI-NOTES|ADAM]] dérivent d'une **racine sémitique commune**
-- IDIM/Ea = créateur du premier humain ([[ADAPA WIKI-NOTES|Adapa]])
+- IDIM/Ea = créateur du premier humain [[APKALLU WIKI-NOTES|Adapa]]])
 - IDIM = "père des générations immédiates" (comme [[ADAM WIKI-NOTES|Adam]], père de l'humanité)
 
 **Implication :** Si IDIM est le vrai nom d'[[ENKI WIKI-NOTES|Enki]], alors **[[ADAM WIKI-NOTES|ADAM]]** (biblique) pourrait dériver du **NOM** du dieu créateur sumérien, non de "adamah" (terre).
@@ -183,7 +183,7 @@ Selon le chercheur Saad D. Abulhab (*Adam and the Early Mesopotamian Creation My
 
 **Arguments en faveur :**
 1. **IDIM** apparaît comme nom alternatif d'[[ENKI WIKI-NOTES|Enki]] (via Nagbu)
-2. [[ENKI WIKI-NOTES|Enki]] crée [[ADAPA WIKI-NOTES|Adapa]] (premier homme sumérien)
+2. [[ENKI WIKI-NOTES|Enki]] crée[[APKALLU WIKI-NOTES|Adapa]]] (premier homme sumérien)
 3. IDIM signifie "source" → lien avec origine, commencement, création
 4. Connexion linguistique IDIM/[[ADAM WIKI-NOTES|ADAM]] possible (racines sémitiques)
 
@@ -270,7 +270,7 @@ Dans toutes les traditions du Proche-Orient ancien, **connaître le vrai nom d'u
 **Traductions proposées :**
 - "Façonneur d'images" (Jacobsen)
 - "Dieu qui façonne/crée"
-- Reflète le rôle d'[[ENKI WIKI-NOTES|Enki]] comme créateur (forme [[ADAPA WIKI-NOTES|Adapa]] d'argile)
+- Reflète le rôle d'[[ENKI WIKI-NOTES|Enki]] comme créateur (forme[[APKALLU WIKI-NOTES|Adapa]]] d'argile)
 
 **Problème :** L'orthographe standard (avec dím) et sa traduction reflètent probablement une **réinterprétation étymologique tardive** (Cavigneaux et Krebernik).
 
@@ -332,7 +332,7 @@ Dans toutes les traditions du Proche-Orient ancien, **connaître le vrai nom d'u
 
 - [[ENKI WIKI-NOTES]] - Le dieu Enki/Ea, créateur, seigneur de l'Abzu
 - [[ADAM WIKI-NOTES]] - Adam biblique et ses variantes anciennes (voir section II.E)
-- [[ADAPA WIKI-NOTES]] - Premier homme créé par Enki
+-[[APKALLU WIKI-NOTES]]] - Premier homme créé par Enki
 
 ---
 

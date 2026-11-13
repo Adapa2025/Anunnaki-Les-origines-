@@ -41,7 +41,7 @@ Ce panthéon des 99 Tengri gouverne les phénomènes cosmiques, les saisons, les
 
 ## TENGRI ET LE CHAMANISME MONGOL
 
-Le **böö** (chamane masculin) et la **udgan** (chamane féminine) sont les médiateurs entre le monde des humains et le monde de Tengri et des esprits (*ongon*). La transe chamanique — induite par le tambour (*hengereg*) — permet l'ascension vers les cieux de Tengri ou la descente vers le monde d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]].
+Le **böö** (chamane masculin) et la **udgan** (chamane féminine) sont les médiateurs entre le monde des humains et le monde de Tengri et des esprits (*ongon*). La transe chamanique — induite par le tambour (*hengereg*) — permet l'ascension vers les cieux de Tengri ou la descente vers le monde d'[[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]].
 
 Le tambour chamanique est lui-même une représentation cosmologique : sa surface est le monde, son cadre est la frontière entre les mondes, ses vibrations sont le langage de Tengri.
 
@@ -70,16 +70,16 @@ La racine PIE *\*dyeu-* (ciel lumineux) → latin *deus*, grec *Zeus*, sanskrit 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — souverain du monde souterrain, antagoniste
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — déesse-Terre, pendant féminin
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — déesse-mère protectrice
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/AN - ANU/AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — parallèle dieu du Ciel suprême
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — souverain du monde souterrain, antagoniste
+- [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — déesse-Terre, pendant féminin
+- [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — déesse-mère protectrice
+- [[AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — parallèle dieu du Ciel suprême
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
 
 ### Placeholders liés
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — contexte bouddhiste superposé
 
 ## SOURCES

@@ -12,7 +12,7 @@ tags: [wiki-note, patriarcat, genre, sociologie, anthropologie, histoire-des-rel
 **Créé le :** 8 juin 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM — [Claude Chat]
 **Vault :** Base de Connaissances — Parallèles entre les civilisations, traditions / Les dérives au fil du temps / Le patriarcat
-**Liens :** [[Basculement Patriarcal, André Lefebvre|Basculement Patriarcal (Lefebvre)]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NISABA/NISABA WIKI-NOTES|NISABA WIKI-NOTES]]
+**Liens :** [[Basculement Patriarcal, André Lefebvre|Basculement Patriarcal (Lefebvre)]] · [[NISABA WIKI-NOTES|NISABA WIKI-NOTES]]
 
 <span style="color: #E65100;">**Source :** Connaissances d'entraînement Claude (Anthropic, Sonnet 4.6) + recherche web complémentaire (8 juin 2026). Données académiques consolidées : anthropologie, archéologie, sociologie, histoire des religions. Fiabilité estimée : ~90% pour les données historiques documentées ; thèses des origines préhistoriques signalées comme débattues.</span>
 
@@ -97,19 +97,19 @@ Le passage des sociétés à dominante féminine ou équilibrée aux sociétés 
 
 ### Mésopotamie : Nisaba supplantée par Nabu
 
-La déesse sumérienne [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NISABA/NISABA WIKI-NOTES|NISABA]] est la patronne de l'écriture, des scribes, de l'arithmétique et des grains — l'une des divinités intellectuelles fondamentales du panthéon sumérien. Avec l'akkadisation (~2 300 av. J.-C.) puis l'ascension de Babylone (~2 000 av. J.-C.), elle est progressivement supplantée par [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/NABU/NABU WIKI-NOTES|NABU]] — dieu masculin de l'écriture, fils de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]]. La déesse de l'écriture devient un dieu. C'est l'un des cas les mieux documentés de masculinisation d'une fonction divine auparavant féminine.
+La déesse sumérienne [[NISABA WIKI-NOTES|NISABA]] est la patronne de l'écriture, des scribes, de l'arithmétique et des grains — l'une des divinités intellectuelles fondamentales du panthéon sumérien. Avec l'akkadisation (~2 300 av. J.-C.) puis l'ascension de Babylone (~2 000 av. J.-C.), elle est progressivement supplantée par [[NABU WIKI-NOTES|NABU]] — dieu masculin de l'écriture, fils de [[MARDUK WIKI-NOTES|MARDUK]]. La déesse de l'écriture devient un dieu. C'est l'un des cas les mieux documentés de masculinisation d'une fonction divine auparavant féminine.
 
 ### Mésopotamie : Tiamat vaincue par Marduk
 
-Dans l'*Énuma Eliš* (épopée babylonienne de la création, ~1 200 av. J.-C. dans sa forme écrite, mais reflétant des traditions antérieures), [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — la déesse-mère primordiale, l'océan salé cosmogonique — est vaincue et démembrée par [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]]. De son corps est créé le ciel et la terre. Ce mythe fonctionne symboliquement comme récit fondateur du basculement : la création du monde implique la mise à mort de la puissance féminine primordiale par le dieu masculin guerrier.
+Dans l'*Énuma Eliš* (épopée babylonienne de la création, ~1 200 av. J.-C. dans sa forme écrite, mais reflétant des traditions antérieures), [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — la déesse-mère primordiale, l'océan salé cosmogonique — est vaincue et démembrée par [[MARDUK WIKI-NOTES|MARDUK]]. De son corps est créé le ciel et la terre. Ce mythe fonctionne symboliquement comme récit fondateur du basculement : la création du monde implique la mise à mort de la puissance féminine primordiale par le dieu masculin guerrier.
 
 ### Grèce : Zeus héritier du modèle
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] reproduit en Grèce le modèle mésopotamien : absorption ou soumission des divinités féminines antérieures ([[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]], [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉRA/HÉRA WIKI-NOTES|HÉRA]] reléguée à l'épouse jalouse, [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] née du crâne de Zeus — naît du père sans mère). La déesse-mère néolithique de l'Anatolie et de la Méditerranée orientale (Cybèle, Grande Mère) survit en marge, domestiquée ou marginalisée.
+[[ZEUS WIKI-NOTES|ZEUS]] reproduit en Grèce le modèle mésopotamien : absorption ou soumission des divinités féminines antérieures ([[DÉMÉTER WIKI-NOTES|DÉMÉTER]], [[HÉRA WIKI-NOTES|HÉRA]] reléguée à l'épouse jalouse, [[ATHÉNA WIKI-NOTES|ATHÉNA]] née du crâne de Zeus — naît du père sans mère). La déesse-mère néolithique de l'Anatolie et de la Méditerranée orientale (Cybèle, Grande Mère) survit en marge, domestiquée ou marginalisée.
 
 ### Monde biblique : YHWH seul
 
-Le [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH WIKI-NOTES|YHWH]] du monothéisme yahwiste — tel qu'il émerge pleinement avec la réforme de Josias (~621 av. J.-C.) et se fixe durant l'exil babylonien (~586 – ~538 av. J.-C.) — est un dieu masculin sans parèdre féminin institutionnel. Les inscriptions de Kuntillet Ajrud (~800 av. J.-C.) montrent que YHWH était encore associé à [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/ISRAEL/ASHÉRA WIKI-NOTES|ASHÉRA WIKI-NOTES]] dans la pratique populaire — mais la réforme deutéronomiste efface cette dimension féminine du divin. Le Dieu unique est un Père.
+Le [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH WIKI-NOTES|YHWH]] du monothéisme yahwiste — tel qu'il émerge pleinement avec la réforme de Josias (~621 av. J.-C.) et se fixe durant l'exil babylonien (~586 – ~538 av. J.-C.) — est un dieu masculin sans parèdre féminin institutionnel. Les inscriptions de Kuntillet Ajrud (~800 av. J.-C.) montrent que YHWH était encore associé à [[ASHÉRA WIKI-NOTES|ASHÉRA WIKI-NOTES]] dans la pratique populaire — mais la réforme deutéronomiste efface cette dimension féminine du divin. Le Dieu unique est un Père.
 
 ---
 
@@ -157,17 +157,17 @@ Les textes fondateurs des trois grandes religions monothéistes — Torah, Nouve
 ### Fiches directement liées
 
 - [[Basculement Patriarcal, André Lefebvre|Basculement Patriarcal, André Lefebvre]] — fiche Analyse sourcée sur le basculement ~2 000 av. J.-C. avec Marduk (panthéon 6+6 → panthéon masculin) ; connexion directe
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NISABA/NISABA WIKI-NOTES|NISABA WIKI-NOTES]] — déesse sumérienne de l'écriture supplantée par Nabu (masculin) avec l'akkadisation ; cas d'école de la masculinisation d'une fonction divine féminine
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — dieu central du basculement babylonien ; vainqueur de Tiamat, ordonnateur du panthéon masculin
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — équivalent grec du modèle Marduk selon Lefebvre
+- [[NISABA WIKI-NOTES|NISABA WIKI-NOTES]] — déesse sumérienne de l'écriture supplantée par Nabu (masculin) avec l'akkadisation ; cas d'école de la masculinisation d'une fonction divine féminine
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — dieu central du basculement babylonien ; vainqueur de Tiamat, ordonnateur du panthéon masculin
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — équivalent grec du modèle Marduk selon Lefebvre
 - [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH WIKI-NOTES|YHWH WIKI-NOTES]] — Dieu masculin unique ; réforme deutéronomiste élimine Ashéra (parèdre féminin)
 - [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH Analyse|YHWH Analyse]] — thèse gnostique : YHWH comme Démiurge ; connexion avec subordination du féminin
 
 ### Fiches liées par le thème des déesses supplantées
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ISHTAR - ASTARTÉ/ISHTAR - ASTARTÉ WIKI-NOTES|ISHTAR-ASTARTÉ WIKI-NOTES]] — grande déesse mésopotamienne ; évolution de divinité solaire souveraine vers divinité lunaire avec la patriarcalisation
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER WIKI-NOTES]] — déesse-mère grecque ; survivance du culte néolithique de la Déesse dans le monde grec patriarcalisé
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — déesse hindoue de la connaissance ; parallèle avec Nisaba
+- [[ISHTAR - ASTARTÉ WIKI-NOTES|ISHTAR-ASTARTÉ WIKI-NOTES]] — grande déesse mésopotamienne ; évolution de divinité solaire souveraine vers divinité lunaire avec la patriarcalisation
+- [[DÉMÉTER WIKI-NOTES|DÉMÉTER WIKI-NOTES]] — déesse-mère grecque ; survivance du culte néolithique de la Déesse dans le monde grec patriarcalisé
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — déesse hindoue de la connaissance ; parallèle avec Nisaba
 
 ### Fiches de la zone dérives
 
@@ -176,7 +176,7 @@ Les textes fondateurs des trois grandes religions monothéistes — Torah, Nouve
 ### Placeholders liés (fiches à construire)
 
 - [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — déesse-mère primordiale vaincue par Marduk dans l'Énuma Eliš
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/ISRAEL/ASHÉRA WIKI-NOTES|ASHÉRA WIKI-NOTES]] — parèdre féminin de YHWH effacée par la réforme deutéronomiste
+- [[ASHÉRA WIKI-NOTES|ASHÉRA WIKI-NOTES]] — parèdre féminin de YHWH effacée par la réforme deutéronomiste
 - [[ORPHAN LINKS/GRECE/CYBELE|CYBÈLE]] — Grande Mère anatolienne, survivance du culte prépatriarcal dans le monde hellénistique et romain
 
 ---

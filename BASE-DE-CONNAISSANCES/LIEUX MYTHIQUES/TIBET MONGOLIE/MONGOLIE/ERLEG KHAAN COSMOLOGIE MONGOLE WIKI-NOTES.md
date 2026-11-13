@@ -68,8 +68,8 @@ Le Bardo comprend trois phases :
 
 ## 🔗 Connexions dans le vault
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — principe céleste suprême mongol
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — souverain du monde souterrain
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — principe céleste suprême mongol
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — souverain du monde souterrain
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — espace intermédiaire bouddhiste introduit par la bouddhisation
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/SHAMBHALA WIKI-NOTES|SHAMBHALA]] — tradition tibétaine connexe, introduite en Mongolie avec le bouddhisme
 - [[LIEUX MYTHIQUES/LE GRAND NORD/SIBERIENS/TROIS MONDES YAKOUTES WIKI-NOTES|TROIS MONDES YAKOUTES]] — parallèle structural voisin, même substrat chamanique

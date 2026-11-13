@@ -14,7 +14,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 Il n'existe pas de consensus sur sa nature exacte — et c'est précisément ce flou identitaire qui fait sa force :
 
-**Pour les hindous tamouls :** Kataragama est **Murugan** (ou Skanda/Kartikeya) — fils de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]], dieu de la guerre et de la victoire, dont il partage les attributs (lance *vel*, paon).
+**Pour les hindous tamouls :** Kataragama est **Murugan** (ou Skanda/Kartikeya) — fils de [[SHIVA WIKI-NOTES|SHIVA]], dieu de la guerre et de la victoire, dont il partage les attributs (lance *vel*, paon).
 
 **Pour les bouddhistes cingalais :** Il est un **dieu gardien** (*devata*) du Sri Lanka bouddhiste — l'un des quatre grands *Natha Deviyo*. Il a reçu la bénédiction du Bouddha lui-même selon la tradition cingalaise.
 
@@ -66,10 +66,10 @@ Kataragama présente une caractéristique remarquable du point de vue ADAPA : c'
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/MURUGAN/MURUGAN WIKI-NOTES|MURUGAN WIKI-NOTES]] — identité hindoue de Kataragama
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/NATHA DEVIYO/NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — Kataragama comme dieu gardien cingalais
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père de Murugan/Kataragama
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/BOUDDHA DENT SACRÉE/BOUDDHA DENT SACRÉE WIKI-NOTES|BOUDDHA DENT SACRÉE WIKI-NOTES]] — bouddhisme cingalais
+- [[MURUGAN WIKI-NOTES|MURUGAN WIKI-NOTES]] — identité hindoue de Kataragama
+- [[NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — Kataragama comme dieu gardien cingalais
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père de Murugan/Kataragama
+- [[BOUDDHA DENT SACRÉE WIKI-NOTES|BOUDDHA DENT SACRÉE WIKI-NOTES]] — bouddhisme cingalais
 - [[ORPHAN LINKS/INDE/INDRA|INDRA]] — père de Devasena, épouse officielle de Murugan
 
 ### Placeholders à créer

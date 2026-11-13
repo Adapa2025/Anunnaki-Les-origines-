@@ -52,9 +52,9 @@ Le canon theravada est le **Tipitaka** (en pali) — les trois corbeilles des en
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — divinité syncrétique majeure du Sri Lanka
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/NATHA DEVIYO/NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — quatre dieux gardiens du Sri Lanka bouddhiste
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — bouddhisme mahayana, forme complémentaire
+- [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — divinité syncrétique majeure du Sri Lanka
+- [[NATHA DEVIYO WIKI-NOTES|NATHA DEVIYO WIKI-NOTES]] — quatre dieux gardiens du Sri Lanka bouddhiste
+- [[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — bouddhisme mahayana, forme complémentaire
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — contexte bouddhiste
 - [[ORPHAN LINKS/INDE/INDUS HARAPPA|INDUS HARAPPA]] — civilisation antérieure au bouddhisme
 

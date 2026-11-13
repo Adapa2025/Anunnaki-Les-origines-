@@ -279,3 +279,4 @@ Contrairement à Zeus, Enlil est moins impliqué dans les affaires humaines dire
 - [[Anu]] - Père d'Enlil, dieu du ciel
 - [[Le Déluge]] - Enlil décide d'exterminer l'humanité
 - [[Marduk]] - Hérite du pouvoir d'Enlil à l'époque babylonienne
+- [[YHWH Analyse]] — YHWH et Enlil chez Lucas M. Kern (2023) : le déluge, le maître de l'Eden, et la question de l'image guerrière. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

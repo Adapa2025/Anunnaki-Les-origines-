@@ -18,7 +18,7 @@ Tara est particulièrement centrale au Népal, au Tibet et dans tout le monde bo
 
 ## ORIGINE — NAISSANCE DES LARMES D'AVALOKITESHVARA
 
-Selon la tradition tibétaine et népalaise, Tara naquit des larmes d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA]] — le bodhisattva de la compassion. Contemplant l'immensité de la souffrance des êtres, Avalokiteshvara pleura. De sa larme droite naquit **Tara Blanche**, de sa larme gauche **Tara Verte**. Les deux Tara sont donc des manifestations de la compassion divine rendue active.
+Selon la tradition tibétaine et népalaise, Tara naquit des larmes d'[[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA]] — le bodhisattva de la compassion. Contemplant l'immensité de la souffrance des êtres, Avalokiteshvara pleura. De sa larme droite naquit **Tara Blanche**, de sa larme gauche **Tara Verte**. Les deux Tara sont donc des manifestations de la compassion divine rendue active.
 
 ---
 
@@ -54,7 +54,7 @@ Tara Blanche est invoquée pour la **longévité** et la guérison. La pratique 
 
 ## TARA EN INDE TANTRIQUE
 
-Dans l'hindouisme tantrique, Tara est l'une des dix **Mahavidyas** (grandes sagesses/divinités tantriques), aux côtés de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI]] qui occupe la première place. La Tara hindoue est plus proche de Kali — forme terrible, liée à la mort et à la transformation radicale — que des formes douces du bouddhisme tibétain. Elle est particulièrement vénérée à **Tarapith** (Bengale occidental), l'un des plus importants temples tantriques de l'Inde.
+Dans l'hindouisme tantrique, Tara est l'une des dix **Mahavidyas** (grandes sagesses/divinités tantriques), aux côtés de [[KALI WIKI-NOTES|KALI]] qui occupe la première place. La Tara hindoue est plus proche de Kali — forme terrible, liée à la mort et à la transformation radicale — que des formes douces du bouddhisme tibétain. Elle est particulièrement vénérée à **Tarapith** (Bengale occidental), l'un des plus importants temples tantriques de l'Inde.
 
 ---
 
@@ -66,10 +66,10 @@ La tradition népalaise associe Tara aux deux épouses de l'empereur tibétain S
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — source de Tara (ses larmes)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI WIKI-NOTES]] — Tara = deuxième Mahavidya après Kali
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — famille des Shakti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/KUMARI/KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — déesse vivante népalaise
+- [[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — source de Tara (ses larmes)
+- [[KALI WIKI-NOTES|KALI WIKI-NOTES]] — Tara = deuxième Mahavidya après Kali
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — famille des Shakti
+- [[KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — déesse vivante népalaise
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — contexte bouddhiste vajrayana
 
 ## SOURCES

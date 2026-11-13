@@ -25,7 +25,7 @@ La plupart des spécialistes contemporains (Mary Boyce, Almut Hintze) situent Za
 
 ## LA RÉVÉLATION — LA VISION D'AHURA MAZDA
 
-Selon la tradition zoroastrienne, Zarathoustra reçut sa révélation à **30 ans** lors d'une vision au bord d'une rivière. Il vit une figure lumineuse — *Vohu Manah* ("Bonne Pensée", premier des Amesha Spentas) — qui le conduisit en présence d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]].
+Selon la tradition zoroastrienne, Zarathoustra reçut sa révélation à **30 ans** lors d'une vision au bord d'une rivière. Il vit une figure lumineuse — *Vohu Manah* ("Bonne Pensée", premier des Amesha Spentas) — qui le conduisit en présence d'[[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]].
 
 Cette vision initiatique structure la théologie zoroastrienne : Ahura Mazda révèle à Zarathoustra le dualisme cosmique (Bien/Mal), l'importance du libre choix moral (*xvarnah*), et la réalité eschatologique (jugement, rénovation finale).
 
@@ -69,9 +69,9 @@ Ce détournement philosophique a considérablement contribué à la notoriété 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — le dieu qu'il révèle
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — le principe du mal qu'il identifie
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/AMESHA SPENTAS/AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] — les six Immortels Bienfaisants qu'il révèle
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — le dieu qu'il révèle
+- [[AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — le principe du mal qu'il identifie
+- [[AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] — les six Immortels Bienfaisants qu'il révèle
 - [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZOROASTRISME/ZOROASTRISME WIKI-NOTES|ZOROASTRISME WIKI-NOTES]] — le système qu'il fonde
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/ZARATHOUSTRA|ZARATHOUSTRA]] ← remplacé par cette fiche
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/FARAVAHAR|FARAVAHAR]] — symbole visuel du zoroastrisme

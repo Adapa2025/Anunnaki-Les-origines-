@@ -120,7 +120,7 @@ La convergence de ces récits sur tous les continents témoigne d'une intuition 
 
 **Déesse du foyer :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HESTIA/HESTIA WIKI-NOTES|HESTIA]] (feu perpétuel du prytanée — présence divine dans la cité)
+[[HESTIA WIKI-NOTES|HESTIA]] (feu perpétuel du prytanée — présence divine dans la cité)
 
 **Épée flamboyante :**
 

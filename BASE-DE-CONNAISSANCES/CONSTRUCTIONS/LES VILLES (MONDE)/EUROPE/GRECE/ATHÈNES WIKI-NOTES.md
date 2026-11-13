@@ -55,7 +55,7 @@ tags: grece, athenes, athena, poseidon, hephaïstos, acropole, parthenon, cite-e
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] (patronne principale — olivier) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/POSÉIDON/POSÉIDON WIKI-NOTES|POSÉIDON]] (concurrent — source salée) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (co-tutélaire des arts) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] (Grandes Dionysies, théâtre)
+[[ATHÉNA WIKI-NOTES|ATHÉNA]] (patronne principale — olivier) · [[POSÉIDON WIKI-NOTES|POSÉIDON]] (concurrent — source salée) · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (co-tutélaire des arts) · [[DIONYSOS WIKI-NOTES|DIONYSOS]] (Grandes Dionysies, théâtre)
 
 **Lieux mythiques liés :**
 

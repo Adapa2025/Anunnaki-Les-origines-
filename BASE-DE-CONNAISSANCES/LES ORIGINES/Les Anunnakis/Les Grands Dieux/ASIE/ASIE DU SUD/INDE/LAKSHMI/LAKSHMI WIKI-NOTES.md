@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Lakshmi** (लक्ष्मी, "signe favorable", "marque de bon augure") est la déesse de la prospérité, de la fortune, de la beauté et de la grâce dans l'hindouisme. Épouse de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU]], elle l'accompagne dans chacune de ses incarnations (*avatars*) sous des formes adaptées : Sita avec Rama, Rukmini avec Krishna, Padma avec Vamana.
+**Lakshmi** (लक्ष्मी, "signe favorable", "marque de bon augure") est la déesse de la prospérité, de la fortune, de la beauté et de la grâce dans l'hindouisme. Épouse de [[VISHNU WIKI-NOTES|VISHNU]], elle l'accompagne dans chacune de ses incarnations (*avatars*) sous des formes adaptées : Sita avec Rama, Rukmini avec Krishna, Padma avec Vamana.
 
 Elle est l'une des déesses les plus vénérées de l'hindouisme contemporain, particulièrement dans les milieux marchands et commerçants. Sa fête principale, **Diwali**, est la plus grande fête hindoue de l'année.
 
@@ -66,10 +66,10 @@ Un aspect fondamental souvent négligé : Lakshmi est *chanchala* — **instable
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — époux de Lakshmi
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — triade des grandes déesses
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — triade des grandes déesses
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — vénéré avec Lakshmi lors de Diwali
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — époux de Lakshmi
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — triade des grandes déesses
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — triade des grandes déesses
+- [[GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — vénéré avec Lakshmi lors de Diwali
 - [[LIEUX MYTHIQUES/INDE/OCEAN DE LAIT WIKI-NOTES|OCEAN DE LAIT WIKI-NOTES]] — lieu de naissance de Lakshmi
 - [[ORPHAN LINKS/INDE/SHESHA ANANTA|SHESHA/ANANTA]]
 

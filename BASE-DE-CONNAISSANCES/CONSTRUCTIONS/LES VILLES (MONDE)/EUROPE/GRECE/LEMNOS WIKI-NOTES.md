@@ -44,7 +44,7 @@ tags: grece, lemnos, hephaïstos, iles-egee, sintiens, volcan, culte, pausanias
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (dieu patron — chute et atelier)
+[[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (dieu patron — chute et atelier)
 
 **Feu — symbolique :**
 

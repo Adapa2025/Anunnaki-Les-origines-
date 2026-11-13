@@ -171,7 +171,7 @@ Le **serpent** (*nahash*) de Genèse 3 n'est pas explicitement identifié à Sat
 
 ## 🔗 Parallèle ADAPA — La connaissance sans immortalité
 
-Le mythe mésopotamien d'[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] est le parallèle structurel le plus direct avec la chute de Genèse 3 :
+Le mythe mésopotamien d'[[APKALLU WIKI-NOTES|ADAPA]] est le parallèle structurel le plus direct avec la chute de Genèse 3 :
 
 | | **Adam/Ève (Genèse)** | **Adapa (mésopotamien)** |
 |--|--|--|
@@ -244,7 +244,7 @@ Cette lecture est documentée comme thèse de source dans la fiche Analyse (dist
 
 **Parallèles mésopotamiens directs :**
 
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]] · [[ORPHAN LINKS/ARBRE DE VIE/MESU|MESU]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH synthèse|GILGAMESH]] · [[ORPHAN LINKS/ARBRE DE VIE/MESU|MESU]]
 
 **Réceptions et lectures :**
 

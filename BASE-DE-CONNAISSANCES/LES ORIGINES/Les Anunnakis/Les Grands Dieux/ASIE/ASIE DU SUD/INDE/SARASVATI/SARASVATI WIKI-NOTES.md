@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Sarasvati** (सरस्वती, "celle qui coule", "celle qui possède les eaux") est la déesse de la connaissance, de la parole, de la musique et des arts dans l'hindouisme. Épouse de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA]], elle forme avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]] la **Tridevi** — trinité féminine divine, pendant de la Trimurti masculine.
+**Sarasvati** (सरस्वती, "celle qui coule", "celle qui possède les eaux") est la déesse de la connaissance, de la parole, de la musique et des arts dans l'hindouisme. Épouse de [[BRAHMA WIKI-NOTES|BRAHMA]], elle forme avec [[LAKSHMI WIKI-NOTES|LAKSHMI]] et [[PARVATI WIKI-NOTES|PARVATI]] la **Tridevi** — trinité féminine divine, pendant de la Trimurti masculine.
 
 Son nom désigne aussi le **fleuve Sarasvati** — fleuve sacré védique aujourd'hui asséché, l'un des plus invoqués du *Rigveda*. La déesse est initialement la divinisation de ce fleuve avant de devenir la déesse de la connaissance.
 
@@ -57,10 +57,10 @@ Sarasvati, Lakshmi et Parvati forment la **Tridevi**, pendant féminin de la Tri
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — époux
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — Tridevi
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — Tridevi
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu et parole liés dans le sacrifice
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — époux
+- [[LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — Tridevi
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — Tridevi
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu et parole liés dans le sacrifice
 - [[ORPHAN LINKS/INDE/INDUS HARAPPA|INDUS HARAPPA]] — civilisation du fleuve Sarasvati
 - [[ORPHAN LINKS/INDE/YAJNA|YAJNA]] — sacrifice védique, précision phonétique
 

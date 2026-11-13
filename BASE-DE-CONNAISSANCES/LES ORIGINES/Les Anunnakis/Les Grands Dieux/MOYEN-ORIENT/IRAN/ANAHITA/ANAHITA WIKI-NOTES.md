@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET ÉTYMOLOGIE
 
-**Anahita** (اناهیتا, avestique *Arədvī Sūrā Anāhitā* — "La Puissante Immaculée des Eaux") est la grande déesse zoroastrienne des eaux, de la fertilité, de la sagesse et de la guerre. Elle est l'une des trois grandes divinités du zoroastrisme populaire aux côtés d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] et de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA]].
+**Anahita** (اناهیتا, avestique *Arədvī Sūrā Anāhitā* — "La Puissante Immaculée des Eaux") est la grande déesse zoroastrienne des eaux, de la fertilité, de la sagesse et de la guerre. Elle est l'une des trois grandes divinités du zoroastrisme populaire aux côtés d'[[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] et de [[MITHRA WIKI-NOTES|MITHRA]].
 
 **Étymologie :**
 - *Arədvī* = humide, liquide
@@ -71,11 +71,11 @@ La **forme arménienne Anahit** est particulièrement significative — le culte
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — triade Ahura Mazda/Mithra/Anahita
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — triade zoroastrienne
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — triade Ahura Mazda/Mithra/Anahita
+- [[MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — triade zoroastrienne
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/INANNA|INANNA WIKI-NOTES]] — parallèle proche-oriental
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ISHTAR - ASTARTÉ/ISHTAR WIKI-NOTES|ISHTAR WIKI-NOTES]] — parallèle sémitique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — parallèle déesse-fleuve
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — parallèle déesse-fleuve
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/L'agneau/L'AGNEAU WIKI-NOTES|L'AGNEAU WIKI-NOTES]] — sacrifices zoroastriens
 
 ### Placeholder à créer

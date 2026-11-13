@@ -173,7 +173,9 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'EDEN]] | Hébreu | Hénoch visite le jardin des justes (1 Hénoch 24-25) — arbre de vie identifié, lien avec Eden |
 | [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] | Gnostique | Structure des sept cieux de 2 Hénoch préfigure la topographie céleste gnostique des Archontes |
 
-**Connexion fondamentale ADAPA :** La tradition des Apkallu mésopotamiens (sept sages antédiluviens envoyés par Enki pour enseigner la civilisation aux humains) est le parallèle structurel direct des Veilleurs hénochiens — mais inversé : là où les Apkallu *apportent* le savoir divin aux humains avec l'accord des dieux, les Veilleurs *transmettent* un savoir interdit contre la volonté divine. Hénoch lui-même est le huitième Apkallu (post-diluvien) dans certaines listes mésopotamiennes — *Utuabzu*, "celui qui monta au ciel".
+**Connexion fondamentale ADAPA :** La tradition des Apkallu mésopotamiens (sept sages antédiluviens envoyés par Enki pour enseigner la civilisation aux humains) est le parallèle structurel direct des Veilleurs hénochiens — mais inversé : là où les Apkallu *apportent* le savoir divin aux humains avec l'accord des dieux, les Veilleurs *transmettent* un savoir interdit contre la volonté divine. Hénoch lui-même est rapproché d'un apkallu nommé [[UTUABZU WIKI-NOTES|Utuabzu]], « celui qui monta au ciel ».
+
+⚠️ **Statut d'Utuabzu — contradiction interne au vault signalée le 20 juillet 2026 :** cette fiche (30 mai 2026) le présente comme « le huitième Apkallu (post-diluvien) ». La fiche dédiée [[UTUABZU WIKI-NOTES|UTUABZU WIKI-NOTES]] et [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Généalogie Adapa et suivi chronologique des hommes poissons/GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES|GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES]] (sourcées Bīt Mēseri/van Dijk/Lenzi) le présentent au contraire comme le **septième et dernier des sept apkallu antédiluviens**. La source Bīt Mēseri paraît mieux attestée dans la littérature spécialisée, mais l'origine de la mention « huitième/post-diluvien » de cette fiche (30 mai 2026, source non précisée parmi la bibliographie listée plus bas) n'a pas été retrouvée ce soir. Point non tranché — à vérifier avant réutilisation en fiche Analyse.
 
 ---
 
@@ -189,7 +191,7 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 
 **Corpus ADAPA — parallèles directs :**
 
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH synthèse|GILGAMESH]] · [[UTUABZU WIKI-NOTES|UTUABZU]] (fiche dédiée, 20 juillet 2026 — voir contradiction de statut signalée ci-dessus)
 
 **Textes et traditions liés :**
 

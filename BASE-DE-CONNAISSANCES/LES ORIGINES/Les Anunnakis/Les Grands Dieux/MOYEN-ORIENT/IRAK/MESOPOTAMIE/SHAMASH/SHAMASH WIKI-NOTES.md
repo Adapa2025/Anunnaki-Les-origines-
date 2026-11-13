@@ -45,7 +45,7 @@ La lumière du soleil est accessible à tous. Les hymnes à Shamash insistent su
 - **Disque solaire ailé** — symbole de Shamash par excellence, repris dans toute l'iconographie proche-orientale. Connexion avec le disque ailé anunnaki — voir[[DÉRIVES ANALYSE]]]
 - **Rayons sortant des épaules** — flammes lumineuses émergeant de ses épaules
 - **Scie dentée** (*harribu*) — outil avec lequel il "coupe" les montagnes à l'aube
-- **Le bâton et l'anneau** — insignes de justice (stèle d'Hammourabi)
+- **Le [[CROSSE WIKI-NOTES|bâton]] et l'anneau** — insignes de justice (stèle d'Hammourabi)
 
 ---
 
@@ -58,7 +58,7 @@ Shamash est le **protecteur divin de [[GILGAMESH synthèse]]**. Il déchaîne 13
 Chaque nuit, Shamash traverse les Enfers d'ouest en est. Il rend justice aux morts et illumine le royaume d'[[ERESHKIGAL WIKI-NOTES]]. Parallèle direct avec [[RÊ WIKI-NOTES]] dans sa barque solaire nocturne égyptienne.
 
 ### Shamash et Adapa
-Dans le mythe d'[[ADAPA WIKI-NOTES]], Shamash joue un rôle dans la décision sur l'immortalité d'Adapa — médiateur entre [[ENKI WIKI-NOTES]] et [[AN - ANU WIKI-NOTES]].
+Dans le mythe d[[APKALLU WIKI-NOTES]]], Shamash joue un rôle dans la décision sur l'immortalité d'Adapa — médiateur entre [[ENKI WIKI-NOTES]] et [[AN - ANU WIKI-NOTES]].
 
 ---
 
@@ -93,4 +93,4 @@ Le disque solaire ailé de Shamash est repris dans :
 
 ## Liens internes
 
-[[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[ISHTAR - ASTARTÉ WIKI-NOTES]] · [[NINHURSAG - NINTU WIKI-NOTES]] · [[NANNA - SIN WIKI-NOTES]] · [[ADAPA WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[HUMBABA synthèse]] · [[ENKIDU synthèse]] · [[SIPPAR WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]] · [[RÊ WIKI-NOTES]] · [[ATON WIKI-NOTES]] · [[SVASTIKA WIKI-NOTES]] ·[[DÉRIVES ANALYSE]]] · [[CONSTELLATIONS WIKI-NOTES]] · [[ERESHKIGAL WIKI-NOTES]]
+[[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[ISHTAR - ASTARTÉ WIKI-NOTES]] · [[NINHURSAG - NINTU WIKI-NOTES]] · [[NANNA - SIN WIKI-NOTES]] ·[[APKALLU WIKI-NOTES]]] · [[GILGAMESH synthèse]] · [[HUMBABA synthèse]] · [[ENKIDU synthèse]] · [[SIPPAR WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]] · [[RÊ WIKI-NOTES]] · [[ATON WIKI-NOTES]] · [[SVASTIKA WIKI-NOTES]] ·[[DÉRIVES ANALYSE]]] · [[CONSTELLATIONS WIKI-NOTES]] · [[ERESHKIGAL WIKI-NOTES]]

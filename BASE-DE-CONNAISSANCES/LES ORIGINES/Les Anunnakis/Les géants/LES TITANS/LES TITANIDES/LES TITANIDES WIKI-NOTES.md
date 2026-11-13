@@ -114,16 +114,16 @@ Elle est la nourrice d'**Héra** selon certaines traditions — lors de la guerr
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère des Titanides) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère des Titanides) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
 
 **Titans époux des Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (époux de Rhéa) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/OCÉANOS WIKI-NOTES|OCÉANOS]] (époux de Téthys) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/HYPÉRION WIKI-NOTES|HYPÉRION]] (époux de Théia) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/COÏOS WIKI-NOTES|COÏOS]] (époux de Phœbé)
+[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (époux de Rhéa) · [[OCÉANOS WIKI-NOTES|OCÉANOS]] (époux de Téthys) · [[HYPÉRION WIKI-NOTES|HYPÉRION]] (époux de Théia) · [[COÏOS WIKI-NOTES|COÏOS]] (époux de Phœbé)
 
 **Olympiens issus des Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (fils de Rhéa et Cronos ; époux de Thémis et Mnémosyne) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (fils de Rhéa et Cronos) · [[ORPHAN LINKS/EUROPE/GRECE/POSEIDON|POSÉIDON]] · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] · [[ORPHAN LINKS/EUROPE/GRECE/HESTIA|HESTIA]] · [[ORPHAN LINKS/EUROPE/GRECE/DEMETER|DÉMÉTER]]
+[[ZEUS WIKI-NOTES|ZEUS]] (fils de Rhéa et Cronos ; époux de Thémis et Mnémosyne) · [[HADÈS WIKI-NOTES|HADÈS]] (fils de Rhéa et Cronos) · [[ORPHAN LINKS/EUROPE/GRECE/POSEIDON|POSÉIDON]] · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] · [[ORPHAN LINKS/EUROPE/GRECE/HESTIA|HESTIA]] · [[ORPHAN LINKS/EUROPE/GRECE/DEMETER|DÉMÉTER]]
 
 **Descendants notables de 2ème génération :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] (fille de Phœbé) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉLIOS WIKI-NOTES|HÉLIOS]] (fils de Théia) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille de Phœbé)
+[[LÉTO WIKI-NOTES|LÉTO]] (fille de Phœbé) · [[HÉLIOS WIKI-NOTES|HÉLIOS]] (fils de Théia) · [[HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille de Phœbé)

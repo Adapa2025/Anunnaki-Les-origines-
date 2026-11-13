@@ -84,5 +84,5 @@ La convergence Hindouisme/Bouddhisme/Jaïnisme sur Meru témoigne de son origine
 - [[SVARGA WIKI-NOTES|SVARGA]] — paradis d'Indra sur les flancs de Meru
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — état précréationnel avant l'établissement de Meru
 - [[ORPHAN LINKS/INDE/KURMA|KURMA]] — tortue qui supporte Meru lors du Samudra Manthan
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — dieu créateur dont la cité couronne Meru
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — roi des dieux résidant sur les flancs de Meru
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — dieu créateur dont la cité couronne Meru
+- [[INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — roi des dieux résidant sur les flancs de Meru

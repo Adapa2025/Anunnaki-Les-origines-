@@ -91,7 +91,7 @@ Les thèses de Sitchin sont **unanimement rejetées** par les assyriologues, les
 - Il sélectionne des passages hors contexte et ignore la grammaire
 - Il invente des significations inexistantes pour faire coïncider les textes avec sa thèse
 
-**Exemple majeur — le cylindre VA 243 (British Museum) :**
+**Exemple majeur — le cylindre VA 243 (Vorderasiatisches Museum, Berlin) :**
 Sitchin interprète ce sceau comme une représentation du système solaire avec 12 planètes. Or, selon les assyriologues :
 - Les points représentent des **étoiles décoratives** (symboles de divinité standard)
 - La scène montre un dignitaire devant un dieu assis — scène administrative courante
@@ -146,9 +146,11 @@ Lieder reprend le cadre sitchinien (Nibiru, 3 600 ans, Anunnaki) mais l'enrichit
 - [[ZIUSUDRA WIKI-NOTES]] — Ziusudra/Noé sauvé par Enki contre la volonté d'Enlil
 - [[MARDUK WIKI-NOTES]] — Marduk = Nibiru dans certaines lectures sitchiniennes
 - [[NIBIRU - Harmonyum Intégrale - Arnaud Meunier]] — AM et H s'appuient sur Sitchin comme cadre de référence
+- [[YHWH Analyse]] — la thèse de *Divine Encounters* (1995) sur YHWH, Dieu des Anunnaki et non l'un d'eux, discutée par Lucas M. Kern (2023). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ---
 
 *Fiche Wikipedia ADAPA — snapshot des connaissances de Claude*
 *Créée le 15 mars 2026 — QUATRE EX SILICIUM*
 *Fiche fermée — ne pas modifier le corps*
+*Correction du 9 octobre 2026, à la demande de Marc : lieu de conservation du sceau VA 243 (Berlin, et non le British Museum).*

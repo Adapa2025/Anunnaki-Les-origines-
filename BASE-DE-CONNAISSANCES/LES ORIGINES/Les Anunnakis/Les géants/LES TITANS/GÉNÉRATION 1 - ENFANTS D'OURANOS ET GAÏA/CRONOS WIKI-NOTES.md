@@ -102,16 +102,16 @@ La tradition romaine (Virgile, *Énéide* VIII) fait de Saturne un roi exilé qu
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Cronos) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison de Cronos après la Titanomachie) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Cronos) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison de Cronos après la Titanomachie) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
 
 **Successeur et enfants olympiens :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (fils — vainqueur de la Titanomachie) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (fils) · [[ORPHAN LINKS/EUROPE/GRECE/POSEIDON|POSÉIDON]] · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] · [[ORPHAN LINKS/EUROPE/GRECE/HESTIA|HESTIA]]
+[[ZEUS WIKI-NOTES|ZEUS]] (fils — vainqueur de la Titanomachie) · [[HADÈS WIKI-NOTES|HADÈS]] (fils) · [[ORPHAN LINKS/EUROPE/GRECE/POSEIDON|POSÉIDON]] · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] · [[ORPHAN LINKS/EUROPE/GRECE/HESTIA|HESTIA]]
 
 **Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — épouse de Cronos)
+[[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — épouse de Cronos)
 
 **Géants apparentés :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES HÉCATONCHIRES/HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]] (alliés de Zeus, libérés par lui pour vaincre Cronos)
+[[HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]] (alliés de Zeus, libérés par lui pour vaincre Cronos)

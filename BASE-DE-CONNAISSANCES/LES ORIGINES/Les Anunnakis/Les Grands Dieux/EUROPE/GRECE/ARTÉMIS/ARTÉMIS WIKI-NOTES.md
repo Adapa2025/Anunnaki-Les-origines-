@@ -71,7 +71,7 @@ Le **temple d'Artémis à Éphèse** (Ionie, Asie Mineure — actuelle Turquie) 
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] (mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] (jumeau)
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[LÉTO WIKI-NOTES|LÉTO]] (mère) · [[APOLLON WIKI-NOTES|APOLLON]] (jumeau)
 
 **Lieux sacrés :**
 
@@ -79,4 +79,4 @@ Le **temple d'Artémis à Éphèse** (Ionie, Asie Mineure — actuelle Turquie) 
 
 **Déesse lunaire archaïque distincte :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]]
+[[SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]]

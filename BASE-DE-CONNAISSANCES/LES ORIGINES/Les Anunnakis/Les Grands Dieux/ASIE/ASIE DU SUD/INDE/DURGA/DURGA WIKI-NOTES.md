@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Durga** (दुर्गा, "l'inaccessible", "celle qui est difficile à atteindre") est la forme guerrière et invincible de la **Shakti** — l'énergie divine féminine primordiale. Elle est une manifestation de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]] sous son aspect combattant, et s'apparente à [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI]] dont elle est la forme plus maîtrisée.
+**Durga** (दुर्गा, "l'inaccessible", "celle qui est difficile à atteindre") est la forme guerrière et invincible de la **Shakti** — l'énergie divine féminine primordiale. Elle est une manifestation de [[PARVATI WIKI-NOTES|PARVATI]] sous son aspect combattant, et s'apparente à [[KALI WIKI-NOTES|KALI]] dont elle est la forme plus maîtrisée.
 
 Durga est née de la colère collective des dieux (*Devas*) face au démon Mahishasura — dont ils ne pouvaient venir à bout car il avait obtenu la grâce de ne pouvoir être tué par aucun homme ni aucun dieu. Chaque dieu projette sa propre énergie (*shakti*) pour créer Durga, la dotant de ses armes et attributs. Elle est donc la **puissance cumulée** de tous les dieux.
 
@@ -58,10 +58,10 @@ Durga — déesse guerrière née de la crise cosmique, montée sur un animal sa
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — forme originelle
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme encore plus terrible
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — Durga porte son trident
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — Durga porte son chakra
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — forme originelle
+- [[KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme encore plus terrible
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — Durga porte son trident
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — Durga porte son chakra
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/SEKHMET|SEKHMET]] — parallèle lionne guerrière
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/INANNA|INANNA]] — parallèle déesse guerrière
 

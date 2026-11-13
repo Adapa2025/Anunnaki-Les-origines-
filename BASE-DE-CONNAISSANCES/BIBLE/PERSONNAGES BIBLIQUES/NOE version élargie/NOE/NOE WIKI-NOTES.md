@@ -325,18 +325,19 @@ Caractéristique : Longévité extrême (> 900 ans pour la plupart)
 ### Récits de déluge dans le Proche-Orient ancien
 
 **Épopée de Gilgamesh** (Mésopotamie, vers 2100 av. J.-C.) :
-- **Utanapishtim** : Héros du déluge suméro-akkadien
+- **[[UTNAPISHTIM WIKI-NOTES|Utanapishtim]]** : Héros du déluge suméro-akkadien
 - Similitudes frappantes avec Noé
 - Bateau, animaux, oiseau éclaireur, sacrifice après le déluge
 
-**Atrahasis** (vers 1800 av. J.-C.) :
-- Récit babylonien du déluge
+**[[ATRAHASIS WIKI-NOTES|Atrahasis]]** (vers 1800 av. J.-C., « le Supersage ») :
+- Récit babylonien du déluge, le plus complet du cycle création-déluge
 - Dieux décident d'éliminer l'humanité trop bruyante
 - Enki avertit Atrahasis de construire un bateau
+- Même héros qu'Utanapishtim et Ziusudra sous un troisième nom — voir [[ATRAHASIS WIKI-NOTES|ATRAHASIS]] pour le détail de cette équivalence, attestée dans le texte cunéiforme lui-même
 
-**Ziusudra** (sumérien, vers 2000 av. J.-C.) :
+**[[ZIUSUDRA WIKI-NOTES|Ziusudra]]** (sumérien, vers 2000 av. J.-C.) :
 - Version sumérienne du héros du déluge
-- Tablette fragmentaire
+- Tablette fragmentaire (ETCSL 1.7.4)
 
 **Liste royale sumérienne** :
 - Mentionne des rois avant et après le déluge
@@ -429,6 +430,14 @@ Caractéristique : Longévité extrême (> 900 ans pour la plupart)
 - Océanie (Polynésie, Australie)
 - Europe (Grèce antique : Deucalion)
 - Afrique (diverses traditions)
+
+📌 **Inde, en détail (ajouté 19 juillet 2026) :** dans le Shatapatha Brahmana (1.8.1), le poisson Matsya prévient Manu, le premier homme, du déluge à venir et lui prescrit de construire un bateau où il embarque les sept sages (Saptarishi), les semences de toutes les plantes, un couple de chaque espèce animale et les Véda ; le poisson, cornu, tire le bateau jusqu'aux hauteurs de l'Himalaya. Voir [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Les sept sages/LES SEPT SAGES WIKI-NOTES|LES SEPT SAGES WIKI-NOTES]] (section Inde) pour le détail sourcé et [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/MANU/MANU WIKI-NOTES|MANU WIKI-NOTES]] (fiche dédiée, 19 juillet 2026) — parallèle structurel signalé avec le cluster déluge mésopotamien, non une parenté démontrée.
+
+📌 **Une autre version de l'Arche (ajouté 20 juillet 2026) :** voir [[La Terre, les différentes ères et les cataclysmes/4 Déluges/Le déluge versions et analyses/Les déluges dans les traditions (Monde)/ASIE/ASIE DU SUD/INDE/LE DÉLUGE INDIEN (MATSYA-MANU) WIKI-NOTES|LE DÉLUGE INDIEN (MATSYA-MANU) WIKI-NOTES]] pour le traitement comparatif de l'embarcation elle-même — contrairement à l'arche de Noé (dimensions précisées : 300x50x30 coudées, bois de gopher, poix, 3 étages), le bateau de Manu n'a pas de spécifications architecturales dans la version la plus ancienne (Shatapatha Brahmana) : il est simplement remorqué, attaché par une corde à la corne du poisson Matsya, jusqu'au mouillage de Naubandhana dans l'Himalaya. Deux logiques de sauvetage différentes : l'arche close et dimensionnée vs le bateau tracté.
+
+📌 **Iran — un abri contre l'hiver, pas contre l'eau (ajouté 20 juillet 2026) :** voir [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/YIMA/YIMA WIKI-NOTES|YIMA WIKI-NOTES]]. Troisième dispositif de sauvetage, encore différent des deux précédents : face à un hiver cosmique destructeur annoncé par Ahura Mazdā (pas un déluge), Yima construit la Vara — un enclos souterrain autonome et auto-éclairé — pour y préserver les meilleurs spécimens de chaque espèce vivante, sans navire ni flottaison. Trois catastrophes (eau, eau, froid), trois mécanismes de survie (arche fermée, bateau tracté, enfouissement souterrain) pour une même structure narrative : avertissement divin, sélection du vivant, repeuplement après coup.
+
+📌 **Mésopotamie — Utuabzu, pas Adapa (ajouté 20 juillet 2026) :** voir [[UTUABZU WIKI-NOTES|UTUABZU WIKI-NOTES]]. Le déluge mésopotamien lui-même reste porté par Ziusudra/Utnapishtim/Atrahasis (déjà liés à cette fiche). Mais si l'on cherche, côté mésopotamien, l'équivalent structurel des sages compagnons de Manu ou de la figure la plus proche du basculement antédiluvien, ce n'est pas Adapa (associé au tout premier roi, Alulim) qu'il faut regarder, mais Utuabzu, septième et dernier des apkallu de la liste Bīt Mēseri — dont la sortie n'est ni une arche, ni un bateau tracté, ni un enclos souterrain, mais une ascension céleste solitaire, sans sauvetage d'espèces ni repeuplement mentionné. Quatrième mécanisme de sortie face à une même structure d'avertissement divin.
 
 **Éléments récurrents** :
 - Corruption de l'humanité

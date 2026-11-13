@@ -26,7 +26,7 @@ Crios est l'un des Titans les moins développés dans les sources conservées �
 
 De l'union de Crios et Eurybie naissent trois fils (*Théogonie* str. 375-382) :
 
-**Perses** (*Πέρσης*) — Titan peu documenté, associé à la destruction et au pillage. Il épouse **Astéria** (fille de Coïos et Phœbé) dont il a **Hécate** — la déesse des carrefours, de la magie et du monde souterrain. Voir fiche dédiée : [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉCATE WIKI-NOTES|HÉCATE]].
+**Perses** (*Πέρσης*) — Titan peu documenté, associé à la destruction et au pillage. Il épouse **Astéria** (fille de Coïos et Phœbé) dont il a **Hécate** — la déesse des carrefours, de la magie et du monde souterrain. Voir fiche dédiée : [[HÉCATE WIKI-NOTES|HÉCATE]].
 
 **Astraios** (*Ἀστραῖος* — « étoilé ») — Titan des astres et des vents. Il s'unit à **Éos** (l'Aurore, fille d'Hypérion) et engendre les **Anémoi** (quatre vents cardinaux : Borée/nord, Zéphyr/ouest, Euros/est, Notos/sud) ainsi que les **astres errants** (les planètes visibles à l'œil nu) et **Éosphoros** (l'étoile du matin, Vénus matinale). Personnification de la voûte étoilée nocturne.
 
@@ -51,12 +51,12 @@ Dans certaines traditions orphiques tardives qui assignent les quatre Titans mâ
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Crios)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Crios)
 
 **Fils notables :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille via Perses et Astéria) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ASTRAIOS WIKI-NOTES|ASTRAIOS]] (fils — père des vents et des étoiles)
+[[HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille via Perses et Astéria) · [[ASTRAIOS WIKI-NOTES|ASTRAIOS]] (fils — père des vents et des étoiles)
 
 **Liens familiaux :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/COÏOS WIKI-NOTES|COÏOS]] (Astéria, fille de Coïos, épouse Perses fils de Crios)
+[[COÏOS WIKI-NOTES|COÏOS]] (Astéria, fille de Coïos, épouse Perses fils de Crios)

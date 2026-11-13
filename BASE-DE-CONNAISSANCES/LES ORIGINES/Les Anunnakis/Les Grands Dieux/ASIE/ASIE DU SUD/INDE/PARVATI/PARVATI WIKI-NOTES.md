@@ -10,11 +10,11 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Parvati** (पार्वती, "fille de la montagne") est la déesse de l'amour, de la dévotion, de la fertilité et de la force divine. Épouse de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]], mère de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA]] et de Kartikeya/Murugan. Elle forme avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI]] la **Tridevi**.
+**Parvati** (पार्वती, "fille de la montagne") est la déesse de l'amour, de la dévotion, de la fertilité et de la force divine. Épouse de [[SHIVA WIKI-NOTES|SHIVA]], mère de [[GANESHA WIKI-NOTES|GANESHA]] et de Kartikeya/Murugan. Elle forme avec [[LAKSHMI WIKI-NOTES|LAKSHMI]] et [[SARASVATI WIKI-NOTES|SARASVATI]] la **Tridevi**.
 
 Parvati est la **réincarnation de Sati** — première épouse de Shiva qui se sacrifia dans le feu lors d'une humiliation de son père Daksha. Elle est donc l'éternelle épouse de Shiva, séparée de lui par la mort et revenue à lui par la dévotion.
 
-Parvati est aussi la **Shakti** (énergie divine féminine) dans sa forme la plus douce et la plus accessible. Ses formes terribles — [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI]] — sont les manifestations de la même énergie sous ses aspects guerriers et destructeurs.
+Parvati est aussi la **Shakti** (énergie divine féminine) dans sa forme la plus douce et la plus accessible. Ses formes terribles — [[DURGA WIKI-NOTES|DURGA]] et [[KALI WIKI-NOTES|KALI]] — sont les manifestations de la même énergie sous ses aspects guerriers et destructeurs.
 
 ---
 
@@ -57,19 +57,19 @@ Parvati se manifeste sous de multiples formes selon le contexte :
 - **Annapurna** ("celle qui nourrit") — déesse de la nourriture et de l'abondance, patronne de Varanasi
 
 **Formes guerrières (*ugra*) :**
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA]] — la guerrière invincible, tueuse de démons
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI]] — la forme terrible, destructrice du temps et de l'ego
+- [[DURGA WIKI-NOTES|DURGA]] — la guerrière invincible, tueuse de démons
+- [[KALI WIKI-NOTES|KALI]] — la forme terrible, destructrice du temps et de l'ego
 
 ---
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — époux
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — fils
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme guerrière
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme terrible
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — Tridevi
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — Tridevi
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — époux
+- [[GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — fils
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme guerrière
+- [[KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme terrible
+- [[LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — Tridevi
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — Tridevi
 
 ## SOURCES
 

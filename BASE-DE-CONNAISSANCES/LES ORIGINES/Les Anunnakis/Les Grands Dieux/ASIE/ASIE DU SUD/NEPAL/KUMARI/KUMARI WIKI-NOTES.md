@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Kumari** (कुमारी, "vierge", "jeune fille") est une institution religieuse unique au monde : une **déesse vivante**, jeune fille pré-pubère sélectionnée parmi les enfants de la communauté néwarie de caste *Shakya* (orfèvres bouddhistes), considérée comme l'incarnation terrestre de la déesse **Taleju** — forme locale de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA]].
+**Kumari** (कुमारी, "vierge", "jeune fille") est une institution religieuse unique au monde : une **déesse vivante**, jeune fille pré-pubère sélectionnée parmi les enfants de la communauté néwarie de caste *Shakya* (orfèvres bouddhistes), considérée comme l'incarnation terrestre de la déesse **Taleju** — forme locale de [[DURGA WIKI-NOTES|DURGA]].
 
 La Kumari **royale** (*Raj Kumari*) réside à Katmandou dans le **Kumari Ghar** (Maison de la Kumari), palais du XVIIIe siècle situé sur la place Durbar, à quelques mètres du palais royal. Elle est la plus sacrée des Kumaris — il en existe également à Bhaktapur et Patan.
 
@@ -62,10 +62,10 @@ Après l'abolition de la monarchie en 2008 et la proclamation de la République 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — Taleju est une forme locale de Durga
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — Shakti dont Taleju est une manifestation
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/PASHUPATINATH/PASHUPATINATH WIKI-NOTES|PASHUPATINATH WIKI-NOTES]] — divinité tutélaire masculine du Népal
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/MACHHENDRANATH/MACHHENDRANATH WIKI-NOTES|MACHHENDRANATH WIKI-NOTES]] — autre divinité syncrétique de la vallée
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — Taleju est une forme locale de Durga
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — Shakti dont Taleju est une manifestation
+- [[PASHUPATINATH WIKI-NOTES|PASHUPATINATH WIKI-NOTES]] — divinité tutélaire masculine du Népal
+- [[MACHHENDRANATH WIKI-NOTES|MACHHENDRANATH WIKI-NOTES]] — autre divinité syncrétique de la vallée
 
 ## SOURCES
 

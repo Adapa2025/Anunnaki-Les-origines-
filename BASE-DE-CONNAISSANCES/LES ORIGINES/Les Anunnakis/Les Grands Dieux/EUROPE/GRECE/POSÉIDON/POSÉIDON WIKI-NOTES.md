@@ -67,12 +67,12 @@ Dans l'*Odyssée*, Poséidon est le principal obstacle au retour d'Ulysse — il
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (frère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (frère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[ZEUS WIKI-NOTES|ZEUS]] (frère) · [[HADÈS WIKI-NOTES|HADÈS]] (frère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Concours Athènes :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] (rival pour le patronage d'Athènes)
+[[ATHÉNA WIKI-NOTES|ATHÉNA]] (rival pour le patronage d'Athènes)
 
 **Domaine :**
 
-[[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/OCÉANOS WIKI-NOTES|OCÉANOS]] (eaux primordiales — domaine distinct de la mer de Poséidon)
+[[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] · [[OCÉANOS WIKI-NOTES|OCÉANOS]] (eaux primordiales — domaine distinct de la mer de Poséidon)

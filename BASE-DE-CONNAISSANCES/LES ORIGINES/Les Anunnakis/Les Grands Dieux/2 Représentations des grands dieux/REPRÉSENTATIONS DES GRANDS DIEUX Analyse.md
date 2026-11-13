@@ -100,3 +100,4 @@ Source qui la pose : The Gods Are Real (17:15-17:37)
 - Sous-dossiers ASIE/ (Asie de l'Est, du Sud-Est, du Sud) et MOYEN-ORIENT/IRAK/ créés mais vides — sources à venir pour ces zones.
 - Vérifier si une fiche Wiki-Notes dédiée APKALLU existe déjà dans le vault (mentions éparses repérées mais pas de fiche dédiée confirmée à ce stade).
 - Croiser avec [[LES 4 RÉGIONS ANUNNAKI Analyse]] pour la question de la teinte de peau (Adamu, argile de l'Abzu).
+- Croiser avec [[YHWH Analyse]] : position de l'auteur sur YHWH, divinité territoriale, et comparaisons YHWH/Enlil/Enki/Ninurta chez Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

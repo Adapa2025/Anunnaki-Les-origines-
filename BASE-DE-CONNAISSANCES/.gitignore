@@ -35,3 +35,103 @@ LES SYMBOLES/SOLEIL NOIR clipping/
 .*
 !.gitkeep
 !.gitignore
+
+# ------------------------------------------------------------------
+# Ajouts du 13 novembre 2026 — décisions de Marc
+# ------------------------------------------------------------------
+
+# Œuvres de tiers et textes bruts : jamais publiés
+*.pdf
+*.PDF
+*.txt
+*.TXT
+
+# Fichiers techniques
+__pycache__/
+*.pyc
+
+# Images à licence restrictive (voir les fichiers SOURCES DES IMAGES.md)
+**/WHE-Apkallu-fish-cloak-Ninurta-copyright-restreint.jpg
+**/Wallenfels1993-*.png
+
+# Documents de pilotage internes
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/BILAN_DE_SITUATION - Adapa-Apkallu-Abgals.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ARBORESCENCE - Adapa-Apkallu-Abgalsarborescence.md
+/LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/PAR PAYS (MONDE)/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/PLAN DE CHANTIER ÉTHIOPIE.md
+/DOSSIERS VIDES/BILAN — Enquête dossiers vides.md
+
+# Fiches gardées en retrait par Marc
+/BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH Analyse.md
+/BIBLE/HEBREUX, YAWHE/LES SEMITES/ANTISEMITISME/ANTISEMITISME Analyse.md
+
+# Clippings web isolés (articles et transcriptions marqués « clippings »)
+# Liste générée le 13/11/2026 — à régénérer avant chaque publication
+/Adam, Eve, Eden/ADAM et EVE/CAÏN/Nod femme de Caïn.md
+/Adam, Eve, Eden/Les différentes versions de la création/1 Création de l'humain/Des Textes Sumériens RÉVÈLENT Comment Les Anunnaki Ont Créé Les Différentes Couleurs de Peau.md
+/Adam, Eve, Eden/Les différentes versions de la création/1 Création de l'humain/La tablette sumérienne révèle ce qu’Enki a découvert dans les larmes humaines — l’impossible création humaine.md
+/BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/Who Created the Anunnaki  Who is the True God.md
+/BIBLE/L'ARCHE D'ALLIANCE/L’Arche d’Alliance est-elle vraiment en Éthiopie.md
+/BIBLE/LE LIVRE D'ENOCH/Le Livre d’Hénoch  le texte interdit de l’Éthiopie !.md
+/BIBLE/LES NEPHILIM/Le Monde Avant le Grand Déluge  LES NEPHILIM (2025) Film Complet.md
+/BIBLE/LES NEPHILIM/Le moment où Tucker CARLSON dit l'impensable sur les NÉPHILIM et le SAVOIR INTERDIT !  GPTV.md
+/BIBLE/Les Anunnaki ne sont pas partis  la Bible révèle où ils se cachent.md
+/BIBLE/Les autres mots de la Bible  Asherah - Thomas Römer.md
+/BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/JESUS/L'Église nous a-t-elle caché un Jésus tueur d'enfants.md
+/CONSTRUCTIONS/LES VILLES (MONDE)/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERIDU/ERIDU RESSOURCES/Eridu était-elle la première ville de la mythologie sumérienne.md
+/CONSTRUCTIONS/LES VILLES (MONDE)/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERIDU/ERIDU RESSOURCES/Historia de Eridu, Société Catalane d'Amics del Pròxim Orient Antic.md
+/CONSTRUCTIONS/LES VILLES (MONDE)/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERIDU/ERIDU RESSOURCES/Le voyage de Ninurta à Eridug  une shirgida à Ninurta (Ninurta B)  traduction.md
+/CONSTRUCTIONS/LES VILLES (MONDE)/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERIDU/ERIDU RESSOURCES/Un nouveau manuscrit de la Lamentation pour Eridu.md
+/CONSTRUCTIONS/T’aqrachullo à Cusco  la découverte qui pourrait redéfinir l’histoire du monde inca.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/ANCIENNES CIVILISATIONS (Gaia)  Les cités englouties  Les sept niveaux en dessous de Gizeh.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE I Le berceau de l'humanité.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/Aucune trace de l'ATLANTIDE.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/L'ATLANTIDE et les continents disparus.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/Égypte  héritière de l'Atlantide.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/KUMARI KANDAM JULIE COUVREUR.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/Kumari Kandam, la légende du continent disparu.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/La civilisation disparue de MU.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/LA TARTARIE/TARTARIE clipping/L’Histoire Interdite de Tartaria  Civilisation Interdite, Technologie Cachée, Mémoire Effacée !.md
+/Chronologie des civilisations/ANCIENNNES CIVILISATIONS/LA TARTARIE/TARTARIE clipping/Qu'est-il Arrivé aux Tartares — La Vérité  Vous Êtes les Derniers d'Entre Eux.md
+/Chronologie des civilisations/Période Moderne/NAZISME/Les 16 EXPÉDITIONS Nazies Secrètes et Découvertes INEXPLIQUÉES de TOUTE la Seconde Guerre Mondiale.md
+/Chronologie des civilisations/Période Moderne/NWO/Met Gala 2026… ce que cette soirée met vraiment en scène.md
+/Chronologie des civilisations/Période Moderne/Personnages période moderne/ALERTEURS/CLAIRE SEVERAC/Full text of _Claire Séverac - La guerre secrète contre les peuples_.md
+/Chronologie des civilisations/Période Moderne/Personnages période moderne/ECRIVAINS - CHERCHEURS/CHAN THOMAS/L' Adam & Eve du Dr Chan, CHIEF et Cataclysmes  Une Coïncidence ou une Préparation Planétaire.md
+/L'UNIVERS/LES PLANETES/SATURNE/SATURNE  les maîtres de la grille (partie 3).md
+/L'UNIVERS/LES PLANETES/SATURNE/saturne  le code caché qui enferme notre réalité (partie 2).md
+/LES DÉMONS ET LES ANGES/LES ARCHANGES/Los 7 ARCÁNGELES ¿Quiénes Son los Seres Más Poderosos del TRONO DE DIOS  Película Bíblica 4K.md
+/LES DÉMONS ET LES ANGES/LES DÉMONS/SOURCES/LE CULTE DE SATURNE N’A JAMAIS DISPARU !.md
+/LES DÉMONS ET LES ANGES/LES DÉMONS/SOURCES/Les démons_Anunnaki Mystère Antique.md
+/LES DÉMONS ET LES ANGES/LES VEILLEURS/Les Veilleurs Sont Revenus en 2026 et Personne Ne L'a Remarqué  Révélation d'Hénoch.md
+/LES ORIGINES/Le MELAMMU, brillance divine/8 Révélations Sumériennes sur l’Âme Humaine — que Nulle Religion n’Enseigne.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ABGALS/IMAGES ABGALS/Les acteurs sumériens de l'Abgal et de la carpe de Nanše.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Adapa AdaApa babylonien contre AtaApa turc.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/La « magie » d'Adapa.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Le conte d'Adapa.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Les Sept Sages d'Enki (AdapaOannes et les Apkallu)  Les Gardiens Cosmiques de l'Humanité.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Les origines d'Adapa.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Literaturauszug von Amar Annus  Das umgestürzte Boot – Intertextualität des Adapa-Mythos et Exorzistenliteratur, Dritter Teil, Adapa et Exorcismus.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Littérature, religion et idéologie Mythes et modèles de récit sur.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/NOUVEAUX/6 Descriptions Sumériennes d’Anges qui ne Correspondent à Aucune Religion — et la Plus Terrifiante.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/NOUVEAUX/Extrait littéraire d'Amar Annus  Le bateau chaviré – Intertextualité du mythe d'Adapa et de la littérature d'exorcisme, Troisième partie, Adapa et l'exorcisme.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA RESSOURCES/Un autre pli sur le vieux Adapa.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/OANNÈS/Ressources oannès/PLUS DE TÊTES SACRIFICIELLES ET UN RETOUR VERS OANNES  L'ÉLU DE LA SAINT-JEAN, TRADUIT PAR RUSSELL R. YODER.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/OANNÈS/Ressources oannès/Poisson ou homme, Babylonien ou Grec  Oannès entre deux cultures.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/OANNÈS/Ressources oannès/TÜRKAN, A., « Sabazios  Köken ve Nitelik Tartışmaları », OANNES – Uluslararası Eskiçağ Tarihi Araştırmaları Dergisi, 62, Eylül 2024, art. 589-621.md
+/LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/OANNÈS/Ressources oannès/Une approche comparative du récit d'Oannès en Mésopotamie.md
+/LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ANZÛ - oiseau tonnerre/ANZU RESSOURCES/Anzu (Imdugud) - Mesopotamian Storm-Bird, Tablet Thief.md
+/LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/GILGAMESH/The Epic of Gilgamesh Full Story  Cinematic Documentary.md
+/LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/Civilisation de l'indus  une énigme de 5000 ans.md
+/LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/L’Apparence Perdue des Anunnaki les Anciens Récits Peuvent Révéler Bien Plus que les Mythes.md
+/LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/The Gods Are Real  What Do the Anunnaki Look Like 1.md
+/LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/INANNA/Inanna's Descent to the Netherworld  Cinematic Documentary.md
+/LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NINURTA/Ninurta.md
+/LES ORIGINES/Les Anunnakis/Les Grands Dieux/Marduk vs. Yahweh  The War That Created Monotheism.md
+/LES SYMBOLES/SOLEIL NOIR clipping/Soleil noir de Claude Lévêque  le mystérieux tapis d'Emmanuel Macron.md
+/La Terre, les différentes ères et les cataclysmes/4 Déluges/Déluges JULIE COUVREUR/DÉLUGES  Mondes engloutis JULIE COUVREUR.md
+/La Terre, les différentes ères et les cataclysmes/4 Déluges/Déluges JULIE COUVREUR/Le Déluge sumérien JULIE COUVREUR.md
+/La Terre, les différentes ères et les cataclysmes/4 Déluges/Déluges JULIE COUVREUR/Mégastructures antédiluviennes attribuées à Khéphren JULIE COUVREUR.md
+/La Terre, les différentes ères et les cataclysmes/4 Déluges/Déluges JULIE COUVREUR/TRACES DU DÉLUGE SUR LE PLATEAU DE GIZEH JULIE COUVREUR.md
+/La Terre, les différentes ères et les cataclysmes/4 Déluges/Déluges JULIE COUVREUR/Traces du déluge Gizeh JULIE COUVREUR.md
+/ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/ETHIOPIE  le coffre fort interdit de l’Histoire ancienne.md
+/PROPHETIES/Le Grand Monarque Est DÉJÀ NÉ ! Les Prophéties Françaises Qui S'Accomplissent en 2026.md
+/RELIGIONS et produits dérivés/Jansénisme/LE JANSÉNISME  CE POISON QUI A DÉTRUIT LA FRANCE SACRÉE  MARION SIGAUT  GÉOPOLITIQUE PROFONDE.md

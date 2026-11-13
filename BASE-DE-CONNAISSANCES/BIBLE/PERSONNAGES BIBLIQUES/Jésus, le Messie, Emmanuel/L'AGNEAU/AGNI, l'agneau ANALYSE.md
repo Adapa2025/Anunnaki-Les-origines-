@@ -104,9 +104,9 @@ Apocalypse 7:17 : "L'Agneau qui est au milieu du trône **les paîtra**." L'Agne
 
 Ces quatre traditions, développées entre ~2000 et ~30 av. J.-C., convergent vers le même complexe symbolique :
 
-**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON]] (Égypte, ~2000 av. J.-C.)** — Dieu suprême criocéphale. Le bélier comme puissance divine absolue, père des dieux, roi cosmique. L'agneau sacrifié lors de Pessa'h est une transgression directe du sacré égyptien — YHWH défie Amon sur son propre terrain symbolique.
+**[[AMON WIKI-NOTES|AMON]] (Égypte, ~2000 av. J.-C.)** — Dieu suprême criocéphale. Le bélier comme puissance divine absolue, père des dieux, roi cosmique. L'agneau sacrifié lors de Pessa'h est une transgression directe du sacré égyptien — YHWH défie Amon sur son propre terrain symbolique.
 
-**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] (Mésopotamie, ~2000 av. J.-C.)** — Dieu suprême de Babylone, associé au Bélier zodiacal. La fête d'Akitu (Nouvel An babylonien, mois de Nisan/printemps) inclut des sacrifices d'agneaux au temple d'Esagil. Marduk ordonne le cosmos ; l'agneau sacrifié renouvelle l'ordre cosmique.
+**[[MARDUK WIKI-NOTES|MARDUK]] (Mésopotamie, ~2000 av. J.-C.)** — Dieu suprême de Babylone, associé au Bélier zodiacal. La fête d'Akitu (Nouvel An babylonien, mois de Nisan/printemps) inclut des sacrifices d'agneaux au temple d'Esagil. Marduk ordonne le cosmos ; l'agneau sacrifié renouvelle l'ordre cosmique.
 
 **[[AGNI WIKI-NOTES|AGNI]] (Inde védique, ~1500 av. J.-C.)** — Dieu du feu sacrificiel, monture bélier. Médiateur entre humains et dieux. Le feu consume l'agneau et le transmet au monde divin.
 
@@ -182,9 +182,9 @@ Le satanisme moderne (Éliphas Lévi, XIXe s. ; Church of Satan, Anton LaVey, 19
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/L'agneau/L'AGNEAU WIKI-NOTES|L'AGNEAU WIKI-NOTES]] — encyclopédie de l'agneau sacré
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] — encyclopédie du bélier sacré
 - [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — encyclopédie du dieu védique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon
+- [[AMON WIKI-NOTES|AMON WIKI-NOTES]]
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]]
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon
 
 ### Placeholders liés
 - [[ORPHAN LINKS/INDE/INDRA|INDRA]]
@@ -194,7 +194,7 @@ Le satanisme moderne (Éliphas Lévi, XIXe s. ; Church of Satan, Anton LaVey, 19
 - [[ORPHAN LINKS/INDE/SVAHA|SVAHA]]
 - [[ORPHAN LINKS/EUROPE/GRECE/CHRYSOMALLOS|CHRYSOMALLOS]]
 - [[ORPHAN LINKS/EUROPE/GRECE/HERMÈS CRIOPHORE|HERMÈS CRIOPHORE]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]
 
 ---
 

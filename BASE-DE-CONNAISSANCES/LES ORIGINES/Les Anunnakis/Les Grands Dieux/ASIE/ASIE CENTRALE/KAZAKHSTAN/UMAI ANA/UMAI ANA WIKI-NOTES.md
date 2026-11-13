@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Umai Ana** (Ұмай Ана, "Mère Umai" en kazakh — *ana* = mère) est la déesse-mère protectrice des naissances, des enfants, de la fertilité et du foyer dans la tradition kazakhe. Elle est la manifestation kazakhe de l'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI]] mongole et de l'*Umay* turcique ancienne attestée dans les inscriptions de l'Orkhon.
+**Umai Ana** (Ұмай Ана, "Mère Umai" en kazakh — *ana* = mère) est la déesse-mère protectrice des naissances, des enfants, de la fertilité et du foyer dans la tradition kazakhe. Elle est la manifestation kazakhe de l'[[UMAI WIKI-NOTES|UMAI]] mongole et de l'*Umay* turcique ancienne attestée dans les inscriptions de l'Orkhon.
 
 L'ajout du titre **Ana** ("mère") dans la forme kazakhe est significatif — il souligne l'aspect maternel et accessible de la déesse, sa proximité avec les femmes et les familles, par opposition à la grandeur impersonnelle de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI]].
 
@@ -38,11 +38,11 @@ Cette double invocation — tengriiste et islamique — illustre la profondeur d
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — forme mongole, même déesse
+- [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — forme mongole, même déesse
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI WIKI-NOTES]] — principe céleste complémentaire
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — force antagoniste menaçant les âmes
+- [[ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — force antagoniste menaçant les âmes
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NINHURSAG - NINTU/NINHURSAG WIKI-NOTES|NINHURSAG WIKI-NOTES]] — déesse-mère mésopotamienne
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — déesse-mère indienne
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — déesse-mère indienne
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
 
 ## SOURCES

@@ -93,8 +93,8 @@ Vishnu trompe les Asuras pour réserver l'amrita aux Devas.
 - [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (eaux primordiales)
 - [[NUN WIKI-NOTES|NUN]] — parallèle égyptien (océan primordial)
 - [[TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] — parallèle nord-américain (tortue cosmique)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — repose sur l'Océan de Lait, dirige le Samudra Manthan
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — repose sur l'Océan de Lait, dirige le Samudra Manthan
 - [[ORPHAN LINKS/INDE/KURMA|KURMA]] — tortue cosmique supportant Meru lors du barattage
 - [[ORPHAN LINKS/INDE/SHESHA ANANTA|SHESHA/ANANTA]] — serpent cosmique, lit de Vishnu sur l'Océan de Lait
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — émerge du lotus du nombril de Vishnu sur l'Océan
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — émerge du barattage de l'Océan de Lait
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — émerge du lotus du nombril de Vishnu sur l'Océan
+- [[LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — émerge du barattage de l'Océan de Lait

@@ -72,7 +72,7 @@ Le chamane ne travaille pas seul — il est assisté par des **esprits auxiliair
 
 ### La guérison (*emchileh*)
 
-La maladie est interprétée comme une **perte d'âme** (*ami*) — les messagers d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] ont capturé une partie de l'âme du malade, ou un esprit malveillant l'a volée. Le chamane entre en transe, part à la recherche de l'âme perdue, négocie ou combat pour la ramener dans le corps du malade.
+La maladie est interprétée comme une **perte d'âme** (*ami*) — les messagers d'[[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] ont capturé une partie de l'âme du malade, ou un esprit malveillant l'a volée. Le chamane entre en transe, part à la recherche de l'âme perdue, négocie ou combat pour la ramener dans le corps du malade.
 
 ### Le grand sacrifice (*tailga*)
 
@@ -111,10 +111,10 @@ Le travail de **Mircea Eliade** (*Le Chamanisme et les techniques archaïques de
 ## CONNEXIONS DANS LA BdC
 
 - [[TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — système cosmologique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
+- [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
+- [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — syncrétisme bouddhiste
 

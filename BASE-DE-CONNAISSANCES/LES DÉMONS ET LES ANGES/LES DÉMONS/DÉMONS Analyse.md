@@ -1,6 +1,7 @@
 > [!info] Fiche Analyse — Protocole strict
 > **Sources mobilisées :**
 > - Clipping vidéo « The Religions Already Know What They Are » — chaîne YouTube Anunnaki Mystère Antique (11 juillet 2026)
+> - F. A. M. Wiggermann, « Mischwesen. A. Philologisch. Mesopotamien », *Reallexikon der Assyriologie*, vol. 8, 1997 — typologie dieux/démons/monstres en Mésopotamie ancienne (ajoutée 18 juillet 2026)
 >
 > Créée le 13 juillet 2026 par Claude (Claude Sonnet 5) — validée par Marc (IN) — Wiki-Notes de référence : [[LES DÉMONS ET LES ANGES/LES DÉMONS/DÉMONS WIKI-NOTES|DÉMONS]]
 
@@ -18,7 +19,7 @@
 > Source : clipping *Anunnaki Mystère Antique*, « The Religions Already Know What They Are », 11 juillet 2026 — volet philologie grecque (Homère, Hésiode).
 
 
-Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/LES DOUZE OLYMPIENS WIKI-NOTES|Les Douze Olympiens]] — cette fiche confirme, sources antiques à l'appui (Homère, *Iliade*/*Odyssée*), que Zeus et Athéna sont eux-mêmes qualifiés de *daimones* : le pont entre le vocabulaire grec du daimon et le panthéon canonique des Douze est donc directement attesté ailleurs dans le vault, indépendamment de ce clipping.
+Voir [[LES DOUZE OLYMPIENS WIKI-NOTES|Les Douze Olympiens]] — cette fiche confirme, sources antiques à l'appui (Homère, *Iliade*/*Odyssée*), que Zeus et Athéna sont eux-mêmes qualifiés de *daimones* : le pont entre le vocabulaire grec du daimon et le panthéon canonique des Douze est donc directement attesté ailleurs dans le vault, indépendamment de ce clipping.
 
 ## 2. Le procès de Socrate — Athènes, 399 av. è.c.
 
@@ -169,12 +170,31 @@ Voir [[Chronologie des civilisations/Période Moderne/Personnages période moder
 > [!warning] Fiabilité estimée : 80% — Construit par Claude à partir des éléments factuels de la source
 > Source : synthèse des §1 à 9 ci-dessus. La mise en tableau elle-même est une synthèse de Claude, pas une citation directe.
 
+## 13. La Mésopotamie ancienne — une typologie distincte : dieux, démons, monstres (Wiggermann)
+
+- Indépendamment du parcours grec-puis-biblique retracé aux §1-7, la Mésopotamie ancienne développe sa propre taxonomie des êtres surnaturels, documentée par **F. A. M. Wiggermann** dans son article de référence *« Mischwesen. A. Philologisch. Mesopotamien »* (*Reallexikon der Assyriologie*, vol. 8, 1997).
+- Wiggermann distingue trois catégories, structurellement complémentaires plutôt qu'organisées en hiérarchie binaire dieu/démon :
+  - les **dieux** : tiare à cornes, présence dans les listes lexicales divines ;
+  - les **démons** au sens technique akkadien (*utukkū* et apparentés) : créatures composites à démarche **bipède**, répertoriées dans les séries d'exorcisme (*utukkū lemnūti*, « mauvais démons ») et les textes médicaux comme agents identifiés de maladie ;
+  - les **monstres** (*Mischwesen* à démarche **quadrupède**/animale) : ni dieux ni démons au sens technique — absents des listes divines comme des séries d'exorcisme, ils ne portent généralement pas la tiare à cornes.
+- Selon Wiggermann, l'opposition qui s'installe entre ces catégories est fonctionnelle plutôt que morale : <span style="color: #E65100;">« les dieux représentent le cosmos légalement ordonné, les monstres représentent ce qui le menace, l'imprévisible »</span> — une logique d'ordre contre chaos, distincte du dualisme bien/mal manichéen documenté au §7.
+
+<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : ce système mésopotamien est chronologiquement bien antérieur au parcours grec-puis-biblique du daimon retracé aux §1-7, et n'en est pas une source directe — deux généalogies culturelles distinctes du mot « démon » en français moderne, qui se recouvrent dans notre vocabulaire actuel sans filiation textuelle démontrée entre elles.</span>
+
+### Étude de cas — Anzû
+
+Le cas d'**Anzû**, immense oiseau composite (tête et avant-corps de lion, ailes et serres d'aigle) voleur des Tables du Destin, illustre concrètement cette typologie. Bien que la littérature de vulgarisation le qualifie souvent de « démon » sans plus de précision, sa démarche quadrupède/animale et son absence des listes d'exorcisme et des listes divines le rangent, selon le cadre de Wiggermann, plutôt dans la catégorie des **monstres** que dans celle des démons au sens technique. Traitement complet de son mythe (deux versions, combat contre Ninurta/Marduk, iconographie) dans [[ANZÛ WIKI-NOTES|ANZÛ — Wiki-Notes]].
+
+> [!warning] Fiabilité estimée : 85% — Sourcé académiquement (Wiggermann 1997), recherche complémentaire hors clipping vidéo
+> Source : F. A. M. Wiggermann, « Mischwesen. A. Philologisch. Mesopotamien », *Reallexikon der Assyriologie*, vol. 8, 1997. Ajouté le 18 juillet 2026 à la demande de Marc, en écho à la fiche ANZÛ WIKI-NOTES créée le même jour.
+
 ## ❓ Questions ouvertes
 
 - [ ] Existe-t-il un élément déclencheur documenté entre la posture ouverte de Vance (2024–2025, « ange gardien » vs force malveillante non tranchée) et son cadrage démonologique explicite (mars 2026) ? Vide documentaire signalé par la source elle-même.
 - [ ] La réunion Rubio/Léon XIV du 7 mai 2026 a-t-elle un lien réel avec le calendrier de PURSUE, ou s'agit-il d'une coïncidence de calendrier ? La source elle-même refuse de trancher.
 - [ ] Quelle est la « autre tradition » aux « autres désignations » que la source annonce pour la vidéo suivante de la série *The First Disclosure* ? À ressaisir si cette suite est publiée.
 - [ ] Le corpus Anunnaki déjà présent dans la BdC contient-il des éléments permettant, ou au contraire interdisant, un rapprochement démon/Anunnaki plus étayé que ce que fait la source ?
+- [ ] D'autres créatures composites mésopotamiennes désormais documentées dans la BdC ([[PAZUZU WIKI-NOTES|Pazuzu]] — fiche créée le 21 juillet 2026 ; Lamashtu — non encore documentée) se rangent-elles aussi nettement dans la catégorie « monstre » de Wiggermann, ou certaines relèvent-elles plutôt du « démon » technique (démarche bipède, présence dans les séries d'exorcisme) ? Non vérifié à ce stade (§13).
 
 ## Liens internes
 
@@ -186,6 +206,8 @@ Voir [[Chronologie des civilisations/Période Moderne/Personnages période moder
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES Analyse|ANGES — Analyse]] — traitement parallèle de malach/angelos et des Veilleurs du Livre d'Hénoch, partage la même source et la même chronologie 2026 (§10).
 - [[BIBLE/LE LIVRE D'ENOCH/LIVRE D'HÉNOCH WIKI-NOTES|Livre d'Hénoch]] — texte de référence pour les Veilleurs, mobilisé par Anna Paulina Luna (§9.3, §10).
 - [[LES DÉMONS ET LES ANGES/LES DÉMONS/DÉMONS WIKI-NOTES|DÉMONS — Wiki-Notes]] — fiche encyclopédique de référence pour cette Analyse.
+- [[ANZÛ WIKI-NOTES|ANZÛ — Wiki-Notes]] — étude de cas mésopotamienne pour la typologie dieux/démons/monstres de Wiggermann (§13) ; lien croisé, la fiche ANZÛ renvoie également vers ce chantier démonologique.
+- [[PAZUZU WIKI-NOTES|PAZUZU — Wiki-Notes]] — cas mésopotamien de créature composite à double fonction (maléfique/apotropaïque), créé le 21 juillet 2026, lié aux Quatre Vents et à Lamashtu.
 
 ## À compléter
 

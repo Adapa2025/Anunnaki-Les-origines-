@@ -76,7 +76,7 @@ Au-delà des douze Titans hésiodiques, plusieurs figures de la mythologie grecq
 
 **Prométhée** (*Προμηθεύς*) — fils de Japet, donateur du feu aux humains, enchaîné au Caucase. Figure centrale du rapport entre les dieux et les humains dans la tradition grecque. Voir fiche dédiée : [[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]].
 
-**Épiméthée** (*Ἐπιμηθεύς* — « celui qui réfléchit après ») — frère de Prométhée, époux de [[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PANDORE WIKI-NOTES|Pandore]]. Son nom signifie structurellement le contraire de Prométhée — là où Prométhée prévoit, Épiméthée agit avant de réfléchir. C'est lui qui accepte Pandore malgré l'avertissement de son frère.
+**Épiméthée** (*Ἐπιμηθεύς* — « celui qui réfléchit après ») — frère de Prométhée, époux de [[PANDORE WIKI-NOTES|Pandore]]. Son nom signifie structurellement le contraire de Prométhée — là où Prométhée prévoit, Épiméthée agit avant de réfléchir. C'est lui qui accepte Pandore malgré l'avertissement de son frère.
 
 **Hécate** (*Ἑκάτη*) — fille d'Astéria et Perses, petite-fille de Coïos et Phœbé. Déesse de la magie, des carrefours, de la lune et du monde souterrain. Figure d'une puissance exceptionnelle dans la *Théogonie* hésiodique — Zeus lui a conservé ses prérogatives sur la terre, la mer et le ciel, ce qui est unique parmi les divinités pré-olympiennes.
 
@@ -114,9 +114,9 @@ Cette idéalisation rétrospective du règne de Cronos — le même Cronos qui a
 
 ## 🌍 Les Titans et les géants voisins
 
-Les Titans sont à distinguer des **Géants** (*Gigantes*) — autre race née du sang d'Ouranos répandu sur Gaïa lors de sa castration. Les Géants mèneront leur propre guerre contre les Olympiens (la **Gigantomachie**), distincte de la Titanomachie. Voir : [[LES ORIGINES/Les Anunnakis/Les géants/LES GÉANTS/LES GÉANTS WIKI-NOTES|LES GÉANTS]].
+Les Titans sont à distinguer des **Géants** (*Gigantes*) — autre race née du sang d'Ouranos répandu sur Gaïa lors de sa castration. Les Géants mèneront leur propre guerre contre les Olympiens (la **Gigantomachie**), distincte de la Titanomachie. Voir : [[LES GÉANTS WIKI-NOTES|LES GÉANTS]].
 
-Les **Hécatonchires** (Cottos, Briarée, Gygès — aux cent bras) sont également nés d'Ouranos et Gaïa, donc frères des Titans, mais appartiennent à une catégorie distincte — alliés de Zeus lors de la Titanomachie, non participants au règne titanesque. Voir : [[LES ORIGINES/Les Anunnakis/Les géants/LES HÉCATONCHIRES/HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]].
+Les **Hécatonchires** (Cottos, Briarée, Gygès — aux cent bras) sont également nés d'Ouranos et Gaïa, donc frères des Titans, mais appartiennent à une catégorie distincte — alliés de Zeus lors de la Titanomachie, non participants au règne titanesque. Voir : [[HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]].
 
 ---
 
@@ -148,15 +148,15 @@ Le **Chant de Kumarbi** (mythologie hourrite, ~XIVe siècle av. J.-C.) relate la
 
 **Successeurs des Titans — Olympiens :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (vainqueur de la Titanomachie, fils de Cronos) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (frère de Zeus, né de Cronos et Rhéa)
+[[ZEUS WIKI-NOTES|ZEUS]] (vainqueur de la Titanomachie, fils de Cronos) · [[HADÈS WIKI-NOTES|HADÈS]] (frère de Zeus, né de Cronos et Rhéa)
 
 **Titans et descendants notables :**
 
-[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (Titan, fils de Japet — donateur du feu) · [[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PANDORE WIKI-NOTES|PANDORE]] (épouse d'Épiméthée, fils de Japet)
+[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (Titan, fils de Japet — donateur du feu) · [[PANDORE WIKI-NOTES|PANDORE]] (épouse d'Épiméthée, fils de Japet)
 
 **Géants apparentés :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES GÉANTS/LES GÉANTS WIKI-NOTES|LES GÉANTS]] (nés du sang d'Ouranos — Gigantomachie distincte) · [[LES ORIGINES/Les Anunnakis/Les géants/LES HÉCATONCHIRES/HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]] (frères des Titans, gardiens du Tartare)
+[[LES GÉANTS WIKI-NOTES|LES GÉANTS]] (nés du sang d'Ouranos — Gigantomachie distincte) · [[HÉCATONCHIRES WIKI-NOTES|HÉCATONCHIRES]] (frères des Titans, gardiens du Tartare)
 
 **Orphan links à créer :**
 

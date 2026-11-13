@@ -25,7 +25,7 @@ Distinct du [[ORPHAN LINKS/ARBRE DE VIE/KISKANU WIKI-NOTES|KISKANU]] d'Eridu, le
 
 ## 📜 Le MESU dans le Poème d'Erra
 
-Le **Poème d'Erra** (*Erra Epic* — ou *Erra and Ishum*) est un texte akkadien composé probablement au IXe siècle av. J.-C., attribué à un auteur nommé Kabti-ilani-Marduk. Il relate le déchaînement du dieu de la guerre et de la peste Erra, qui convainc [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|Marduk]] de quitter temporairement son trône, ce qui provoque le chaos dans le monde.
+Le **Poème d'Erra** (*Erra Epic* — ou *Erra and Ishum*) est un texte akkadien composé probablement au IXe siècle av. J.-C., attribué à un auteur nommé Kabti-ilani-Marduk. Il relate le déchaînement du dieu de la guerre et de la peste Erra, qui convainc [[MARDUK WIKI-NOTES|Marduk]] de quitter temporairement son trône, ce qui provoque le chaos dans le monde.
 
 Dans ce contexte, le MESU est mentionné comme l'arbre dont le bois est indispensable à la fabrication des statues divines — notamment celles de Marduk lui-même :
 
@@ -86,7 +86,7 @@ Le motif de l'arbre dont les racines atteignent le monde des morts et le sommet 
 
 **Mésopotamie — fiches directement liées :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] (dieu associé au MESU) · [[ORPHAN LINKS/ARBRE DE VIE/KISKANU WIKI-NOTES|KISKANU]] (arbre frère — dualité Vie/Connaissance) · [[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (domaine d'Enki, contraste avec l'Arallu du MESU)
+[[MARDUK WIKI-NOTES|MARDUK]] (dieu associé au MESU) · [[ORPHAN LINKS/ARBRE DE VIE/KISKANU WIKI-NOTES|KISKANU]] (arbre frère — dualité Vie/Connaissance) · [[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (domaine d'Enki, contraste avec l'Arallu du MESU)
 
 **Pays des morts mésopotamien :**
 

@@ -22,7 +22,7 @@ Cette étymologie révèle une connexion indo-iranienne fondamentale : le même 
 
 ## NATURE ET ATTRIBUTS
 
-Ahura Mazda est le principe du **Bien absolu**, de la **Lumière**, de la **Vérité** (*Asha*) et de la **Sagesse**. Il est le créateur de l'univers et de toutes les bonnes choses — mais pas tout-puissant au sens strict, car il est en lutte permanente contre son antagoniste [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN]] (*Angra Mainyu*).
+Ahura Mazda est le principe du **Bien absolu**, de la **Lumière**, de la **Vérité** (*Asha*) et de la **Sagesse**. Il est le créateur de l'univers et de toutes les bonnes choses — mais pas tout-puissant au sens strict, car il est en lutte permanente contre son antagoniste [[AHRIMAN WIKI-NOTES|AHRIMAN]] (*Angra Mainyu*).
 
 **Le dualisme zoroastrien :** Contrairement aux monothéismes abrahamiques où Dieu est omnipotent et le mal une créature déchue, le zoroastrisme pose un **dualisme cosmique radical** — deux principes co-éternels en lutte : Ahura Mazda (Bien/Lumière) vs Ahriman (Mal/Obscurité). L'univers est le champ de bataille de ce conflit. L'issue est la victoire finale d'Ahura Mazda (*Frashokereti* — la Rénovation finale).
 
@@ -75,7 +75,7 @@ Ahura Mazda et YHWH présentent une convergence structurelle remarquable — deu
 - **Sans famille divine** — ni épouse, ni enfants divins, ni généalogie mythologique
 - **Créateurs par pensée/parole** — création intellectuelle, non violente, non conflictuelle
 - **Garants d'un ordre moral** — *Asha* (Vérité/Ordre) chez Ahura Mazda ; *Tsedek* (Justice) chez YHWH
-- **Révélés à un seul prophète** dans une rencontre directe — [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|Zarathoustra]] / [[BIBLE/PERSONNAGES BIBLIQUES/MOÏSE/MOÏSE WIKI-NOTES|Moïse]]
+- **Révélés à un seul prophète** dans une rencontre directe — [[ZARATHOUSTRA WIKI-NOTES|Zarathoustra]] / [[BIBLE/PERSONNAGES BIBLIQUES/MOÏSE/MOÏSE WIKI-NOTES|Moïse]]
 - **Rupture avec le polythéisme ambiant** — les deux élèvent un principe unique au-dessus de tous les autres dieux
 
 La convergence est structurelle — une filiation directe entre les deux n'est pas documentée pour cette période. Le contact *ultérieur* (judéo-perse, ~538-332 av. J.-C.) est en revanche historiquement établi.
@@ -84,10 +84,10 @@ La convergence est structurelle — une filiation directe entre les deux n'est p
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — antagoniste cosmique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — yazata central du panthéon zoroastrien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/ANAHITA/ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]] — grande déesse zoroastrienne
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/VERETHRAGNA/VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]] — dieu de la victoire
+- [[AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — antagoniste cosmique
+- [[MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — yazata central du panthéon zoroastrien
+- [[ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]] — grande déesse zoroastrienne
+- [[VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]] — dieu de la victoire
 - [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète fondateur
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/FARAVAHAR|FARAVAHAR]] — symbole visuel d'Ahura Mazda
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/ZARATHOUSTRA|ZARATHOUSTRA]] ← remplacé par fiche directe

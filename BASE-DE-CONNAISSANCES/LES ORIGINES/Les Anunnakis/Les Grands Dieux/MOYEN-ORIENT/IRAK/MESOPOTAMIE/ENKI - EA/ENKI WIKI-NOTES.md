@@ -245,3 +245,8 @@ Dans l'**Enuma Elish** (épopée babylonienne de la création) :
 - [[Adapa]] - Premier Apkallu créé par Enki
 - [[Le Déluge]] - Enki sauve l'humanité en prévenant Ziusudra/Uta-napistim
 - [[Enlil]] - Frère et opposé d'Enki dans le panthéon
+- [[ERIDU WIKI-NOTES|ERIDU]] — ville et temple E-Abzu, fiche étendue sur la cité elle-même, sa stratigraphie, le golfe Persique et la prêtrise attestée du culte (enkum, ninkum, ishib)
+- [[LES DÉPLACEMENTS ET VOYAGES D'ENKI WIKI-NOTES|LES DÉPLACEMENTS ET VOYAGES D'ENKI WIKI-NOTES]] et [[LES DÉPLACEMENTS ET VOYAGES D'ENKI Analyse|LES DÉPLACEMENTS ET VOYAGES D'ENKI Analyse]] — fiches dédiées aux voyages d'Enki (bateau, Abzu, monde infernal)
+
+- [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/BANQUE DE TRADUCTIONS CUNEIFORMES/ORACC WIKI-NOTES|ORACC WIKI-NOTES]] — corpus cunéiforme lemmatisé en accès libre. Une recherche du 30 août 2026 sur le nom divin Ea, période hellénistique, y remonte **huit occurrences écrites de six façons différentes** : `dIDIM`, `de₂-a`, `dEN.KI-GA.KE₄`, `den-ki-ke₄`, `dEN.[KI]` — et `d40`, sa **notation numérique**, 40 étant le nombre du dieu. Le projet **AMGG** (*Ancient Mesopotamian Gods and Goddesses*) couvre par ailleurs ce périmètre. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[YHWH Analyse]] — rapprochements entre YHWH et Enki présentés par Lucas M. Kern (2023) : sagesse, or, avertissement du déluge, Abzu, Proverbes 30:4. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

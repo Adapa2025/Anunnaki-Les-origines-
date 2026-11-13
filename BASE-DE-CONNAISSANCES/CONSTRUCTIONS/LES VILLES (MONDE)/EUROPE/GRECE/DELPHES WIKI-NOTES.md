@@ -58,7 +58,7 @@ La **Pythie** est la prêtresse d'Apollon qui rend les oracles. Assise sur un tr
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] (souverain de Delphes — oracle de la Pythie) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] (co-habitant hivernal) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (oracle primordial avant Apollon) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Thémis et Phœbé — chaîne oraculaire)
+[[APOLLON WIKI-NOTES|APOLLON]] (souverain de Delphes — oracle de la Pythie) · [[DIONYSOS WIKI-NOTES|DIONYSOS]] (co-habitant hivernal) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (oracle primordial avant Apollon) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Thémis et Phœbé — chaîne oraculaire)
 
 **Lieux mythiques liés :**
 

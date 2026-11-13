@@ -1,6 +1,7 @@
 > [!info] Fiche Analyse — Protocole strict
 > **Sources mobilisées :**
 > - Clipping vidéo « The Religions Already Know What They Are » — chaîne YouTube Anunnaki Mystère Antique (11 juillet 2026)
+> - Réflexion Marc (IN), session du 18 juillet 2026 — lecture véhicule/manifestations vs pilote/personnage, appliquée aux ailes angéliques (§9)
 >
 > Créée le 13 juillet 2026 par Claude (Claude Sonnet 5) — validée par Marc (IN) — Wiki-Notes de référence : [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES WIKI-NOTES|ANGES]]
 
@@ -93,6 +94,16 @@ Recherche complémentaire (13 juillet 2026) : confirmé qu'en août 2025, chez J
 > [!warning] Fiabilité estimée : 80% — Construit par Claude à partir des éléments factuels de la source
 > Source : synthèse des §1 à 5 ci-dessus. La mise en tableau elle-même est une synthèse de Claude, pas une citation directe.
 
+## 9. 🟣 Réflexion Marc — lecture véhicule/manifestations vs pilote/personnage, appliquée aux ailes angéliques (18 juillet 2026)
+
+<span style="color: #6A1B9A;">Marc (IN) : les textes anciens décrivent une figure comme deux choses distinctes selon le registre. En registre littéraire/épique, le texte surimpressionne les manifestations et les effets du véhicule de transport du personnage — bruit, effets sur l'environnement, luminosité. En registre de représentation du personnage, le texte additionne au personnage les capacités propres du véhicule — force, capacités aériennes de vol, armes de destruction.</span>
+
+Cette lecture, développée d'abord sur le cas d'Anzu (voir [[ANZÛ Analyse|ANZÛ — Analyse]]) et sur YHWH (voir [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH Analyse|YHWH — Analyse]]), est étendue par Marc à l'iconographie angélique : les ailes des chérubins, séraphins et anges pourraient, dans cette lecture, être une capacité de véhicule (vol) additionnée au personnage plutôt qu'un trait physique du personnage lui-même — cohérent avec l'observation déjà faite au §2-3 de cette fiche : le malach hébreu original n'a lui-même aucun trait ailé ou lumineux, ces attributs apparaissant seulement dans l'élaboration tardive de la figure (Second Temple, Pseudo-Denys, etc.).
+
+⚠️ Réserve chronologique posée par Marc lui-même : contrairement au cas d'Anzu (où le texte-source du portrait « monstrueux/orageux » et l'iconographie composite sont mésopotamiens et relativement proches dans le temps), l'iconographie angélique classique (ailes, hiérarchies, chœurs) est **bien plus tardive** que les bas-reliefs mésopotamiens de créatures ailées (Imdugud/Anzû, génies ailés assyriens, chérubins du Proche-Orient ancien). Entre un bas-relief mésopotamien (IIIᵉ–IIᵉ millénaire av. J.-C.) et la fixation de l'iconographie angélique chrétienne (Pseudo-Denys, Vᵉ–VIᵉ s. è.c. ; élaboration picturale occidentale, essentiellement médiévale), il y a plusieurs millénaires d'écart. Une éventuelle continuité visuelle (l'aile comme signature récurrente) traverserait donc une **dérive graphique** de très longue durée, avec relecture et réinvention à chaque étape — pas une transmission directe et stable d'une seule image.
+
+<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : cette réserve rejoint le §3 de cette même fiche, qui documente déjà l'élaboration très progressive et tardive de la figure angélique (Septante → Hénoch → Pseudo-Denys → Thomas d'Aquin, IIᵉ s. av. è.c. à XIIIᵉ s. è.c.) à partir d'un mot hébreu, malach, qui ne désignait à l'origine qu'une fonction (« celui qui est envoyé »), sans aucun trait visuel. La lecture véhicule/pilote de Marc ne prétend donc pas qu'il existe une image continue depuis la Mésopotamie jusqu'à l'ange médiéval, mais que le même mécanisme narratif (manifestations/capacités d'un véhicule additionnées au personnage) pourrait se rejouer indépendamment à chaque étape de cette élaboration, sur des figures et dans des cultures différentes — une hypothèse structurelle, pas une filiation iconographique directe.</span>
+
 ## ❓ Questions ouvertes
 
 - [ ] Le Livre d'Hénoch, non canonique dans la plupart des traditions chrétiennes, occupe-t-il une place légitime dans le cadrage officiel du dossier UAP par une élue siégeant sur une commission de déclassification fédérale ? La source note l'anomalie sans la commenter davantage.
@@ -106,6 +117,8 @@ Recherche complémentaire (13 juillet 2026) : confirmé qu'en août 2025, chez J
 - [[BIBLE/LE LIVRE D'ENOCH/LIVRE D'HÉNOCH WIKI-NOTES|Livre d'Hénoch]] — texte de référence des Veilleurs (§4).
 - [[Chronologie des civilisations/Période Moderne/Personnages période moderne/ROIS, DIRIGEANTS ET POLITIQUES/DIRIGEANTS ET POLITIQUES/J.D. VANCE/J.D. VANCE WIKI-NOTES|J.D. Vance]] — pour la comparaison de cadrage : Vance emploie tantôt « ange » tantôt « démon » avant de fixer son vocabulaire sur « démon » en mars 2026 (voir DÉMONS — Analyse, §9.2).
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES WIKI-NOTES|ANGES — Wiki-Notes]] — fiche encyclopédique de référence pour cette Analyse.
+- [[ANZÛ Analyse|ANZÛ — Analyse]] — origine de la lecture véhicule/pilote de Marc (§9), appliquée d'abord au cas d'Anzu.
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/YHWH Analyse|YHWH — Analyse]] — même lecture véhicule/pilote appliquée aux théophanies de YHWH (§9).
 
 
 - [[BIBLE/LES MALACHIM/MALACHIM WIKI-NOTES|Malachim]] — fiche encyclopédique dédiée au terme hébreu malʼākh (§1) : usages bibliques complets, statut du malʼākh YHWH, distinction avec kerubim/seraphim et avec les Veilleurs.

@@ -123,3 +123,4 @@ Le rapport entre Yahvé et Ashéra constitue l'une des questions les plus débat
 - [[Parallèles entre les civilisations, traditions/Les dérives au fil du temps/Le patriarcat/LE PATRIARCAT WIKI-NOTES|LE PATRIARCAT WIKI-NOTES]] — Ashéra effacée par la réforme deutéronomiste est l'un des cas de masculinisation du divin documentés dans cette fiche
 - [[INANNA WIKI-NOTES]] — équivalente mésopotamienne (Ishtar)
 - [[BAAL WIKI-NOTES]] si existant — fils ou parèdre selon les textes
+- [[YHWH Analyse]] — absorption d'Ashéra par YHWH, Kuntillet Ajrud, effacement d'Ashéra des textes selon Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

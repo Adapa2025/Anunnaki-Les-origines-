@@ -75,7 +75,7 @@ Le rite fondateur de l'identité israélite. Exode 12 en pose l'institution lors
 
 **Signification :** Le sang de l'agneau innocent protège la maison du jugement divin. Substitution : l'agneau meurt à la place du premier-né hébreu. Le rite fonde la libération d'Égypte et devient mémorial annuel obligatoire (Pessa'h).
 
-**Dimension anti-Amon :** En immolant l'agneau — animal sacré du dieu suprême égyptien — les Hébreux commettent un acte théologiquement subversif. YHWH triomphe symboliquement d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON]] en ordonnant le sacrifice de son animal sacré.
+**Dimension anti-Amon :** En immolant l'agneau — animal sacré du dieu suprême égyptien — les Hébreux commettent un acte théologiquement subversif. YHWH triomphe symboliquement d'[[AMON WIKI-NOTES|AMON]] en ordonnant le sacrifice de son animal sacré.
 
 ### Le bélier d'Abraham — Akedah (Genèse 22)
 
@@ -170,7 +170,7 @@ Dans la mystique soufie, l'agneau apparaît comme symbole de l'âme soumise à D
 
 ## ÉGYPTE ANCIENNE
 
-L'agneau en tant que jeune de l'animal sacré hérite du symbolisme du bélier égyptien. Voir [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] pour le détail d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON]], de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] et de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/BANEBDJEDET|BANEBDJEDET]].
+L'agneau en tant que jeune de l'animal sacré hérite du symbolisme du bélier égyptien. Voir [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] pour le détail d'[[AMON WIKI-NOTES|AMON]], de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] et de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/BANEBDJEDET|BANEBDJEDET]].
 
 **L'agneau dans les textes funéraires :** Le *Livre des Morts* et l'*Amdouat* mentionnent des agneaux parmi les offrandes funéraires. Les béliers momifiés retrouvés à Karnak et Mendès témoignent du caractère sacré de l'animal à tous les stades de sa vie.
 
@@ -182,7 +182,7 @@ L'agneau en tant que jeune de l'animal sacré hérite du symbolisme du bélier �
 
 ### L'agneau dans les rituels babyloniens
 
-Les sacrifices d'agneaux sont omniprésents dans la liturgie mésopotamienne. Le temple d'Esagil à Babylone (sanctuaire de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]]) reçoit des offrandes quotidiennes d'agneaux lors de la fête d'Akitu (Nouvel An babylonien, mois de Nisan/printemps).
+Les sacrifices d'agneaux sont omniprésents dans la liturgie mésopotamienne. Le temple d'Esagil à Babylone (sanctuaire de [[MARDUK WIKI-NOTES|MARDUK]]) reçoit des offrandes quotidiennes d'agneaux lors de la fête d'Akitu (Nouvel An babylonien, mois de Nisan/printemps).
 
 ### Dumuzi/Tammuz — Le berger et ses agneaux
 
@@ -234,7 +234,7 @@ Les *Arvales* (collège sacerdotal romain) sacrifient des agneaux blancs lors de
 
 ## PERSE ET ZOROASTRISME
 
-Dans les rituels *yasna* zoroastriens, le mouton est l'animal sacrificiel principal. Le *haoma* (breuvage sacré) est préparé et consommé lors de cérémonies où des agneaux sont offerts à Ahura Mazda ([[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]). L'*Avesta* (*Vendidad*, *Yasna*) détaille les prescriptions de pureté pour les animaux sacrifiés, proches des prescriptions hébraïques : absence de défaut, jeunesse, pureté rituelle.
+Dans les rituels *yasna* zoroastriens, le mouton est l'animal sacrificiel principal. Le *haoma* (breuvage sacré) est préparé et consommé lors de cérémonies où des agneaux sont offerts à Ahura Mazda ([[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]). L'*Avesta* (*Vendidad*, *Yasna*) détaille les prescriptions de pureté pour les animaux sacrifiés, proches des prescriptions hébraïques : absence de défaut, jeunesse, pureté rituelle.
 
 L'agneau blanc symbolise dans la cosmologie zoroastrienne la pureté (*spenta*) opposée à la corruption (*angra*). Le Bien et le Mal s'affrontent aussi dans le symbolisme animal.
 
@@ -320,9 +320,9 @@ L'évolution symbolique de l'agneau à travers les traditions suit une trajectoi
 
 ### Fiches existantes directement liées
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] — fiche jumelle, dyade Père/Fils
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu bélier égyptien, animal sacré
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — Akitu, sacrifices d'agneaux babyloniens
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, Chrysomallos
+- [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu bélier égyptien, animal sacré
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — Akitu, sacrifices d'agneaux babyloniens
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, Chrysomallos
 - [[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — plan comparatif étendu
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]] — dieu-berger mésopotamien
 

@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Umai** (Умай, aussi *Umay*, *Umai Eke* — "Mère Umai") est la déesse de la fertilité, de la naissance, de la protection des enfants et du foyer dans le tengriisme mongol et turc. Elle est l'une des trois grandes divinités féminines des steppes avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN]] (déesse-Terre) — mais là où Etugen est la Terre dans sa globalité, Umai est la puissance maternelle protectrice des êtres vivants particuliers, des naissances individuelles, des foyers.
+**Umai** (Умай, aussi *Umay*, *Umai Eke* — "Mère Umai") est la déesse de la fertilité, de la naissance, de la protection des enfants et du foyer dans le tengriisme mongol et turc. Elle est l'une des trois grandes divinités féminines des steppes avec [[ETUGEN WIKI-NOTES|ETUGEN]] (déesse-Terre) — mais là où Etugen est la Terre dans sa globalité, Umai est la puissance maternelle protectrice des êtres vivants particuliers, des naissances individuelles, des foyers.
 
 Umai est attestée dans les **inscriptions runiques turques de l'Orkhon** (VIIIe s. apr. J.-C.) — parmi les plus anciens textes en langue turcique — ce qui en fait l'une des déesses des steppes les mieux documentées historiquement.
 
@@ -71,12 +71,12 @@ La structure universelle est constante : une déesse spécifiquement liée à la
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — déesse-Terre complémentaire
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — menace contre les âmes qu'Umai protège
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
+- [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — déesse-Terre complémentaire
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — menace contre les âmes qu'Umai protège
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NINHURSAG - NINTU/NINHURSAG WIKI-NOTES|NINHURSAG WIKI-NOTES]] — parallèle mésopotamien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — parallèle indien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/PATTINI/PATTINI WIKI-NOTES|PATTINI WIKI-NOTES]] — déesse-mère protectrice dravidienne
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — parallèle indien
+- [[PATTINI WIKI-NOTES|PATTINI WIKI-NOTES]] — déesse-mère protectrice dravidienne
 
 ## SOURCES
 

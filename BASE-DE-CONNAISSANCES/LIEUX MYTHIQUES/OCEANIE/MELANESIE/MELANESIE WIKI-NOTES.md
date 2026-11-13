@@ -118,7 +118,7 @@ La structure des cultes du cargo est une convergence directe avec la structure n
 [[LIEUX MYTHIQUES/OCEANIE/AUSTRALIE/WANDJINA WIKI-NOTES|WANDJINA]] (êtres célestes venus, créateurs, repartis) · [[LIEUX MYTHIQUES/OCEANIE/AUSTRALIE/YOLNGU WIKI-NOTES|BAIJINI]] (peuple technologiquement avancé précédant les contacts historiques)
 
 **Corpus Anunnaki :**
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Notes sur les Apkkalu, Abgals, Oannès|APKALLU/OANNÈS]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Notes sur les Apkkalu, Abgals, Oannès|APKALLU/OANNÈS]]
 
 **Déluge et retour :**
 [[La Terre, les différentes ères et les cataclysmes/4 Déluges/DÉLUGE - Analyse|DÉLUGE — Analyse]]

@@ -281,7 +281,7 @@ Cette **synthèse unique** fait de Madagascar un laboratoire cosmologique except
 
 **Connexion ADAPA :**
 
-Mythe d'Andrianerinerina → parallèle avec [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA WIKI-NOTES]] : fils du dieu céleste envoyé sur terre, perd la capacité de retourner au ciel en mangeant la nourriture interdite. Même structure narrative que le mythe d'Adapa (nourriture interdite / immortalité perdue).
+Mythe d'Andrianerinerina → parallèle avec [[APKALLU WIKI-NOTES|ADAPA WIKI-NOTES]] : fils du dieu céleste envoyé sur terre, perd la capacité de retourner au ciel en mangeant la nourriture interdite. Même structure narrative que le mythe d'Adapa (nourriture interdite / immortalité perdue).
 
 **Figures associées :**
 

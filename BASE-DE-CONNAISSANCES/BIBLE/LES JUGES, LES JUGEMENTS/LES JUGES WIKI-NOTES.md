@@ -117,5 +117,5 @@ Au-delà des juges humains, la Bible présente Dieu lui-même comme le juge supr
 - [[BAAL WIKI-NOTES|BAAL]] — divinité cananéenne dont le culte déclenche le cycle des Juges
 
 **Liens orphelins — fiches à créer**
-- [[ORPHAN LINKS/DIEU - YAHWÉ|DIEU - YAHWÉ]]
+- [[YHWH WIKI-NOTES|DIEU - YAHWÉ]]
 - [[ORPHAN LINKS/LA MONARCHIE EN ISRAËL|LA MONARCHIE EN ISRAËL]]

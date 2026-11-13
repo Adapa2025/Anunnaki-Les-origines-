@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Shiva** (शिव, "l'auspicieux", "le bienveillant") est le dieu de la destruction et de la transformation, troisième personne de la **Trimurti** aux côtés de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU]]. Il est la divinité centrale du **shivaïsme**, deuxième courant majeur de l'hindouisme.
+**Shiva** (शिव, "l'auspicieux", "le bienveillant") est le dieu de la destruction et de la transformation, troisième personne de la **Trimurti** aux côtés de [[BRAHMA WIKI-NOTES|BRAHMA]] et [[VISHNU WIKI-NOTES|VISHNU]]. Il est la divinité centrale du **shivaïsme**, deuxième courant majeur de l'hindouisme.
 
 Sa destruction n'est pas une fin mais une **transformation** — il détruit pour permettre la renaissance. Dans cette logique, Shiva est simultanément le plus terrible et le plus bienveillant des dieux. Son paradoxe fondamental : ascète absolu et amant passionné, destructeur et créateur, immobile et danseur cosmique.
 
@@ -29,8 +29,8 @@ Shiva est l'héritier du dieu védique **Rudra** — le "Hurleur", dieu des temp
 - **Tambourin** (*damaru*) — le son primordial de la création (*Om*)
 - **Crânes** ornant ses parures — présence dans les cimetières, maîtrise de la mort
 - **Monture (*vahana*) : Nandi** — le taureau blanc, gardien de son temple, symbole de la force disciplinée
-- **Épouse :** [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]] (aussi Sati dans sa première incarnation)
-- **Fils :** [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA]] (à tête d'éléphant) et Kartikeya/Murugan (dieu de la guerre)
+- **Épouse :** [[PARVATI WIKI-NOTES|PARVATI]] (aussi Sati dans sa première incarnation)
+- **Fils :** [[GANESHA WIKI-NOTES|GANESHA]] (à tête d'éléphant) et Kartikeya/Murugan (dieu de la guerre)
 
 ---
 
@@ -80,13 +80,13 @@ Shiva est le dieu des ascètes (*yogi*, *sannyasi*). Il réside au mont Kailash 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — création, Trimurti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — conservation, Trimurti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — épouse de Shiva
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/KALI/KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme terrible de Parvati, liée à Shiva
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme guerrière de la Shakti
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — fils de Shiva et Parvati
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu sacrificiel
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — création, Trimurti
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — conservation, Trimurti
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — épouse de Shiva
+- [[KALI WIKI-NOTES|KALI WIKI-NOTES]] — forme terrible de Parvati, liée à Shiva
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme guerrière de la Shakti
+- [[GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — fils de Shiva et Parvati
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu sacrificiel
 - [[ORPHAN LINKS/INDE/NAGAS|NAGAS]] — serpents divins, ornements de Shiva
 - [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|MONT MERU WIKI-NOTES]]
 

@@ -452,7 +452,7 @@ Plusieurs penseurs (physiciens, philosophes des sciences, théologiens) ont expl
 - [[ANGELUS SILESIUS|ANGELUS SILESIUS]]
 - [[SPINOZA|SPINOZA]] *(placeholder déjà existant à la racine BdC)*
 - [[SCHELLING|SCHELLING]]
-- [[GUENON|RENÉ GUÉNON]]
+- [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]]
 - [[PERENNIALISME|PÉRENNIALISME]]
 - [[THEOLOGIE APOPHATIQUE|THÉOLOGIE APOPHATIQUE]]
 - [[HENOSIS|HÉNŌSIS]]

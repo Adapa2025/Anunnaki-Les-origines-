@@ -49,7 +49,7 @@ L'Artémis d'Éphèse est une figure syncrétique profondément distincte de l'A
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARTÉMIS/ARTÉMIS WIKI-NOTES|ARTÉMIS]] (patronne principale — Artémis d'Éphèse, forme syncrétique anatolienne)
+[[ARTÉMIS WIKI-NOTES|ARTÉMIS]] (patronne principale — Artémis d'Éphèse, forme syncrétique anatolienne)
 
 **Lieux mythiques liés :**
 

@@ -56,7 +56,7 @@ Hathor est généralement représentée comme :
 - **Disque solaire** = Association avec Rê (dieu soleil)
 - **Combinaison** = Déesse cosmique unissant terre et ciel
 
-**Voir aussi** :[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/Les cornes/La science secrète - André Lefebvre|Les cornes dans l'iconographie divine]]]
+**Voir aussi**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/Les cornes/La science secrète - André Lefebvre|Les cornes dans l'iconographie divine]]]]]
 
 ### Autres formes
 
@@ -303,8 +303,7 @@ Parmi ses nombreux titres :
 
 ## Voir aussi
 
-- [[ISIS WIKI-NOTES|Isis]] - Déesse qui fusionnera avec Hathor
--[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/Les cornes/La science secrète - André Lefebvre|Les cornes dans l'iconographie divine]]] - Analyse du disque solaire entre les cornes
+- [[ISIS WIKI-NOTES|Isis]] - Déesse qui fusionnera avec Hathor[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/2 Représentations des grands dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/Les cornes/La science secrète - André Lefebvre|Les cornes dans l'iconographie divine]]]]] - Analyse du disque solaire entre les cornes
 
 ---
 

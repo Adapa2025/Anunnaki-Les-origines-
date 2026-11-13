@@ -204,7 +204,7 @@ Ces "boudins" pourraient avoir une signification technique (tuyaux, conduits, tu
 ### Le cas des Apkallu ailés
 
 **Citation (La science secrète)** :
-> "Ce genre de personnages ailés représente habituellement, chez les Akkadiens, un Apkallu et chez les Sumériens, un Abgal. Il y a eu 7 [[ADAPA WIKI-NOTES|Apkallu/Abgal]] dans l'histoire sumérienne. Ils étaient les 7 sages qui ont éduqué l'humanité."
+> "Ce genre de personnages ailés représente habituellement, chez les Akkadiens, un Apkallu et chez les Sumériens, un Abgal. Il y a eu 7[[APKALLU WIKI-NOTES|Apkallu/Abgal]]] dans l'histoire sumérienne. Ils étaient les 7 sages qui ont éduqué l'humanité."
 
 **Observation étrange** :
 > "Si vous regardez ce bas-relief attentivement, vous remarquerez que ce personnage ailé porte une **montre-bracelet ou quelque chose de semblable**, à chacun de ses poignets. Tous les Apkallu/Abgal possèdent ces attributs."
@@ -486,7 +486,7 @@ Le système de Lefebvre compte depuis l'extérieur (Pluton), mais :
 - [[ENKI WIKI-NOTES|Enki/Éa]] - 8 cornes (Vénus)
 - [[NINURTA WIKI-NOTES|Ninurta]] - 6 cornes (Mars)
 - [[ENLIL WIKI-NOTES|Enlil]] - 7 cornes/branches (Terre)
-- [[ADAPA WIKI-NOTES|Apkallu]] - Sages ailés avec attributs mystérieux
+-[[APKALLU WIKI-NOTES|Apkallu]]] - Sages ailés avec attributs mystérieux
 
 ---
 

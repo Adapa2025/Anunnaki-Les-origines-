@@ -15,5 +15,5 @@ Population de forgerons semi-nomades, associée aux régions du Sinaï, du Négu
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/MADIANITES|MADIANITES]] — souvent associés ou confondus avec les Kénites
-- [[ORPHAN LINKS YHWH/MOISE|MOISE]] — vecteur de transmission du culte yahwiste
+- [[MOÏSE WIKI-NOTES|MOÏSE]] — vecteur de transmission du culte yahwiste
 - [[ORPHAN LINKS YHWH/SHASU|SHASU]] — autre population méridionale

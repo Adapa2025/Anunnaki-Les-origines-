@@ -63,7 +63,7 @@ Géant primordial de la cosmogonie chinoise, né dans l'œuf cosmique primordial
 | Cheveux | Étoiles |
 | Sueur | Pluie |
 
-Pangu représente le sacrifice primordial créateur, structurellement parallèle à Ymir et à Purusha. Documenté dans : [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DE L'EST/CHINE/CHINE Les Anciens Dieux WIKI-NOTES|CHINE Les Anciens Dieux]]
+Pangu représente le sacrifice primordial créateur, structurellement parallèle à Ymir et à Purusha. Documenté dans : [[CHINE Les Anciens Dieux WIKI-NOTES|CHINE Les Anciens Dieux]]
 
 ### PURUSHA — Inde védique
 
@@ -83,7 +83,7 @@ Distinction fondamentale avec les Géants (Gigantes) : les Titans sont une gén�
 
 Les géants de givre (*hrímþursar*) et de feu (*eldjötnar*) descendent de Bergelmir, survivant du déluge de sang d'Ymir. Ils habitent le [[LIEUX MYTHIQUES/PAYS NORDIQUES/JOTUNHEIM WIKI-NOTES|Jötunheim]], à la périphérie du cosmos. La relation dieux/géants dans la mythologie nordique est fondamentalement différente du modèle grec : les Ases n'ont pas vaincu les géants une fois pour toutes. Ils coexistent dans une tension permanente jusqu'au Ragnarök, où les géants marcheront sur Asgard.
 
-Plusieurs dieux ont du sang de géant : Thor a une mère géante (Jörð), Odin a une grand-mère géante (Bestla). Le géant Mímir — gardien de la source de sagesse sous Yggdrasil — est consulté par [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/PAYS NORDIQUES/ODIN/ODIN WIKI-NOTES|ODIN]] qui sacrifie un œil pour y boire.
+Plusieurs dieux ont du sang de géant : Thor a une mère géante (Jörð), Odin a une grand-mère géante (Bestla). Le géant Mímir — gardien de la source de sagesse sous Yggdrasil — est consulté par [[ODIN WIKI-NOTES|ODIN]] qui sacrifie un œil pour y boire.
 
 ### Nephilim — Hébreux
 
@@ -156,13 +156,13 @@ Dans plusieurs traditions, le géant primordial et le serpent/dragon cosmique so
 
 [[LIEUX MYTHIQUES/PAYS NORDIQUES/MIDGARD WIKI-NOTES|MIDGARD]] — créé à partir des sourcils d'Ymir
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/PAYS NORDIQUES/ODIN/ODIN WIKI-NOTES|ODIN]] — tueur d'Ymir, dieu qui consulte les géants sages
+[[ODIN WIKI-NOTES|ODIN]] — tueur d'Ymir, dieu qui consulte les géants sages
 
 **Mésopotamie :**
 
 [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT]] — parallèle mésopotamien du géant cosmogonique
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] — vainqueur de Tiamat, organisateur du cosmos
+[[MARDUK WIKI-NOTES|MARDUK]] — vainqueur de Tiamat, organisateur du cosmos
 
 **Grec :**
 

@@ -1,6 +1,7 @@
 # INDEX — La Terre, les Ères et les Cataclysmes
 
 **Refonte complète :** 19 avril 2026
+**Mise à jour incrémentale :** 18 juillet 2026 [Cowork] — section `4 Déluges/` corrigée (sortie de Noé/Utnapishtim/Ziusudra vers BIBLE et MESOPOTAMIE, ajout d'Atrahasis, contenu non listé ajouté). Reste non ré-audité cette session : `3 Cataclysmes/`, `6 Effets de NIBIRU/`, sections vides.
 **Précédente version :** 18 décembre 2024 (obsolète — marquait le dossier "🚧 En construction, 0 fiches créées" alors que de nombreuses fiches existent désormais)
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 **Racine :** `La Terre, les différentes ères et les cataclysmes\`
@@ -50,7 +51,7 @@ Réservation — datation des ères, caractéristiques, transitions.
 - [[POLE SHIFT WIKI-NOTES]]
 - [[POLE SHIFT Analyse]]
 
-### `4 Déluge/` — 🟢 peuplé
+### `4 Déluges/` — 🟢 peuplé
 
 **Racine :** [[DÉLUGE - Analyse]]
 
@@ -61,9 +62,12 @@ Réservation — datation des ères, caractéristiques, transitions.
 - [[Le Déluge de Noah - Chan Thomas]]
 - [[Le mystère sumérien - André Lefebvre]]
 - `LE BOSPHORE/` → [[BOSPHORE WIKI-NOTES]]
-- `NOE/NOE/` → [[NOE WIKI-NOTES]] ⚠️ *imbrication NOE/NOE/ à clarifier avec Marc*
-- `NOE/UTNAPISHTIM/` → [[UTNAPISHTIM WIKI-NOTES]]
-- `NOE/ZIUSUDRA/` → [[ZIUSUDRA WIKI-NOTES]]
+
+**Mise à jour 18 juillet 2026 [Cowork] — sous-dossier `NOE/` disparu de cette section** : Marc a réorganisé le vault dans Obsidian — Noé, Utnapishtim et Ziusudra ne sont plus rangés sous `4 Déluges/`, mais dans deux autres zones du vault : [[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOÉ]] (+ [[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE Analyse|NOE Analyse]]) sous `BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/`, et [[ZIUSUDRA WIKI-NOTES|ZIUSUDRA]] / [[UTNAPISHTIM WIKI-NOTES|UTNAPISHTIM]] / [[ATRAHASIS WIKI-NOTES|ATRAHASIS]] (les trois figures du héros du déluge mésopotamien, réécrites/créées le 18 juillet 2026 sur sources primaires — voir MEMORY_CORE_BDC v1.38) sous `Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/` (dossiers ZUISUDRA/, UTA-NAPISHTIM/, ATHRA-HASIS/). L'anomalie #2 ci-dessous (imbrication `NOE/NOE/`) est donc **résolue de fait** — le dossier n'existe plus dans cette section.
+
+**Contenu non listé dans la version précédente de cet index (présent sur disque, ajouté ici) :**
+- `AUTRES SOURCES/` → `Le déluge biblique - La mémoire du déluge dans l'Orient ancien - Anthonioz.md`, `Notes sur le déluge PHILIPPE VIDAL.md`
+- `Déluges JULIE COUVREUR/` → 5 fichiers (`DÉLUGES Mondes engloutis JULIE COUVREUR.md`, `Le Déluge sumérien JULIE COUVREUR.md`, `Traces du déluge Gizeh JULIE COUVREUR.md`, `TRACES DU DÉLUGE SUR LE PLATEAU DE GIZEH JULIE COUVREUR.md`, `Mégastructures antédiluviennes attribuées à Khéphren JULIE COUVREUR.md`) — non audités individuellement cette session, signalés pour une prochaine revue.
 
 **`Période antédiluvienne/`** — ⬜ dossier vide (réservation)
 **`Période post-diluvienne/`** — ⬜ dossier vide (réservation)
@@ -119,7 +123,7 @@ Réservation — croisement Genèse / Atrahasis / Gilgamesh / Enuma Elish.
 **À qualifier avec Marc, non résolues automatiquement** (pour mémoire, en cohérence avec la section "Anomalies connues" d'ARBORESCENCE_BDC) :
 
 1. **Dispersion TSUNAMI EUROPÉEN** : présent dans `3 Cataclysmes/Cataclysmes futurs/Tsunami Européen/` (avec Analyse) **ET** dans `6 Effets de NIBIRU/TSUNAMI EUROPEEN/` (avec WIKI-NOTES + ZETATALK). Pas un doublon strict mais dispersion. Décision Marc : fusionner ou conserver les deux perspectives (futur géologique / effet Nibiru spécifique) ?
-2. **Imbrication `NOE/NOE/`** : un niveau de dossier redondant dans `4 Déluge/Le déluge versions et analyses/NOE/NOE/NOE WIKI-NOTES.md`. Résolution : Marc aplanit dans Obsidian (NOE/ → NOE WIKI-NOTES).
+2. ✅ **RÉSOLU (18 juillet 2026)** — ~~Imbrication `NOE/NOE/`~~ : Marc a déplacé Noé, Utnapishtim et Ziusudra hors de cette section (voir note dans `4 Déluges/` ci-dessus) — le dossier `NOE/` et son imbrication n'existent plus ici.
 3. **Fiches `Chan Thomas - Adam et Eve Story.md` dupliquées** dans 6 sous-dossiers de `3 Cataclysmes/` — probablement des stubs pointeurs, mais à vérifier : sont-ils identiques ou chacun a-t-il un angle thématique ?
 4. **Dossiers vides à combler ou qualifier** : `1 Création de la Terre/`, `2 Ères géologiques/`, `4 Déluge/Période antédiluvienne/`, `4 Déluge/Période post-diluvienne/`, `5 Calendrier datations/`, `BIBLE vs autres textes/`.
 5. **`SCHÉMA DISPATCH - Harmonyum Intégrale.md`** : refondu le 19/04/2026 pour coexister avec le skill `corpus-harmonyum` — reste document vivant, voir le fichier.

@@ -73,7 +73,7 @@ L'assimilation d'Apollon au Soleil est **tardive** — elle s'affirme à l'époq
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] (mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARTÉMIS/ARTÉMIS WIKI-NOTES|ARTÉMIS]] (jumelle)
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[LÉTO WIKI-NOTES|LÉTO]] (mère) · [[ARTÉMIS WIKI-NOTES|ARTÉMIS]] (jumelle)
 
 **Lieux sacrés :**
 
@@ -85,4 +85,4 @@ L'assimilation d'Apollon au Soleil est **tardive** — elle s'affirme à l'époq
 
 **Héritage solaire :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉLIOS WIKI-NOTES|HÉLIOS]] (dieu solaire archaïque distinct d'Apollon)
+[[HÉLIOS WIKI-NOTES|HÉLIOS]] (dieu solaire archaïque distinct d'Apollon)

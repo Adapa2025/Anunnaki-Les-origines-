@@ -1,4 +1,4 @@
-﻿# NIBIRU
+# NIBIRU
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
@@ -570,3 +570,5 @@ Face aux deux passages, Harmonyum propose la constitution de **CAL** — cellule
 - [[JUPITER WIKI-NOTES]]
 - [[NANCY LIEDER WIKI-NOTES]]
 - [[MARC CHAZAL - HARMONYUM]]
+
+**Ajout 18 juillet 2026 :** [[NIBIRU Analyse]] — fiche Analyse ouverte (données chiffrées sourcées, taille/masse notamment), à étoffer au fil des sessions.

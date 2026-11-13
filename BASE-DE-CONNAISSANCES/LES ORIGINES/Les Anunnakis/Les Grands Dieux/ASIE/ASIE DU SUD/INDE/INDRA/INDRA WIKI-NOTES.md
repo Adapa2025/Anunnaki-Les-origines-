@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Indra** (इन्द्र) est le roi des dieux (*Devaraja*) et le dieu de la foudre, de la guerre et de la pluie dans le panthéon védique. Il est la divinité la plus invoquée du *Rigveda* — environ 250 hymnes lui sont consacrés, soit plus du quart du corpus. Avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI]] et [[ORPHAN LINKS/INDE/SURYA|SURYA]], il forme le trio des grandes divinités védiques.
+**Indra** (इन्द्र) est le roi des dieux (*Devaraja*) et le dieu de la foudre, de la guerre et de la pluie dans le panthéon védique. Il est la divinité la plus invoquée du *Rigveda* — environ 250 hymnes lui sont consacrés, soit plus du quart du corpus. Avec [[AGNI WIKI-NOTES|AGNI]] et [[ORPHAN LINKS/INDE/SURYA|SURYA]], il forme le trio des grandes divinités védiques.
 
 **Étymologie :** *Indra* est probablement apparenté à la racine PIE *\*h₁endh-* (allumer, briller). Son cognate indo-iranien est l'*Indra* de l'Avesta zoroastrien — où il est paradoxalement relégué au rang de démon (*daeva*), reflet de la scission idéologique entre Indiens et Iraniens anciens.
 
@@ -64,8 +64,8 @@ Dans la pensée bouddhiste et hindoue tardive, le *filet d'Indra* (*Indrajala*) 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — associé à Indra dans le *Rigveda* (*Indra-Agni*)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle indo-européen
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — associé à Indra dans le *Rigveda* (*Indra-Agni*)
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle indo-européen
 - [[LIEUX MYTHIQUES/INDE/SVARGA WIKI-NOTES|SVARGA WIKI-NOTES]] — demeure d'Indra
 - [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|MONT MERU WIKI-NOTES]]
 - [[ORPHAN LINKS/INDE/SOMA|SOMA]] — breuvage qui fortifie Indra

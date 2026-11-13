@@ -22,11 +22,11 @@ Le tengriisme n'est pas simplement de l'animisme, bien que l'animisme en soit le
 
 L'univers tengriiste est organisé sur un **axe vertical** à trois niveaux :
 
-**Monde supérieur (*Deerh Ertönts*)** — domaine de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] (le Ciel Bleu Éternel) et des 99 Tengri (forces célestes bienveillantes ou ambivalentes). Lumière, hauteur, ordre cosmique, légitimité politique.
+**Monde supérieur (*Deerh Ertönts*)** — domaine de [[TENGRI WIKI-NOTES|TENGRI]] (le Ciel Bleu Éternel) et des 99 Tengri (forces célestes bienveillantes ou ambivalentes). Lumière, hauteur, ordre cosmique, légitimité politique.
 
-**Monde médian (*Dumd Ertönts*)** — domaine d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN]] (la Mère Terre), des humains, des animaux, des plantes et des esprits de la nature (*ongon*). C'est le monde de la vie ordinaire, des troupeaux, des steppes, des rivières.
+**Monde médian (*Dumd Ertönts*)** — domaine d'[[ETUGEN WIKI-NOTES|ETUGEN]] (la Mère Terre), des humains, des animaux, des plantes et des esprits de la nature (*ongon*). C'est le monde de la vie ordinaire, des troupeaux, des steppes, des rivières.
 
-**Monde inférieur (*Doods Ertönts*)** — domaine d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]], souverain des morts. Obscurité, profondeur, forces chthoniennes, destins des âmes après la mort.
+**Monde inférieur (*Doods Ertönts*)** — domaine d'[[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]], souverain des morts. Obscurité, profondeur, forces chthoniennes, destins des âmes après la mort.
 
 **L'arbre cosmique (*World Tree*)** — axe reliant les trois mondes, enraciné dans la terre d'Etugen, s'élevant vers Tengri. Représenté sur le tambour chamanique et dans les cérémonies. Parallèle direct avec Yggdrasil nordique, l'Arbre de Vie mésopotamien, l'Ashvattha indien.
 
@@ -110,18 +110,18 @@ Le tengriisme est également revendiqué comme système écologique — son rapp
 ## CONNEXIONS DANS LA BdC
 
 ### Fiches existantes directement liées
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
+- [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
+- [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/AN - ANU/AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — parallèle dieu du Ciel
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
+- [[AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — parallèle dieu du Ciel
 
 ### Placeholders liés
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — syncrétisme bouddhiste-tengriiste
 
 ### Fiche à créer (même dossier après déplacement)

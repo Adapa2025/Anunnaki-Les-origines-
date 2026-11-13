@@ -12,13 +12,13 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 **Erleg Khaan** (Эрлэг хаан, "Roi Erleg" — étymologie de *erleg* débattue, possiblement "le dur", "le sévère") est le souverain du monde souterrain (*doods ertönts*, "monde inférieur") dans la cosmologie mongole et le tengriisme. Il est le juge des âmes des morts, détenteur du Livre des Destins, maître des forces chthoniennes.
 
-Erleg Khaan est la figure la plus directement parallèle aux grands dieux des enfers des autres traditions — Hadès grec, [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERESHKIGAL/ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] mésopotamienne, [[ORPHAN LINKS/INDE/YAMA|YAMA]] védique — mais avec une spécificité mongole forte.
+Erleg Khaan est la figure la plus directement parallèle aux grands dieux des enfers des autres traditions — Hadès grec, [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] mésopotamienne, [[ORPHAN LINKS/INDE/YAMA|YAMA]] védique — mais avec une spécificité mongole forte.
 
 ---
 
 ## RELATION AVEC TENGRI
 
-Selon certaines traditions mongoles et bouriates, Erleg Khaan est le **frère** de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] — opposition cosmique entre le Ciel (lumière, hauteur, vie) et les Enfers (obscurité, profondeur, mort). Cette structure duale ciel/enfers est l'axe vertical fondamental du cosmos tengriiste :
+Selon certaines traditions mongoles et bouriates, Erleg Khaan est le **frère** de [[TENGRI WIKI-NOTES|TENGRI]] — opposition cosmique entre le Ciel (lumière, hauteur, vie) et les Enfers (obscurité, profondeur, mort). Cette structure duale ciel/enfers est l'axe vertical fondamental du cosmos tengriiste :
 
 - **Tengri** — monde supérieur céleste (au-dessus)
 - **Etugen** — monde médian terrestre (ici)
@@ -76,10 +76,10 @@ La convergence est particulièrement frappante avec **Yama** védique — les de
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — frère céleste, opposition cosmique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — Terre entre Tengri et Erleg
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERESHKIGAL/ERESHKIGAL WIKI-NOTES|ERESHKIGAL WIKI-NOTES]] — parallèle souverain des Enfers
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS WIKI-NOTES]] — parallèle grec
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — frère céleste, opposition cosmique
+- [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]] — Terre entre Tengri et Erleg
+- [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL WIKI-NOTES]] — parallèle souverain des Enfers
+- [[HADÈS WIKI-NOTES|HADÈS WIKI-NOTES]] — parallèle grec
 - [[ORPHAN LINKS/INDE/YAMA|YAMA]] — parallèle védique le plus proche
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — contexte bouddhiste superposé

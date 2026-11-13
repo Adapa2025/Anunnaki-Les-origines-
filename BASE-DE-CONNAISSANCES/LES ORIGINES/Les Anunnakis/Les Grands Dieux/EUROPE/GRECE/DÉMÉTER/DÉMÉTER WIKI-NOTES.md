@@ -62,11 +62,11 @@ Déméter est l'une des figures de la Grande Déesse méditerranéenne — mère
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (frère et père de Perséphone) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (ravisseur de Perséphone)
+[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[ZEUS WIKI-NOTES|ZEUS]] (frère et père de Perséphone) · [[HADÈS WIKI-NOTES|HADÈS]] (ravisseur de Perséphone)
 
 **Fille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/PERSÉPHONE/PERSÉPHONE WIKI-NOTES|PERSÉPHONE]]
+[[PERSÉPHONE WIKI-NOTES|PERSÉPHONE]]
 
 **Mystères :**
 

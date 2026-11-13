@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Etugen** (Этүгэн, aussi *Etügen Eke* — "Mère Etugen") est la déesse-Terre dans la cosmologie mongole et le tengriisme. Elle représente le **monde médian** — la terre physique habitée par les humains, les animaux et les plantes — entre le monde céleste de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] (au-dessus) et le monde souterrain d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] (en-dessous).
+**Etugen** (Этүгэн, aussi *Etügen Eke* — "Mère Etugen") est la déesse-Terre dans la cosmologie mongole et le tengriisme. Elle représente le **monde médian** — la terre physique habitée par les humains, les animaux et les plantes — entre le monde céleste de [[TENGRI WIKI-NOTES|TENGRI]] (au-dessus) et le monde souterrain d'[[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] (en-dessous).
 
 Etugen est le pendant féminin terrestre de Tengri — la dualité Ciel/Terre, masculin/féminin, hauteur/profondeur — l'un des axes cosmologiques les plus universels de l'histoire des religions.
 
@@ -66,9 +66,9 @@ La convergence universelle Ciel masculin / Terre féminine (*hieros gamos* cosmi
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — pendant masculin céleste
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — monde souterrain sous Etugen
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — déesse-mère protectrice, complémentaire
+- [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]] — pendant masculin céleste
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — monde souterrain sous Etugen
+- [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]] — déesse-mère protectrice, complémentaire
 - [[LIEUX MYTHIQUES/GRECE/GAÏA WIKI-NOTES|GAÏA WIKI-NOTES]] — parallèle grec
 - [[LIEUX MYTHIQUES/AMERIQUE SUD/KAY PACHA WIKI-NOTES|KAY PACHA WIKI-NOTES]] — monde médian inca, structure parallèle
 - [[ORPHAN LINKS/PHILOSOPHIE/THERIANTHROPIE|THERIANTHROPIE]] — lien chamanique avec la nature

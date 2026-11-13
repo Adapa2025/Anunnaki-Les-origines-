@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET ÉTYMOLOGIE
 
-**Ahriman** (اهریمن, avestique *Angra Mainyu* — "Esprit Destructeur" ou "Esprit Mauvais") est le principe du Mal absolu dans le zoroastrisme — antagoniste cosmique d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]]. Il est la source de tout ce qui est faux, obscur, destructeur et mauvais dans l'univers.
+**Ahriman** (اهریمن, avestique *Angra Mainyu* — "Esprit Destructeur" ou "Esprit Mauvais") est le principe du Mal absolu dans le zoroastrisme — antagoniste cosmique d'[[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]]. Il est la source de tout ce qui est faux, obscur, destructeur et mauvais dans l'univers.
 
 **Évolution du nom :**
 - *Angra Mainyu* — forme avestique ancienne (Gathas de Zarathoustra)
@@ -67,12 +67,12 @@ Dans l'art iranien et zoroastrien :
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — antagoniste cosmique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/VERETHRAGNA/VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]] — dieu de la victoire contre les forces d'Ahriman
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — antagoniste cosmique
+- [[VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]] — dieu de la victoire contre les forces d'Ahriman
 - [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète qui révèle le dualisme
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE\ASIE CENTRALE\KAZAKHSTAN\ERLIK\ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — parallèle souverain du mal des steppes
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE\ASIE CENTRALE\MONGOLIE\ERLEG KHAAN\ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
+- [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
 
 ## SOURCES
 

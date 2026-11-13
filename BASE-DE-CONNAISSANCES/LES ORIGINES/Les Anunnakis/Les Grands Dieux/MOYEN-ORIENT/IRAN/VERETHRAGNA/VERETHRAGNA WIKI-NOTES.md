@@ -12,13 +12,13 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 **Verethragna** (avestique *Vərəθraγna*, moyen-perse *Vahram/Bahram*, persan *Behram*) est le dieu de la victoire, de la guerre et de la puissance guerrière dans le zoroastrisme. Son nom signifie littéralement "celui qui brise la résistance" ou "frappeur de Vritra" — *Vərəθra* = résistance/obstacle, *γna* = frapper/abattre.
 
-**Connexion védique fondamentale :** Le nom Verethragna est le cognate direct du titre védique d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA]] — *Vṛtrahan* ("tueur de Vritra"), le serpent-démon que le dieu de la foudre abat pour libérer les eaux. Cette parenté nominale directe confirme une origine proto-indo-iranienne commune pour la figure du dieu de la victoire guerrière.
+**Connexion védique fondamentale :** Le nom Verethragna est le cognate direct du titre védique d'[[INDRA WIKI-NOTES|INDRA]] — *Vṛtrahan* ("tueur de Vritra"), le serpent-démon que le dieu de la foudre abat pour libérer les eaux. Cette parenté nominale directe confirme une origine proto-indo-iranienne commune pour la figure du dieu de la victoire guerrière.
 
 ---
 
 ## NATURE ET FONCTIONS
 
-Verethragna est le champion d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] dans sa lutte contre [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN]] et ses forces — le guerrier divin qui brise les obstacles, détruit les ennemis, accorde la victoire aux rois et aux armées.
+Verethragna est le champion d'[[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] dans sa lutte contre [[AHRIMAN WIKI-NOTES|AHRIMAN]] et ses forces — le guerrier divin qui brise les obstacles, détruit les ennemis, accorde la victoire aux rois et aux armées.
 
 **Yazata de la victoire :** Dans le calendrier zoroastrien, le 20e jour du mois est le *Ruz-e Bahram* (Jour de Bahram/Verethragna). La planète Mars est associée à Verethragna dans l'astronomie iranienne médiévale.
 
@@ -61,11 +61,11 @@ Sous le nom **Bahram** (moyen-perse) ou **Behram** (persan), Verethragna survit 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — Verethragna comme champion
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — ennemi que Verethragna combat
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — cognate védique *Vṛtrahan*
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — parallèle des dix formes (*Dashavatara*)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — autre Yazata guerrier
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — Verethragna comme champion
+- [[AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]] — ennemi que Verethragna combat
+- [[INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — cognate védique *Vṛtrahan*
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — parallèle des dix formes (*Dashavatara*)
+- [[MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]] — autre Yazata guerrier
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] — bélier comme 8e forme de Verethragna
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le taureau/LE TAUREAU WIKI-NOTES|LE TAUREAU WIKI-NOTES]] — taureau comme 2e forme
 

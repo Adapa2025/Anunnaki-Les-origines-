@@ -137,7 +137,7 @@ La proximité phonétique entre *Agni* (feu sacrificiel, sanskrit) et *Agnus* (a
 
 ### Agni ↔ Amon/Rê (Égypte)
 
-Agni sous sa forme solaire (*agni divya*) est structurellement parallèle à Rê traversant les douze heures de la nuit sous forme de bélier pour renaître à l'aube. Les deux sont des formes du feu cosmique, liées au bélier, assurant la continuité du cycle cosmique. Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]].
+Agni sous sa forme solaire (*agni divya*) est structurellement parallèle à Rê traversant les douze heures de la nuit sous forme de bélier pour renaître à l'aube. Les deux sont des formes du feu cosmique, liées au bélier, assurant la continuité du cycle cosmique. Voir [[AMON WIKI-NOTES|AMON WIKI-NOTES]].
 
 ### Agni ↔ Héphaïstos/Vulcain
 
@@ -145,7 +145,7 @@ Agni partage avec Héphaïstos (grec) et Vulcain (romain) la fonction de divinit
 
 ### Agni dans l'ère du Bélier
 
-Le développement du védisme et la rédaction du *Rigveda* (~1500-1200 av. J.-C.) coïncident avec l'ère astrologique du Bélier (~2000-0 av. J.-C.). Agni monté sur son bélier, [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON]] criocéphale de Thèbes, [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] associé au Bélier zodiacal babylonien — trois grandes traditions du deuxième millénaire av. J.-C. convergent vers le même animal sacré au même moment de l'histoire cosmique.
+Le développement du védisme et la rédaction du *Rigveda* (~1500-1200 av. J.-C.) coïncident avec l'ère astrologique du Bélier (~2000-0 av. J.-C.). Agni monté sur son bélier, [[AMON WIKI-NOTES|AMON]] criocéphale de Thèbes, [[MARDUK WIKI-NOTES|MARDUK]] associé au Bélier zodiacal babylonien — trois grandes traditions du deuxième millénaire av. J.-C. convergent vers le même animal sacré au même moment de l'histoire cosmique.
 
 ---
 
@@ -168,18 +168,19 @@ Agni reste présent dans les rituels hindous contemporains sous plusieurs formes
 ### Fiches existantes directement liées
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] — monture d'Agni, animal sacrificiel védique
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/L'agneau/L'AGNEAU WIKI-NOTES|L'AGNEAU WIKI-NOTES]] — agneau dans le système sacrificiel védique
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] — parallèle feu cosmique/bélier
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — parallèle ère du Bélier
+- [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — parallèle feu cosmique/bélier
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — parallèle ère du Bélier
 - [[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — étude comparative Agni/Agnus
 
 ### Connexions directes
 - [[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — étude comparative Agni/Agnus
 
 ### Fiches liées
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — dieu associé à Agni dans le *Rigveda*
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — trinité hindoue (*Trimurti*)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — trinité hindoue (*Trimurti*)
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SURYA/SURYA WIKI-NOTES|SURYA WIKI-NOTES]] — troisième grande divinité du *Rigveda*
+- [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/ARJUNA - guerrier destinataire Gita/ARJUNA WIKI-NOTES|ARJUNA WIKI-NOTES]] — aide Krishna à nourrir Agni lors de la destruction de la forêt de Khandava
+- [[INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — dieu associé à Agni dans le *Rigveda*
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — trinité hindoue (*Trimurti*)
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — trinité hindoue (*Trimurti*)
+- [[SURYA WIKI-NOTES|SURYA WIKI-NOTES]] — troisième grande divinité du *Rigveda*
 
 ### Placeholders à créer
 - [[ORPHAN LINKS/INDE/YAJNA|YAJNA]] — sacrifice védique, domaine central d'Agni

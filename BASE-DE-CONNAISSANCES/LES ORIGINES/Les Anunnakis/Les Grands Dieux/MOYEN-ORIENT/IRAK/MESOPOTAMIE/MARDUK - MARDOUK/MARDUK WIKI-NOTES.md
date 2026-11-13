@@ -12,7 +12,7 @@
 
 - **Bēl** (akkadien) : "Seigneur" (titre principal)
 - **AMAR.UTU** (sumérien) : "Veau du dieu-soleil Utu/Shamash"
-- **Asalluhi** : Nom associé à ses aspects magiques et exorcistiques
+- **Asalluhi** : Nom associé à ses aspects magiques et exorcistiques — à l'origine un dieu sumérien distinct, fils d'Enki et patron de Kuara, absorbé par Marduk à partir du IIe millénaire av. J.-C. ; voir [[ASARLUHI WIKI-NOTES]] pour son identité originelle indépendante
 
 ---
 
@@ -61,12 +61,15 @@ L'**Enuma Elish** ("Lorsqu'en haut...") est l'épopée babylonienne de la créat
 ### Naissance de Marduk
 
 **Description de sa naissance :**
-- Né au cœur de l'Apsû (domaine d'Ea)
+- Né au cœur de l'Apsû (domaine d'Ea), fils d'Ea et de Damkina — engendrement par un couple parental nommé, à distinguer d'autres figures également liées à l'Apsû (Anzû, les Apkallu) dont l'origine, dans leurs textes respectifs, n'implique aucun couple parental
 - Doté d'une puissance exceptionnelle dès sa naissance
 - Quatre yeux et quatre oreilles (omniscience et omniaudition)
 - Stature gigantesque et terrifiante
 
-**Texte de l'Enuma Elish :**
+**Texte de l'Enuma Elish, tablette I (formule répétée deux fois) :**
+> "Dans l'Abzu fut engendré Marduk, dans l'Abzu pur fut engendré Marduk."
+
+**Texte de l'Enuma Elish (suite, description physique) :**
 > "Parfait étaient ses membres, extraordinaire sa conception  
 > Difficile à comprendre, trop pour être contemplé  
 > Quatre yeux, quatre oreilles  

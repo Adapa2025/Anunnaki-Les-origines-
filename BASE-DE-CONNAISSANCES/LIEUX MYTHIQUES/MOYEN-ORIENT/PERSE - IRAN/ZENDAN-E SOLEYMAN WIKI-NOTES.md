@@ -79,5 +79,5 @@ Zendan-e Soleyman est un gouffre réel qui a été mythologisé en prison des fo
 - [[UKHU PACHA WIKI-NOTES|UKHU PACHA]] — parallèle andin (grottes = passages vers le monde d'en-bas)
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (profondeur obscure)
 - [[ÉRÈBE WIKI-NOTES|ÉRÈBE]] — parallèle grec (ténèbres profondes)
-- [[SALOMON|SALOMON]] — figure associée aux deux sites
+- [[SALOMON WIKI-NOTES|SALOMON]] — figure associée aux deux sites
 - [[AHURA MAZDA|AHURA MAZDA]] — contexte zoroastrien du site

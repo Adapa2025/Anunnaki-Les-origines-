@@ -461,7 +461,14 @@ Le récit biblique du Déluge est une **réinterprétation monothéiste** des my
 ## LIENS ESSENTIELS
 
 - [[ENKI WIKI-NOTES]] - Créateur et protecteur de l'humanité, sauveur du Déluge
-- [[ADAPA WIKI-NOTES]] - Premier homme créé par Enki avant le Déluge
+-[[APKALLU WIKI-NOTES]]] - Premier homme créé par Enki avant le Déluge
+
+---
+
+## Notes de corrélation
+
+- [[ERIDU WIKI-NOTES|ERIDU]] - Dernière cité antédiluvienne selon une lecture, ville d'Enki qui avertit Ziusudra du Déluge ; voir cette fiche pour la Liste Royale Sumérienne et le débat sur la « couche du déluge » à Eridu même
+- [[YHWH Analyse]] — rôles comparés d'Enlil, d'Enki et de YHWH dans le récit du déluge selon Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ---
 

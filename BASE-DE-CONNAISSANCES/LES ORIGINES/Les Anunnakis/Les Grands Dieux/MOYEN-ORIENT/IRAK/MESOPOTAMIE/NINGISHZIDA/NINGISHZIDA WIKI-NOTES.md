@@ -23,7 +23,7 @@ Ningishzida est fils de **Ninazu** (dieu des Enfers, lui-même fils d'Enlil et N
 
 **Épouse :** **Geshtinanna** ("Dame de la vigne/de la vigne céleste") — sœur de [[DUMUZI WIKI-NOTES]], qui partage avec lui la descente aux Enfers (6 mois chacun, en alternance avec Dumuzi).
 
-**Gardien des portes du ciel :** Dans le mythe d'[[ADAPA WIKI-NOTES]], Ningishzida et **Tammuz** ([[DUMUZI WIKI-NOTES]]) gardent les portes du ciel d'[[AN - ANU WIKI-NOTES]] — ce sont eux qu'Adapa rencontre à son arrivée. Ce rôle de gardien céleste est en apparente contradiction avec son ancrage souterrain, mais reflète sa nature de lien entre les mondes.
+**Gardien des portes du ciel :** Dans le mythe d[[APKALLU WIKI-NOTES]]], Ningishzida et **Tammuz** ([[DUMUZI WIKI-NOTES]]) gardent les portes du ciel d'[[AN - ANU WIKI-NOTES]] — ce sont eux qu'Adapa rencontre à son arrivée. Ce rôle de gardien céleste est en apparente contradiction avec son ancrage souterrain, mais reflète sa nature de lien entre les mondes.
 
 ---
 
@@ -43,7 +43,7 @@ Ningishzida est lié aux serpents comme vecteurs de sagesse souterraine et de r�
 
 ## 4. Ningishzida et Adapa
 
-Dans le mythe d'[[ADAPA WIKI-NOTES]], Adapa brise les ailes du vent du Sud (Ninlil) et est convoqué par [[AN - ANU WIKI-NOTES]] pour se justifier. [[ENKI WIKI-NOTES]] lui conseille d'amadouer **Ningishzida et Tammuz**, gardiens des portes célestes, en disant qu'il les cherche sur Terre (faux prétexte). Les deux gardiens, touchés, intercèdent pour Adapa auprès d'Anu.
+Dans le mythe d[[APKALLU WIKI-NOTES]]], Adapa brise les ailes du vent du Sud (Ninlil) et est convoqué par [[AN - ANU WIKI-NOTES]] pour se justifier. [[ENKI WIKI-NOTES]] lui conseille d'amadouer **Ningishzida et Tammuz**, gardiens des portes célestes, en disant qu'il les cherche sur Terre (faux prétexte). Les deux gardiens, touchés, intercèdent pour Adapa auprès d'Anu.
 
 Ce rôle d'intercesseur de Ningishzida — dieu des profondeurs intercédant pour un humain devant le dieu du ciel — reflète sa position charnière entre les mondes.
 
@@ -81,4 +81,4 @@ Le caducée de Ningishzida est l'un des symboles les plus durables de l'histoire
 
 ## Liens internes
 
-[[ENKI WIKI-NOTES]] · [[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[NINLIL WIKI-NOTES]] · [[DUMUZI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[ADAPA WIKI-NOTES]] · [[SERPENT WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[NISABA WIKI-NOTES]] · [[DESTRUCTION DU SAVOIR - ANALYSE]] ·[[DÉRIVES ANALYSE]]] · [[NIBIRU WIKI-NOTES]] · [[TIAMAT - WIKI-NOTES]]
+[[ENKI WIKI-NOTES]] · [[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[NINLIL WIKI-NOTES]] · [[DUMUZI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] ·[[APKALLU WIKI-NOTES]]] · [[SERPENT WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[NISABA WIKI-NOTES]] · [[DESTRUCTION DU SAVOIR - ANALYSE]] ·[[DÉRIVES ANALYSE]]] · [[NIBIRU WIKI-NOTES]] · [[TIAMAT - WIKI-NOTES]]

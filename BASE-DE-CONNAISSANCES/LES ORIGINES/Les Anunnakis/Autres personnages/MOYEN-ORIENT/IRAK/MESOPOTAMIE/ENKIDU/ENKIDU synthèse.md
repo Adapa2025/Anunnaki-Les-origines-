@@ -14,7 +14,7 @@
 - [[AN - ANU WIKI-NOTES]] — Anu qui accorde le Taureau Céleste
 - [[ENLIL WIKI-NOTES]] — Enlil qui condamne Enkidu à mort pour la transgression
 - [[ENKI WIKI-NOTES]] — Enki/Ea, dieu de la création et de l'argile
-- [[ADAPA WIKI-NOTES]] — Adapa créé par Enki depuis l'argile, parallèle de création
+-[[APKALLU WIKI-NOTES]]] — Adapa créé par Enki depuis l'argile, parallèle de création
 - [[ADAM WIKI-NOTES]] — Adam créé de la poussière/argile, même motif de création
 - [[NEPHILIM WIKI-NOTES]] — hybrides divins/humains, famille thématique d'Enkidu
 - [[DÉLUGE WIKI-NOTES]] — contexte de la cosmologie mésopotamienne
@@ -26,7 +26,7 @@
 
 **Enkidu** (*EN.KI.DU* en sumérien — "seigneur de la bonne création" ou "créé par Enki") est le compagnon de [[GILGAMESH synthèse]] dans l'*Épopée de Gilgamesh*. Il est le personnage le plus complexe de l'épopée — sauvage primitif devenu civilisé, miroir de Gilgamesh, figure de la nature face à la culture.
 
-**Création :** La déesse **Aruru** (déesse-mère, équivalente à [[ENKI WIKI-NOTES]] dans le rôle créateur) le pétrit depuis l'argile à l'image du dieu Anu. Il est créé *pour* Gilgamesh — pour égaler sa puissance et calmer sa tyrannie. Même motif de création que [[ADAM WIKI-NOTES]] (argile + souffle divin) et [[ADAPA WIKI-NOTES]] (création par Enki).
+**Création :** La déesse **Aruru** (déesse-mère, équivalente à [[ENKI WIKI-NOTES]] dans le rôle créateur) le pétrit depuis l'argile à l'image du dieu Anu. Il est créé *pour* Gilgamesh — pour égaler sa puissance et calmer sa tyrannie. Même motif de création que [[ADAM WIKI-NOTES]] (argile + souffle divin) et[[APKALLU WIKI-NOTES]]] (création par Enki).
 
 **Nature :** Enkidu n'est pas un dieu — c'est un humain primordial, créé pur, sans civilisation. Il vit nu parmi les animaux, boit aux points d'eau avec les gazelles, libère les bêtes des pièges. Il est la nature à l'état brut.
 
@@ -79,6 +79,6 @@ Enkidu est créé pour servir Gilgamesh, meurt à sa place. Motif du double/ombr
 ## À COMPLÉTER
 
 *(Sessions Harmonyum sur Enkidu à intégrer)*
-*(Tablette XII — Enkidu aux Enfers, vision post-mortem)*
+*(Tablette XII — Enkidu aux Enfers, vision post-mortem — source sumérienne antérieure : ETCSL 1.8.1.4* Gilgamesh, Enkidu and the Nether World*, documentée dans[[LES DÉPLACEMENTS ET VOYAGES D'ENKI Analyse|LES DÉPLACEMENTS ET VOYAGES D'ENKI Analyse]]], bloc SOURCE « Enki appareille vers le monde infernal »)*
 *(Parallèles avec Patroclus/Achille — double héroïque)*
 *(Enkidu et les animaux — connexion avec symbolique du Lamassu)*

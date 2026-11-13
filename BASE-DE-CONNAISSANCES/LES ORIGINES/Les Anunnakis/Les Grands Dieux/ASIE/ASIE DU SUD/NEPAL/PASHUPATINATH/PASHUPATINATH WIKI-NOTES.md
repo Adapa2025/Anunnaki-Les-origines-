@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Pashupatinath** (पशुपतिनाथ, "Seigneur de tous les êtres vivants", de *pashu* = animal/être vivant, *pati* = seigneur, *nath* = maître) est la forme suprême de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]] spécifique au Népal. Il est la divinité tutélaire du Népal et la divinité nationale depuis des siècles — les rois népalais se considéraient comme ses représentants sur terre.
+**Pashupatinath** (पशुपतिनाथ, "Seigneur de tous les êtres vivants", de *pashu* = animal/être vivant, *pati* = seigneur, *nath* = maître) est la forme suprême de [[SHIVA WIKI-NOTES|SHIVA]] spécifique au Népal. Il est la divinité tutélaire du Népal et la divinité nationale depuis des siècles — les rois népalais se considéraient comme ses représentants sur terre.
 
 Le **temple de Pashupatinath** à Katmandou (sur les rives de la Bagmati) est l'un des quatre dhams shivaïtes les plus sacrés d'Asie et le plus important temple hindou hors de l'Inde. Il est classé au patrimoine mondial de l'UNESCO depuis 1979. Seuls les hindous sont autorisés à entrer dans l'enceinte principale du temple.
 
@@ -56,8 +56,8 @@ Cette connexion entre la [[ORPHAN LINKS/INDE/INDUS HARAPPA|Civilisation de l'Ind
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — forme indienne dont Pashupatinath est la manifestation népalaise
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/KUMARI/KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — déesse vivante du Népal
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — forme indienne dont Pashupatinath est la manifestation népalaise
+- [[KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — déesse vivante du Népal
 - [[ORPHAN LINKS/INDE/INDUS HARAPPA|INDUS HARAPPA]] — sceau proto-Pashupatinath de Mohenjo-Daro
 - [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|MONT MERU WIKI-NOTES]] — demeure cosmique de Shiva
 

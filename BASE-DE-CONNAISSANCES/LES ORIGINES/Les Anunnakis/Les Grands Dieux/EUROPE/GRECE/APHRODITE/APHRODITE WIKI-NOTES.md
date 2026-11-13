@@ -71,7 +71,7 @@ La dimension guerrière présente chez Inanna/Ishtar s'est atténuée dans la fi
 
 **Famille et relations :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (époux) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARÈS/ARÈS WIKI-NOTES|ARÈS]] (amant) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (époux) · [[ARÈS WIKI-NOTES|ARÈS]] (amant) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Parallèles proche-orientaux :**
 

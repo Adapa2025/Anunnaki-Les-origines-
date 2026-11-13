@@ -402,7 +402,7 @@ Les points encore débattus incluent :
 - [[ASHÉRA WIKI-NOTES|ASHERAH]] — parèdre de YHWH dans le yahwisme populaire pré-monothéiste, attestée épigraphiquement
 - [[ORPHAN LINKS YHWH/TÉTRAGRAMME|TÉTRAGRAMME]] — fiche dédiée à la forme graphique et phonétique
 - [[BIBLE/PERSONNAGES BIBLIQUES/MOÏSE/MOÏSE WIKI-NOTES|MOÏSE WIKI-NOTES]] — vecteur de la révélation du nom
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — parallèle divin : même structure révélée ~contemporainement à Zarathoustra
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — parallèle divin : même structure révélée ~contemporainement à Zarathoustra
 - [[ORPHAN LINKS YHWH/BUISSON ARDENT|BUISSON ARDENT]] — théophanie d'Exode 3
 - [[ORPHAN LINKS YHWH/SINAÏ|SINAÏ]] / [[ORPHAN LINKS YHWH/HOREB|HOREB]] — montagnes théophaniques
 - [[ORPHAN LINKS YHWH/KYRIOS|KYRIOS]] — traduction grecque, transition LXX → Nouveau Testament

@@ -250,6 +250,10 @@ Zimran, Yokshan, Medan, **Madian**, Yishbak, Shouah
 - "Dans le sein d'Abraham" : paradis, repos des justes
 - "Fils d'Abraham" : descendants spirituels ou physiques
 
+## Notes de corrélation
+
+- [[YHWH Analyse]] — YHWH inconnu des patriarches selon Lucas M. Kern ; Madian, fils d'Abraham et de Ketura, dans l'hypothèse madianite de l'origine de YHWH ; la visite de YHWH à Mamré et la destruction de Sodome lues par Lucas M. Kern (2023). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+
 ---
 
 **Source** : Synthèse basée sur la Bible (Genèse), traditions juive, chrétienne et islamique, et recherches historiques contemporaines.

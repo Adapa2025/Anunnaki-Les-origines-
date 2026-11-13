@@ -65,15 +65,15 @@ Cette lecture, typique de la méthode évhémériste, s'inscrit dans la traditio
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère d'Hypérion)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère d'Hypérion)
 
 **Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — épouse d'Hypérion)
+[[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — épouse d'Hypérion)
 
 **Descendants — les trois lumières :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉLIOS WIKI-NOTES|HÉLIOS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ÉOS WIKI-NOTES|ÉOS]]
+[[HÉLIOS WIKI-NOTES|HÉLIOS]] · [[SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]] · [[ÉOS WIKI-NOTES|ÉOS]]
 
 **Symbolique de la lumière :**
 

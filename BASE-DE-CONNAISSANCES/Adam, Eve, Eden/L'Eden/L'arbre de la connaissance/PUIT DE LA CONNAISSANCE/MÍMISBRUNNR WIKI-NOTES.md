@@ -104,7 +104,7 @@ Cette connexion runes/Mímisbrunnr est cohérente avec le sacrifice d'Odin sur Y
 
 **Cosmologie nordique :**
 
-[[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] (frêne cosmique dont le Mímisbrunnr est l'une des trois sources) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/PAYS NORDIQUES/ODIN/ODIN WIKI-NOTES|ODIN]] (sacrifie son œil pour boire au puits)
+[[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] (frêne cosmique dont le Mímisbrunnr est l'une des trois sources) · [[ODIN WIKI-NOTES|ODIN]] (sacrifie son œil pour boire au puits)
 
 **Mimir :**
 

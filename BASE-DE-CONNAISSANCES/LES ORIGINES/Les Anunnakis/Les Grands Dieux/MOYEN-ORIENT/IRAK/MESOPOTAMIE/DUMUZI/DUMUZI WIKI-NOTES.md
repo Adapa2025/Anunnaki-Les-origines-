@@ -2,6 +2,8 @@
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
+📌 **Ajout du 20 juillet 2026 :** un « Dumuzid le Berger » figure également comme troisième roi de Bad-tibira dans la Liste Royale Sumérienne (règne de 10 *sar*, soit 36 000 ans) — voir [[DUMUZID (ROI DE BAD-TIBIRA) WIKI-NOTES|DUMUZID (ROI DE BAD-TIBIRA) WIKI-NOTES]], fiche dédiée créée pour ne pas alourdir celle-ci. La question d'une identification entre ce roi et le dieu ci-dessous n'est pas tranchée — signalée, non résolue.
+
 ---
 
 ## IDENTITÉ

@@ -159,7 +159,7 @@ Blavatsky est une figure **profondément controversée** :
 - **Pour ses détracteurs** : imposteure ayant truqué ses phénomènes paranormaux (rapport Hodgson 1885), plagiaire (emprunts massifs non signalés dans *Isis Dévoilée* documentés par William Emmette Coleman), inventrice de sources fictives (Stances de Dzyan, lettres des Maîtres).
 - **Position médiane contemporaine** : personnage complexe mélangeant génie synthétique, charisme puissant, fabrications avérées et intuitions réelles sur la pluralité des traditions spirituelles. Indépendamment de la question de la fraude, son impact culturel est incontestable.
 
-Études académiques majeures : **René Guénon** (*Le Théosophisme, histoire d'une pseudo-religion*, 1921 — critique radicale depuis une position traditionaliste), **Bruce F. Campbell** (*Ancient Wisdom Revived*, 1980), **K. Paul Johnson** (*The Masters Revealed*, 1994 — propose que les Maîtres soient des personnages historiques voilés), **Gary Lachman** (*Madame Blavatsky*, 2012 — biographie grand public équilibrée).
+Études académiques majeures : **[[RENÉ GUÉNON WIKI-NOTES|René Guénon]]** (*Le Théosophisme, histoire d'une pseudo-religion*, 1921 — critique radicale depuis une position traditionaliste), **Bruce F. Campbell** (*Ancient Wisdom Revived*, 1980), **K. Paul Johnson** (*The Masters Revealed*, 1994 — propose que les Maîtres soient des personnages historiques voilés), **Gary Lachman** (*Madame Blavatsky*, 2012 — biographie grand public équilibrée).
 
 ---
 

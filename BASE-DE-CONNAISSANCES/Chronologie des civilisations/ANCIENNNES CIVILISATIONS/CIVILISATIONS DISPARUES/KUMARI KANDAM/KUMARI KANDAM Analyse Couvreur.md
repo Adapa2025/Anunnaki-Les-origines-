@@ -153,7 +153,7 @@ Couvreur cite l'épisode bien documenté : lors du tsunami de décembre 2004, le
 
 **Connexions ADAPA :**
 
-[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] (abîme des eaux primordiales — même thématique) · [[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]] (déluge universel)
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] (abîme des eaux primordiales — même thématique) · [[GILGAMESH synthèse|GILGAMESH]] (déluge universel)
 
 **Sites et vestiges mentionnés :**
 

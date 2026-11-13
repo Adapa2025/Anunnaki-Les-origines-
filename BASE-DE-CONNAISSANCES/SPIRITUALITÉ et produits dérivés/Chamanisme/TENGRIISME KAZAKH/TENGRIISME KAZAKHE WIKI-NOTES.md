@@ -29,7 +29,7 @@ Identique à la structure mongole, avec les noms kazakhs :
 
 - **Monde supérieur (*Jogargy Alem*)** — domaine de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI]] et des esprits célestes
 - **Monde médian (*Orta Alem*)** — terre des humains, des animaux, des esprits de la nature (*ru*)
-- **Monde inférieur (*Tomengi Alem*)** — domaine d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK]]
+- **Monde inférieur (*Tomengi Alem*)** — domaine d'[[ERLIK WIKI-NOTES|ERLIK]]
 
 ---
 

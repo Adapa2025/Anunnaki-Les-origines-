@@ -79,7 +79,7 @@ Le choix du **foie** comme organe du supplice est significatif : le foie (*hêpa
 
 **Dans la mythologie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (punisseur de Prométhée) · [[ORPHAN LINKS/GRECE/PANDORE|PANDORE]] (envoyée par Zeus après le vol du feu)
+[[ZEUS WIKI-NOTES|ZEUS]] (punisseur de Prométhée) · [[ORPHAN LINKS/GRECE/PANDORE|PANDORE]] (envoyée par Zeus après le vol du feu)
 
 **Parallèle documenté dans la littérature académique :**
 

@@ -82,7 +82,7 @@ Dans la cosmologie yakoute (et dans le tengrisme en général), un **arbre cosmi
 [[LIEUX MYTHIQUES/LE GRAND NORD/SAMI/SAIVOAIMO WIKI-NOTES|SAIVOAIMO]] · [[LIEUX MYTHIQUES/LE GRAND NORD/INUIT/ADLIVUN WIKI-NOTES|ADLIVUN/QUDLIVUN]]
 
 **Corpus Anunnaki — création corrompue :**
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/LES GRANDS DIEUX/ENLIL|ENLIL]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/LES GRANDS DIEUX/ENLIL|ENLIL]]
 
 **Hyperborée — même zone géographique :**
 [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/HYPERBOREE/HYPERBOREE WIKI-NOTES|HYPERBORÉE]]

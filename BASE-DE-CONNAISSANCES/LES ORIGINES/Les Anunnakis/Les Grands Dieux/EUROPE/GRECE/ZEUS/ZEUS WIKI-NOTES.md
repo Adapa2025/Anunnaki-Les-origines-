@@ -104,7 +104,7 @@ La convergence indo-européenne autour d'un dieu du ciel/foudre/souveraineté es
 
 **Panthéon grec :**
 
-[[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] (demeure de Zeus et des dieux olympiens) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (frère de Zeus — règne sur les morts) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison des Titans vaincus)
+[[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] (demeure de Zeus et des dieux olympiens) · [[HADÈS WIKI-NOTES|HADÈS]] (frère de Zeus — règne sur les morts) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison des Titans vaincus)
 
 **Prométhée :**
 
@@ -113,3 +113,7 @@ La convergence indo-européenne autour d'un dieu du ciel/foudre/souveraineté es
 **Pandore :**
 
 [[ORPHAN LINKS/GRECE/PANDORE|PANDORE]] (envoyée par Zeus comme châtiment après le vol du feu)
+
+**Olympie :**
+
+[[OLYMPIE WIKI-NOTES|OLYMPIE]] · [[ORPHAN LINKS/EUROPE/GRECE/NIKÉ|NIKÉ]] · [[ORPHAN LINKS/EUROPE/GRECE/COURÈTES|COURÈTES]] · [[ORPHAN LINKS/EUROPE/GRECE/HÉRACLÈS|HÉRACLÈS]]

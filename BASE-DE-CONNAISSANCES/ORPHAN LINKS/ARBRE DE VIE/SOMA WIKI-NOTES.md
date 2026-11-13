@@ -116,7 +116,7 @@ Le *soma yajña* majeur est le *Agniṣṭoma* — sacrifice du Soma à Agni (le
 
 **Immortalité perdue — parallèles narratifs :**
 
-[[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]] (herbe de vie au fond des eaux) · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] (refus du pain et de l'eau de vie)
+[[GILGAMESH synthèse|GILGAMESH]] (herbe de vie au fond des eaux) · [[APKALLU WIKI-NOTES|ADAPA]] (refus du pain et de l'eau de vie)
 
 **Lieux mythiques connexes :**
 

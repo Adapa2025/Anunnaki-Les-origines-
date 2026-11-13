@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Kali** (काली, "la Noire", "celle du temps") est la forme la plus terrible et la plus radicale de la **Shakti** — l'énergie divine féminine. Elle est une manifestation extrême de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]] et s'apparente à [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA]] dont elle est issue dans plusieurs mythes.
+**Kali** (काली, "la Noire", "celle du temps") est la forme la plus terrible et la plus radicale de la **Shakti** — l'énergie divine féminine. Elle est une manifestation extrême de [[PARVATI WIKI-NOTES|PARVATI]] et s'apparente à [[DURGA WIKI-NOTES|DURGA]] dont elle est issue dans plusieurs mythes.
 
 Son nom vient de la racine *kala* — qui signifie à la fois **le Temps** et **le Noir**. Kali est la déesse du temps cosmique absolu qui dévore tout — y compris les dieux, y compris Shiva lui-même. Elle est paradoxalement une déesse **libératrice** : ce qu'elle détruit, c'est l'illusion (*maya*), l'ego, la peur de la mort. Ses dévots les plus fervents voient en elle la mère divine la plus aimante — celle qui dit la vérité sans voile.
 
@@ -32,7 +32,7 @@ L'iconographie de Kali est délibérément choquante — conçue pour briser les
 
 ## MYTHE FONDATEUR — La naissance de Kali
 
-Lors du combat de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA]] contre les démons Chanda et Munda, Durga entre dans une rage si intense que son front se noircit et que Kali en jaillit — squelettique, hideuse, hurlante. Elle dévore les démons et leurs armées. Mais ivre de sang, elle continue à détruire sans pouvoir s'arrêter, menaçant l'univers entier. Shiva se couche sous ses pieds. Quand elle marche sur son époux, elle reprend conscience — sa langue se tire de honte ou d'étonnement. La destruction s'arrête.
+Lors du combat de [[DURGA WIKI-NOTES|DURGA]] contre les démons Chanda et Munda, Durga entre dans une rage si intense que son front se noircit et que Kali en jaillit — squelettique, hideuse, hurlante. Elle dévore les démons et leurs armées. Mais ivre de sang, elle continue à détruire sans pouvoir s'arrêter, menaçant l'univers entier. Shiva se couche sous ses pieds. Quand elle marche sur son époux, elle reprend conscience — sa langue se tire de honte ou d'étonnement. La destruction s'arrête.
 
 Ce mythe illustre la structure fondamentale : la force destructrice absolue ne peut être arrêtée que par l'amour et le sacrifice de Shiva.
 
@@ -62,9 +62,9 @@ Kali — déesse de la mort, du temps, de la transformation radicale — présen
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — forme originelle douce
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/DURGA/DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme intermédiaire guerrière
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — Shiva s'étend sous Kali
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — forme originelle douce
+- [[DURGA WIKI-NOTES|DURGA WIKI-NOTES]] — forme intermédiaire guerrière
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — Shiva s'étend sous Kali
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERESHKIGAL|ERESHKIGAL]] — parallèle déesse des Enfers
 - [[ORPHAN LINKS/INDE/YAMA|YAMA]] — dieu de la mort, domaine adjacent
 

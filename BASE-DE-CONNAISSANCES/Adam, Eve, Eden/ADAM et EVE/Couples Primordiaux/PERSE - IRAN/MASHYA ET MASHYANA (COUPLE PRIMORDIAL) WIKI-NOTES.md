@@ -98,7 +98,7 @@ Créés pendant la **période de mélange**, après l'invasion d'Ahriman. Ils na
 
 ### B. Création initiale : Gayomart, l'Homme primordial
 
-**Avant Mashya-Mashyana, il y a Gayomart.**
+**Avant Mashya-Mashyana, il y a** [[../../../L'HOMME PRIMORDIAL/GEOGRAPHIE du préadamite/MOYEN-ORIENT/IRAN/GAYOMART (Homme primordial)/GAYOMART WIKI-NOTES|Gayomart]]**.**
 
 **Gayomart (Gayōmard) :**
 - Avestique : *Gaya Marətan* ("Vie Mortelle")
@@ -663,11 +663,11 @@ La **similitude frappante** entre ces deux mythes (perse et biblique) suggère :
 ## CONCEPTS NON DOCUMENTÉS IDENTIFIÉS
 
 **Figures et concepts zoroastriens mentionnés sans fiches :**
-- **GAYOMART** (Homme primordial, ancêtre de Mashya-Mashyana)
+- [[../../../L'HOMME PRIMORDIAL/GEOGRAPHIE du préadamite/MOYEN-ORIENT/IRAN/GAYOMART (Homme primordial)/GAYOMART WIKI-NOTES|GAYOMART]] — fiche créée le 20 juillet 2026, voir désormais cette fiche dédiée
 - **AHURA MAZDA** (Dieu suprême zoroastrien)
 - **AHRIMAN / ANGRA MAINYU** (Principe du Mal)
 - **AMESHA SPENTAS** (Archanges zoroastriens)
-- **YIMA / JAMSHID** (Roi légendaire, descendant de Mashya-Mashyana, Vara/Arche)
+- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/YIMA/YIMA WIKI-NOTES|YIMA / JAMSHID]] — fiche créée le 20 juillet 2026, voir désormais cette fiche dédiée (Vara, comparaison avec l'Arche de Noé et le bateau de Manu)
 - **FRASHOKERETI** (Rénovation finale du monde, résurrection)
 - **ZARATHOUSTRA / ZOROASTRE** (Prophète fondateur)
 - **BUNDAHISHN** (Texte cosmogonique pehlevi)

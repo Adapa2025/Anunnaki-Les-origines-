@@ -77,11 +77,11 @@ Selon une tradition, Dionysos prend la place d'**Hestia** dans la liste des douz
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉRA/HÉRA WIKI-NOTES|HÉRA]] (Sémélé brûlée par sa jalousie) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[HÉRA WIKI-NOTES|HÉRA]] (Sémélé brûlée par sa jalousie) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Mystères :**
 
-[[RELIGIONS et produits dérivés/Les religions à Mystères/Les Mystères d'Éleusis/LES MYSTÈRES D'ÉLEUSIS WIKI-NOTES|LES MYSTÈRES D'ÉLEUSIS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HESTIA/HESTIA WIKI-NOTES|HESTIA]] (lui cède sa place dans la liste des douze Olympiens)
+[[RELIGIONS et produits dérivés/Les religions à Mystères/Les Mystères d'Éleusis/LES MYSTÈRES D'ÉLEUSIS WIKI-NOTES|LES MYSTÈRES D'ÉLEUSIS]] · [[HESTIA WIKI-NOTES|HESTIA]] (lui cède sa place dans la liste des douze Olympiens)
 
 **Monde des morts :**
 

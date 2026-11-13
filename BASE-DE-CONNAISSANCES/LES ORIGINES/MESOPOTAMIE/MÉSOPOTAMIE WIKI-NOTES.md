@@ -79,6 +79,8 @@ La Mésopotamie (du grec ancien Μεσοποταμία / Mesopotamía, « entre 
 - Support : tablettes d'argile
 - Utilisée pour administration, littérature, commerce
 
+**Fiche dédiée :** [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/CUNÉIFORME WIKI-NOTES|CUNÉIFORME WIKI-NOTES]] — le système en détail : logogrammes, syllabogrammes et déterminatifs, chronologie d'Uruk IV au Iᵉʳ siècle apr. J.-C., les dix langues notées, déchiffrement de 1802 à 1857. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*
+
 ### Littérature
 - Épopée de Gilgamesh (plus ancien récit épique connu)
 - Enuma Elish (mythe de création babylonien)

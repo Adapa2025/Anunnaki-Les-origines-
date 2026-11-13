@@ -262,7 +262,7 @@ Lefebvre semble distinguer **deux événements catastrophiques** :
 ### Continuité du savoir
 
 **Citation (La science secrète)** :
-> "Ce genre de personnages ailés représente habituellement, chez les Akkadiens, un Apkallu et chez les Sumériens, un Abgal. Il y a eu 7 [[ADAPA WIKI-NOTES|Apkallu/Abgal]] dans l'histoire sumérienne. Ils étaient les 7 sages qui ont éduqué l'humanité, dont seulement le dernier a vécu après le déluge."
+> "Ce genre de personnages ailés représente habituellement, chez les Akkadiens, un Apkallu et chez les Sumériens, un Abgal. Il y a eu 7[[APKALLU WIKI-NOTES|Apkallu/Abgal]]] dans l'histoire sumérienne. Ils étaient les 7 sages qui ont éduqué l'humanité, dont seulement le dernier a vécu après le déluge."
 
 **Les sept Apkallu** :
 1-6. Apkallu antédiluviens
@@ -507,7 +507,7 @@ Le déluge n'a **pas anéanti toute l'humanité**, contrairement à la version b
 - [[WIKI-NOTES DILMUN|Dilmun]] - Destination de Ziusudra
 - [[IGIGIS WIKI-NOTES|Les Igigis]] - Ouvriers rebelles
 - [[ELOHIM WIKI-NOTES|Élohim]] - "Les Puissants"
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre|Correspondances entre les dieux]]
+[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre|Correspondances entre les dieux]]]]
 
 ---
 

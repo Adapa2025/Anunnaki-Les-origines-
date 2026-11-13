@@ -41,4 +41,4 @@ tags: grece, argos, hera, apollon, argolide, peloponnese, heraion, pausanias
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉRA/HÉRA WIKI-NOTES|HÉRA]] (patronne principale — Héraion d'Argos) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] (sanctuaire d'Apollon Lykeios)
+[[HÉRA WIKI-NOTES|HÉRA]] (patronne principale — Héraion d'Argos) · [[APOLLON WIKI-NOTES|APOLLON]] (sanctuaire d'Apollon Lykeios)

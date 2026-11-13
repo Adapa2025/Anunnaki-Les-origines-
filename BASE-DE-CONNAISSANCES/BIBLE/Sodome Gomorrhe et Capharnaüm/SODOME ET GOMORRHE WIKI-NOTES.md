@@ -374,6 +374,10 @@ Ville antique de Galilée sur la rive nord-ouest du lac de Tibériade (mer de Ga
 
 **Matthieu 11:24** : "Au jour du jugement, le pays de Sodome sera traité moins rigoureusement que toi [Capharnaüm]."
 
+## Notes de corrélation
+
+- [[YHWH Analyse]] — la destruction de Sodome comme critère d'identification de YHWH chez Lucas M. Kern (2023), à partir de la lecture de Zecharia Sitchin qui l'attribue à Nergal. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+
 ---
 
 **Source** : Synthèse des récits bibliques (Genèse, Évangiles), traditions religieuses, données archéologiques et recherches historiques.

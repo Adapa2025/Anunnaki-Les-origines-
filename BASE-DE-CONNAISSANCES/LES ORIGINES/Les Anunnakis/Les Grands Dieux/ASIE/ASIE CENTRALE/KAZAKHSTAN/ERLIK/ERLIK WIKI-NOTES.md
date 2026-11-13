@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Erlik** (Эрлік en kazakh, aussi *Erlik Khan* — "Roi Erlik") est le souverain du monde souterrain dans les traditions turques et kazakhes. Il est la forme turco-kazakhe de l'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] mongol — même fonction, même structure cosmique, mais avec des spécificités propres aux traditions turques.
+**Erlik** (Эрлік en kazakh, aussi *Erlik Khan* — "Roi Erlik") est le souverain du monde souterrain dans les traditions turques et kazakhes. Il est la forme turco-kazakhe de l'[[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] mongol — même fonction, même structure cosmique, mais avec des spécificités propres aux traditions turques.
 
 **Étymologie :** *Erlik* vient du vieux turc *erlig* — "puissant", "dur", "sévère". La racine est commune à toutes les langues turques — kazakh, kirghiz, ouïghour, yakoute — ce qui confirme l'ancienneté de la figure dans le fonds culturel turco-altaïque commun.
 
@@ -56,11 +56,11 @@ Cependant, dans les traditions orales kazakhes (*jyr*, épopées) et dans le cha
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — forme mongole, même figure
+- [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]] — forme mongole, même figure
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI WIKI-NOTES]] — frère céleste antagoniste
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\UMAI ANA\UMAI ANA WIKI-NOTES|UMAI ANA WIKI-NOTES]] — force protectrice contre Erlik
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERESHKIGAL/ERESHKIGAL WIKI-NOTES|ERESHKIGAL WIKI-NOTES]] — parallèle mésopotamien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS WIKI-NOTES]] — parallèle grec
+- [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL WIKI-NOTES]] — parallèle mésopotamien
+- [[HADÈS WIKI-NOTES|HADÈS WIKI-NOTES]] — parallèle grec
 - [[ORPHAN LINKS/INDE/YAMA|YAMA]] — parallèle védique
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
 

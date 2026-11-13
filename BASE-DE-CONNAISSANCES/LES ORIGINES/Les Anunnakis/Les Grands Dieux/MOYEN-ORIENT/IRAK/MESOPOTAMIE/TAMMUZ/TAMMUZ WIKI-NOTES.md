@@ -72,7 +72,7 @@ Cette comparaison est controversée — les spécialistes discutent du degré de
 
 ## 5. Tammuz et Gardien du Ciel
 
-Dans le mythe d'[[ADAPA WIKI-NOTES]], **Tammuz et Ningishzida** (voir [[NINGISHZIDA WIKI-NOTES]]) gardent les portes du ciel d'[[AN - ANU WIKI-NOTES]]. Leur rôle de gardiens célestes est en tension avec leur nature de dieux liés aux Enfers — réflexion de leur position charnière entre les mondes (morts/vivants, haut/bas).
+Dans le mythe d[[APKALLU WIKI-NOTES]]], **Tammuz et Ningishzida** (voir [[NINGISHZIDA WIKI-NOTES]]) gardent les portes du ciel d'[[AN - ANU WIKI-NOTES]]. Leur rôle de gardiens célestes est en tension avec leur nature de dieux liés aux Enfers — réflexion de leur position charnière entre les mondes (morts/vivants, haut/bas).
 
 ---
 
@@ -90,4 +90,4 @@ Dans le mythe d'[[ADAPA WIKI-NOTES]], **Tammuz et Ningishzida** (voir [[NINGISHZ
 
 ## Liens internes
 
-[[DUMUZI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[ISHTAR - ASTARTÉ WIKI-NOTES]] · [[ERESHKIGAL WIKI-NOTES]] · [[AN - ANU WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[ADAPA WIKI-NOTES]] · [[NINGISHZIDA WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[OSIRIS WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]] · [[SERPENT WIKI-NOTES]] · [[TAUREAU WIKI-NOTES]] · [[CHRIST WIKI-NOTES]] · [[DÉLUGE WIKI-NOTES]]
+[[DUMUZI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[ISHTAR - ASTARTÉ WIKI-NOTES]] · [[ERESHKIGAL WIKI-NOTES]] · [[AN - ANU WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] ·[[APKALLU WIKI-NOTES]]] · [[NINGISHZIDA WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[OSIRIS WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]] · [[SERPENT WIKI-NOTES]] · [[TAUREAU WIKI-NOTES]] · [[CHRIST WIKI-NOTES]] · [[DÉLUGE WIKI-NOTES]]

@@ -73,7 +73,7 @@ L'île est aujourd'hui **inhabitée et entièrement archéologique** — site g�
 
 **Naissance des dieux jumeaux :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] (accouche à Délos) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis)
+[[LÉTO WIKI-NOTES|LÉTO]] (accouche à Délos) · [[ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis)
 
 **Lieux mythiques grecs :**
 

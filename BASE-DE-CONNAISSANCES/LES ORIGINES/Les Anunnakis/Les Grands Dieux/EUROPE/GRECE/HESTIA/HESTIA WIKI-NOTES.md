@@ -64,7 +64,7 @@ Selon une tradition mentionnée par des scholiastes, Dionysos prendrait la place
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (frère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[ZEUS WIKI-NOTES|ZEUS]] (frère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Feu sacré :**
 
@@ -72,4 +72,4 @@ Selon une tradition mentionnée par des scholiastes, Dionysos prendrait la place
 
 **Dionysos :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] (prend parfois sa place dans la liste des douze Olympiens)
+[[DIONYSOS WIKI-NOTES|DIONYSOS]] (prend parfois sa place dans la liste des douze Olympiens)

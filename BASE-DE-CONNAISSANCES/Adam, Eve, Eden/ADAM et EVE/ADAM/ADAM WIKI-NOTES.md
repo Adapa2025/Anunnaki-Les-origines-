@@ -67,13 +67,13 @@ Le nom "Adam" ou ses variantes (Adamu, Adapa, Atum, etc.) apparaît dans plusieu
 
 **Contexte :** Semi-nomadisme pastoral avant la fondation de la cité-État d'Assur. Bien que non confirmé archéologiquement, son nom atteste de l'ancienneté du terme "Adam" dans les langues sémitiques, plusieurs siècles avant la rédaction de la Genèse.
 
-### B. [[ADAPA WIKI-NOTES|Adapa]] - Premier homme sumérien/akkadien
+### B.[[APKALLU WIKI-NOTES|Adapa]]] - Premier homme sumérien/akkadien
 
-**[[ADAPA WIKI-NOTES|Adapa]]** (aussi appelé **Adamu** dans certains textes) est, dans la mythologie sumérienne et akkadienne, le **premier homme créé par le dieu Enki/Ea**.
+*[[APKALLU WIKI-NOTES|Adapa]]]** (aussi appelé **Adamu** dans certains textes) est, dans la mythologie sumérienne et akkadienne, le **premier homme créé par le dieu Enki/Ea**.
 
 **Récit mythologique :**
 - Créé à **Eridu** (ville sumérienne entre le Tigre et l'Euphrate)
-- Formé d'**argile mélangée au sang d'un dieu** (tradition du *Lulu* = "celui qui a été mélangé")
+- Formé d'**argile mélangée au sang d'un dieu** (tradition du *Lulu*/[[Adam, Eve, Eden/Les différentes versions de la création/1 Création de l'humain/LE LULU/LE LULU WIKI-NOTES|Lullû]] — voir fiche dédiée, ajoutée le 21 juillet 2026, qui nuance ce sens : « homme primitif/sauvage » selon l'Enûma Eliš, pas exactement « celui qui a été mélangé »)
 - Doté de **grande sagesse** par Enki
 - **Refusa le "pain et l'eau de vie"** offerts par le dieu Anu, perdant ainsi l'**immortalité**
 
@@ -136,6 +136,12 @@ Certaines interprétations hétérodoxes suggèrent qu'**Adapa** aurait été or
 Cette hypothèse reste **très controversée** et non acceptée par la recherche académique mainstream, mais témoigne de la complexité des traditions entourant le "premier humain".
 
 **Lien avec l'androgynie adamique :** La question d'Adama rejoint celle de l'**[[ANDROGYNIE WIKI-NOTES|androgynie primordiale d'Adam]]** - l'idée que le premier Adam fut créé "mâle et femelle" (Genèse 1:27) avant d'être séparé en Ish (homme) et Ishshah (femme). Cette vision, centrale dans la Kabbale (Adam Kadmon) et présente chez Platon (mythe de l'androgyne), fait d'Adam originel un être complet réunissant les deux polarités.
+
+### G bis. Manu — rapprochement explicite par Britannica (Inde, ajouté 21 juillet 2026)
+
+<span style="color:#E65100">« In the story of the great flood, Manu combines the characteristics of the Hebrew Bible figures of Noah, who preserved life from extinction in a great flood, and Adam, the first man. » — *Encyclopaedia Britannica*, article « Manu », consulté le 21 juillet 2026.</span>
+
+Contrairement aux rapprochements Adapa/Alulim listés ci-dessus (B et C), qui sont des hypothèses de chercheurs ou des correspondances relevées par le vault, celui-ci est énoncé directement par la source elle-même : Britannica qualifie Manu, figure indienne protagoniste du déluge (voir [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/MANU/MANU WIKI-NOTES|MANU WIKI-NOTES]]), de figure combinant les traits de Noé **et** d'Adam — l'article ouvre même sa notice en désignant Manu comme « the first man » de la mythologie indienne, avant l'épisode du déluge. Aucune filiation philologique ou historique n'est proposée par la source : seule une similitude fonctionnelle est énoncée.
 
 ### G. Autres variantes et occurrences
 

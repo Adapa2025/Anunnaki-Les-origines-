@@ -21,9 +21,9 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## PLACE DANS LE PANTHÉON
 
-Nisaba est fille d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/AN - ANU/AN - ANU WIKI-NOTES|AN/ANU]] et/ou d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENLIL/ENLIL WIKI-NOTES|ENLIL]] selon les traditions. Elle est l'épouse de **Haia** (dieu du grain stocké, gardien des greniers) — union qui lie l'écriture à la gestion des ressources alimentaires. Elle est étroitement associée à [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|ENKI]] (dieu de la sagesse) — les deux divinités président conjointement au savoir.
+Nisaba est fille d'[[AN - ANU WIKI-NOTES|AN/ANU]] et/ou d'[[ENLIL WIKI-NOTES|ENLIL]] selon les traditions. Elle est l'épouse de **Haia** (dieu du grain stocké, gardien des greniers) — union qui lie l'écriture à la gestion des ressources alimentaires. Elle est étroitement associée à [[ENKI WIKI-NOTES|ENKI]] (dieu de la sagesse) — les deux divinités président conjointement au savoir.
 
-Dans les listes divines tardives, Nisaba est progressivement supplantée par [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/NABU/NABU WIKI-NOTES|NABU]] (dieu babylonien de l'écriture, fils de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]]) — transition qui reflète le passage de la domination sumérienne à la domination babylonienne-akkadienne. Nisaba reste la déesse de l'écriture *sumérienne* ; Nabu prend le relais pour l'écriture *akkadienne*.
+Dans les listes divines tardives, Nisaba est progressivement supplantée par [[NABU WIKI-NOTES|NABU]] (dieu babylonien de l'écriture, fils de [[MARDUK WIKI-NOTES|MARDUK]]) — transition qui reflète le passage de la domination sumérienne à la domination babylonienne-akkadienne. Nisaba reste la déesse de l'écriture *sumérienne* ; Nabu prend le relais pour l'écriture *akkadienne*.
 
 ---
 
@@ -47,7 +47,7 @@ Aspect le plus ancien — Nisaba est une déesse de la végétation et des grain
 
 ### Déesse de la sagesse architecturale
 
-Dans certains textes, Nisaba enseigne les plans de bâtiments — elle "montre" au roi ou à l'architecte le plan divin du temple. Fonction partagée avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|ENKI]].
+Dans certains textes, Nisaba enseigne les plans de bâtiments — elle "montre" au roi ou à l'architecte le plan divin du temple. Fonction partagée avec [[ENKI WIKI-NOTES|ENKI]].
 
 ---
 
@@ -75,7 +75,7 @@ L'image de Nisaba tenant une tablette de lapis-lazuli sur laquelle sont gravés 
 
 ## NISABA ET NABU — TRANSITION DU SAVOIR DIVIN
 
-La transition Nisaba → [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/NABU/NABU WIKI-NOTES|NABU]] est un cas d'école de la transformation du panthéon mésopotamien avec l'akkadisation :
+La transition Nisaba → [[NABU WIKI-NOTES|NABU]] est un cas d'école de la transformation du panthéon mésopotamien avec l'akkadisation :
 - **Nisaba** (sumérienne) : déesse, écriture sur argile, grains, mesures
 - **Nabu** (akkadien/babylonien) : dieu masculin, fils de Marduk, tablettes du destin, astronomie
 
@@ -115,13 +115,15 @@ Le vault BdC lui-même — système de notation et de transmission du savoir sur
 
 ### Fiches existantes
 - [[Parallèles entre les civilisations, traditions/Les dérives au fil du temps/Le patriarcat/LE PATRIARCAT WIKI-NOTES|LE PATRIARCAT WIKI-NOTES]] — Nisaba supplantée par Nabu est l'un des cas d'école de masculinisation d'une fonction divine féminine documentés dans cette fiche
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/AN - ANU/AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — père de Nisaba
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENLIL/ENLIL WIKI-NOTES|ENLIL WIKI-NOTES]] — père alternatif
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|ENKI WIKI-NOTES]] — dieu de la sagesse, associé à Nisaba
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — père de Nabu
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SARASVATI/SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — parallèle hindou le plus proche
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — transcripteur divin, calame brisé
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — même période védique que Sarasvati
+- [[AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — père de Nisaba
+- [[ENLIL WIKI-NOTES|ENLIL WIKI-NOTES]] — père alternatif
+- [[ENKI WIKI-NOTES|ENKI WIKI-NOTES]] — dieu de la sagesse, associé à Nisaba
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — père de Nabu
+- [[SARASVATI WIKI-NOTES|SARASVATI WIKI-NOTES]] — parallèle hindou le plus proche
+- [[GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — transcripteur divin, calame brisé
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — même période védique que Sarasvati
+
+- [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/CUNÉIFORME WIKI-NOTES|CUNÉIFORME WIKI-NOTES]] — le système d'écriture dont Nisaba est la déesse tutélaire : nature logo-syllabique, chronologie, langues notées, déchiffrement. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ### Placeholders liés
 - [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/EGYPTE/THOT|THOT]] — scribe des dieux égyptiens

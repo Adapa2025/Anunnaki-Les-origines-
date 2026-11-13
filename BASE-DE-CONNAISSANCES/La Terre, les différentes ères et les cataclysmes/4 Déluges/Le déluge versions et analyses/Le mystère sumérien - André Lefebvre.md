@@ -215,10 +215,10 @@ Le déluge sumérien n'est **pas une destruction totale de l'humanité**, mais u
 
 ### Continuité de la mission civilisatrice
 
-**Les sept [[ADAPA WIKI-NOTES|Apkallu]]** :
-> "Nous savons qu'il y eut sept apkalus qui ont succédé à [[ADAPA WIKI-NOTES|Adapa]]. **Le dernier a vécu après le déluge.**"
+**Les sept[[APKALLU WIKI-NOTES|Apkallu]]]** :
+> "Nous savons qu'il y eut sept apkalus qui ont succédé à[[APKALLU WIKI-NOTES|Adapa]]]. **Le dernier a vécu après le déluge.**"
 
-**Interprétation** : La mission d'enseignement civilisateur portée par [[ADAPA WIKI-NOTES|Adapa]] et les [[ADAPA WIKI-NOTES|Apkallu]] **se poursuit après le déluge**, probablement par le biais des survivants qui récupèrent les écrits à [[SIPPAR WIKI-NOTES|Sippar]].
+**Interprétation** : La mission d'enseignement civilisateur portée par[[APKALLU WIKI-NOTES|Adapa]]] et les[[APKALLU WIKI-NOTES|Apkallu]]] **se poursuit après le déluge**, probablement par le biais des survivants qui récupèrent les écrits à [[SIPPAR WIKI-NOTES|Sippar]].
 
 ### Groupe Serpent et déluge
 

@@ -25,7 +25,7 @@ Le **Kiskanu** (sumérien : *GIŠ.KÁN.NA* ; akkadien : *kiškanû*) est l'arbre
 
 Le texte fondateur est l'**Incantation babylonienne d'Eridu**, conservée en plusieurs copies cunéiformes :
 
-*« Dans Eridu a poussé un Kiskanu noir, en un lieu saint il a été créé ; son éclat est celui du lapis-lazuli brillant, il s'étend vers l'Apsû. Il est le chemin du dieu Enki/Ea, dont la sève [le fruit] est le faste du désiré. Sa base est le lapis-lazuli, il se déploie à large étendue. Le lieu de repos de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|Enki]] / Ea est sa demeure, pleine de sagesse. »*
+*« Dans Eridu a poussé un Kiskanu noir, en un lieu saint il a été créé ; son éclat est celui du lapis-lazuli brillant, il s'étend vers l'Apsû. Il est le chemin du dieu Enki/Ea, dont la sève [le fruit] est le faste du désiré. Sa base est le lapis-lazuli, il se déploie à large étendue. Le lieu de repos de [[ENKI WIKI-NOTES|Enki]] / Ea est sa demeure, pleine de sagesse. »*
 
 Caractéristiques structurelles du Kiskanu telles qu'elles ressortent du texte :
 
@@ -59,7 +59,7 @@ Voir : [[ORPHAN LINKS/ADAPA, Apkallu, Abgals/APKALLU|APKALLU]]
 
 Le Kiskanu est spécifiquement lié à **Eridu** — la plus ancienne des villes sumériennes selon la Liste Royale Sumérienne, fondée selon la tradition avant le Déluge. Eridu est le centre cosmologique de la tradition mésopotamienne : c'est là qu'Enki établit sa demeure dans l'Apsû, là que la royauté « descendit du ciel » en premier. Le Kiskanu n'est pas un arbre parmi d'autres : c'est *l'*arbre de la ville la plus sacrée du monde sumérien.
 
-Voir : [[LES ORIGINES/MESOPOTAMIE/LES VILLES Mésopotamiennes/ERIDU/ERIDU WIKI-NOTES|ERIDU]]
+Voir : [[ERIDU WIKI-NOTES|ERIDU]]
 
 ---
 
@@ -99,7 +99,7 @@ La correspondance Apkallu/Chérubins est la plus documentée et la plus ancienne
 
 **Mésopotamie — fiches directement liées :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|ENKI]] (propriétaire de l'arbre) · [[LES ORIGINES/MESOPOTAMIE/LES VILLES Mésopotamiennes/ERIDU/ERIDU WIKI-NOTES|ERIDU]] (lieu du Kiskanu) · [[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] (lien via Poème d'Erra)
+[[ENKI WIKI-NOTES|ENKI]] (propriétaire de l'arbre) · [[ERIDU WIKI-NOTES|ERIDU]] (lieu du Kiskanu) · [[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[MARDUK WIKI-NOTES|MARDUK]] (lien via Poème d'Erra)
 
 **Orphan links à créer :**
 

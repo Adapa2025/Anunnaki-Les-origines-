@@ -60,8 +60,8 @@ La figure romaine de **Mars** diverge significativement d'Arès. Mars est le pè
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (mère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (mère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Relations :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APHRODITE/APHRODITE WIKI-NOTES|APHRODITE]] (amante) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] (opposée fonctionnelle — guerre stratégique vs guerre brutale) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (époux d'Aphrodite — triangle)
+[[APHRODITE WIKI-NOTES|APHRODITE]] (amante) · [[ATHÉNA WIKI-NOTES|ATHÉNA]] (opposée fonctionnelle — guerre stratégique vs guerre brutale) · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (époux d'Aphrodite — triangle)

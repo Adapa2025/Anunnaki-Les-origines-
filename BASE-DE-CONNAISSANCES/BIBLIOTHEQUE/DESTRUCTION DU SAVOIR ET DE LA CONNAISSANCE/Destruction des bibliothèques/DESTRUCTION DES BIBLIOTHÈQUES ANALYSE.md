@@ -1,4 +1,4 @@
-﻿# DESTRUCTION DES BIBLIOTHÈQUES — ANALYSE
+# DESTRUCTION DES BIBLIOTHÈQUES — ANALYSE
 
 **Nature :** Fichier OUVERT — synthèse évolutive, reçoit toutes les sources ADAPA
 **Créé le :** 4 mars 2026
@@ -396,3 +396,18 @@ Le ministère du Pétrole protégé pendant que le musée brûlait est une expli
 *"Tu sais parler de nos aïeux comme s'ils n'avaient jamais été vieux [...] Un festin qui n'est pas à vendre, mais qui se donne comme un matin [...]  Et puis tranquille on peut partir torcher le cul au firmament."*
 
 Observation de Marc : la fréquence, la vibration, l'intonation sont précisément les dimensions que la bibliothèque ne peut pas stocker et que la reconstruction matérielle ne peut pas restituer. Les Veda transmis oralement pendant des millénaires avec une précision phonétique obsessionnelle — les brahmanes savaient que le texte seul ne suffit pas. La prosodie, le souffle, la hauteur des tons des incantations égyptiennes — perdus même si les hiéroglyphes subsistent. Ce que nos anciens avaient compris, et que les bibliothèques ne pouvaient pas contenir de toute façon, c'est que le support n'est pas le savoir. Émile le maréchal-ferrant en sait peut-être plus long que Ctésiphon.</span>
+
+
+---
+
+## NOTE DE SESSION — 10 août 2026
+
+### Projet Panama — un cas contemporain, à part
+
+**Lien croisé :** [[PROJET PANAMA WIKI-NOTES]]
+
+En 2024, Anthropic a acheté et détruit physiquement (numérisation destructive puis pilonnage) entre 500 000 et deux millions de livres pour entraîner son modèle Claude — révélé en 2026 par des documents judiciaires déscellés dans le recours *Bartz v. Anthropic PBC*.
+
+Ce cas se distingue structurellement du panorama ci-dessus : les destructions recensées plus haut (Bagdad 1258, Yucatán 1562, Nalanda 1193, etc.) sont des actes de conquête, de répression religieuse ou politique, ou de génocide culturel — la destruction du savoir de l'autre y est la finalité ou une conséquence assumée du rapport de force. Le Projet Panama est une opération commerciale portant sur des exemplaires achetés légalement, dont l'usage a été jugé licite pour partie par un tribunal fédéral américain (juin 2025) — la destruction des originaux est ici un choix technique (numérisation destructive plus rapide), non une fin revendiquée.
+
+Ce qui alimente malgré tout le rapprochement avec les cas ci-dessus : le secret délibérément entretenu autour du projet (« nous ne voulons pas qu'on sache »), l'irréversibilité de la destruction d'exemplaires potentiellement rares, et le volet distinct — et celui-ci jugé illégal — du recours à des bibliothèques piratées (LibGen) par ailleurs. Détail complet dans la fiche dédiée.

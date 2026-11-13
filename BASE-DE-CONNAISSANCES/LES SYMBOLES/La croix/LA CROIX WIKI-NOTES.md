@@ -138,7 +138,7 @@ La présence universelle de la croix dans des cultures sans contact attesté a c
 
 **Eliade** l'interprète comme l'*axis mundi* — l'axe du monde reliant les trois niveaux cosmiques (ciel, terre, sous-monde) et les quatre directions horizontales.
 
-**Guénon** dans *Le Symbolisme de la Croix* (1931) développe une lecture métaphysique : la croix représente l'être dans ses deux dimensions, verticale (états d'existence supérieurs) et horizontale (développement dans un état donné), leur croisement symbolisant l'être au centre de l'Univers.
+**[[RENÉ GUÉNON WIKI-NOTES|Guénon]]** dans *Le Symbolisme de la Croix* (1931) développe une lecture métaphysique : la croix représente l'être dans ses deux dimensions, verticale (états d'existence supérieurs) et horizontale (développement dans un état donné), leur croisement symbolisant l'être au centre de l'Univers.
 
 ---
 

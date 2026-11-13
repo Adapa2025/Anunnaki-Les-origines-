@@ -103,9 +103,9 @@ Cette couche de l'histoire d'Agartha est documentée ici pour sa pertinence au c
 ## 🔗 Connexions dans le vault
 
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/SHAMBHALA WIKI-NOTES|SHAMBHALA]] — version tibétaine authentique du motif, distincte d'Agartha
-- [[ORPHAN LINKS/TIBET MONGOLIE/BLAVATSKY|BLAVATSKY]] — fondatrice de la Théosophie, source majeure du syncrétisme Agartha/Shambhala
+- [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — fondatrice de la Théosophie, source majeure du syncrétisme Agartha/Shambhala
 - [[ORPHAN LINKS/TIBET MONGOLIE/SAINT-YVES D'ALVEYDRE|SAINT-YVES D'ALVEYDRE]] — auteur de la formulation fondatrice d'Agartha
 - [[ORPHAN LINKS/TIBET MONGOLIE/OSSENDOWSKI|OSSENDOWSKI]] — source des témoignages mongols sur Agharti
-- [[ORPHAN LINKS/TIBET MONGOLIE/GUENON|GUÉNON]] — *Le Roi du Monde* (1927), analyse et réinterprétation
+- [[RENÉ GUÉNON WIKI-NOTES|GUÉNON]] — *Le Roi du Monde* (1927), analyse et réinterprétation
 - [[LIEUX MYTHIQUES/EUROPE/CELTES/AVALON WIKI-NOTES|AVALON]] — parallèle structural : royaume caché, retour attendu
 - [[LIEUX MYTHIQUES/EUROPE/GRAAL/CORBENIC WIKI-NOTES|CORBENIC]] — parallèle structural : espace inaccessible au commun, accessible aux initiés

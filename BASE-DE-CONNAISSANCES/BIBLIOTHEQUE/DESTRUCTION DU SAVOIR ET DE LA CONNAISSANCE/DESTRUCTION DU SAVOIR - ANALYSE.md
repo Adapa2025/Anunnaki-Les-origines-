@@ -1,4 +1,4 @@
-﻿# DESTRUCTION DU SAVOIR ET DE LA CONNAISSANCE — ANALYSE
+# DESTRUCTION DU SAVOIR ET DE LA CONNAISSANCE — ANALYSE
 **Nature :** Fiche d'ANALYSE — fichier ÉVOLUTIF
 **Créé le :** 3 mars 2026
 **Renommé le :** 8 avril 2026 (était : DESTRUCTION DU SAVOIR synthèse.md — mauvais nom, créé avant stabilisation du protocole triptyque)
@@ -162,3 +162,10 @@ Marc établit un parallèle opératoire avec la standardisation du diapason à 4
 *(Autres sessions Harmonyum sur la dissimulation et les secrets d'État)*
 *(Sources complémentaires : Graham Hancock, Michael Cremo, Lloyd Pye)*
 *(Bibliothèques de métal — tablettes d'or, plaques de plomb, archives souterraines)*
+
+
+---
+
+## AJOUT — 10 août 2026
+
+**Lien croisé :** [[PROJET PANAMA WIKI-NOTES]] — cas contemporain (Anthropic, 2024-2026) : destruction de livres physiques pour l'entraînement de Claude, révélée par documents judiciaires déscellés. Fiche Wiki-Notes Étendue dédiée créée dans le sous-dossier PROJET PANAMA.

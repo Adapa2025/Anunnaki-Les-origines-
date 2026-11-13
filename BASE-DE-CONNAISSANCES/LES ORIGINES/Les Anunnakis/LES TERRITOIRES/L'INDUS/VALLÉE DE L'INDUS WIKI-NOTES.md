@@ -3,6 +3,8 @@
 <span style="color: #E65100;">**Source :** Connaissances de base de Claude (données d'entraînement jusqu'à août 2025) — Wikipedia Simple</span>
 
 **Fiche Analyse associée :** [[VALLÉE DE L'INDUS Analyse]] *(à créer)*
+**Fiche liée :** [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MELUHHA WIKI-NOTES|MELUHHA WIKI-NOTES]] — le toponyme mésopotamien désignant ce territoire, attestations cunéiformes et réseau commercial
+**Voir aussi :** [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MAGAN WIKI-NOTES|MAGAN WIKI-NOTES]] — Oman/Émirats arabes unis, intermédiaire commercial entre Mésopotamie et Indus dans le même réseau · [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/DILMUN/DILMUN WIKI-NOTES|DILMUN WIKI-NOTES]] — Bahreïn, premier pôle du même réseau commercial
 **Connexion partition Anunnaki :** [[LES 4 RÉGIONS ANUNNAKI Analyse]] — 3ème région / INANNA
 
 ---
@@ -18,7 +20,7 @@
 
 La **civilisation de la vallée de l'Indus**, également appelée **civilisation Harappéenne** (du nom de son site de découverte Harappa, fouillé en 1921), est l'une des trois grandes civilisations de l'Antiquité avec la Mésopotamie et l'Égypte. Elle s'épanouit approximativement entre **3300 et 1300 av. J.-C.**, avec une phase de maturité entre **2600 et 1900 av. J.-C.**
 
-Dans les textes cunéiformes sumériens et akkadiens, cette région est désignée sous le nom de **Meluhha** — partenaire commercial lointain mentionné dans des textes de l'époque d'Akkad (~2300 av. J.-C.) et d'Ur III (~2100 av. J.-C.).
+Dans les textes cunéiformes sumériens et akkadiens, cette région est désignée sous le nom de [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MELUHHA WIKI-NOTES|Meluhha]] — partenaire commercial lointain mentionné dans des textes de l'époque d'Akkad (~2300 av. J.-C.) et d'Ur III (~2100 av. J.-C.).
 
 ---
 

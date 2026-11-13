@@ -12,7 +12,7 @@
 - [[APSU ABZÛ WIKI-NOTES]] — l'Abzu, demeure d'Enki, domaine des Galzû
 - [[AN - ANU WIKI-NOTES]] — Anu, chef du panthéon, dans le contexte des messagers divins
 - [[ENLIL WIKI-NOTES]] — Enlil, dont les décisions peuvent mobiliser les messagers
-- [[ADAPA WIKI-NOTES]] — Adapa, humain créé par Enki, connexe aux envoyés d'Enki
+-[[APKALLU WIKI-NOTES]]] — Adapa, humain créé par Enki, connexe aux envoyés d'Enki
 - [[IGIGIS WIKI-NOTES]] — les Igigis, dieux célestes, pour comparaison avec d'autres catégories divines
 - [[LES ANGES synthèse]] — les anges comme équivalent sémitique/biblique des messagers divins
 -[[DÉRIVES ANALYSE]]] — corruption des figures de messagers divins au fil des temps
@@ -50,7 +50,7 @@ Dans les textes **Maqlu** (série d'exorcismes akkadiens), le Galzû intervient 
 ## 3. Lecture ADAPA
 
 ### Galzû = technicien envoyé par Enki
-Dans la lecture anunnaki du corpus : les Galzû sont des *spécialistes* envoyés par Enki pour des missions précises — transmission de savoir, protection, intervention technique. Pas des "anges" au sens spirituel, mais des agents opérationnels. Même logique que les figures d'Apkallu/Abgal (voir [[ADAPA WIKI-NOTES]]) — des intermédiaires fonctionnels entre la sphère anunnaki et les humains.
+Dans la lecture anunnaki du corpus : les Galzû sont des *spécialistes* envoyés par Enki pour des missions précises — transmission de savoir, protection, intervention technique. Pas des "anges" au sens spirituel, mais des agents opérationnels. Même logique que les figures d'Apkallu/Abgal (voir[[APKALLU WIKI-NOTES]]]) — des intermédiaires fonctionnels entre la sphère anunnaki et les humains.
 
 ### Connexion avec les Apkallu
 Les **Apkallu** (sages antédiluviens) et les **Galzû** appartiennent à la même famille de figures : entités de sagesse liées à Enki, intermédiaires entre dieux et humains, détenteurs de savoirs techniques. La distinction reste à préciser selon les textes.

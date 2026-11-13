@@ -140,7 +140,7 @@ ptologues
 - Les autruches symbolisent la **vérité** et la **justice**
 
 **Heka et Nekhakha** (crook and flail) :
-- **Heka** (crochet/crosse de berger) : Royauté, pouvoir de guider le peuple
+- **Heka** (crochet/[[CROSSE WIKI-NOTES|crosse]] de berger) : Royauté, pouvoir de guider le peuple
 - **Nekhakha** (fléau/fouet agricole) : Fertilité, battage du grain, sustentation
 
 **Barbe postiche** : Barbe cérémonielle recourbée (attribut pharaonique)

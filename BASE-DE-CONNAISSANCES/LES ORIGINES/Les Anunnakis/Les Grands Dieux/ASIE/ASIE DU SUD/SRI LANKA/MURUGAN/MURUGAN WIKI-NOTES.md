@@ -10,14 +10,14 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Murugan** (முருகன், "le Beau", "le Jeune") est le dieu de la guerre, de la victoire, de la sagesse et de l'amour divin dans l'hindouisme tamoul. Fils de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]] et de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]], frère de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA]].
+**Murugan** (முருகன், "le Beau", "le Jeune") est le dieu de la guerre, de la victoire, de la sagesse et de l'amour divin dans l'hindouisme tamoul. Fils de [[SHIVA WIKI-NOTES|SHIVA]] et de [[PARVATI WIKI-NOTES|PARVATI]], frère de [[GANESHA WIKI-NOTES|GANESHA]].
 
 Il est connu sous de nombreux noms selon les régions et les traditions :
 - **Murugan** — nom tamoul, le plus populaire en Inde du Sud et au Sri Lanka
 - **Kartikeya** ou **Skanda** — noms sanskrits
 - **Subrahmanya** — nom védique/brahmanique
 - **Kumara** — "le jeune, l'éternel adolescent"
-- **Kataragama** — forme syncrétique au Sri Lanka (voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]])
+- **Kataragama** — forme syncrétique au Sri Lanka (voir [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]])
 
 Murugan est la divinité centrale de la **culture tamoule** — son culte est antérieur à l'arrivée de l'hindouisme brahmanique dans le sud de l'Inde. Il est la divinité la plus vénérée des communautés tamoules du Sri Lanka, de Malaisie, de Singapour et de toute la diaspora tamoule mondiale.
 
@@ -78,10 +78,10 @@ La communauté tamoule du nord et de l'est du Sri Lanka vénère Murugan comme d
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — forme syncrétique de Murugan au Sri Lanka
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père de Murugan
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — mère de Murugan
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/GANESHA/GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — frère de Murugan
+- [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] — forme syncrétique de Murugan au Sri Lanka
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père de Murugan
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — mère de Murugan
+- [[GANESHA WIKI-NOTES|GANESHA WIKI-NOTES]] — frère de Murugan
 - [[ORPHAN LINKS/INDE/INDRA|INDRA]] — père de Devasena, épouse officielle
 - [[ORPHAN LINKS/ASIE DU SUD-EST/VALLI|VALLI]] — épouse d'origine Veddah
 

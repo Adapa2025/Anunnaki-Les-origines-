@@ -99,4 +99,4 @@ Les textes royaux sumériens décrivent systématiquement le roi comme "enfant d
 
 ## Liens internes
 
-[[AN - ANU WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[DUMUZI WIKI-NOTES]] · [[ADAPA WIKI-NOTES]] · [[IGIGIS WIKI-NOTES]] · [[ADAM WIKI-NOTES]] · [[EVE WIKI-NOTES]] · [[HATOR WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[ENKIDU synthèse]] · [[ZUISUDRA synthèse]] · [[APSU ABZÛ WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]]
+[[AN - ANU WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[DUMUZI WIKI-NOTES]] ·[[APKALLU WIKI-NOTES]]] · [[IGIGIS WIKI-NOTES]] · [[ADAM WIKI-NOTES]] · [[EVE WIKI-NOTES]] · [[HATOR WIKI-NOTES]] · [[GILGAMESH synthèse]] · [[ENKIDU synthèse]] · [[ZUISUDRA synthèse]] · [[APSU ABZÛ WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]]

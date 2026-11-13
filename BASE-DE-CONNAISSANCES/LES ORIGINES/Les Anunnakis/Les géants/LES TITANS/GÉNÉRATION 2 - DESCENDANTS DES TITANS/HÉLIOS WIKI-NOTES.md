@@ -66,4 +66,4 @@ Dans plusieurs mythes, Hélios joue le rôle de **témoin omniscient** — il vo
 
 ## 🔗 Connexions dans le vault
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/HYPÉRION WIKI-NOTES|HYPÉRION]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — mère) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]] (sœur) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ÉOS WIKI-NOTES|ÉOS]] (sœur) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (foudroie Phaéton)
+[[LES TITANS WIKI-NOTES|LES TITANS]] · [[HYPÉRION WIKI-NOTES|HYPÉRION]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — mère) · [[SÉLÉNÉ WIKI-NOTES|SÉLÉNÉ]] (sœur) · [[ÉOS WIKI-NOTES|ÉOS]] (sœur) · [[ZEUS WIKI-NOTES|ZEUS]] (foudroie Phaéton)

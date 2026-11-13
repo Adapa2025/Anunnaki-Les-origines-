@@ -50,7 +50,7 @@ La **procession** (*pompe*) des Grandes Mystères relie Athènes à Éleusis le 
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]] (patronne principale) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/PERSÉPHONE/PERSÉPHONE WIKI-NOTES|PERSÉPHONE]] (co-divinité des Mystères) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] (Iacchus — identification partielle)
+[[DÉMÉTER WIKI-NOTES|DÉMÉTER]] (patronne principale) · [[PERSÉPHONE WIKI-NOTES|PERSÉPHONE]] (co-divinité des Mystères) · [[DIONYSOS WIKI-NOTES|DIONYSOS]] (Iacchus — identification partielle)
 
 **Mystères :**
 

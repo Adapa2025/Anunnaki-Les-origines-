@@ -117,11 +117,11 @@ Le nombre **douze** comme structure de panthéon se retrouve dans plusieurs trad
 
 **Fiches individuelles des Olympiens :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉRA/HÉRA WIKI-NOTES|HÉRA]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/POSÉIDON/POSÉIDON WIKI-NOTES|POSÉIDON]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARTÉMIS/ARTÉMIS WIKI-NOTES|ARTÉMIS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARÈS/ARÈS WIKI-NOTES|ARÈS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APHRODITE/APHRODITE WIKI-NOTES|APHRODITE]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HERMÈS/HERMÈS WIKI-NOTES|HERMÈS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HESTIA/HESTIA WIKI-NOTES|HESTIA]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]]
+[[ZEUS WIKI-NOTES|ZEUS]] · [[HÉRA WIKI-NOTES|HÉRA]] · [[POSÉIDON WIKI-NOTES|POSÉIDON]] · [[DÉMÉTER WIKI-NOTES|DÉMÉTER]] · [[ATHÉNA WIKI-NOTES|ATHÉNA]] · [[APOLLON WIKI-NOTES|APOLLON]] · [[ARTÉMIS WIKI-NOTES|ARTÉMIS]] · [[ARÈS WIKI-NOTES|ARÈS]] · [[APHRODITE WIKI-NOTES|APHRODITE]] · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] · [[HERMÈS WIKI-NOTES|HERMÈS]] · [[HESTIA WIKI-NOTES|HESTIA]] · [[DIONYSOS WIKI-NOTES|DIONYSOS]]
 
 **Hadès — hors Olympe :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]]
+[[HADÈS WIKI-NOTES|HADÈS]]
 
 **Lieu de résidence :**
 
@@ -129,11 +129,11 @@ Le nombre **douze** comme structure de panthéon se retrouve dans plusieurs trad
 
 **Génération précédente — Titans :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père de Zeus, Héra, Poséidon, Déméter, Hestia, Hadès)
+[[LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père de Zeus, Héra, Poséidon, Déméter, Hestia, Hadès)
 
 **Panthéons comparés :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/PAYS NORDIQUES/ODIN/ODIN WIKI-NOTES|ODIN]] (souverain des Ases nordiques — structure parallèle)
+[[ODIN WIKI-NOTES|ODIN]] (souverain des Ases nordiques — structure parallèle)
 
 **Vocabulaire daimon/démon :**
 

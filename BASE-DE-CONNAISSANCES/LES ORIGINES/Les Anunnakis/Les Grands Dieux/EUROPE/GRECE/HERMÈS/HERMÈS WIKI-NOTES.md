@@ -72,11 +72,11 @@ La correspondance Hermès = Mercure (Rome) = Thot (Égypte) est l'une des équiv
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ATLAS WIKI-NOTES|ATLAS]] (grand-père maternel — Maïa est fille d'Atlas) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[ATLAS WIKI-NOTES|ATLAS]] (grand-père maternel — Maïa est fille d'Atlas) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Fonctions :**
 
-[[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] (Hermès psychopompe guide les morts) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] (vol des vaches — fondation de leur amitié)
+[[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] (Hermès psychopompe guide les morts) · [[APOLLON WIKI-NOTES|APOLLON]] (vol des vaches — fondation de leur amitié)
 
 **Hermétisme :**
 

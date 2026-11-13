@@ -69,7 +69,7 @@ Une particularité kazakhe — les *baqsy* peuvent s'affronter dans des **duels 
 
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KAZAKHS TENGRIISME\TENGRIISME KAZAKHE WIKI-NOTES|TENGRIISME KAZAKHE WIKI-NOTES]]
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRIISME/CHAMANISME MONGOL WIKI-NOTES|CHAMANISME MONGOL WIKI-NOTES]] — forme parallèle
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — destination du voyage chamanique
+- [[ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] — destination du voyage chamanique
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI WIKI-NOTES]]
 - [[ORPHAN LINKS/EUROPE/GRECE/ORPHEE|ORPHÉE]] — parallèle musique/mort/descente aux Enfers
 

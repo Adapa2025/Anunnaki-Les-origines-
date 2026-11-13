@@ -471,7 +471,7 @@ Récits imagés tirant leçon spirituelle de situations quotidiennes.
 - Lazare (Jean 11, 4 jours au tombeau)
 
 **Miracles sur la nature :**
-- Tempête apaisée
+- [[SAINT NICOLAS Analyse|Tempête apaisée]]
 - Marche sur l'eau
 - Multiplication des pains (5000, puis 4000)
 - Pêche miraculeuse

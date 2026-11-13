@@ -168,3 +168,4 @@ La question des sacrifices d'enfants associés au culte de Baal (et de Moloch) �
 - [[MITHRA WIKI-NOTES]] — parallèle sacrificiel, tauroctonie comme rite cosmologique
 - [[SVASTIKA WIKI-NOTES]] — symbolisme anunnaki récupéré, connexion service occulte
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel
+- [[YHWH Analyse]] — YHWH hérite de Baal l'épithète « chevaucheur des nuées » et l'imagerie de l'orage (Psaumes 29 et 68) ; Baal pour la fertilité, YHWH pour la guerre selon Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

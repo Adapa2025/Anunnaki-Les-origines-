@@ -71,15 +71,15 @@ Le **Parthénon** (temple d'Athéna Parthénos — la Vierge) sur l'Acropole d'A
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Guerre et stratégie :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARÈS/ARÈS WIKI-NOTES|ARÈS]] (guerre brutale — contraire fonctionnel d'Athéna)
+[[ARÈS WIKI-NOTES|ARÈS]] (guerre brutale — contraire fonctionnel d'Athéna)
 
 **Héros protégés :**
 
-[[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (ouvre le crâne de Zeus selon certaines versions) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (ouvre le crâne de Zeus selon d'autres versions)
+[[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (ouvre le crâne de Zeus selon certaines versions) · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] (ouvre le crâne de Zeus selon d'autres versions)
 
 **Orphan links :**
 

@@ -79,7 +79,7 @@ Le rapprochement entre Pandore et Ève est fréquent dans la littérature patris
 
 **Mythologie grecque :**
 
-[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (Pandore envoyée par Zeus en réponse au vol du feu) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (commanditaire de la création de Pandore) · [[ORPHAN LINKS/EUROPE/GRECE/HEPHAISTOS|HÉPHAÏSTOS]] (façonne Pandore sur ordre de Zeus)
+[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (Pandore envoyée par Zeus en réponse au vol du feu) · [[ZEUS WIKI-NOTES|ZEUS]] (commanditaire de la création de Pandore) · [[ORPHAN LINKS/EUROPE/GRECE/HEPHAISTOS|HÉPHAÏSTOS]] (façonne Pandore sur ordre de Zeus)
 
 **Première femme — dossier BdC :**
 

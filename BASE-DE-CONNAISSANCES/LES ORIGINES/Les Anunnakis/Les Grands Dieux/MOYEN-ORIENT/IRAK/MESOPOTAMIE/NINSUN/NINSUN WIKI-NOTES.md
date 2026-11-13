@@ -66,4 +66,4 @@ La structure **mère divine + père humain = héros hybride** est universelle �
 
 ## Liens internes
 
-[[GILGAMESH synthèse]] · [[ENKIDU synthèse]] · [[HUMBABA synthèse]] ·[[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]] · [[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[NINHURSAG - NINTU WIKI-NOTES]] · [[NEPHILIM WIKI-NOTES]] · [[ADAPA WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]]
+[[GILGAMESH synthèse]] · [[ENKIDU synthèse]] · [[HUMBABA synthèse]] ·[[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]] · [[AN - ANU WIKI-NOTES]] · [[ENLIL WIKI-NOTES]] · [[ENKI WIKI-NOTES]] · [[INANNA WIKI-NOTES]] · [[NINHURSAG - NINTU WIKI-NOTES]] · [[NEPHILIM WIKI-NOTES]] ·[[APKALLU WIKI-NOTES]]] · [[NIBIRU WIKI-NOTES]]

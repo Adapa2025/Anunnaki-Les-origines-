@@ -105,14 +105,14 @@ Dès Hécatee de Milet (~550 av. J.-C.) et Hérodote (~484-425 av. J.-C.), des a
 
 [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT]] (même archétype — puissance primordiale du chaos vaincue pour créer l'ordre cosmique)
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK]] (parallèle direct de Zeus — champion des dieux, vainqueur du chaos primordial)
+[[MARDUK WIKI-NOTES|MARDUK]] (parallèle direct de Zeus — champion des dieux, vainqueur du chaos primordial)
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|ENKI]] (père de Marduk / Ea — rôle stratégique dans la mobilisation du champion)
+[[ENKI WIKI-NOTES|ENKI]] (père de Marduk / Ea — rôle stratégique dans la mobilisation du champion)
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENLIL/ENLIL WIKI-NOTES|ENLIL]] (parallèle de Zeus souverain — dieu-roi de l'assemblée divine avant Marduk)
+[[ENLIL WIKI-NOTES|ENLIL]] (parallèle de Zeus souverain — dieu-roi de l'assemblée divine avant Marduk)
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/AN - ANU/AN - ANU WIKI-NOTES|AN - ANU]] (parallèle d'Ouranos — dieu-ciel primordial, souverain céleste)
+[[AN - ANU WIKI-NOTES|AN - ANU]] (parallèle d'Ouranos — dieu-ciel primordial, souverain céleste)
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/NINURTA/NINURTA WIKI-NOTES|NINURTA]] (précurseur de Marduk dans le combat contre les monstres cosmiques — vainqueur d'Anzû)
+[[NINURTA WIKI-NOTES|NINURTA]] (précurseur de Marduk dans le combat contre les monstres cosmiques — vainqueur d'Anzû)
 
 [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU / ABZÛ]] (parallèle du Tartare — abîme primordial géniteur de la puissance cosmique)

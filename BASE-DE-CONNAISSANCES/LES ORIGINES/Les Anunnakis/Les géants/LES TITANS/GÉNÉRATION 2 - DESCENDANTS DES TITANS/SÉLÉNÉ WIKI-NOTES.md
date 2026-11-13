@@ -56,4 +56,4 @@ Une tradition moins connue rapportée dans les *Hymnes orphiques* fait de **Pan*
 
 ## 🔗 Connexions dans le vault
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/HYPÉRION WIKI-NOTES|HYPÉRION]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — mère) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉLIOS WIKI-NOTES|HÉLIOS]] (frère) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ÉOS WIKI-NOTES|ÉOS]] (sœur)
+[[LES TITANS WIKI-NOTES|LES TITANS]] · [[HYPÉRION WIKI-NOTES|HYPÉRION]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Théia — mère) · [[HÉLIOS WIKI-NOTES|HÉLIOS]] (frère) · [[ÉOS WIKI-NOTES|ÉOS]] (sœur)

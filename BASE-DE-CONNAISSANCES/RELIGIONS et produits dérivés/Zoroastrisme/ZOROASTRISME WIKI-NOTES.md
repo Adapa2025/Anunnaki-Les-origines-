@@ -12,7 +12,7 @@ Par: Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 
 ## IDENTITÉ ET ÉTYMOLOGIE
 
-Le **zoroastrisme** (aussi *mazdéisme*, *religion avestique*) est la religion fondée par le prophète [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]] (Zoroastre) en Iran ancien — l'une des plus anciennes religions encore pratiquées et l'une des plus influentes de l'histoire par ses apports théologiques aux traditions abrahamiques.
+Le **zoroastrisme** (aussi *mazdéisme*, *religion avestique*) est la religion fondée par le prophète [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]] (Zoroastre) en Iran ancien — l'une des plus anciennes religions encore pratiquées et l'une des plus influentes de l'histoire par ses apports théologiques aux traditions abrahamiques.
 
 **Étymologie :**
 - *Zoroastre* — transcription grecque du nom avestique *Zaraθuštra*
@@ -31,8 +31,8 @@ Le **zoroastrisme** (aussi *mazdéisme*, *religion avestique*) est la religion f
 
 Le zoroastrisme est la première grande religion à poser un **dualisme cosmique radical** — deux principes co-éternels en lutte :
 
-**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]]** (*Spenta Mainyu*) — Lumière, Vérité (*Asha*), Vie, Ordre, Création
-**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN]]** (*Angra Mainyu*) — Obscurité, Mensonge (*Druj*), Mort, Chaos, Destruction
+**[[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]]** (*Spenta Mainyu*) — Lumière, Vérité (*Asha*), Vie, Ordre, Création
+**[[AHRIMAN WIKI-NOTES|AHRIMAN]]** (*Angra Mainyu*) — Obscurité, Mensonge (*Druj*), Mort, Chaos, Destruction
 
 Ces deux principes sont co-éternels — Ahriman n'a pas été créé par Ahura Mazda. L'univers est le champ de bataille de leur conflit. La victoire finale d'Ahura Mazda (*Frashokereti*) est certaine — mais son déroulement implique le libre choix des humains.
 
@@ -49,7 +49,7 @@ Chaque être humain doit **choisir librement** entre Asha et Druj. Ce choix dét
 
 ### Les Six Amesha Spentas
 
-Six "Immortels Saints" — émanations d'Ahura Mazda — gouvernent les aspects du cosmos. Voir [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/AMESHA SPENTAS/AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] pour le détail complet.
+Six "Immortels Saints" — émanations d'Ahura Mazda — gouvernent les aspects du cosmos. Voir [[AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]] pour le détail complet.
 
 | Amesha Spenta | Signification | Domaine |
 |---------------|---------------|---------|
@@ -74,7 +74,7 @@ Le zoroastrisme développe l'une des premières eschatologies de l'histoire reli
 
 ### Origines et Zarathoustra (~1500-600 av. J.-C.)
 
-Voir [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] pour la datation, la révélation et les Gathas.
+Voir [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] pour la datation, la révélation et les Gathas.
 
 ### Religion des empires iraniens
 
@@ -174,14 +174,14 @@ Au IIIe siècle apr. J.-C., **Mani** (216-274) fonde le **manichéisme** — sys
 ## CONNEXIONS DANS LA BdC
 
 ### Fiches existantes directement liées
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/ANAHITA/ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/VERETHRAGNA/VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/AMESHA SPENTAS/AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/SRAOSHA/SRAOSHA WIKI-NOTES|SRAOSHA WIKI-NOTES]]
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]
+- [[AHRIMAN WIKI-NOTES|AHRIMAN WIKI-NOTES]]
+- [[MITHRA WIKI-NOTES|MITHRA WIKI-NOTES]]
+- [[ANAHITA WIKI-NOTES|ANAHITA WIKI-NOTES]]
+- [[VERETHRAGNA WIKI-NOTES|VERETHRAGNA WIKI-NOTES]]
+- [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
+- [[AMESHA SPENTAS WIKI-NOTES|AMESHA SPENTAS WIKI-NOTES]]
+- [[SRAOSHA WIKI-NOTES|SRAOSHA WIKI-NOTES]]
 - [[KHOSROW I WIKI-NOTES]] — roi sassanide zoroastrien
 - [[BIBLIOTHÈQUE DE GONDISHAPUR WIKI-NOTES]]
 - [[NESTORIANISME WIKI-NOTES]]
@@ -192,7 +192,7 @@ Au IIIe siècle apr. J.-C., **Mani** (216-274) fonde le **manichéisme** — sys
 
 ### Placeholders liés
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/FARAVAHAR|FARAVAHAR]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
+- [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]]
 
 ---
 

@@ -146,7 +146,7 @@ Le ciel sud **Kéikruk** est l'un des quatre ciels fondamentaux de la cosmologie
 
 **Délégataires cosmiques :**
 
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Notes sur les Apkkalu, Abgals, Oannès|APKALLU/OANNÈS]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Notes sur les Apkkalu, Abgals, Oannès|APKALLU/OANNÈS]]
 
 **LA SOURCE — Temáukel comme principe premier :**
 

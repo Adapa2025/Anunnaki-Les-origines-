@@ -228,7 +228,7 @@ Même ville. Ispahan. Feu comme élément central de toute la séquence — depu
 - [[Babylone WIKI-NOTES]] — territoire de Marduk. Irak actuel.
 - [[Groupes Serpents - Faucons - La science secrète]] — la division fondamentale entre les deux lignées, documentée Lefebvre.
 - [[AHURA MAZDA]] — dans la tradition zoroastrienne iranienne, Ahura Mazda contre Ahriman : même dualité, territoire perse. Ispahan comme ville zoroastrienne avant l'islamisation.
-- [[ADAPA WIKI-NOTES]] — Adapa, premier homme à qui Enki donne la connaissance mais pas l'immortalité. Le projet ADAPA prend son nom ici.
+-[[APKALLU WIKI-NOTES]]] — Adapa, premier homme à qui Enki donne la connaissance mais pas l'immortalité. Le projet ADAPA prend son nom ici.
 
 ---
 

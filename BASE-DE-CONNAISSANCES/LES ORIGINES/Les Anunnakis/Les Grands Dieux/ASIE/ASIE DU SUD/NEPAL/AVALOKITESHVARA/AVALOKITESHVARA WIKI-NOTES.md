@@ -71,9 +71,9 @@ Guanyin est aujourd'hui l'une des divinités les plus vénérées de Chine, pré
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/TARA/TARA WIKI-NOTES|TARA WIKI-NOTES]] — née des larmes d'Avalokiteshvara
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/MACHHENDRANATH/MACHHENDRANATH WIKI-NOTES|MACHHENDRANATH WIKI-NOTES]] — forme syncrétique d'Avalokiteshvara au Népal
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/KUMARI/KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — syncrétisme hindou-bouddhiste népalais
+- [[TARA WIKI-NOTES|TARA WIKI-NOTES]] — née des larmes d'Avalokiteshvara
+- [[MACHHENDRANATH WIKI-NOTES|MACHHENDRANATH WIKI-NOTES]] — forme syncrétique d'Avalokiteshvara au Népal
+- [[KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — syncrétisme hindou-bouddhiste népalais
 - [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — Avalokiteshvara guide les âmes dans le Bardo
 - [[ORPHAN LINKS/TIBET MONGOLIE/SHAMBHALA|SHAMBHALA]] — Avalokiteshvara et le monde de la compassion pure
 

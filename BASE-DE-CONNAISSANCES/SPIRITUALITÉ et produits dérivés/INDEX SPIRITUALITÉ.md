@@ -47,6 +47,7 @@ Les fiches de cette zone sont fortement reliées à d'autres dossiers de la BdC 
 **Dans `Chronologie des civilisations\Période Moderne\Personnages période moderne\`** :
 - [[RUDOLF STEINER WIKI-NOTES|Rudolf Steiner]] — fondateur de l'anthroposophie (1912-1913), maillon majeur de l'ésotérisme occidental du XXᵉ siècle
 - [[BLAVATSKY WIKI-NOTES|Helena Blavatsky]] — fondatrice de la théosophie (1875), matrice conceptuelle de l'ensemble du paysage ésotérique moderne
+- [[RENÉ GUÉNON WIKI-NOTES|René Guénon]] — fondateur de l'école traditionaliste, critique de la théosophie (*Le Théosophisme*, 1921) et du spiritisme (*L'Erreur spirite*, 1923) — Wiki-Notes Étendue, créée 8 novembre 2026
 
 **Dans `RELIGIONS et produits dérivés\Les religions à Mystères\`** :
 - [[LES MYSTÈRES D'ÉLEUSIS WIKI-NOTES|Les Mystères d'Éleusis]] — religion à mystères antique, parallèle structurel pour la caractérisation phénoménologique des courants ésotériques contemporains

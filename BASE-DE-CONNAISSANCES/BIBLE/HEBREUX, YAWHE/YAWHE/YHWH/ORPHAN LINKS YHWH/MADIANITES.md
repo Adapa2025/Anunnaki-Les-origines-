@@ -15,5 +15,5 @@ Peuple semi-nomade du nord-ouest de l'Arabie (région de Madian), descendant de 
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/KENITES|KENITES]] — souvent associés ou confondus
-- [[ORPHAN LINKS YHWH/MOISE|MOISE]] — alliance par mariage avec Tsippora fille de Jéthro
+- [[MOÏSE WIKI-NOTES|MOÏSE]] — alliance par mariage avec Tsippora fille de Jéthro
 - [[ORPHAN LINKS YHWH/SINAI|SINAI]] — territoire de rencontre

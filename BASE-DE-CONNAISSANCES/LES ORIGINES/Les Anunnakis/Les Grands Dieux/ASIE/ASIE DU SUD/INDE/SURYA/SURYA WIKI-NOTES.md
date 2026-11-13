@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Surya** (सूर्य) est le dieu solaire du panthéon védique, troisième grande divinité du *Rigveda* avec [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA]]. Son nom est cognate du latin *sol*, du grec *hélios*, du vieil irlandais *súil* (œil/soleil) — tous issus de la racine PIE *\*sóh₂wl̥*. Cette étymologie commune confirme l'ancienneté et l'universalité du culte solaire dans les traditions indo-européennes.
+**Surya** (सूर्य) est le dieu solaire du panthéon védique, troisième grande divinité du *Rigveda* avec [[AGNI WIKI-NOTES|AGNI]] et [[INDRA WIKI-NOTES|INDRA]]. Son nom est cognate du latin *sol*, du grec *hélios*, du vieil irlandais *súil* (œil/soleil) — tous issus de la racine PIE *\*sóh₂wl̥*. Cette étymologie commune confirme l'ancienneté et l'universalité du culte solaire dans les traditions indo-européennes.
 
 Surya est l'**œil du cosmos** — il voit tout, illumine tout, régit les cycles du temps. Il est le père de plusieurs divinités majeures et ancêtre de deux des grandes dynasties mythiques de l'Inde.
 
@@ -77,8 +77,8 @@ Le culte de Surya reste vivant dans l'hindouisme contemporain à travers plusieu
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu céleste = Surya sous sa forme solaire
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — trio védique
+- [[AGNI WIKI-NOTES|AGNI WIKI-NOTES]] — feu céleste = Surya sous sa forme solaire
+- [[INDRA WIKI-NOTES|INDRA WIKI-NOTES]] — trio védique
 - [[ORPHAN LINKS/INDE/YAMA|YAMA]] — fils de Surya
 - [[ORPHAN LINKS/INDE/YAJNA|YAJNA]] — sacrifice védique associant Surya
 

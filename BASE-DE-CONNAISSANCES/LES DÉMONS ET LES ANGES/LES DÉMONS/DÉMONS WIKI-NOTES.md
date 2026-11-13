@@ -21,6 +21,8 @@
 
 **Bouddhisme** : *Mara*, tentateur qui cherche à détourner le Bouddha de l'Éveil — figure fonctionnellement proche du tentateur chrétien mais issue d'un cadre cosmologique distinct (roue du saṃsāra, pas de dualisme bien/mal absolu).
 
+**Hindouisme** : la catégorie des *asura* (démons/anti-dieux, à distinguer des *deva*) fournit l'équivalent fonctionnel le plus proche du « démon » dans le monde indien — sans dualisme moral aussi tranché que dans le christianisme, certains asura étant de grande dévotion malgré leur opposition aux dieux. **Narakasura** (voir [[LES DÉMONS ET LES ANGES/LES DÉMONS/NARAKASURA/NARAKASURA WIKI-NOTES|Narakasura]]) en est un exemple bien documenté par le corpus purāṇique : roi-démon de Pragjyotisha, vaincu par Krishna, commémoré chaque année à la veille de Diwali (Naraka Chaturdashi).
+
 ## 📚 Sources primaires
 
 - Deutéronome 32:17, Psaume 106:37 (shedim)

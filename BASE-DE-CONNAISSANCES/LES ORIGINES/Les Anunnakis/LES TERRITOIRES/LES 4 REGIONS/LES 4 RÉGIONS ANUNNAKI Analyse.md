@@ -112,6 +112,7 @@ Plusieurs sources indépendantes arrivent à une cartographie similaire par des 
 - Croiser avec [[ISPAHAN WIKI-NOTES]] et [[JUIFS PERSANS ISPAHAN GUERRE 2026 Analyse]]
 - Croiser avec [[DESTRUCTION DU SAVOIR - ANALYSE]] (pattern de destruction dans les zones de conflit)
 - Croiser avec [[MOSQUÉES IRANIENNES Analyse]] (menace de bombardement comme continuation du pattern)
+- Croiser avec [[YHWH Analyse]] pour la question « YHWH et la partition originelle » : origine méridionale de YHWH (Séir, Témân, Madian) et comparaisons avec Enlil, Enki et Ninurta chez Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ---
 

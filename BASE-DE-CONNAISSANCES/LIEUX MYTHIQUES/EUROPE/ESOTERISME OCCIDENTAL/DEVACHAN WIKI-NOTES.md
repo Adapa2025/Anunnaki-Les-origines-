@@ -57,7 +57,7 @@ Bien que Steiner emprunte le terme à Blavatsky, son Devachan diffère sur des p
 
 - [[KAMALOKA WIKI-NOTES|KAMALOKA]] — phase précédente dans la séquence post-mortem steinerienne
 - [[AKASHA WIKI-NOTES|AKASHA]] — registre cosmique steinerien, accessible depuis le Devachan
-- [[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/RUDOLF STEINER|RUDOLF STEINER]] — auteur
+- [[RUDOLF STEINER WIKI-NOTES|RUDOLF STEINER]] — auteur
 - [[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/HIERARCHIES SPIRITUELLES|HIÉRARCHIES SPIRITUELLES]] — êtres avec lesquels l'âme collabore dans le Devachan
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — parallèle structural : espace intermédiaire entre mort et renaissance
 - [[LIEUX MYTHIQUES/HEBREUX/SEPT CIEUX D'HENOCH WIKI-NOTES|SEPT CIEUX D'HÉNOCH]] — parallèle structural : hiérarchies célestes étagées

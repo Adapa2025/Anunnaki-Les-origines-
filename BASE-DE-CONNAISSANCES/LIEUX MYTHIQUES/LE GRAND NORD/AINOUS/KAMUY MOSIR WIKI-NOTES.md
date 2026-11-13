@@ -127,7 +127,7 @@ Les yukar décrivent les **mondes flottants** — Ainu Mosir et Kamuy Mosir — 
 [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Notes sur les Apkkalu, Abgals, Oannès|APKALLU/OANNÈS]]
 
 **Création de l'humain depuis des matériaux terrestres :**
-[[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]]
+[[APKALLU WIKI-NOTES|ADAPA]]
 
 **Isolat linguistique — cas comparable :**
 [[LIEUX MYTHIQUES/PAYS NORDIQUES/GROENLAND/GROENLAND ANALYSE|GROENLAND]] (Kalaallit — autre peuple circumpolaire aux origines débattues)

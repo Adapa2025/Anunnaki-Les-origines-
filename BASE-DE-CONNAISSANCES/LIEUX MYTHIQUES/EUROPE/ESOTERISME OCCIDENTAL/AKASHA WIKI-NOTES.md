@@ -71,8 +71,8 @@ Ces parallèles sont structurels — notés sans conclusion.
 
 - [[KAMALOKA WIKI-NOTES|KAMALOKA]] — plan de l'âme steinerien
 - [[DEVACHAN WIKI-NOTES|DEVACHAN]] — plan spirituel steinerien, depuis lequel les Mémoires akashiques sont aussi accessibles
-- [[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/RUDOLF STEINER|RUDOLF STEINER]] — auteur
+- [[RUDOLF STEINER WIKI-NOTES|RUDOLF STEINER]] — auteur
 - [[LIEUX MYTHIQUES/L'AGARTHA/AGARTHA WIKI-NOTES|AGARTHA]] — contexte ésotérique occidental commun
-- [[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/BLAVATSKY THEOSOPHIE|BLAVATSKY]] — usage parallèle du terme Akasha dans la Théosophie
+- [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — usage parallèle du terme Akasha dans la Théosophie
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — parallèle structural : miroir des actes dans le Sidpa Bardo
 - [[LIEUX MYTHIQUES/EGYPTE/DUAT WIKI-NOTES|DUAT]] — parallèle structural : pesée des actes, registre de la vie

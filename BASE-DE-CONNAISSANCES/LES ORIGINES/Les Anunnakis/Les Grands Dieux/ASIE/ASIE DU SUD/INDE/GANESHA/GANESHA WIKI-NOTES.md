@@ -10,7 +10,7 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 ## IDENTITÉ ET STATUT
 
-**Ganesha** (गणेश, "Seigneur des *ganas*", les armées de Shiva) est le dieu à tête d'éléphant, fils de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]] et de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI]]. Il est invoqué en **premier** dans tous les rituels hindous, avant tout autre dieu — car il est le **maître des commencements** (*Vighneshvara*, "Seigneur des obstacles") : il peut supprimer les obstacles sur la voie de ceux qui le vénèrent, ou les placer devant ceux qui s'y aventurent imprudemment.
+**Ganesha** (गणेश, "Seigneur des *ganas*", les armées de Shiva) est le dieu à tête d'éléphant, fils de [[SHIVA WIKI-NOTES|SHIVA]] et de [[PARVATI WIKI-NOTES|PARVATI]]. Il est invoqué en **premier** dans tous les rituels hindous, avant tout autre dieu — car il est le **maître des commencements** (*Vighneshvara*, "Seigneur des obstacles") : il peut supprimer les obstacles sur la voie de ceux qui le vénèrent, ou les placer devant ceux qui s'y aventurent imprudemment.
 
 Ganesha est l'une des divinités les plus populaires et les plus vénérées de l'hindouisme contemporain, présent dans toute l'Asie du Sud-Est bouddhiste et hindoue.
 
@@ -64,10 +64,10 @@ La figure de Ganesha s'est répandue dans toute l'Asie du Sud-Est avec la diffus
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/PARVATI/PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — mère
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LAKSHMI/LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — vénérés ensemble lors de Diwali
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — invoqué après Ganesha dans les rituels
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — père
+- [[PARVATI WIKI-NOTES|PARVATI WIKI-NOTES]] — mère
+- [[LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — vénérés ensemble lors de Diwali
+- [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — invoqué après Ganesha dans les rituels
 - [[ORPHAN LINKS/INDE/YAJNA|YAJNA]] — Ganesha invoqué en premier dans tout sacrifice
 
 ## SOURCES

@@ -14,9 +14,9 @@ Source: Connaissances d'entraînement Claude (Sonnet 4.6)
 
 Machhendranath est une figure paradoxale : son identité même est syncrétique, revendiquée simultanément par deux traditions différentes.
 
-**Pour les hindous :** Il est **Bungadya** ou **Karunamaya**, forme locale de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA]] ou d'un saint shivaïte.
+**Pour les hindous :** Il est **Bungadya** ou **Karunamaya**, forme locale de [[SHIVA WIKI-NOTES|SHIVA]] ou d'un saint shivaïte.
 
-**Pour les bouddhistes :** Il est une manifestation d'[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA]] — le bodhisattva de la compassion.
+**Pour les bouddhistes :** Il est une manifestation d'[[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA]] — le bodhisattva de la compassion.
 
 **Pour les deux :** Il est le dieu de la pluie et de la récolte, protecteur de la vallée, garant de la fertilité des champs.
 
@@ -62,10 +62,10 @@ Ce syncrétisme est menacé par les modernisations religieuses du XXe-XXIe sièc
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — identification bouddhiste de Machhendranath
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/SHIVA/SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — identification hindoue
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/KUMARI/KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — autre institution syncrétique néwarie
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/PASHUPATINATH/PASHUPATINATH WIKI-NOTES|PASHUPATINATH WIKI-NOTES]] — divinité tutélaire nationale
+- [[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — identification bouddhiste de Machhendranath
+- [[SHIVA WIKI-NOTES|SHIVA WIKI-NOTES]] — identification hindoue
+- [[KUMARI WIKI-NOTES|KUMARI WIKI-NOTES]] — autre institution syncrétique néwarie
+- [[PASHUPATINATH WIKI-NOTES|PASHUPATINATH WIKI-NOTES]] — divinité tutélaire nationale
 - [[ORPHAN LINKS/INDE/NAGAS|NAGAS]] — serpents divins liés au mythe de Machhendranath
 
 ## SOURCES

@@ -29,7 +29,7 @@ Le *Plérome* (grec : πλήρωμα, "plénitude") est le monde divin supérieu
 Dans la plupart des systèmes gnostiques, la catastrophe cosmique origine dans la chute de [[ORPHAN LINKS/SOPHIA|Sophia]] (*Sagesse*) — l'éon féminin qui tente de connaître le Père sans son partenaire masculin. Cette chute produit une émanation inférieure et imparfaite.
 
 ### Le Démiurge
-La chute de Sophia engendre le **Démiurge** (*Dêmiourgos* = artisan, créateur). C'est lui qui crée le monde matériel — mais ce n'est pas le Dieu suprême. Le Démiurge est ignorant de sa propre origine divine, parfois malveillant. Il s'identifie au [[ORPHAN LINKS/DIEU - YAHWÉ|YHWH]] de l'Ancien Testament dans les systèmes gnostiques chrétiens.
+La chute de Sophia engendre le **Démiurge** (*Dêmiourgos* = artisan, créateur). C'est lui qui crée le monde matériel — mais ce n'est pas le Dieu suprême. Le Démiurge est ignorant de sa propre origine divine, parfois malveillant. Il s'identifie au [[YHWH WIKI-NOTES|YHWH]] de l'Ancien Testament dans les systèmes gnostiques chrétiens.
 
 📌 Le monde matériel est donc une création inférieure, voire mauvaise — prison de l'étincelle divine.
 
@@ -82,7 +82,7 @@ Enjeux du conflit : autorité du canon scripturaire, rôle du clergé (inutile s
 
 ## 🔬 Connexions avec d'autres traditions
 
-**Avec le judaïsme :** Le Démiurge = YHWH chez Marcion et les séthiens. Le [[ORPHAN LINKS/DIEU - YAHWÉ|YHWH]] de l'Ancien Testament est dévalué ou diabolisé. Usage de textes juifs apocryphes (1 Hénoch, etc.).
+**Avec le judaïsme :** Le Démiurge = YHWH chez Marcion et les séthiens. Le [[YHWH WIKI-NOTES|YHWH]] de l'Ancien Testament est dévalué ou diabolisé. Usage de textes juifs apocryphes (1 Hénoch, etc.).
 
 **Avec le platonisme :** Le Démiurge du *Timée* de Platon (créateur du monde sensible à partir du modèle intelligible) est repris et inversé : chez Platon il est bon, chez les gnostiques il est ignorant ou mauvais.
 
@@ -123,6 +123,7 @@ Enjeux du conflit : autorité du canon scripturaire, rôle du clergé (inutile s
 - [[SABBATÉISME WIKI-NOTES|SABBATÉISME]]
 - [[HASSIDISME WIKI-NOTES|HASSIDISME]]
 - [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — synthèse gnostique dans la Théosophie
+- [[YHWH WIKI-NOTES|YHWH]] · [[YHWH Analyse]] — YHWH identifié au Démiurge (Yaldabaoth) par les gnostiques, section V de l'Analyse. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 - [[LES MYSTÈRES D'ÉLEUSIS WIKI-NOTES|LES MYSTÈRES D'ÉLEUSIS]] — contexte des mystères antiques
 - [[MITHRAÏSME WIKI-NOTES|MITHRAÏSME]] — religion à mystères contemporaine du gnosticisme
 - [[ARIANISME WIKI-NOTES|ARIANISME]] — autre grande hérésie du même contexte
@@ -151,4 +152,3 @@ Enjeux du conflit : autorité du canon scripturaire, rôle du clergé (inutile s
 - [[ORPHAN LINKS/MANICHÉISME|MANICHÉISME]]
 - [[ORPHAN LINKS/CATHARISME|CATHARISME]]
 - [[ORPHAN LINKS/NAG HAMMADI|NAG HAMMADI]]
-- [[ORPHAN LINKS/DIEU - YAHWÉ|DIEU - YAHWÉ]]

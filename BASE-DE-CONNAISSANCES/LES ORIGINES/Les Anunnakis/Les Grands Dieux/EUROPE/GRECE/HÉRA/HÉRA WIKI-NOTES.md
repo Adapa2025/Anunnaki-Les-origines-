@@ -32,7 +32,7 @@ Sa relation avec Zeus est fondamentalement ambivalente : épouse légitime et re
 
 La jalousie d'Héra envers les maîtresses de Zeus et leurs enfants est l'un des moteurs narratifs les plus productifs de la mythologie grecque. Ses victimes sont nombreuses :
 
-**Léto** — pourchassée de terre en terre, incapable d'accoucher, jusqu'à Délos. Voir : [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]].
+**Léto** — pourchassée de terre en terre, incapable d'accoucher, jusqu'à Délos. Voir : [[LÉTO WIKI-NOTES|LÉTO]].
 
 **Héraclès** — Héra envoie deux serpents dans son berceau (il les étrangle), le rend fou ce qui provoque le meurtre de sa femme et ses enfants, et multiplie les obstacles tout au long de ses douze travaux. La haine d'Héra envers Héraclès est le fil conducteur de son cycle mythologique.
 
@@ -73,12 +73,16 @@ La scène est remarquable par son ironie — la déesse du mariage légitime uti
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (époux) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/CRONOS WIKI-NOTES|CRONOS]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa — mère) · [[ZEUS WIKI-NOTES|ZEUS]] (époux) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Enfants :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARÈS/ARÈS WIKI-NOTES|ARÈS]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HÉPHAÏSTOS/HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]]
+[[ARÈS WIKI-NOTES|ARÈS]] · [[HÉPHAÏSTOS WIKI-NOTES|HÉPHAÏSTOS]] · [[ORPHAN LINKS/EUROPE/GRECE/HÉBÉ|HÉBÉ]] · [[ORPHAN LINKS/EUROPE/GRECE/ILITHYIE|ILITHYIE]]
 
 **Victimes de sa jalousie :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] (mère Sémélé brûlée par sa jalousie)
+[[LÉTO WIKI-NOTES|LÉTO]] · [[DIONYSOS WIKI-NOTES|DIONYSOS]] (mère Sémélé brûlée par sa jalousie) · [[ORPHAN LINKS/EUROPE/GRECE/HÉRACLÈS|HÉRACLÈS]]
+
+**Sanctuaire :**
+
+[[OLYMPIE WIKI-NOTES|OLYMPIE]] (Héraion, temple antérieur à celui de Zeus)

@@ -25,7 +25,7 @@ Le bélier (*Ovis aries* mâle adulte) est le mouton mâle non castré, reproduc
 
 ### Amon — Le bélier de Thèbes
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] est la divinité égyptienne la plus directement associée au bélier. Son nom (*Jmn*, "le caché") évoque une puissance invisible, souffle primordial qui traverse le cosmos.
+[[AMON WIKI-NOTES|AMON WIKI-NOTES]] est la divinité égyptienne la plus directement associée au bélier. Son nom (*Jmn*, "le caché") évoque une puissance invisible, souffle primordial qui traverse le cosmos.
 
 **Iconographie criocéphale :** Amon est représenté soit en forme humaine coiffée de deux hautes plumes, soit avec une **tête de bélier** aux cornes horizontales recourbées vers le bas (cornes de bélier nubian à longues cornes, race *Ovis longipes*). Cette forme criocéphale le distingue des autres dieux à tête animale.
 
@@ -67,7 +67,7 @@ Dans les textes funéraires égyptiens (*Livre des Morts*, *Amdouat*), Rê trave
 
 ### Marduk et le bélier cosmique
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] n'est pas iconographiquement un dieu à tête de bélier, mais son association avec le bélier est profonde sur deux plans :
+[[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] n'est pas iconographiquement un dieu à tête de bélier, mais son association avec le bélier est profonde sur deux plans :
 
 **Plan astrologique :** Marduk est le dieu tutélaire de la planète Jupiter et, dans l'astronomie babylonienne tardive, son étoile est associée à la constellation du Bélier (MUL.LU.HUN.GA, "l'Ouvrier embauché", qui correspond au Bélier zodiacal). L'entrée du soleil dans le Bélier au printemps coïncide avec la fête d'Akitu (Nouvel An babylonien), durant laquelle la création du monde par Marduk est célébrée.
 
@@ -85,7 +85,7 @@ Dans les textes funéraires égyptiens (*Livre des Morts*, *Amdouat*), Rê trave
 
 ### Zeus Ammon — La synthèse gréco-égyptienne
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] fusionne avec Amon pour donner **Zeus Ammon** (Ζεὺς Ἄμμων), divinité syncrétique particulièrement vénérée à partir du Ve siècle av. J.-C. en Grèce et à Cyrène (Libye).
+[[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] fusionne avec Amon pour donner **Zeus Ammon** (Ζεὺς Ἄμμων), divinité syncrétique particulièrement vénérée à partir du Ve siècle av. J.-C. en Grèce et à Cyrène (Libye).
 
 **Iconographie :** Zeus Ammon est représenté avec les attributs de Zeus (foudre, aigle) **et** les cornes de bélier recourbées d'Amon. Cette image est reprise par Alexandre le Grand, qui se fait représenter avec les cornes de bélier après sa visite à l'oracle d'Amon à Siwa (332 av. J.-C.) — légitimant ainsi sa prétention à être fils de Zeus/Amon.
 
@@ -201,7 +201,7 @@ La constellation du Bélier (*Al-Hamal*, الحمل) est identifiée dans l'astr
 
 ## PERSE ET ZOROASTRISME
 
-Dans la religion zoroastrienne, le bélier n'occupe pas une place centrale en tant que symbole divin, mais il est l'animal sacrificiel principal dans les rituels *yasna*. **Ahura Mazda** ([[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]) est représenté dans le *Faravahar* sous forme humaine, sans attribut ovin — mais les sacrifices de béliers sont attestés dans les textes de l'*Avesta*.
+Dans la religion zoroastrienne, le bélier n'occupe pas une place centrale en tant que symbole divin, mais il est l'animal sacrificiel principal dans les rituels *yasna*. **Ahura Mazda** ([[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]]) est représenté dans le *Faravahar* sous forme humaine, sans attribut ovin — mais les sacrifices de béliers sont attestés dans les textes de l'*Avesta*.
 
 Le **Khvarenah** (gloire divine, puissance royale) est parfois représenté sous forme d'un bélier dans certaines sources tardives (iconographie sassanide), symbolisant la légitimité royale et la puissance guerrière.
 
@@ -282,9 +282,9 @@ L'ère des Poissons qui suit (~0 – 2000 apr. J.-C.) voit précisément l'émer
 
 ### Fiches existantes directement liées
 - [[L'AGNEAU WIKI-NOTES|L'AGNEAU WIKI-NOTES]] — fiche jumelle, relation Père/Fils
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu criocéphale égyptien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — dieu du Bélier zodiacal babylonien
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, synthèse gréco-égyptienne
+- [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu criocéphale égyptien
+- [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — dieu du Bélier zodiacal babylonien
+- [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, synthèse gréco-égyptienne
 - [[AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — dieu du feu védique, monture bélier
 - [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]] — dieu-berger mésopotamien
 

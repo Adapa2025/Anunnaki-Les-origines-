@@ -145,7 +145,7 @@ Ce cycle arménien est distinct de la tradition grecque. Il contient un motif de
 - Elle est à l'origine de tous les cultes de mère-déesse (Isis, Cybèle, Marie)
 - Elle divinise son fils [[TAMMUZ WIKI-NOTES|Tammuz]] après sa mort (prototype du Christ selon Hislop)
 
-Cette reconstruction de Hislop est considérée comme non étayée historiquement — il n'existe aucune source antique liant Sémiramis à Nemrod ou Tammuz dans ce schéma trinitaire. Cependant, son influence sur la littérature prophétique et complotiste chrétienne a été massive et perdure. Le contexte de sa production : protestantisme évangélique anti-catholique du XIXe siècle, nécessité de discréditer le culte marial en le rattachant à Babylone.
+Cette reconstruction de Hislop est considérée comme non étayée historiquement — il n'existe aucune source antique liant Sémiramis à Nemrod ou Tammuz dans ce schéma trinitaire. Cependant, son influence sur la littérature prophétique et complotiste chrétienne a été massive et perdure. Le contexte de sa production : protestantisme évangélique anti-catholique du XIXe siècle, nécessité de discréditer le culte marial en le rattachant à Babylone. Voir [[MITRE WIKI-NOTES]] pour un autre exemple, dans ce même ouvrage, de rapprochement iconographique non étayé (mitre pontificale/Dagon).
 
 ---
 

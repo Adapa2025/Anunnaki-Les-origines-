@@ -67,15 +67,15 @@ Le culte d'Héphaïstos est associé aux phénomènes volcaniques — ses atelie
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (mère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (mère) · [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
 
 **Relations :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APHRODITE/APHRODITE WIKI-NOTES|APHRODITE]] (épouse) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ARÈS/ARÈS WIKI-NOTES|ARÈS]] (rival)
+[[APHRODITE WIKI-NOTES|APHRODITE]] (épouse) · [[ARÈS WIKI-NOTES|ARÈS]] (rival)
 
 **Créations notables :**
 
-[[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PANDORE WIKI-NOTES|PANDORE]] (façonnée par Héphaïstos) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ATHÉNA/ATHÉNA WIKI-NOTES|ATHÉNA]] (ouvre le crâne de Zeus selon certaines versions)
+[[PANDORE WIKI-NOTES|PANDORE]] (façonnée par Héphaïstos) · [[ATHÉNA WIKI-NOTES|ATHÉNA]] (ouvre le crâne de Zeus selon certaines versions)
 
 **Feu — symbolique :**
 

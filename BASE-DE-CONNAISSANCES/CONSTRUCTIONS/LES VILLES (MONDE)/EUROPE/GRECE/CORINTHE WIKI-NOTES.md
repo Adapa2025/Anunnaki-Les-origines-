@@ -48,4 +48,4 @@ Fondés selon la tradition par **Sisyphe** (ou **Thésée** selon d'autres versi
 
 **Dieux tutélaires :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APHRODITE/APHRODITE WIKI-NOTES|APHRODITE]] (patronne principale — temple sur l'Acrocorinthe) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/POSÉIDON/POSÉIDON WIKI-NOTES|POSÉIDON]] (Jeux Isthmiques) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/APOLLON/APOLLON WIKI-NOTES|APOLLON]] (temple dorique archaïque)
+[[APHRODITE WIKI-NOTES|APHRODITE]] (patronne principale — temple sur l'Acrocorinthe) · [[POSÉIDON WIKI-NOTES|POSÉIDON]] (Jeux Isthmiques) · [[APOLLON WIKI-NOTES|APOLLON]] (temple dorique archaïque)

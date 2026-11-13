@@ -56,4 +56,4 @@ Léto reste une figure bienveillante et discrète après la naissance de ses enf
 
 ## 🔗 Connexions dans le vault
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/COÏOS WIKI-NOTES|COÏOS]] (père) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Phœbé — mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (persécutrice)
+[[LES TITANS WIKI-NOTES|LES TITANS]] · [[COÏOS WIKI-NOTES|COÏOS]] (père) · [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Phœbé — mère) · [[ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis) · [[ORPHAN LINKS/EUROPE/GRECE/HERA|HÉRA]] (persécutrice)

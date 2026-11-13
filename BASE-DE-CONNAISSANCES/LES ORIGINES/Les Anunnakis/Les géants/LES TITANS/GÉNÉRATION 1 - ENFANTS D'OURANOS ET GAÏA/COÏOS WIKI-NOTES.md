@@ -57,16 +57,16 @@ Cette attribution n'est pas explicitement formulée dans les sources hésiodique
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Coïos)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Coïos)
 
 **Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Phœbé — épouse de Coïos)
+[[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Phœbé — épouse de Coïos)
 
 **Descendants notables :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/LÉTO WIKI-NOTES|LÉTO]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille via Astéria)
+[[LÉTO WIKI-NOTES|LÉTO]] · [[HÉCATE WIKI-NOTES|HÉCATE]] (petite-fille via Astéria)
 
 **Olympiens issus de sa lignée :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis — avec Léto, fille de Coïos)
+[[ZEUS WIKI-NOTES|ZEUS]] (père d'Apollon et Artémis — avec Léto, fille de Coïos)

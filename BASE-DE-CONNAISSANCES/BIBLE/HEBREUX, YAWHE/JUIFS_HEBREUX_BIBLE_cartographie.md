@@ -161,6 +161,7 @@ Réponse implicite du document : ni l'un ni l'autre au sens classique. Les réci
 ## 🔗 LIENS VERS BASE DE CONNAISSANCES
 
 - [[YAWHE/]] — fiches YHWH à créer
+- [[YHWH WIKI-NOTES]] · [[YHWH Analyse]] — fiches YHWH créées depuis (24 mai 2026). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 - [[PEUPLE HEBREU/]] — fiches Hébreux, Abraham, Moïse
 - [[JUIFS modernes/]] — note qasars/sabbatéistes
 - [[LANGUE/]] — hébreu, akkadien, sumérien

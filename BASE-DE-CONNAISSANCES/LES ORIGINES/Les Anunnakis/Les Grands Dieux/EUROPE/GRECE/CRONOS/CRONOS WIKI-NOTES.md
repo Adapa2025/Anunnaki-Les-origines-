@@ -47,7 +47,7 @@ La faucille (ou faux), arme du régicide contre Ouranos et attribut agraire, est
 
 ## 🌍 Parallèles culturels
 
-Les Romains identifient très tôt Cronos à leur propre divinité Saturne, dont le mythe adapte largement le récit hésiodique (voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/ROME/SATURNE/SATURNE WIKI-NOTES|Saturne]]). La tradition religieuse antique tardive assimile également, par le mécanisme de l'*interpretatio graeca*, le dieu punique Baal Hammon à Cronos — et non à Zeus ou Hadès — en tant que plus ancien souverain, maître de l'âge d'or, dévorateur de ses propres enfants (voir [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH WIKI-NOTES|Moloch]] et [[LES DÉMONS ET LES ANGES/LES DÉMONS/BAAL/BAAL WIKI-NOTES|Baal]]).
+Les Romains identifient très tôt Cronos à leur propre divinité Saturne, dont le mythe adapte largement le récit hésiodique (voir [[SATURNE WIKI-NOTES|Saturne]]). La tradition religieuse antique tardive assimile également, par le mécanisme de l'*interpretatio graeca*, le dieu punique Baal Hammon à Cronos — et non à Zeus ou Hadès — en tant que plus ancien souverain, maître de l'âge d'or, dévorateur de ses propres enfants (voir [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH WIKI-NOTES|Moloch]] et [[LES DÉMONS ET LES ANGES/LES DÉMONS/BAAL/BAAL WIKI-NOTES|Baal]]).
 
 ## 📚 Sources primaires
 
@@ -58,10 +58,10 @@ Les Romains identifient très tôt Cronos à leur propre divinité Saturne, dont
 
 ## 🔗 Connexions dans le vault
 
-<span style="color: #800020;">[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/ROME/SATURNE/SATURNE WIKI-NOTES|SATURNE]]</span> — équivalent romain par assimilation directe (*interpretatio romana*).
+<span style="color: #800020;">[[SATURNE WIKI-NOTES|SATURNE]]</span> — équivalent romain par assimilation directe (*interpretatio romana*).
 
 Le mythe de Cronos (castration, dévoration des enfants, ruse de la pierre) est déjà résumé dans [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH Analyse|MOLOCH Analyse]] §5, dans le cadre de la chaîne d'identification Baal Hammon → Cronos → Saturne (§4).
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] — fils vainqueur de la Titanomachie.
+[[ZEUS WIKI-NOTES|ZEUS]] — fils vainqueur de la Titanomachie.
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/POSÉIDON/POSÉIDON WIKI-NOTES|POSÉIDON]] — frères issus de Cronos et Rhéa, dévorés puis restitués.
+[[HADÈS WIKI-NOTES|HADÈS]] et [[POSÉIDON WIKI-NOTES|POSÉIDON]] — frères issus de Cronos et Rhéa, dévorés puis restitués.

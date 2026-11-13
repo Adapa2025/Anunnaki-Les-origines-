@@ -15,7 +15,7 @@
 **Période : ~2000 av. J.-C.**
 
 **En Mésopotamie :**
-- <span style="color: #DC143C;[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/La science secrète, André Lefebvre|Marduk]]]]</span> (<span style="color: #DC143C;">[[MARDUK WIKI-NOTES|Wiki]]</span>) usurpe le pouvoir d'Enlil
+- <span style="color: #DC143[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/MARDUK - MARDOUK/La science secrète, André Lefebvre|Marduk]]]]]]</span> (<span style="color: #DC143C;">[[MARDUK WIKI-NOTES|Wiki]]</span>) usurpe le pouvoir d'Enlil
 - Marduk devient dieu suprême de Babylone
 - Réécriture de l'Enuma Elish avec Marduk au centre
 

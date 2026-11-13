@@ -15,7 +15,7 @@ tags: lieux-mythiques, europe, esoterisme, steiner, anthroposophie, kamaloka, po
 
 ## Définition et étymologie
 
-**Kamaloka** (sanskrit : *kāma* = désir + *loka* = monde, lieu) — "monde du désir", espace post-mortem intermédiaire dans la cosmologie anthroposophique de **[[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/RUDOLF STEINER|Rudolf Steiner]]** (1861-1925). Terme emprunté à la théosophie de Blavatsky mais profondément reconfiguré dans le système steinerien.
+**Kamaloka** (sanskrit : *kāma* = désir + *loka* = monde, lieu) — "monde du désir", espace post-mortem intermédiaire dans la cosmologie anthroposophique de **[[RUDOLF STEINER WIKI-NOTES|Rudolf Steiner]]** (1861-1925). Terme emprunté à la théosophie de Blavatsky mais profondément reconfiguré dans le système steinerien.
 
 ---
 
@@ -53,7 +53,7 @@ La durée de Kamaloka varie selon les attachements de l'âme — approximativeme
 ## 🔗 Connexions dans le vault
 
 - [[DEVACHAN WIKI-NOTES|DEVACHAN]] — phase suivante après Kamaloka dans la cosmologie steinerienne
-- [[ORPHAN LINKS/EUROPE/ESOTERISME OCCIDENTAL/RUDOLF STEINER|RUDOLF STEINER]] — auteur de la cosmologie anthroposophique
+- [[RUDOLF STEINER WIKI-NOTES|RUDOLF STEINER]] — auteur de la cosmologie anthroposophique
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — parallèle structural : espace post-mortem de transition avec rétrospective des actes
 - [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] — parallèle structural : cosmologie de plans multiples avec retour vers la lumière
 - [[LIEUX MYTHIQUES/L'AGARTHA/AGARTHA WIKI-NOTES|AGARTHA]] — contexte ésotérique occidental commun XIXe-XXe s.

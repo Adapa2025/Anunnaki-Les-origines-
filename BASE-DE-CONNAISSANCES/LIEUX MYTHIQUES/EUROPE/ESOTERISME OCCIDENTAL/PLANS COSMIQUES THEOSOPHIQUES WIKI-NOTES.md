@@ -21,7 +21,7 @@ Les plans cosmiques théosophiques de Blavatsky et les espaces steinériens (Kam
 
 ## Définition — la structure des sept plans
 
-La cosmologie théosophique de **[[ORPHAN LINKS/TIBET MONGOLIE/BLAVATSKY|H.P. Blavatsky]]** (*La Doctrine Secrète*, 1888 ; *La Clef de la Théosophie*, 1889) articule le cosmos en **sept plans d'existence** emboîtés, du plus dense au plus subtil :
+La cosmologie théosophique de **[[BLAVATSKY WIKI-NOTES|H.P. Blavatsky]]** (*La Doctrine Secrète*, 1888 ; *La Clef de la Théosophie*, 1889) articule le cosmos en **sept plans d'existence** emboîtés, du plus dense au plus subtil :
 
 1. **Plan physique** (*Sthula Sharira*) — monde matériel ordinaire
 2. **Plan éthérique** (*Linga Sharira*) — double éthérique du physique
@@ -77,7 +77,7 @@ Ces deux plans correspondent à ce que Blavatsky désigne comme les plans de l'*
 
 ## 🔗 Connexions dans le vault
 
-- [[ORPHAN LINKS/TIBET MONGOLIE/BLAVATSKY|BLAVATSKY]] — auteure du système
+- [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — auteure du système
 - [[KAMALOKA WIKI-NOTES|KAMALOKA]] — équivalent steinerien du Plan Astral post-mortem
 - [[DEVACHAN WIKI-NOTES|DEVACHAN]] — équivalent steinerien des Plans Mental/Causal/Bouddhique
 - [[AKASHA WIKI-NOTES|AKASHA]] — registre cosmique, commun aux deux systèmes

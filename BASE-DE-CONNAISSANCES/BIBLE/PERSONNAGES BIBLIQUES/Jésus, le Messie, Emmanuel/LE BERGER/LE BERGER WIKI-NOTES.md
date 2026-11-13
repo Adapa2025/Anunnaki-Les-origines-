@@ -196,7 +196,7 @@ Dumuzi (Tammuz en akkadien) représente le dieu-berger par excellence dans la my
 
 ### B. L'enfance pastorale à Gokula et Vrindavan
 
-Pour échapper au tyran Kamsa qui voulait le tuer, Krishna fut échangé à la naissance et confié à Nanda et Yashoda, couple de bergers vivant à Gokula. Il grandit parmi les vaches, considérées comme animaux sacrés en Inde.
+Pour échapper au tyran[[KAMSA WIKI-NOTES|Kamsa]]] qui voulait le tuer, Krishna fut échangé à la naissance et confié à Nanda et Yashoda, couple de bergers vivant à Gokula. Il grandit parmi les vaches, considérées comme animaux sacrés en Inde.
 
 L'enfance de Krishna (Bala Krishna) est marquée par :
 - Le vol de beurre
@@ -210,7 +210,7 @@ Adolescent à Vrindavan, Krishna charmait les vaches et les bergères (gopis) en
 
 **La Rasa-lila (danse sacrée) :** Krishna danse avec chaque gopi simultanément en se multipliant, chacune croyant danser seule avec lui. Cette danse symbolise l'union mystique entre l'âme individuelle et le divin. Elle se déroule sur les rives de la Yamuna, rivière sacrée.
 
-**Radha :** Parmi les gopis, Radha incarne l'amour pur et désintéressé (prema bhakti). Leur relation devient le modèle du lien amoureux entre l'âme humaine et Dieu dans le bhakti-yoga (yoga dévotionnel).
+**[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/RADHA - compagne éternelle Krishna Gaudiya Vaishnavism/RADHA WIKI-NOTES|Radha]] :** Parmi les gopis, Radha incarne l'amour pur et désintéressé (prema bhakti). Leur relation devient le modèle du lien amoureux entre l'âme humaine et Dieu dans le bhakti-yoga (yoga dévotionnel).
 
 ### D. La protection du Mont Govardhana
 
@@ -271,7 +271,7 @@ Son caractère pastoral le rapproche de Krishna (flûte, ruse, aspect malicieux)
 
 Le berger demeure un symbole puissant dans la culture moderne :
 - **Politique** : "Berger du peuple" pour désigner un leader bienveillant
-- **Religion** : Pape = "Pasteur" de l'Église, évêques = bergers du diocèse
+- **Religion** : Pape = "Pasteur" de l'Église, évêques = bergers du diocèse, portant la [[CROSSE WIKI-NOTES|crosse]] comme insigne de cette fonction pastorale
 - **Littérature** : Pastorale comme genre littéraire idéalisant la vie champêtre
 
 ### B. Pastoralisme contemporain

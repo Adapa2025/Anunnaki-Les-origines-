@@ -55,9 +55,9 @@ YHWH envoie Moïse vers le Pharaon pour demander la libération des Hébreux. Fa
 9. Ténèbres
 10. Mort des premiers-nés
 
-**La dimension théologique des plaies :** Chaque plaie cible un aspect de la puissance divine égyptienne — le Nil sacré, les grenouilles sacrées de Heket, le bétail sacré, le soleil d'Aton/Rê. Les plaies sont une **guerre théologique** de YHWH contre les dieux d'Égypte (Exode 12:12 : "J'exécuterai mes jugements contre tous les dieux d'Égypte"). Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] — la dixième plaie (mort des premiers-nés) et le sacrifice de l'agneau pascal comme défi direct au bélier d'Amon.
+**La dimension théologique des plaies :** Chaque plaie cible un aspect de la puissance divine égyptienne — le Nil sacré, les grenouilles sacrées de Heket, le bétail sacré, le soleil d'Aton/Rê. Les plaies sont une **guerre théologique** de YHWH contre les dieux d'Égypte (Exode 12:12 : "J'exécuterai mes jugements contre tous les dieux d'Égypte"). Voir [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — la dixième plaie (mort des premiers-nés) et le sacrifice de l'agneau pascal comme défi direct au bélier d'Amon.
 
-**La traversée de la mer Rouge (mer des Roseaux, *Yam Suph*)** — Moïse étend son bâton, les eaux se séparent, les Hébreux traversent à pied sec, l'armée du Pharaon est engloutie.
+**La [[SAINT NICOLAS Analyse|traversée de la mer Rouge]] (mer des Roseaux, *Yam Suph*)** — Moïse étend son [[CROSSE WIKI-NOTES|bâton]], les eaux se séparent, les Hébreux traversent à pied sec, l'armée du Pharaon est engloutie.
 
 ---
 
@@ -115,22 +115,22 @@ La **Transfiguration** (Matthieu 17) montre Moïse et Élie apparaissant aux cô
 
 ## PARALLÈLE — MOÏSE ET ZARATHOUSTRA
 
-Deux prophètes approximativement contemporains (~1500-1200 av. J.-C.), dans deux traditions voisines, recevant des révélations structurellement parallèles. Le parallèle se situe au niveau des **divinités** qu'ils révèlent — YHWH et [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — et non entre les prophètes eux-mêmes. Voir section PARALLÈLE dans la fiche [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]].
+Deux prophètes approximativement contemporains (~1500-1200 av. J.-C.), dans deux traditions voisines, recevant des révélations structurellement parallèles. Le parallèle se situe au niveau des **divinités** qu'ils révèlent — YHWH et [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — et non entre les prophètes eux-mêmes. Voir section PARALLÈLE dans la fiche [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]].
 
 ---
 
 ## CONNEXIONS DANS LA BdC
 
 ### Fiches existantes directement liées
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — parallèle divin YHWH/Ahura Mazda
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DIEUX et DEESSES/AMON/AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu bélier égyptien défié par les plaies
+- [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — parallèle divin YHWH/Ahura Mazda
+- [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu bélier égyptien défié par les plaies
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/L'agneau/L'AGNEAU WIKI-NOTES|L'AGNEAU WIKI-NOTES]] — agneau pascal institué par Moïse
 - [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] — bélier d'Abraham (Genèse 22)
 - [[BIBLE/PERSONNAGES BIBLIQUES/ABRAHAM/ABRAHAM WIKI-NOTES|ABRAHAM WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète contemporain
+- [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète contemporain
+- [[YHWH WIKI-NOTES|YHWH WIKI-NOTES]] · [[YHWH Analyse]] — dieu révélé à Moïse ; hypothèse kénite-madianite (Jéthro, prêtre de Madian). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ### Placeholders à créer
-- [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/YHWH|YHWH]] — dieu révélé par Moïse
 - [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/SINAÏ|SINAÏ]] — lieu de la révélation
 - [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/EXODE|EXODE]] — événement fondateur
 - [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/AKHENATON|AKHENATON]] — parallèle monothéiste égyptien

@@ -261,7 +261,7 @@ Sa localisation **au centre** du jardin ou de la ville (Éden → Jérusalem Cé
 
 **Parallèles mésopotamiens directs :**
 
-[[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] (refus de l'immortalité) · [[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]] (quête de l'immortalité/herbe de vie)
+[[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[APKALLU WIKI-NOTES|ADAPA]] (refus de l'immortalité) · [[GILGAMESH synthèse|GILGAMESH]] (quête de l'immortalité/herbe de vie)
 
 **Kabbale :**
 

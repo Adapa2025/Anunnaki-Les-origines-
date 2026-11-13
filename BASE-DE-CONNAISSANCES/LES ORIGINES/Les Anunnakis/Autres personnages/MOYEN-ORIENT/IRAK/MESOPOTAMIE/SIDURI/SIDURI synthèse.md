@@ -66,7 +66,7 @@ Siduri vit au bord de la mer des Eaux de la Mort — elle est le dernier point d
 ## 4. Connexions inter-vault
 
 - **Bière = civilisation** → [[ENKIDU synthèse]], passage de la nature à la culture
-- **Discours sur la mort** → thème de la mortalité humaine vs immortalité divine, [[ADAPA WIKI-NOTES]]
+- **Discours sur la mort** → thème de la mortalité humaine vs immortalité divine,[[APKALLU WIKI-NOTES]]]
 - **Seuil entre les mondes** → [[URSHANABI synthèse]], [[APSU ABZÛ WIKI-NOTES]]
 - **Figure féminine sage ignorée** → motif universel du héros et la sibylle
 

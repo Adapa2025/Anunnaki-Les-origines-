@@ -141,4 +141,4 @@ Le jugement juste est présenté comme participation à l'ordre divin. Le jugeme
 
 **Liens orphelins — fiches à créer**
 - [[ORPHAN LINKS/L'APOCALYPSE|L'APOCALYPSE]]
-- [[ORPHAN LINKS/DIEU - YAHWÉ|DIEU - YAHWÉ]]
+- [[YHWH WIKI-NOTES|DIEU - YAHWÉ]]

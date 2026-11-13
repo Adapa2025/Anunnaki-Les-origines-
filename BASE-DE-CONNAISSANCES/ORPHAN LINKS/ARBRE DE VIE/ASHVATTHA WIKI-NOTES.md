@@ -108,6 +108,10 @@ Cette convergence botanique transcontinentale n'implique pas d'emprunt culturel 
 
 [[Adam, Eve, Eden/L'Eden/L'arbre de vie/ARBRE DE VIE WIKI-NOTES|ARBRE DE VIE]] (section Ashvattha)
 
+**Personnages liés :**
+
+[[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/ARJUNA - guerrier destinataire Gita/ARJUNA WIKI-NOTES|ARJUNA WIKI-NOTES]] — destinataire de l'enseignement de Krishna en Bhagavad-Gita 15:1-3
+
 **Arbres cosmiques dans la BdC :**
 
 [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/KENYA/KIRINYAGA WIKI-NOTES|KIRINYAGA]] (Mugumo — même genre *Ficus*) · [[LIEUX MYTHIQUES/AFRIQUE/ILES DE L'OCEAN INDIEN/MADAGASCAR/TANINDRAZANA WIKI-NOTES|TANINDRAZANA]] (Arbre de Vie Sakalava — même genre *Ficus*)

@@ -545,3 +545,4 @@ Au-delà des débats grammaticaux, *Elohim* exprime le concept de **PUISSANCE SO
 - [[BIBLE/LES NEPHILIM/NEPHILIM WIKI-NOTES|Nephilim]] — pour l'analyse complète des « fils des elohim » de Genèse 6:2,4 et de leur descendance.
 - [[BIBLE/LES MALACHIM/MALACHIM WIKI-NOTES|Malachim]] — terminologie hébraïque proche mais distincte : « fils d'Elohim » (statut/filiation, cf. Job 1:6, 2:1) vs *malʼākh* (fonction de messager).
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES Analyse|Anges — Analyse]] — pour le développement du récit des Veilleurs (Livre d'Hénoch) issu de la lecture « êtres divins » de Genèse 6:2,4.
+- [[YHWH Analyse]] — YHWH divinité régionale parmi d'autres avant le monothéisme ; la thèse de Sitchin sur YHWH, « grand roi au-dessus de tous les Elohim » (Psaume 95:3), discutée par Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*

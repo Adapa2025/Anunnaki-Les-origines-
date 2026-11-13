@@ -89,7 +89,7 @@ Atlas est le père d'une descendance considérable avec plusieurs mères :
 
 **Famille titanesque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/JAPET WIKI-NOTES|JAPET]] (père d'Atlas)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[JAPET WIKI-NOTES|JAPET]] (père d'Atlas)
 
 **Frères :**
 
@@ -97,4 +97,4 @@ Atlas est le père d'une descendance considérable avec plusieurs mères :
 
 **Zeus et la Titanomachie :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (condamne Atlas à porter le ciel) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]]
+[[ZEUS WIKI-NOTES|ZEUS]] (condamne Atlas à porter le ciel) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]]

@@ -84,11 +84,11 @@ La convergence de ces traditions autour d'un principe aquatique primordial anté
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère d'Océanos) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère d'Océanos) · [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]]
 
 **Titanides :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANIDES/LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Téthys — épouse d'Océanos)
+[[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Téthys — épouse d'Océanos)
 
 **Parallèles eaux primordiales :**
 
@@ -96,4 +96,4 @@ La convergence de ces traditions autour d'un principe aquatique primordial anté
 
 **Fille notable :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (époux de Métis, fille d'Océanos)
+[[ZEUS WIKI-NOTES|ZEUS]] (époux de Métis, fille d'Océanos)

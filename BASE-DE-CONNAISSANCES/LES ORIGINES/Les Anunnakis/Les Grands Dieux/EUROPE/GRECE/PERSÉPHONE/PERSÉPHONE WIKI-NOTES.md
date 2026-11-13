@@ -70,11 +70,11 @@ Perséphone est la figure centrale des Mystères d'Éleusis aux côtés de Dém�
 
 **Famille :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (père) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]] (mère) · [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/HADÈS/HADÈS WIKI-NOTES|HADÈS]] (époux)
+[[ZEUS WIKI-NOTES|ZEUS]] (père) · [[DÉMÉTER WIKI-NOTES|DÉMÉTER]] (mère) · [[HADÈS WIKI-NOTES|HADÈS]] (époux)
 
 **Monde souterrain :**
 
-[[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/HÉCATE WIKI-NOTES|HÉCATE]] (compagne permanente de Perséphone aux Enfers)
+[[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] · [[HÉCATE WIKI-NOTES|HÉCATE]] (compagne permanente de Perséphone aux Enfers)
 
 **Mystères :**
 

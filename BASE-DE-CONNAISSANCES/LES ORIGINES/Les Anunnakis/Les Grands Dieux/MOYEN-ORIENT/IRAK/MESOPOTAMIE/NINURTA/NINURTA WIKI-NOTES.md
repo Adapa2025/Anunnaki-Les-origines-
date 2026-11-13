@@ -57,7 +57,7 @@
 1. **Guerrier divin** : Champion des dieux, protecteur de l'humanité contre les forces du chaos
 2. **Patron de l'agriculture** : Inventeur/instructeur de techniques agricoles et d'irrigation
 3. **Guérisseur** : Protection contre les démons et les maladies
-4. **Vent du sud** : Déplace sa mère Ninlil dans ce rôle
+4. **Vent du sud** : Déplace sa mère Ninlil dans ce rôle — ⚠️ voir [[LE VENT DU SUD WIKI-NOTES|LE VENT DU SUD]] et [[LE VENT DU NORD WIKI-NOTES|LE VENT DU NORD]] : selon Wiggermann (2007), l'association Ninlil/Adad/Ninurta concerne plutôt le vent « régulier » (traditionnellement Vent du Nord), et non le Vent du Sud — tension entre sources non tranchée, à vérifier
 5. **Sagesse** : Considéré comme dieu de la sagesse dans certains textes, lié aux arts scribaux
 
 ## Symboles et représentations iconographiques
@@ -248,6 +248,27 @@ Selon le poème d'Atrahasis, dans la lignée du souhait d'Enlil de mettre fin à
 - Prières pour la fertilité des champs
 
 **Importance** : Démontre le rôle central de Ninurta comme **instructeur de l'humanité** en agriculture
+
+### 5. Le Voyage de Ninurta à Eridug (Ninurta B) et l'épisode de la Tortue
+
+**Ninurta B — une *shirgida* (« long chant ») à Ninurta** (ETCSL) :
+- Décrit le voyage de Ninurta depuis l'E-kur de Nippur jusqu'à Eridug et l'Abzu
+- Accueil joyeux par **Enki** et **An** ; Ninurta y est couronné et reçoit cinquante « grandes puissances divines »
+- Registre hymnique de célébration, texte fragmentaire en quatre segments (A à D)
+
+**Ninurta et la Tortue** (ETCSL c.1.6.3) — texte narratif distinct, également situé à Eridu :
+- Après sa victoire sur Anzû, Ninurta se rend chez Enki avec l'intention de s'emparer par ruse de la Tablette des Destins
+- Enki, devinant ses intentions, façonne une tortue dans l'argile de l'Abzu, qui piège Ninurta dans une fosse
+- Registre satirique et moralisateur : leçon d'humilité infligée par Enki au guerrier trop confiant
+- Fin du texte perdue ; le dernier passage lisible est une lamentation de sa mère Ninmah
+
+Voir [[CONSTRUCTIONS/LES VILLES (MONDE)/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ERIDU/ERIDU WIKI-NOTES|ERIDU]] pour le détail sourcé de ces deux compositions, situées toutes deux à Eridu/l'Abzu et mettant en scène la relation hiérarchique entre Ninurta et Enki.
+
+📌 **Point de rigueur (mis à jour le 18 juillet 2026) :** cette fiche affirme plus haut (section « Attributions et domaines ») que Ninurta « déplace sa mère Ninlil » dans le rôle de « vent du sud », et que le Vent du Sud l'aide contre Anzû (section « L'Épopée d'Anzû »). Ce point, d'abord signalé comme non sourcé, est désormais confirmé par une source secondaire indépendante : le *World History Encyclopedia* affirme explicitement que Ninurta est « the god of the South Wind as the son of Enlil, displacing his mother Ninlil who was earlier held to be the goddess of the South Wind », et que « Ninurta overwhelmed Anzû by ripping its wings off with the help of the South Wind » — confirmant les deux affirmations de cette fiche. Une tension subsiste néanmoins avec F. A. M. Wiggermann (2007), source plus technique consultée pour [[LE VENT DU SUD WIKI-NOTES|LE VENT DU SUD]], qui rattache plus spécifiquement l'association Ninlil/Adad/Ninurta au vent « régulier » ou nord-ouest plutôt qu'au Vent du Sud proprement dit (*Šūtu*, associé à Ea dans le mythe d'Adapa). Les deux traditions — Ninurta maître du Vent du Sud (généraliste) et Ninurta lié au vent nord-ouest (Wiggermann, plus spécialisé) — coexistent dans la littérature consultée ; aucune des deux n'est ici présentée comme tranchant définitivement la question.
+
+<span style="color: #800020;">🚩 **RAPPEL ROMAN — 18 juillet 2026 — à ne pas perdre**</span>
+
+Fil narratif majeur pour *Les Origines* issu de cette session : et si le Vent du Sud brisé par Adapa (voir [[LE VENT DU SUD WIKI-NOTES]]) était le vaisseau personnel de Ninurta lui-même (« l'oiseau noir »), puisque Ninurta est justement attesté ci-dessus comme maître du Vent du Sud ? La malédiction d'Adapa deviendrait alors un pur acte de **Logos** — la parole seule faisant tomber le vaisseau d'un dieu, sans arme ni combat, alors qu'il a fallu à Ninurta une bataille aérienne entière pour vaincre Anzû. Voir le même rappel, plus développé, dans [[ADAPA Analyse]]. Fil purement romanesque, à développer dans le vault *Les Origines* (`OBSIDIAN - ADAPA Les Origines/Événements`), pas ici.
 
 ## Culte et pratiques religieuses
 

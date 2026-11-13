@@ -17,7 +17,7 @@ Ce panthéon est une **innovation cingalaise** — il n'existe pas dans le canon
 Les quatre dieux sont :
 1. **Natha** — le plus élevé, identifié au bodhisattva Maitreya (le Bouddha futur)
 2. **Vishnu** — protecteur du bouddhisme sri-lankais, garant de la foi
-3. **Kataragama** — dieu de la guerre et de la victoire (voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]])
+3. **Kataragama** — dieu de la guerre et de la victoire (voir [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]])
 4. **Saman** — dieu de l'Adam's Peak, premier converti cingalais au bouddhisme
 
 ---
@@ -36,11 +36,11 @@ Paradoxalement, Natha est le moins vénéré des quatre dans la pratique quotidi
 
 **Vishnu** est intégré dans le panthéon cingalais comme protecteur du bouddhisme et du Sri Lanka. Selon la tradition cingalaise, le Bouddha lui-même confia la protection de l'île à Vishnu lors de sa dernière visite au Sri Lanka. Vishnu y est donc subordonné au Bouddha — contrairement à l'hindouisme où il est une divinité souveraine.
 
-La présence de Vishnu dans le panthéon bouddhiste cingalais est un exemple de l'absorption sélective de divinités hindoues dans le bouddhisme theravada local. Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]].
+La présence de Vishnu dans le panthéon bouddhiste cingalais est un exemple de l'absorption sélective de divinités hindoues dans le bouddhisme theravada local. Voir [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]].
 
 ### Kataragama — Le dieu de la victoire
 
-Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] pour le détail complet.
+Voir [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]] pour le détail complet.
 
 ### Saman — Le gardien de l'Adam's Peak
 
@@ -71,11 +71,11 @@ Cette hiérarchie permet au bouddhisme orthodoxe (qui ne prie pas le Bouddha pou
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/KATARAGAMA/KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/BOUDDHA DENT SACRÉE/BOUDDHA DENT SACRÉE WIKI-NOTES|BOUDDHA DENT SACRÉE WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/PATTINI/PATTINI WIKI-NOTES|PATTINI WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]]
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/NEPAL/AVALOKITESHVARA/AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — Natha identifié à Maitreya
+- [[KATARAGAMA WIKI-NOTES|KATARAGAMA WIKI-NOTES]]
+- [[BOUDDHA DENT SACRÉE WIKI-NOTES|BOUDDHA DENT SACRÉE WIKI-NOTES]]
+- [[PATTINI WIKI-NOTES|PATTINI WIKI-NOTES]]
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]]
+- [[AVALOKITESHVARA WIKI-NOTES|AVALOKITESHVARA WIKI-NOTES]] — Natha identifié à Maitreya
 
 ### Placeholders à créer
 - [[ORPHAN LINKS/ASIE DU SUD-EST/MAITREYA|MAITREYA]] — Bouddha futur, identifié à Natha

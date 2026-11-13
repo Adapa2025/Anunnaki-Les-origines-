@@ -30,7 +30,7 @@ Japet s'unit à l'Okéanide Clyméné (ou Asia selon les versions) et engendre q
 
 **Épiméthée** (*Ἐπιμηθεύς* — « qui réfléchit après ») — accepte Pandore malgré l'avertissement de son frère, libérant les maux dans le monde. Voir fiche dédiée : [[ÉPIMÉTHÉE WIKI-NOTES|ÉPIMÉTHÉE]].
 
-**Atlas** (*Ἄτλας* — « qui porte » ou « endurant ») — condamné par Zeus à porter la voûte céleste sur ses épaules après la Titanomachie. Voir fiche dédiée : [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ATLAS WIKI-NOTES|ATLAS]].
+**Atlas** (*Ἄτλας* — « qui porte » ou « endurant ») — condamné par Zeus à porter la voûte céleste sur ses épaules après la Titanomachie. Voir fiche dédiée : [[ATLAS WIKI-NOTES|ATLAS]].
 
 **Ménoitios** (*Μενοίτιος* — « destin funeste » ou « force redoutable ») — précipité dans le Tartare par Zeus lors de la Titanomachie, foudroyé pour son hubris (*atasthalie* — insolence violente). Figure mineure, peu développée dans les sources conservées.
 
@@ -67,11 +67,11 @@ Homère (*Iliade* VIII, 479) place Japet dans le Tartare avec Cronos — contrai
 
 **Cosmogonie grecque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Japet) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison de Japet)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère) · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] (mère de Japet) · [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] (prison de Japet)
 
 **Fils de Japet :**
 
-[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] · [[ÉPIMÉTHÉE WIKI-NOTES|ÉPIMÉTHÉE]] · [[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/ATLAS WIKI-NOTES|ATLAS]]
+[[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] · [[ÉPIMÉTHÉE WIKI-NOTES|ÉPIMÉTHÉE]] · [[ATLAS WIKI-NOTES|ATLAS]]
 
 **Parallèle biblique :**
 

@@ -94,7 +94,7 @@
 Contrairement aux dérives 1 à 4, celle-ci n'est pas une dérive iconographique (symbole visuel déformé) mais une **dérive sémantique** : le même mot traverse les siècles en changeant de sens sous l'effet de décisions éditoriales et théologiques identifiables, sans jamais désigner un être différent — seule la charge morale attachée au mot change.
 
 **Chaîne de dérive :**
-1. **daimon (grec homérique, ~VIIIe s. av. è.c.)** — esprit ou dieu intermédiaire, neutre ; Zeus et Athéna eux-mêmes sont qualifiés de daimones (voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/LES DOUZE OLYMPIENS WIKI-NOTES|Les Douze Olympiens]])
+1. **daimon (grec homérique, ~VIIIe s. av. è.c.)** — esprit ou dieu intermédiaire, neutre ; Zeus et Athéna eux-mêmes sont qualifiés de daimones (voir [[LES DOUZE OLYMPIENS WIKI-NOTES|Les Douze Olympiens]])
 2. **daimon/daimonion (Socrate, Platon, Ve–IVe s. av. è.c.)** — intermédiaire moral neutre, fonction et non espèce (voix intérieure de Socrate, Éros chez Platon)
 3. **daimonion (Septante, Alexandrie, IIIe–IIe s. av. è.c.)** — tournant éditorial : les traducteurs juifs choisissent ce mot grec neutre pour traduire le vocabulaire hébreu désignant les dieux étrangers (shedim, seirim) — le mot devient « dieu illégitime »
 4. **daimonia (Nouveau Testament, Ier s. è.c.)** — hérite de la charge septantale ; entités chassées par Jésus

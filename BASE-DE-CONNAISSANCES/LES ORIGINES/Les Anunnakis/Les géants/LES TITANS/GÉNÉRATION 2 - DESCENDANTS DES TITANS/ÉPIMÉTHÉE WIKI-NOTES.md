@@ -30,7 +30,7 @@ Le rôle principal d'Épiméthée dans la mythologie hésiodique est d'**accepte
 
 La logique narrative est limpide : Prométhée (*pro-* = avant) avertit *avant* ; Épiméthée (*epi-* = après) comprend *après*. L'un est la prévoyance, l'autre l'imprévoyance — les deux frères forment une paire conceptuelle qui articule la condition humaine entre intelligence anticipatrice et négligence constitutive.
 
-C'est Épiméthée qui reçoit [[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PANDORE WIKI-NOTES|Pandore]] et l'épouse — de leur union naît **Pyrrha**, qui épousera **Deucalion** (fils de Prométhée), seuls survivants du déluge grec.
+C'est Épiméthée qui reçoit [[PANDORE WIKI-NOTES|Pandore]] et l'épouse — de leur union naît **Pyrrha**, qui épousera **Deucalion** (fils de Prométhée), seuls survivants du déluge grec.
 
 ---
 
@@ -66,12 +66,12 @@ D'Épiméthée et Pandore naît **Pyrrha** — qui épouse **Deucalion**, fils d
 
 **Famille titanesque :**
 
-[[LES ORIGINES/Les Anunnakis/Les géants/LES TITANS/LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère — Épiméthée fils de Japet) · [[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (frère — l'antithèse conceptuelle)
+[[LES TITANS WIKI-NOTES|LES TITANS]] (fiche mère — Épiméthée fils de Japet) · [[PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] (frère — l'antithèse conceptuelle)
 
 **Épouse :**
 
-[[LES ORIGINES/Les Anunnakis/Autres personnages/EUROPE/GRECE/PANDORE WIKI-NOTES|PANDORE]] (épouse d'Épiméthée — mère de Pyrrha)
+[[PANDORE WIKI-NOTES|PANDORE]] (épouse d'Épiméthée — mère de Pyrrha)
 
 **Zeus :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/ZEUS/ZEUS WIKI-NOTES|ZEUS]] (commanditaire de l'envoi de Pandore à Épiméthée)
+[[ZEUS WIKI-NOTES|ZEUS]] (commanditaire de l'envoi de Pandore à Épiméthée)

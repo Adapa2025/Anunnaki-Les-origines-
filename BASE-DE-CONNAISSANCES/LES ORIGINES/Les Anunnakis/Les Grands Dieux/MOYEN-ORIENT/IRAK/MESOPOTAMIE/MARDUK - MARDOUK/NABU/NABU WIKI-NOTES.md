@@ -1,4 +1,4 @@
-# WIKIPEDIA
+# NABU
 
 ---
 
@@ -151,6 +151,8 @@
 **Gardien des bibliothèques :**
 - Protection des tablettes
 - Préservation de la connaissance
+
+**Le système lui-même :** [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/CUNÉIFORME WIKI-NOTES|CUNÉIFORME WIKI-NOTES]] — nature logo-syllabique, chronologie, langues notées, déchiffrement moderne. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*
 
 ### Scribe divin et tablettes des destinées
 

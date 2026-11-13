@@ -63,5 +63,5 @@ Les fouilles modernes débutent au XIXe siècle et s'intensifient au XXe, notamm
 
 - [[LES DÉMONS ET LES ANGES/LES DÉMONS/BAAL/BAAL WIKI-NOTES|Baal]] — Baal Hammon, divinité tutélaire masculine de Carthage.
 - [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH WIKI-NOTES|Moloch]] — débat sur les sacrifices d'enfants associés au tophet carthaginois.
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ISHTAR - ASTARTÉ/ISHTAR - ASTARTÉ WIKI-NOTES|Ishtar - Astarté]] — Tanit assimilée à Astarté dans le monde phénico-punique occidental.
+- [[ISHTAR - ASTARTÉ WIKI-NOTES|Ishtar - Astarté]] — Tanit assimilée à Astarté dans le monde phénico-punique occidental.
 - [[CONSTRUCTIONS/LES VILLES (MONDE)/AFRIQUE/AFRIQUE DU NORD/TUNISIE/CARTHAGE/SALAMMBÔ WIKI-NOTES|Salammbô]] — localité et site archéologique du tophet, à l'intérieur du territoire carthaginois.
