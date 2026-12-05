@@ -60,7 +60,7 @@ L'homme-bibliothèque est celui qui **porte le savoir dans sa chair** — non su
 
 ---
 
-**Fiche dédiée au premier support de cette forme :** [[LANGUES ET ECRITURES/Les écritures/Le cunéiforme/CUNÉIFORME WIKI-NOTES|CUNÉIFORME WIKI-NOTES]] — le plus ancien système d'écriture pleinement développé, environ trente-quatre siècles d'usage. Point notable pour cette analyse : l'argile survit là où le papyrus et le parchemin disparaissent, et beaucoup de tablettes doivent leur conservation aux incendies qui ont détruit les palais. *(Lien ajouté le 30 août 2026 — densification, aucun contenu de source modifié.)*
+**Fiche dédiée au premier support de cette forme :** [[CUNÉIFORME WIKI-NOTES|CUNÉIFORME WIKI-NOTES]] — le plus ancien système d'écriture pleinement développé, environ trente-quatre siècles d'usage. Point notable pour cette analyse : l'argile survit là où le papyrus et le parchemin disparaissent, et beaucoup de tablettes doivent leur conservation aux incendies qui ont détruit les palais. *(Lien ajouté le 30 août 2026 — densification, aucun contenu de source modifié.)*
 
 ### FORME 2 — L'oral (voix, chant, geste, présence, fréquence)
 

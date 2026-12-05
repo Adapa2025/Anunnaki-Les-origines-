@@ -223,12 +223,12 @@ Même ville. Ispahan. Feu comme élément central de toute la séquence — depu
 - [[INANNA WIKI-NOTES]] — déesse qui traverse les deux clans, récupère les ME d'Enki. Territoire : toutes les grandes villes de Sumer.
 - [[DURMAH décrets cosmique WIKI-NOTES]] — les décrets cosmiques, les ME : ce qui est en jeu dans la guerre de territoire. Qui contrôle les ME contrôle la civilisation.
 - [[WIKI-NOTES Tablette de la destinée]] — la Tablette des destinées : instrument de pouvoir absolu, objet de convoitise entre clans.
-- [[WIKI-NOTES Mésopotamie]] — le territoire originel. Entre Tigre et Euphrate. Aujourd'hui Irak, Syrie, sud de la Turquie — territoires en guerre depuis des décennies.
+- [[LES ORIGINES/MESOPOTAMIE/MÉSOPOTAMIE WIKI-NOTES|WIKI-NOTES Mésopotamie]] — le territoire originel. Entre Tigre et Euphrate. Aujourd'hui Irak, Syrie, sud de la Turquie — territoires en guerre depuis des décennies.
 - [[ERIDU WIKI-NOTES]] — première ville d'Enki, première ville humaine selon les textes sumériens. Point de départ de la civilisation.
-- [[Babylone WIKI-NOTES]] — territoire de Marduk. Irak actuel.
+- [[BABYLONE WIKI-NOTES]] — territoire de Marduk. Irak actuel.
 - [[Groupes Serpents - Faucons - La science secrète]] — la division fondamentale entre les deux lignées, documentée Lefebvre.
-- [[AHURA MAZDA]] — dans la tradition zoroastrienne iranienne, Ahura Mazda contre Ahriman : même dualité, territoire perse. Ispahan comme ville zoroastrienne avant l'islamisation.
--[[APKALLU WIKI-NOTES]]] — Adapa, premier homme à qui Enki donne la connaissance mais pas l'immortalité. Le projet ADAPA prend son nom ici.
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — dans la tradition zoroastrienne iranienne, Ahura Mazda contre Ahriman : même dualité, territoire perse. Ispahan comme ville zoroastrienne avant l'islamisation.
+- [[APKALLU WIKI-NOTES]] — Adapa, premier homme à qui Enki donne la connaissance mais pas l'immortalité. Le projet ADAPA prend son nom ici.
 
 ---
 

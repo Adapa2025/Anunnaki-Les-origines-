@@ -43,3 +43,10 @@ Deuxième rang de la première triade selon Pseudo-Denys (après les séraphins,
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES Analyse|Anges — Analyse]] — §3, mention de la hiérarchie de Pseudo-Denys.
 - [[Parallèles entre les civilisations, traditions/Les dérives au fil du temps/DÉRIVES ANALYSE|DÉRIVES ANALYSE]] — DÉRIVE 2, hypothèse d'un emprunt de l'iconographie ailée à la Mésopotamie sumérienne.
 - [[SÉRAPHINS WIKI-NOTES|Séraphins]] — autre catégorie de la première triade.
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|Les visions d'Ézéchiel]] — les vivants d'Ézéchiel 1, nommés chérubins en Ézéchiel 10.
+- [[L'ARCHE D'ALLIANCE WIKI-NOTES|L'Arche d'alliance]] — les deux chérubins d'or du couvercle (Exode 25, 18-22).
+- [[LE LION DE JUDA WIKI-NOTES|LE LION DE JUDA]] : le lion des quatre vivants (Apocalypse 4, 7) et le lion de Juda (Apocalypse 5, 5).
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

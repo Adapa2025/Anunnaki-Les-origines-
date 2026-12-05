@@ -129,7 +129,7 @@ Dans les milieux alternatifs (notamment le site *infos-scientifiques-hyperborée
 ## 🌍 Connexions dans le vault
 
 **Civilisations disparues comparables :**
-[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU WIKI-NOTES|MU]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/LEMURIE/LEMURIE WIKI-NOTES|LÉMURIE]]
+[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU WIKI-NOTES|MU]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/LEMURIE/LÉMURIE WIKI-NOTES|LÉMURIE]]
 
 **Récupération nazie :**
 [[Chronologie des civilisations/Période Moderne/Personnages période moderne/HITLER/HITLER WIKI-NOTES|HITLER]] · [[La Terre, les différentes ères et les cataclysmes/EXPEDITIONS SECRETES NAZIES/AHNENERBE/AHNENERBE WIKI-NOTES|AHNENERBE]]
@@ -142,3 +142,6 @@ Dans les milieux alternatifs (notamment le site *infos-scientifiques-hyperborée
 
 **Placeholders :**
 [[ORPHAN LINKS/GRAND NORD/BORÉE|BORÉE]] · [[ORPHAN LINKS/GRAND NORD/ABARIS|ABARIS]] · [[ORPHAN LINKS/GRAND NORD/THULE|THULÉ]] · [[ORPHAN LINKS/GRAND NORD/SOCIÉTÉ THULE|SOCIÉTÉ DE THULÉ]] · [[ORPHAN LINKS/GRAND NORD/SEÏDOZERO|SEÏDOZERO]]
+- [[HYPERBOREE Analyse]] — fiche Analyse (sources attribuées, dont Eden Saga)
+- [[CHAUDRON DE GUNDESTRUP Analyse]] — griffons gardiens des mines d'or des Hyperboréens (Hérodote), cités par Abreu (2021) à propos des plaques du chaudron
+

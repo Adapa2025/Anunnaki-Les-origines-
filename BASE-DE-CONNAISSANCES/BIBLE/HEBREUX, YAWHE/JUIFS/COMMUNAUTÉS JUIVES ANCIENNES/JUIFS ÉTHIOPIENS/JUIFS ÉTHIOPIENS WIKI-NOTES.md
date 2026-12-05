@@ -59,9 +59,12 @@ Les **Juifs éthiopiens**, connus sous le nom de **Bêta Israël** (« Maison d'
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
 - [[JUIFS SAMARITAINS WIKI-NOTES|Juifs Samaritains]] — parallèle : judaïsme pré-talmudique
 - [[JUIFS KARAÏTES WIKI-NOTES|Juifs Karaïtes]] — parallèle : rejet du Talmud
-- [[ORPHAN LINKS/REINE DE SABA|Reine de Saba]] — tradition éthiopienne d'origine salomonienne
+- [[REINE DE SABA WIKI-NOTES|Reine de Saba]] — tradition éthiopienne d'origine salomonienne
 - [[ORPHAN LINKS/DIX TRIBUS PERDUES|Dix tribus perdues]] — tribu de Dan, thèse principale d'origine
+- [[LE LION DE JUDA WIKI-NOTES|LE LION DE JUDA]] : le lion de Juda dans la tradition éthiopienne.
 
 ---
 
 *Fiche fermée — snapshot au 12 mai 2026*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

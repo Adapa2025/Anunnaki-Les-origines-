@@ -36,10 +36,10 @@ L'univers tengriiste est organisé sur un **axe vertical** à trois niveaux :
 
 | Divinité | Nature | Domaine |
 |----------|--------|---------|
-| [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] | Principe céleste masculin | Ciel, légitimité politique, cosmos |
-| [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN]] | Déesse-Terre féminine | Terre, fertilité, territoire ancestral |
-| [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI]] | Déesse-mère protectrice | Naissances, enfants, foyer |
-| [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] | Souverain des enfers | Morts, jugement, monde souterrain |
+| [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRI/TENGRI WIKI-NOTES|TENGRI]] | Principe céleste masculin | Ciel, légitimité politique, cosmos |
+| [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ETUGEN/ETUGEN WIKI-NOTES|ETUGEN]] | Déesse-Terre féminine | Terre, fertilité, territoire ancestral |
+| [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/UMAI/UMAI WIKI-NOTES|UMAI]] | Déesse-mère protectrice | Naissances, enfants, foyer |
+| [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/ERLEG KHAAN/ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN]] | Souverain des enfers | Morts, jugement, monde souterrain |
 
 ---
 
@@ -114,15 +114,15 @@ Le tengriisme est également revendiqué comme système écologique — son rapp
 - [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
 - [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
 - [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
-- [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
-- [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
+- [[LIEUX MYTHIQUES/TIBET MONGOLIE/MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
+- [[LIEUX MYTHIQUES/ASIE CENTRALE/YOURTE CELESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
 - [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — parallèle dieu céleste souverain
 - [[AN - ANU WIKI-NOTES|AN/ANU WIKI-NOTES]] — parallèle dieu du Ciel
 
 ### Placeholders liés
 - [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
 - [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
-- [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — syncrétisme bouddhiste-tengriiste
+- [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — syncrétisme bouddhiste-tengriiste
 
 ### Fiche à créer (même dossier après déplacement)
 - CHAMANISME MONGOL WIKI-NOTES — système de médiation chamanique en détail

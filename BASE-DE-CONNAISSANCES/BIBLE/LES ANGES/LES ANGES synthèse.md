@@ -1,4 +1,4 @@
-﻿# LES ANGES — Synthèse
+# LES ANGES — Synthèse
 
 **Nature :** Fichier OUVERT — synthèse évolutive, reçoit toutes les sources ADAPA
 **Créé le :** 4 mars 2026
@@ -12,9 +12,10 @@
 - [[MITHRA WIKI-NOTES]] — cape ailée de Mithra = origine de l'iconographie ailée
 - [[AN - ANU WIKI-NOTES]] — Anu arrivant ailé = source du symbole ailes/puissance céleste
 - [[DESTRUCTION DU SAVOIR - ANALYSE]] — anges ailés = produit de la destruction/déformation du savoir anunnaki
--[[DÉRIVES ANALYSE]]] — dérive des anges ailés documentée (source Harmonyum 08/09/2023)
+- [[DÉRIVES ANALYSE]] — dérive des anges ailés documentée (source Harmonyum 08/09/2023)
 - [[LA CROIX WIKI-NOTES]] — même chaîne de dérive que la croix catholique
 - [[harmo-integral3-1.pdf]] — source principale : Tome 3, session 08/09/2023, p. 60-61
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL WIKI-NOTES]] — fiche encyclopédique sur les visions d'Ézéchiel (ḥayyot, ophanim, chérubins)
 
 ---
 

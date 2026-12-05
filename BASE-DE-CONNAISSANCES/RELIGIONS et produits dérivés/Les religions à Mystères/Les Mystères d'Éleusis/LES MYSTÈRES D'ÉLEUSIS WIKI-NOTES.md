@@ -8,7 +8,7 @@
 
 ## Définition
 
-Les Mystères d'Éleusis (*Ἐλευσίνια Μυστήρια*, Eleusinia Mysteria) sont les rites d'initiation les plus importants et les plus influents du monde grec antique. Célébrés annuellement à Éleusis, à une vingtaine de kilomètres au nord-ouest d'Athènes, ils honoraient principalement [[DÉMÉTER|DÉMÉTER]] et [[PERSÉPHONE|PERSÉPHONE]] et durèrent environ deux millénaires — du XIVe siècle avant notre ère jusqu'à leur suppression par l'édit de Théodose Ier en 392 de notre ère.
+Les Mystères d'Éleusis (*Ἐλευσίνια Μυστήρια*, Eleusinia Mysteria) sont les rites d'initiation les plus importants et les plus influents du monde grec antique. Célébrés annuellement à Éleusis, à une vingtaine de kilomètres au nord-ouest d'Athènes, ils honoraient principalement [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX PRINCIPAUX/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]] et [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX SECONDAIRES/PERSÉPHONE/PERSÉPHONE WIKI-NOTES|PERSÉPHONE]] et durèrent environ deux millénaires — du XIVe siècle avant notre ère jusqu'à leur suppression par l'édit de Théodose Ier en 392 de notre ère.
 
 ---
 
@@ -134,9 +134,13 @@ Le site d'Éleusis est fouillé depuis 1882 par la Société archéologique d'At
 
 ## 🔗 Connexions dans le vault
 
-- [[DÉMÉTER|DÉMÉTER]] — Divinité principale des Mystères
-- [[PERSÉPHONE|PERSÉPHONE]] — Figure centrale du mythe éleusinien
-- [[DIONYSOS|DIONYSOS]] — Figure associée à Iacchos dans la procession
-- [[ORPHAN LINKS/HADÈS|HADÈS]] — Règne des morts, enlèvement de Perséphone
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX PRINCIPAUX/DÉMÉTER/DÉMÉTER WIKI-NOTES|DÉMÉTER]] — Divinité principale des Mystères
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX SECONDAIRES/PERSÉPHONE/PERSÉPHONE WIKI-NOTES|PERSÉPHONE]] — Figure centrale du mythe éleusinien
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX PRINCIPAUX/DIONYSOS/DIONYSOS WIKI-NOTES|DIONYSOS]] — Figure associée à Iacchos dans la procession
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/EUROPE/GRECE/DIEUX PRINCIPAUX/HADÈS/HADÈS WIKI-NOTES|HADÈS]] — Règne des morts, enlèvement de Perséphone
 - [[LES MYSTÈRES D'ÉLEUSIS Analyse]] — Fiche Analyse : kykéon, ergot, hypothèse psychédélique
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — purifications par la mer (Plutarque, *Phocion* 28).
+- [[HADÈS WIKI-NOTES|Hadès]] — enlèvement de Perséphone
+- [[DÉMÉTER WIKI-NOTES|Déméter]] — v. 473-482 de l'*Hymne*
+- [[PERSÉPHONE WIKI-NOTES|Perséphone]] — fille de Déméter dont le rapt est le récit fondateur (*Hymne à Déméter*)
 

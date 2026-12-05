@@ -78,6 +78,7 @@ L'espace est décrit comme sombre, silencieux, sans lumière solaire. Les morts 
 - [[ORPHAN LINKS/EUROPE/FINNO-OUGRIENS/CYGNE DE TUONELA|CYGNE DE TUONELA]] — gardien mythique de la rivière des morts
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural nordique voisin
 - [[LIEUX MYTHIQUES/EUROPE/SLAVES/NAV TRIPARTITION SLAVE WIKI-NOTES|NAV]] — parallèle structural slave
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : rivière des morts (Styx/Tuonelan joki), héros descendant vivant
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : descente d'un héros vivant pour obtenir un savoir
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : rivière des morts (Styx/Tuonelan joki), héros descendant vivant
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : descente d'un héros vivant pour obtenir un savoir
 - [[LIEUX MYTHIQUES/COREE/JEOSEUNG WIKI-NOTES|JEOSEUNG]] — parallèle structural : héroïne (Baridegi) descendant vivante pour rapporter l'eau de vie
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|L'AUTRE MONDE CELTIQUE]] : autre lieu de l'au-delà, celtique ; les sources consultées divergent sur son caractère de pays des morts

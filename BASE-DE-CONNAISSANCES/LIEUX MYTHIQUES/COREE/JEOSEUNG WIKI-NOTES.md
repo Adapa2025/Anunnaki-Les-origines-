@@ -86,6 +86,6 @@ La tradition coréenne de Jeoseung est stratifiée :
 - [[ORPHAN LINKS/COREE/MUDANG|MUDANG]] — chamanes coréens, médiateurs entre Iseung et Jeoseung
 - [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|YOMI]] — parallèle structural japonais : monde des morts accessible depuis le monde des vivants
 - [[LIEUX MYTHIQUES/CHINE/DIYU WIKI-NOTES|DIYU]] — parallèle structural chinois : monde souterrain bouddhiste des morts avec tribunaux
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : monde souterrain avec jugement des morts
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain des morts
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine indifférencié des morts
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : monde souterrain avec jugement des morts
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain des morts
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine indifférencié des morts

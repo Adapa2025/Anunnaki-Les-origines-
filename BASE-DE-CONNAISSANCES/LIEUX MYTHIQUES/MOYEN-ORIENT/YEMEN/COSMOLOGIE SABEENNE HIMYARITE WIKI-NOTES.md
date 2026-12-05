@@ -76,8 +76,13 @@ Saba/Marib (site archéologique au Yémen actuel) est l'espace physique de ce my
 
 - [[ORPHAN LINKS/MOYEN-ORIENT/YEMEN/ATHTAR|ATHTAR]] — dieu de Vénus, divinité suprême sabéenne
 - [[ORPHAN LINKS/MOYEN-ORIENT/YEMEN/ALMAQAH|ALMAQAH]] — dieu lunaire de Saba
-- [[ORPHAN LINKS/MOYEN-ORIENT/YEMEN/BILQIS|BILQIS/MAKEDA]] — Reine de Saba, figure mythologique partagée
+- [[REINE DE SABA WIKI-NOTES|REINE DE SABA]] — Bilqis / Makéda, figure partagée entre trois traditions
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/ARABIE/ALAM AL-DJINN WIKI-NOTES|ALAM AL-DJINN]] — tradition arabique préislamique voisine
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|CANAAN/OUGARIT]] — parallèle structural : Athtar sabéen / Attar ougaritique, même figure astrale
 - [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/SOMALIE/COSMOLOGIE SOMALIE WIKI-NOTES|SOMALIE]] — tradition cushitique voisine de l'autre côté du détroit de Bab-el-Mandeb
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain sémitique voisin
+- [[ORPHAN LINKS/MOYEN-ORIENT/YEMEN/MARIB|MARIB]] — la capitale de Saba
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

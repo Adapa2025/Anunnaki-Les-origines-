@@ -15,7 +15,7 @@ tags: lieux-mythiques, mesopotamie, monde-des-morts, sumerien, akkadien
 
 ## Définition et étymologie
 
-**Kur** (sumérien : 𒆳, *kur*) est le monde souterrain des morts dans la cosmologie mésopotamienne — domaine obscur et sans retour situé sous la terre, entre la surface et les eaux de l'[[APSU ABZÛ WIKI-NOTES|Apsû]].
+**Kur** (sumérien : 𒆳, *kur*) est le monde souterrain des morts dans la cosmologie mésopotamienne — domaine obscur et sans retour situé sous la terre, entre la surface et les eaux de l'[[ABZU WIKI-NOTES|Apsû]].
 
 Le terme *kur* est polysémique en sumérien : il désigne à la fois **la montagne**, **le pays étranger** et **le monde souterrain**. Cette triple signification révèle une conception cosmologique où l'étranger, l'inaccessible et le monde des morts sont une seule et même notion — ce qui est au-delà de l'ordre humain connu.
 
@@ -37,7 +37,7 @@ Kur occupe l'espace entre la surface terrestre et l'Apsû — une zone de roche 
 
 Kur est un lieu de **grisaille et de privation** — les morts y mènent une existence diminuée, nourris de poussière et d'argile. Il n'y a ni lumière ni eau vive. Les textes sumériens décrivent les morts (*gidim*) comme des ombres errantes, affamées si leurs proches n'effectuent pas les rites funéraires appropriés.
 
-**[[ERESHKIGAL WIKI-NOTES|Ereshkigal]]** est la reine de Kur — "Dame de la Grande Terre". Son époux est **Nergal** ([[ORPHAN LINKS/MESOPOTAMIE/NERGAL|Nergal]]), dieu de la mort et des épidémies. Ensemble ils gouvernent ce domaine sans retour.
+**[[ERESHKIGAL WIKI-NOTES|Ereshkigal]]** est la reine de Kur — "Dame de la Grande Terre". Son époux est **Nergal** ([[NERGAL WIKI-NOTES|Nergal]]), dieu de la mort et des épidémies. Ensemble ils gouvernent ce domaine sans retour.
 
 **La frontière de Kur** est gardée par des portiers successifs. La descente est jalonnée de **sept portes** (*abul*), à chacune desquelles le visiteur doit abandonner un attribut — motif central dans la Descente d'Inanna.
 
@@ -87,7 +87,7 @@ Ce mythe encode plusieurs thèmes fondamentaux d'ADAPA : mort et résurrection, 
 ## 🔗 Connexions dans le vault
 
 - [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] — reine de Kur
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — domaine d'Enki, en-dessous de Kur
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — domaine d'Enki, en-dessous de Kur
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec
 - [[XIBALBA WIKI-NOTES|XIBALBA]] — parallèle maya
 - [[MICTLAN WIKI-NOTES|MICTLAN]] — parallèle aztèque
@@ -97,3 +97,8 @@ Ce mythe encode plusieurs thèmes fondamentaux d'ADAPA : mort et résurrection, 
 - [[UKHU PACHA WIKI-NOTES|UKHU PACHA]] — parallèle andin
 - [[INANNA WIKI-NOTES|INANNA]] — figure centrale du mythe de la Descente
 - [[NERGAL WIKI-NOTES|NERGAL]] — époux d'Ereshkigal, co-gouvernant de Kur
+- [[OCÉANOS WIKI-NOTES|Océanos]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

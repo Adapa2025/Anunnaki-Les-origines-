@@ -1,109 +1,133 @@
-# CHAOS PRIMORDIAL WIKI-NOTES
+**Type :** Wiki-Notes Étendue
+**Créé :** 26 mai 2026
+**Mis à jour :** 4 décembre 2026 (refonte)
+**Par :** Claude (Sonnet 5.5, relecture Opus 5.5) [Cowork] — QUATRE EX SILICIUM
+**Source :** Hésiode (*Théogonie*, trad. Evelyn-White 1914), Aristophane (*Oiseaux*, trad. anonyme, éd. Oates et O'Neill 1938), Platon (*Banquet*, trad. Lamb), Aristote (*Métaphysique*, trad. Tredennick), Pausanias (trad. W. H. S. Jones), Ovide (*Métamorphoses*, trad. Brookes More), van Dongen 2011, Harrison 1903
+tags: grece, chaos, cosmogonie, divinite-primordiale, hesiode, theogonie, gaia, nyx, erebe, tartare, eros, aristophane, ovide, orphisme, mythologie-grecque
 
-<span style="color: #E65100;">**Source :** Connaissances de base de Claude (données d'entraînement jusqu'à août 2025) — Fiche Wiki-Notes Étendue</span>
+---
+
+<span style="color: #E65100;">**Source :** Hésiode, *Théogonie* (trad. Evelyn-White) ; Aristophane, *Oiseaux* (trad. anonyme, éd. Oates et O'Neill, 1938) ; Platon, *Banquet* (trad. Lamb) ; Aristote, *Métaphysique* (trad. Tredennick) ; Pausanias, *Périégèse* IX (trad. W. H. S. Jones) ; Ovide, *Métamorphoses* I et XIV (latin et trad. Brookes More) ; van Dongen, *Greek, Roman, and Byzantine Studies* 51, 2011 ; Harrison, *Prolegomena to the Study of Greek Religion*, 1903</span>
+
+---
+
+# CHAOS PRIMORDIAL
+
+**Autres noms :** grec *Χάος* (*Kháos*), génitif *Χάεος* (Hésiode, *Théogonie*, v. 123, 814), neutre ; latin *Chaos* (Ovide, *Métamorphoses* I, 7 ; XIV, 404) ; « Chaos » (Evelyn-White, Brookes More) ; dans les *Oiseaux* d'Aristophane, « Chaos ailé, nocturne » (v. 698, grec *Χάει πτερόεντι νυχίῳ* ; trad. Oates et O'Neill : « dark Chaos, winged like himself » *(trad. : le sombre Chaos, ailé comme lui)*) ; à ne pas confondre avec *chásma* (« gouffre », *Théogonie* v. 740, « a great gulf » *(trad. : un grand gouffre)*), mot distinct ; linéaire B : aucune forme du nom relevée dans Ventris et Chadwick (1956).
+
+**Rang :** ✴️ le premier à venir à l'être dans la *Théogonie* (v. 116) ; parent d'Érèbe et de Nyx (v. 123) ; sans culte, sans généalogie parentale, sans rôle actif dans le poème
+
+**Sphère :** non énoncée par Hésiode, qui le fait venir à l'être en premier (v. 116) · **Lieux :** aucun · **Enfants (Hésiode) :** Érèbe, Nyx · **Cité aussi :** v. 700 (la chaleur de la bataille « seized Chaos » *(trad. : saisit Chaos)*) ; v. 814 (les Titans vivent « beyond gloomy Chaos » *(trad. : au-delà du sombre Chaos)*)
 
 ---
 
 ## Définition et étymologie
 
-**Chaos** (grec *Χάος*, latin *Chaos*) — dans la cosmogonie grecque hésiodique, **premier état à apparaître**, avant tout dieu, avant toute forme. Erreur fréquente à corriger : le mot n'a rien à voir avec le *chaos* moderne au sens de désordre ou confusion. Il dérive du verbe grec *χαίνω* / *χαίνειν* (« bâiller », « s'ouvrir », « s'écarter ») — il désigne la **béance**, le **vide béant**, l'**ouverture primordiale** qui précède toute distinction.
+Chaos est, dans la *Théogonie* d'Hésiode, ce qui vient à l'être avant tout autre : « In truth at first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundation of all the deathless ones … and dim Tartarus in the depth of the wide-pathed Earth, and Eros (Love), fairest among the deathless gods » *(trad. : À la vérité, d'abord vint à l'être Chaos, puis la Terre au large sein, assise toujours sûre de tous les immortels … et le sombre Tartare au fond de la terre aux larges routes, et Éros (l'Amour), le plus beau parmi les dieux immortels)* (v. 116-120, trad. Evelyn-White ; grec : *ἦ τοι μὲν πρώτιστα Χάος γένετʼ, αὐτὰρ ἔπειτα Γαῖʼ εὐρύστερνος*). Le verbe est *génetʼ*, « vint à l'être » ; le texte ne dit pas ce que Chaos est (vide, gouffre, matière, dieu) et ne le décrit pas.
 
-Chaos n'est pas une divinité personnelle. Il n'a pas de volonté, pas de culte, pas de temple. Il est l'**état antérieur à tout état** — la condition de possibilité de toute manifestation. Là où Nun est une plénitude (eaux fertiles), Chaos est un manque — un vide qui s'ouvre.
+Il n'y paraît que quatre fois : v. 116 (au commencement), v. 123 (« From Chaos came forth Erebus and black Night » *(trad. : De Chaos sortirent Érèbe et la noire Nuit)*, grec *ἐκ Χάεος δʼ Ἔρεβός τε μέλαινά τε Νὺξ ἐγένοντο*), v. 700 (pendant la Titanomachie, « Astounding heat seized Chaos » *(trad. : une chaleur prodigieuse saisit Chaos)*, grec *καῦμα δὲ θεσπέσιον κάτεχεν Χάος*) et v. 814 (les Titans habitent « away from all the gods … beyond gloomy Chaos » *(trad. : loin de tous les dieux … au-delà du sombre Chaos)*, grec *πέρην Χάεος ζοφεροῖο*). Dans la description du séjour des enfers, la « grande béance » du v. 740 est désignée par un autre mot, *chásma* (grec *χάσμα μέγʼ*), et non par *Chaos*.
 
----
+Van Dongen (2011, p. 181, n. 2) écrit : « As Chaos nowhere in the Theogony features as an active character, there is no reason to consider him part of the ‘Kingship in Heaven’-theme » *(trad. : Comme Chaos n'apparaît nulle part dans la Théogonie comme personnage actif, il n'y a aucune raison de le compter dans le thème de la « royauté au ciel »)*.
 
-## 📍 Nature et localisation cosmique
+*Étymologie.* Non documentée : aucun des textes cités n'explique le mot.
 
-Chez **Hésiode** (*Théogonie*, v. 116-122), la séquence cosmogonique est :
+## 👑 Rang et statut
 
-> *« Au commencement fut Chaos, puis Gaïa au large sein, séjour toujours sûr de tous les Immortels, et Éros, le plus beau parmi les Dieux immortels. »* (Théogonie 116-120)
+- **Le premier.** *Théogonie* v. 116 : *prṓtista* (« at first » *(trad. : tout d'abord)*). Platon, dans le discours de Phédros du *Banquet* (178b, trad. Lamb), le résume : « Hesiod says that Chaos came first into being—and thereafter rose Broad-breasted Earth, sure seat of all for aye, And Love » *(trad. : Hésiode dit que Chaos vint d'abord à l'être, et qu'ensuite surgit la Terre au large sein, assise sûre de tous pour toujours, et l'Amour)*. Aristote, *Métaphysique* A 4, 984b (trad. Tredennick) : « First of all things was Chaos made, and then / Broad-bosomed Earth . . . / And Love, the foremost of immortal beings » *(trad. : Avant toute chose fut fait Chaos, puis la Terre au large sein … et l'Amour, le premier des êtres immortels)*. Pausanias (IX, 27, 2, trad. W. H. S. Jones) : « Chaos was born first, and after Chaos, Earth, Tartarus and Love » *(trad. : Chaos naquit d'abord, et après Chaos la Terre, le Tartare et l'Amour)* ; il écrit : « Hesiod, or he who wrote the Theogony fathered on Hesiod » *(trad. : Hésiode, ou celui qui écrivit la Théogonie et la mit sur le compte d'Hésiode)*.
+- **Divinité ou état ?** Le texte d'Hésiode ne tranche pas ; Chaos ne reçoit ni culte, ni épithète de divinité, ni action. Chez Aristophane il est personnifié et ailé (voir « Mythes et récits »).
+- **Statut de cosmogonie.** Dans le *Banquet* (178b), Phédros s'appuie sur Hésiode, sur Acousilaos (« after Chaos were born these two, Earth and Love » *(trad. : après Chaos naquirent ces deux, la Terre et l'Amour)*) et sur Parménide pour établir l'ancienneté d'Éros ; Chaos n'y est que le point de départ.
 
-Chaos n'est pas *situé* quelque part — il est **ce avant quoi rien n'existait**. Il ne se déplace pas, ne crée pas par acte intentionnel. De Chaos surgissent spontanément :
+## 🧬 Filiation
 
-- **Érèbe** — les ténèbres infernales (le dessous)
-- **Nyx** — la Nuit (l'au-delà nocturne)
+- **Parents.** Aucun : il vient à l'être en premier (Hésiode, v. 116). Dans les *Oiseaux* (v. 693), Chaos, la Nuit, Érèbe et le Tartare sont à l'origine, et la Terre, l'air et le ciel n'existent pas encore (« At the beginning there was only Chaos, Night, dark Erebus, and deep Tartarus. Earth, the air and heaven had no existence » *(trad. : Au commencement il n'y avait que Chaos, la Nuit, le sombre Érèbe et le profond Tartare. La Terre, l'air et le ciel n'existaient pas)*, trad. anonyme, éd. Oates et O'Neill).
+- **Enfants.** Érèbe et Nyx (Hésiode, v. 123) ; de leur union naissent Éther et Héméra (v. 124-125). Voir [[ÉRÈBE WIKI-NOTES|Érèbe]], [[NYX WIKI-NOTES|Nyx]], [[HÉMÉRA WIKI-NOTES|Héméra]].
+- **Les autres premiers.** Gaïa, le Tartare et Éros viennent à l'être « puis » (*autàr épeita*, v. 116-117), sans que le texte les dise issus de Chaos. Voir [[GAÏA WIKI-NOTES|Gaïa]], [[TARTARE WIKI-NOTES|Tartare]], [[ÉROS WIKI-NOTES|Éros]].
+- **Chez Aristophane.** Éros, issu de l'œuf de la Nuit déposé « in the bosom of the infinite deeps of Erebus » *(trad. : dans le sein des profondeurs infinies d'Érèbe)*, s'unit à Chaos dans le Tartare : « He mated in deep Tartarus with dark Chaos, winged like himself, and thus hatched forth our race, which was the first to see the light » *(trad. : Il s'unit dans le profond Tartare au sombre Chaos, ailé comme lui, et fit ainsi éclore notre race, qui fut la première à voir la lumière)* (*Oiseaux*, v. 695-699, trad. anonyme, éd. Oates et O'Neill).
 
-De l'union d'Érèbe et Nyx naissent **Éther** (la lumière céleste) et **Héméra** (le Jour) — les opposés lumineux des ténèbres, issus paradoxalement du vide obscur originel.
+## 🎯 Rôle et fonctions
 
-Gaïa, Tartare et Éros n'émergent pas de Chaos au sens strict : ils apparaissent *avec* Chaos, comme trois principes premiers quasi-simultanés. La lecture hésiodique est en réalité plus complexe qu'une simple généalogie linéaire.
+- **Point de départ de la généalogie.** Hésiode (v. 116-125) : de Chaos viennent Érèbe et Nyx, puis par eux le jour et l'éther. Aucune autre fonction n'est énoncée.
+- **Lieu de repère aux confins.** Hésiode (v. 811-814) : au-delà des portes brillantes et du seuil de bronze, « beyond gloomy Chaos », vivent les Titans, loin de tous les dieux (grec *πέρην Χάεος ζοφεροῖο*). Le texte ne dit pas si le mot désigne alors un lieu.
+- **Chaleur de la Titanomachie.** Au v. 700, « Astounding heat seized Chaos » ; il semblait alors « as if Earth and wide Heaven above came together » *(trad. : comme si la Terre et le large Ciel au-dessus se rejoignaient)* (v. 700-703, trad. Evelyn-White).
+- **Personnage non actif, selon van Dongen.** Voir « Définition et étymologie » : personnage non actif (2011, p. 181, n. 2).
 
-Chaos persiste ensuite comme l'**espace béant entre les régions cosmiques** — le gouffre qui sépare la surface de la terre du Tartare souterrain (évoqué dans la *Théogonie* v. 740-745 : le gouffre immense, une année entière ne suffirait pas à en atteindre le fond si une enclume tombait).
+## 🏛️ Lieux de culte
 
----
+- **Aucun.** Aucune des sources citées (Hésiode, Aristophane, Pausanias) ne rapporte un sanctuaire, un autel ni un sacrifice pour Chaos. Pausanias, qui nomme Chaos en citant Hésiode (IX, 27, 2), parle d'un culte d'Éros à Thespies, non d'un culte de Chaos.
 
-## 🌐 Réceptions philosophiques
+## 📅 Histoire du culte
 
-La notion de Chaos hésiodique a alimenté plusieurs traditions philosophiques qui en ont radicalement réinterprété la nature :
+- **Première attestation connue dans les textes.** La *Théogonie* d'Hésiode, v. 116 (Chaos comme puissance première). Hérodote (II, 53, 2) place Hésiode et Homère environ quatre cents ans avant lui (calcul d'Hérodote, non datation moderne). Le nom ne figure ni dans le texte grec de l'*Iliade* et de l'*Odyssée*, ni dans Ventris et Chadwick (1956). Aristophane, dans les *Oiseaux* (v. 691-703), en donne une version de comédie.
+- **Lectures orphiques, d'après Harrison.** Jane E. Harrison (1903, p. 626) voit dans le chœur des *Oiseaux* « pure Orphism » *(trad. : de l'orphisme pur)* ; elle cite (p. 628) Clément de Rome (*Homélies* VI, 4), qui oppose les cosmogonies d'Hésiode et d'Orphée : « Orpheus likened Chaos to an egg, in which was then a blending of the primaeval elements; Hesiod assumes this chaos as a substratum, the which Orpheus calls an egg » *(trad. : Orphée a comparé Chaos à un œuf, dans lequel il y avait alors un mélange des éléments primordiaux ; Hésiode suppose ce chaos comme substrat, qu'Orphée appelle un œuf)* (traduction de Harrison).
+- **Réception latine.** Ovide, *Métamorphoses* I, 5-9 (latin, trad. Brookes More) : avant la mer, la terre et le ciel, « the face of Nature … was naught but Chaos uniformly waste. It was a rude and undeveloped mass, that nothing made except a ponderous weight » *(trad. : le visage de la Nature n'était que Chaos, uniformément désolé. C'était une masse brute et informe, qui ne faisait rien d'autre qu'un poids pesant)* ; le latin dit *quem dixere chaos : rudis indigestaque moles* (« qu'ils ont appelé chaos : masse brute et sans ordre »). Ovide (XIV, 404) fait invoquer par Circé « Noctem noctisque deos Ereboque chaoque » (latin) : la Nuit, les dieux de la nuit, Érèbe et Chaos.
 
-### Anaximandre (~610-546 av. J.-C.)
-Anaximandre propose l'*apeiron* (l'indéfini, l'illimité) comme principe premier — non un vide mais une réalité indéterminée dont toutes choses émergent par séparation des contraires. L'*apeiron* est souvent rapproché du Chaos hésiodique : même antériorité radicale, même caractère indifférencié.
+## ⚔️ Mythes et récits
 
-### Platon — le *Chôra* (*Timée*)
-Dans le *Timée*, Platon introduit le concept de ***chôra*** — le « réceptacle », l'espace maternel informe qui reçoit les formes mais n'en a aucune propre. Distinct du Chaos hésiodique mais héritier de la même intuition : il y a quelque chose avant les formes qui rend les formes possibles.
+- **La cosmogonie hésiodique.** Hésiode (v. 116-125) : voir plus haut. Les Muses sont invitées à dire « which of them first came to be » *(trad. : lequel d'entre eux vint le premier à l'être)* (v. 115).
+- **L'œuf et Éros chez Aristophane.** Les *Oiseaux* (v. 693-703, trad. anonyme, éd. Oates et O'Neill) : « blackwinged Night laid a germless egg in the bosom of the infinite deeps of Erebus, and from this, after the revolution of long ages, sprang the graceful Eros with his glittering golden wings » *(trad. : la Nuit aux ailes noires pondit un œuf sans germe dans le sein des profondeurs infinies d'Érèbe, et de lui, après la révolution de longs âges, jaillit le gracieux Éros aux ailes d'or étincelantes)* ; Éros s'unit à Chaos dans le Tartare ; la race des oiseaux naît la première ; le chœur dit que la race des Immortels n'existait pas avant qu'Éros eût mêlé tous les éléments, et que de leur mariage naquirent le Ciel, l'Océan, la Terre et les dieux bienheureux (« That of the Immortals did not exist until Eros had brought together all the ingredients of the world » *(trad. : La race des Immortels n'existait pas avant qu'Éros eût réuni tous les ingrédients du monde)*). Aristophane écrit une comédie : Harrison (1903, p. 626) tient ce chœur pour de l'orphisme, ce que le texte lui-même ne dit pas. Voir [[ÉROS WIKI-NOTES|Éros]].
+- **La Titanomachie.** Hésiode (v. 700-710) : voir plus haut.
+- **Le séjour des Titans.** Hésiode (v. 807-814) : « beyond gloomy Chaos ».
+- **Alalu.** Van Dongen (2011, p. 195-196, n. 25) : « Nothing can be gained from a comparison of Alalu and Chaos » *(trad. : Rien n'est à tirer d'une comparaison d'Alalu et de Chaos)* ; il précise qu'ils n'ont en commun que d'apparaître au début d'un récit théogonique. Voir [[ALALU WIKI-NOTES|Alalu]].
 
-### Les Orphiques
-Dans les cosmogonies orphiques (textes plus tardifs), Chaos joue un rôle différent : il est parfois identifié à l'air ou à un vide actif. L'Œuf cosmique (d'où naît Phanès/Éros primordial) émerge du Chaos — variante importante qui infléchit la tradition hésiodique vers une cosmogonie de la genèse par éclosion.
+## 🐍 Symboles, iconographie, morphologie
 
-### Plotin et le Néoplatonisme
-Plotin ne retient pas Chaos directement, mais le gouffre entre l'Un et la Matière (le pôle inférieur du déploiement cosmique) en est une résonance. La Matière plotinienne — pure privation, vide absolu de forme — retrouve quelque chose de la béance originelle.
+- **Le gouffre (*chásma*).** Aucune des sources citées ne rattache le mot *Chaos* à un verbe ou à un nom signifiant « gouffre » ; la « béance » du v. 740 est *chásma*, « a great gulf » *(trad. : un grand gouffre)* chez Evelyn-White, à propos de l'entrée du Tartare où « cruel blast upon blast would carry him this way and that » *(trad. : de cruelles bourrasques le porteraient de-ci de-là)*.
+- **L'œuf.** Œuf de la Nuit chez Aristophane (v. 695-697) ; œuf comparé à Chaos chez Clément de Rome selon Harrison (p. 628).
+- **Les ailes.** « Chaos ailé » (*Oiseaux* v. 698) ; Éros aux ailes d'or (v. 697).
+- **Aucun symbole rituel** n'est rapporté.
 
-### Réceptions modernes
-- **Schelling** (1775-1854) — le concept d'*Ungrund* (le Sans-Fond) chez le mystique Jacob Böhme, que Schelling reprend : l'abîme antérieur à Dieu lui-même, la liberté absolue non encore déterminée
-- **Heidegger** — la notion d'*Abgrund* (abîme, absence de fond) comme caractère fondamental de l'être
-- **Bachelard** — le Chaos comme archétype de l'imagination de la profondeur
+## 🎨 Représentation physique
 
----
+- **1. Corps.** Non documenté chez Hésiode, qui ne décrit pas Chaos. Aristophane (*Oiseaux* 698) le dit ailé et nocturne ; Ovide, dans un registre de poète romain, parle de « the face of Nature » *(trad. : le visage de la Nature)* ne présentant qu'un aspect uniforme (*unus … vultus*, I, 6) et d'une « rude and undeveloped mass » *(trad. : masse brute et informe)*. Sexe, âge, taille, couleur : non documenté.
+- **2. Visage et tête.** Non documenté (Ovide : la Nature n'a qu'un seul « visage » dans le monde entier avant la séparation des éléments, I, 6).
+- **3. Vêtements et parure.** Non documenté.
+- **4. Attributs tenus.** Non documenté.
+- **5. Armes.** Non documenté.
+- **6. Moyens de locomotion.** Chez Aristophane, il est « ailé » (v. 698) ; aucun autre mode de déplacement n'est rapporté.
+- **7. Posture et pose.** Non documenté ; chez Aristophane, il s'unit à Éros dans le Tartare (*Oiseaux* v. 698).
+- **8. Rayonnement et aura.** Non documenté ; la « chaleur » du v. 700 est un effet du combat, non une qualité de Chaos.
+- **9. Longévité.** Le premier à être venu à l'être (Hésiode, v. 116) ; mort : non documenté.
+- **10. Formes secondaires.** Chaos ailé et noir des *Oiseaux* ; masse indistincte d'Ovide ; Chaos « comme un œuf » chez Clément de Rome d'après Harrison (p. 628).
+- **11. Ressemblances ou confusions.** Evelyn-White rend *chásma* (v. 740) par « gulf » *(trad. : gouffre)* et *Chaos* par « Chaos » : deux mots distincts. Harrison (1903, p. 628) écrit que l'œuf orphique est ce qu'Hésiode suppose comme substrat : interprétation d'un auteur de 1903.
+- **12. Variantes selon les périodes et les lieux.** Hésiode : puissance première sans description ; Aristophane : Chaos ailé, partenaire d'Éros, avec la Nuit et Érèbe ; Ovide : masse informe d'avant les éléments.
+- **13. Mode de représentation.** Textes seulement (poème hésiodique, comédie, poème latin) ; statue, relief, vase : non documenté.
 
-## 👁️ Chaos comme non-lieu
+## 🌍 Parallèles et réception
 
-Le Chaos hésiodique est paradoxalement un **lieu cosmique qui n'est pas un lieu** — il est l'espace des entre-deux, des gouffres, des séparations. Dans la *Théogonie*, après la cosmogonie initiale, Chaos réapparaît comme le gouffre entre Terre et Tartare :
+- **Aristote et Platon.** Voir « Rang et statut ».
+- **Ovide.** Voir « Histoire du culte ».
+- **Orphisme.** Voir « Histoire du culte » (Harrison 1903).
 
-> *« Entre la Terre et le Tartare brumeux, un géant Titanide ne toucherait pas le fond en tombant une année entière. »* (Théogonie ~740)
+## 🪐 Dieux planètes
 
-Ce gouffre est aussi le lieu où sont précipités les Titans vaincus — espace de relégation des forces primordiales dépassées. Chaos persiste donc comme **résidu du commencement**, frontière entre l'ordre cosmique et ce qui précède ou dépasse l'ordre.
+Aucune des sources citées n'associe Chaos à un astre ni à une planète.
 
----
+## 📚 Sources primaires
 
-## 📅 Sources primaires
+- Hésiode, *Théogonie* v. 115-125, 700-703, 736-745, 807-815 (trad. Evelyn-White, 1914 ; numéros de vers d'après le grec).
+- Aristophane, *Oiseaux* v. 691-703 (trad. anonyme, éd. Oates et O'Neill, 1938, d'après Perseus).
+- Platon, *Banquet* 178b (trad. Lamb) ; Aristote, *Métaphysique* A 4, 984b (trad. Tredennick).
+- Pausanias, *Périégèse* IX, 27, 2 (trad. W. H. S. Jones).
+- Ovide, *Métamorphoses* I, 5-13 ; XIV, 404 (latin ; trad. Brookes More).
 
-- **Hésiode, *Théogonie*** (~VIIIe-VIIe s. av. J.-C.) — v. 116-122 (cosmogonie) et v. 700-745 (gouffre des Titans) — source fondatrice
-- **Hygin, *Fabulae* (Préface)** (Ier s. ap. J.-C.) — cosmogonie alternative : Chaos précède le Brouillard (*Caligo*), puis Nox, Dies, Erebus, Aether
-- **Cosmogonies orphiques** (fragments, VIe-IVe s. av. J.-C.) — l'Œuf cosmique issu du Chaos
-- **Platon, *Timée*** (360 av. J.-C.) — le *Chôra* comme résonance conceptuelle
-- **Aristophane, *Les Oiseaux*** (414 av. J.-C.) — parodie cosmogonique : « Au commencement étaient Chaos, Nuit, Érèbe noir et le vaste Tartare... »
+## 📖 Références consultées
 
----
+- van Dongen, E., « The “Kingship in Heaven”-Theme of the Hesiodic *Theogony* : Origin, Function, Composition », *Greek, Roman, and Byzantine Studies* 51, 2011, p. 180-201 (p. 181, n. 2 ; p. 195-196, n. 25).
+- Harrison, J. E., *Prolegomena to the Study of Greek Religion*, Cambridge, Cambridge University Press, 1903, chap. XII, « Orphic Cosmogony », p. 626-628.
 
-## 🌍 Parallèles mythologiques — lieux cosmiques transverses
-
-Chaos appartient à l'archétype du **vide / béance primordial** qui précède toute création. Le même archétype prend des formes distinctes selon les traditions :
-
-| Tradition | Équivalent | Nature |
-|---|---|---|
-| Égypte | [[NUN WIKI-NOTES\|NUN]] | Plénitude aquatique primordiale (vide fertile) |
-| Mésopotamie | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux douces souterraines primordiales |
-| Mésopotamie | [[TIAMAT - WIKI-NOTES\|Tiamat]] | Eaux salées (mer primordiale) |
-| Hébreux | *Tehom* (תְּהוֹם) | L'abîsse de Genèse 1:2 (*tohu-bohu*) |
-| Inde védique | *Asat* / vide originel | Le non-être précédant l'être (Rig-Véda X, 129) |
-| Gnose | [[ORPHAN LINKS LA SOURCE/BYTHOS\|Bythos]] | Profondeur abyssale valentinienne |
-| Nordique | *Ginnungagap* | Le gouffre béant avant les mondes |
-
-La distinction fondamentale entre Chaos grec et Nun égyptien est instructive : **Nun est plein** (eaux fertiles, potentiel débordant), **Chaos est vide** (béance, espace d'ouverture). L'un est plénitude indifférenciée, l'autre est vide béant — deux métaphores opposées pour décrire le même mystère : l'état avant la forme.
-
----
+**Fiabilité.** La fiche repose sur quatre mentions du nom dans la *Théogonie* et sur des textes antiques cités dans une traduction publiée. La traduction des *Oiseaux* de Perseus est une traduction anonyme, éditée par Oates et O'Neill (1938). Harrison (1903) est un jugement daté. L'étymologie du nom n'est pas documentée.
 
 ## 🔗 Connexions dans le vault
 
-**Fiches directement liées :**
-- [[LA SOURCE WIKI-NOTES]] — Chaos comme paradigme de la cosmogonie grecque dans le dossier LA SOURCE
-- [[LA SOURCE Analyse]] — Source 1 §1.1 : cosmogonies transverses selon Kern
-- [[NUN WIKI-NOTES|NUN]] — parallèle égyptien direct (béance vs plénitude)
-- [[APSU ABZÛ WIKI-NOTES]] — parallèle mésopotamien
-- [[TIAMAT - WIKI-NOTES]] — parallèle mésopotamien (eaux salées)
+- [[GAÏA WIKI-NOTES|Gaïa]] · [[NYX WIKI-NOTES|Nyx]] · [[ÉRÈBE WIKI-NOTES|Érèbe]] · [[TARTARE WIKI-NOTES|Tartare]] · [[ÉROS WIKI-NOTES|Éros]] · [[OURANOS WIKI-NOTES|Ouranos]] · [[HÉMÉRA WIKI-NOTES|Héméra]]
+- [[LES TITANS WIKI-NOTES|Les Titans]] · [[ZEUS WIKI-NOTES|Zeus]]
+- [[ALALU WIKI-NOTES|Alalu]] — van Dongen 2011, n. 25
+- [[HESIODE|Hésiode]] · [[ORPHEE]]
+- [[ORPHAN LINKS/EUROPE/GRECE/ÉTHER|Éther]] — fils d'Érèbe et de Nyx (Hésiode, v. 124)
+- [[LA SOURCE WIKI-NOTES|La Source]] · [[LA SOURCE Analyse]] — dossier des cosmogonies transverses
+- **Autres traditions dans le vault :** [[NUN WIKI-NOTES|Nun]] · [[APSÛ WIKI-NOTES|Apsû]] · [[ABZU WIKI-NOTES|Abzu]] · [[TIAMAT - WIKI-NOTES|Tiamat]] · [[BYTHOS WIKI-NOTES|Bythos]]
+- [[OCÉANOS WIKI-NOTES|Océanos]]
 
-**Lieux mythiques en dialogue :**
-- [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] — première manifestation émergent *avec* Chaos
-- [[ORPHAN LINKS LA SOURCE/BYTHOS\|Bythos]] — parallèle gnostique (abîsse valentinien)
+---
 
-**Fiches à créer :**
-- [[ORPHAN LINKS LA SOURCE/HESIODE\|HÉSIODE]] — auteur de la *Théogonie*, source première
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

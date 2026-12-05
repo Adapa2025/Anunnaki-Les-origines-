@@ -143,7 +143,7 @@ Quelques chercheurs suggèrent que Nibiru pourrait désigner :
 - Traductions personnelles de textes sumériens
 - Interprétation littérale de mythes comme récits historiques/scientifiques
 - Connexions entre mythologies (Sumer, Égypte, Mésoamérique)
-- Cylindre VA 243 (British Museum) : Interprétation d'un sceau comme "carte du système solaire"
+- Cylindre VA 243 (Vorderasiatisches Museum, Berlin) : Interprétation d'un sceau comme "carte du système solaire"
 
 ---
 
@@ -168,8 +168,8 @@ Les spécialistes de l'akkadien et du sumérien rejettent **unanimement** les th
 
 2. **Le cylindre VA 243**
    - Sitchin interprète une scène comme représentant le système solaire avec 12 planètes
-   - **Réalité :** Sceau montrant un dignitaire devant un dieu (probablement Shamash/soleil)
-   - Les "planètes" sont des **étoiles décoratives** (symbole de divinité), pas une carte astronomique
+   - **Description du musée** (Vorderasiatisches Museum, Berlin, inv. VA 00243, notice d'Anja Fügert) : un dieu sur un trône, en robe à volants, tient une charrue dans la main droite levée ; un dieu introducteur conduit par la main un fidèle qui porte un agneau ; entre eux, dans le haut de l'image, le symbole astral
+   - **Le symbole astral, deux lectures :** « une étoile entourée de points » pour le catalogue du musée ; « probablement onze planètes (dont la lune) tournant autour du soleil » pour la légende de l'agence photographique bpk / Art Resource
    - Aucun autre sceau mésopotamien ne représente le système solaire de cette façon
 
 3. **Absence de preuves astronomiques**
@@ -482,6 +482,11 @@ Face aux deux passages, Harmonyum propose la constitution de **CAL** — cellule
 - **Reiner, E. & Pingree, D.** (1975-2005). *Babylonian Planetary Omens* (4 volumes). Malibu.
 - **Lambert, W.G.** (2013). *Babylonian Creation Myths*. Eisenbrauns.
 
+### Le sceau VA 243
+
+- **Vorderasiatisches Museum, Berlin**, notice de l'objet VA 00243, « Einführungsszene » (Anja Fügert), museum-digital : https://smb.museum-digital.de/object/141860
+- **bpk Bildagentur / Art Resource**, légende de la photographie ART185905 (Jürgen Liepe)
+
 ### Critiques de Sitchin
 
 - **Heiser, M.S.** (2002-2021). Série d'articles sur www.sitchiniswrong.com
@@ -546,24 +551,27 @@ Face aux deux passages, Harmonyum propose la constitution de **CAL** — cellule
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 **Fiches existantes :**
+- [[ALALU WIKI-NOTES]] — Alalu, roi de Nibiru et découvreur de l'or sur Terre chez Sitchin (*The Lost Book of Enki*, 2002)
 - [[NIBIRU - Harmonyum Intégrale - Arnaud Meunier]]
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]]
--[[KACHINA WIKI-NOTES]]]
-- [[TIAMAT WIKI-NOTES]]
+- [[KACHINA WIKI-NOTES]]
+- [[TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]]
+- [[MARDOUK (DIEUX PLANÈTES) Analyse]] — Marduk comme astre (Dieux planètes)
+- [[NIBIRU Analyse#LE DISQUE AILÉ|Le disque ailé]] — le globe ailé comme représentation de Nibiru chez Sitchin (fiche Analyse)
 - [[NOE WIKI-NOTES]]
 - [[UTNAPISHTIM WIKI-NOTES]]
 - [[ZIUSUDRA WIKI-NOTES]]
 - [[DÉLUGE WIKI-NOTES]]
 
 **Fiches à créer (concepts mentionnés dans cette fiche) :**
-- [[ENUMA ELISH WIKI-NOTES]]
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ORPHAN LINKS/ENUMA ELISH|ENUMA ELISH WIKI-NOTES]]
 - [[MARDUK WIKI-NOTES]]
-- [[APSU WIKI-NOTES]]
+- [[APSÛ WIKI-NOTES|APSÛ WIKI-NOTES]]
 - [[ANUNNAKI WIKI-NOTES]]
-- [[MUL.APIN WIKI-NOTES]]
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ORPHAN LINKS/MUL APIN|MUL.APIN WIKI-NOTES]]
 - [[ZECHARIA SITCHIN WIKI-NOTES]]
 - [[CYLINDRE VA 243 WIKI-NOTES]]
 - [[PLANET NINE WIKI-NOTES]]
@@ -572,3 +580,7 @@ Face aux deux passages, Harmonyum propose la constitution de **CAL** — cellule
 - [[MARC CHAZAL - HARMONYUM]]
 
 **Ajout 18 juillet 2026 :** [[NIBIRU Analyse]] — fiche Analyse ouverte (données chiffrées sourcées, taille/masse notamment), à étoffer au fil des sessions.
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

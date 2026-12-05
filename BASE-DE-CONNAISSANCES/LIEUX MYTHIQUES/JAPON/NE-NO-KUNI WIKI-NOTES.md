@@ -63,7 +63,7 @@ Le lien principal entre Ne-no-Kuni et la mythologie japonaise est la figure de [
 
 Dans le récit de la visite d'Ōkuninushi, Ne-no-Kuni fonctionne comme un espace initiatique — un lieu où un héros vivant descend, subit des épreuves, et en ressort transformé ou consacré. Ce schéma est distinct du modèle "monde des morts inaccessible" de Yomi.
 
-Cette structure — descente aux enfers comme épreuve initiatique — est présente dans d'autres traditions : la descente d'[[ORPHAN LINKS/MESOPOTAMIE/INANNA|Inanna]] dans le [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] mésopotamien, la descente d'Orphée dans le [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|Royaume d'Hadès]], la descente de Baal dans le domaine de [[ORPHAN LINKS/MOYEN-ORIENT/CANAAN/MOT|Mot]] dans la tradition ougaritique.
+Cette structure — descente aux enfers comme épreuve initiatique — est présente dans d'autres traditions : la descente d'[[INANNA WIKI-NOTES|Inanna]] dans le [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] mésopotamien, la descente d'Orphée dans le [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|Royaume d'Hadès]], la descente de Baal dans le domaine de [[ORPHAN LINKS/MOYEN-ORIENT/CANAAN/MOT|Mot]] dans la tradition ougaritique.
 
 ---
 
@@ -84,6 +84,10 @@ Cette structure — descente aux enfers comme épreuve initiatique — est prés
 - [[ORPHAN LINKS/JAPON/OKUNINUSHI|ŌKUNINUSHI]] — héros qui descend vivant dans Ne-no-Kuni et en ressort consacré
 - [[ORPHAN LINKS/JAPON/SUSERIHIME|SUSERIHIME]] — fille de Susanoo dans Ne-no-Kuni, aide Ōkuninushi à survivre aux épreuves
 - [[ORPHAN LINKS/JAPON/AMA-NO-IWATO|AMA-NO-IWATO]] — grotte céleste où Amaterasu se retire après la visite de Susanoo
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente d'une divinité vivante (Inanna)
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : descente d'un vivant comme épreuve (Orphée, Héraclès)
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente d'une divinité vivante (Inanna)
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : descente d'un vivant comme épreuve (Orphée, Héraclès)
 - [[ORPHAN LINKS/MOYEN-ORIENT/CANAAN/MOT|MOT]] — parallèle structural : descente de Baal dans le domaine de la mort (Ougarit)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

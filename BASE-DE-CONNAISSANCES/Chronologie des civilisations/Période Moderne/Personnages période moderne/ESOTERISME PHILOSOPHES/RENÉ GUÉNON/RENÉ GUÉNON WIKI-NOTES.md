@@ -156,5 +156,10 @@ Des historiens des religions ont subi son influence, parfois sans le citer : **M
 - [[ORPHAN LINKS/LIVRE D'HENOCH/METATRON|METATRON]] et [[KABBALE WIKI-NOTES]] — la Shekinah et Metatron dans *Le Roi du Monde*
 - [[HYPERBOREE WIKI-NOTES]] — le foyer polaire de la Tradition primordiale
 - [[LA CROIX WIKI-NOTES]] — *Le Symbolisme de la Croix* (1931)
-- [[ÉTOILE DE DAVID WIKI-NOTES]], [[SALOMON WIKI-NOTES]] et [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/SCEAU DE SALOMON|SCEAU DE SALOMON]] — le sceau de Salomon, symbole de l'analogie
+- [[ÉTOILE DE DAVID WIKI-NOTES]], [[SALOMON WIKI-NOTES]] et [[SCEAU DE SALOMON WIKI-NOTES|SCEAU DE SALOMON]] — le sceau de Salomon, symbole de l'analogie
 - [[DIVINE COMEDIE DANTE WIKI-NOTES]], [[ORPHAN LINKS/EUROPE/CHRISTIANISME MEDIEVAL/DANTE ALIGHIERI|DANTE ALIGHIERI]] et [[LES TEMPLIERS WIKI-NOTES]] — *L'Ésotérisme de Dante* (1925), qui rattache Dante aux Fidèles d'Amour et à l'ordre du Temple
+- [[LANGUE DES OISEAUX Analyse]] — son article « La Langue des Oiseaux » (*Le Voile d'Isis*, 1931)
+- [[MELCHISÉDECH WIKI-NOTES|MELCHISÉDECH]] — Melki-Tsedeq, chapitre VI de *Le Roi du monde*
+- [[MELCHISÉDECH Analyse]] — le chapitre VI de *Le Roi du monde* lu en détail
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

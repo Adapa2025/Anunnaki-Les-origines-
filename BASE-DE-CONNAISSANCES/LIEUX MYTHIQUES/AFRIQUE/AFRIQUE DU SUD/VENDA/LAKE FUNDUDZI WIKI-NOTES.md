@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, afrique-du-sud, venda, lac-sacre, python
 
 ## 📍 Identification
 
-**Lake Fundudzi** (Tshivenda : *Fundudzi* — "profondeur" ou "bassin sacré") est le seul lac naturel intérieur d'Afrique australe — et le **lieu sacré central de la cosmologie Venda** (province du Limpopo, Afrique du Sud). C'est à la fois un lieu géographique réel, le domaine du **Python Blanc** (dieu de la fertilité), la résidence des **ancêtres royaux Venda**, et le portail principal entre le monde des vivants et le monde des esprits.
+**Lake Fundudzi** (Tshivenda : *Fundudzi* — "profondeur" ou "bassin sacré") est le seul lac naturel intérieur d'Afrique australe — et le **lieu sacré central de la cosmologie Venda** (province du Limpopo, Afrique du Sud). C'est à la fois un lieu géographique réel, le domaine du **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/VENDA/PYTHON BLANC (VENDA)|Python Blanc]]** (dieu de la fertilité), la résidence des **ancêtres royaux Venda**, et le portail principal entre le monde des vivants et le monde des esprits.
 
 **Aire culturelle :** Peuple Venda (Limpopo, Afrique du Sud, frontière Zimbabwe), particulièrement le clan **Vhatavhatsindi** ("Peuple du Bassin"), gardiens héréditaires du lac. La culture Venda est décrite comme une "culture composite" intégrant des éléments d'Afrique orientale, centrale, nguni et sotho — héritière du Royaume de Mapungubwe (IXe siècle) et du Grand Zimbabwe.
 
@@ -86,7 +86,7 @@ L'accès à Fundudzi est strictement réglementé — seul le Chef Ntsandeni Net
 - Ne jamais nager sans permission — les esprits se mettent en colère
 - Ne jamais jeter de déchets dans la rivière — les esprits les rejettent sur la rive la nuit
 
-**Les Zwidutwane** — sprites des eaux :
+**Les [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/VENDA/ZWIDUTWANE|Zwidutwane]]** — sprites des eaux :
 - Esprits aquatiques qui vivent au fond des cascades
 - Offrandes de nourriture leur sont apportées régulièrement
 - Chaque source d'eau est associée au dieu-python — *"ils associent chaque source d'eau à ce dieu"*
@@ -128,7 +128,7 @@ La culture Venda trouve ses racines dans le **Royaume de Mapungubwe** (IXe-XIIIe
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DZIVAGURU WIKI-NOTES\|DZIVAGURU]] | Shona | Bassin sacré gardé par une prêtresse, python/serpent divin |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/PHANSI WIKI-NOTES\|PHANSI]] | Zulu | Eaux comme portail vers le monde des ancêtres |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE CENTRALE/KONGO/KALUNGA WIKI-NOTES\|KALUNGA]] | Kongo | Eau comme frontière et résidence des ancêtres |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Bassin d'eau souterrain, demeure divine, non-visible |
+| [[ABZU WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Bassin d'eau souterrain, demeure divine, non-visible |
 
 **Spécificités de Fundudzi :**
 1. **Seul lac naturel intérieur d'Afrique australe** — unicité géographique qui renforce le statut sacré
@@ -146,7 +146,7 @@ La culture Venda trouve ses racines dans le **Royaume de Mapungubwe** (IXe-XIIIe
 
 **Bassins primordiaux parallèles :**
 
-[[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]]
+[[ABZU WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]]
 
 **Figures associées :**
 

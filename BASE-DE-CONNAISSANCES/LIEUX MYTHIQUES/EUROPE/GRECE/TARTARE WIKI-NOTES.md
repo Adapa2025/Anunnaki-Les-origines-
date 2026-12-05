@@ -76,7 +76,7 @@ Le Tartare est rarement représenté iconographiquement — son caractère abyss
 | Tradition | Équivalent | Nature |
 |---|---|---|
 | Mésopotamie | **Kur** / **Irkalla** | Le monde souterrain profond, séjour des morts |
-| Mésopotamie | **Abzû** ([[APSU ABZÛ WIKI-NOTES\|Apsû]]) | Eaux souterraines profondes, sous la terre |
+| Mésopotamie | **Abzû** ([[ABZU WIKI-NOTES\|Apsû]]) | Eaux souterraines profondes, sous la terre |
 | Hébreux | **Sheol** / **Abaddon** | Gouffre souterrain des morts, « lieu de destruction » |
 | Nordique | **Niflheim** / **Hel** | Monde froid souterrain, gouffre de glace primordial |
 | Nordique | **Ginnungagap** | Le vide abyssal avant la création |
@@ -91,7 +91,7 @@ Le Tartare est rarement représenté iconographiquement — son caractère abyss
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — co-émergent primordial chez Hésiode
 - [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAÏA]] — mère de Typhon avec Tartare, co-émergente
 - [[LA SOURCE WIKI-NOTES]] — cosmogonies transverses, pôle inférieur
-- [[APSU ABZÛ WIKI-NOTES]] — parallèle mésopotamien
+- [[ABZU WIKI-NOTES]] — parallèle mésopotamien
 - [[ERESHKIGAL WIKI-NOTES]] — déesse des Enfers mésopotamiens
 - [[TIAMAT - WIKI-NOTES]] — parallèle mésopotamien (chaos primordial)
 
@@ -100,3 +100,9 @@ Le Tartare est rarement représenté iconographiquement — son caractère abyss
 
 **Fiches à créer :**
 - [[TYPHON WIKI-NOTES|TYPHON WIKI-NOTES]] — fils de Gaïa et Tartare, dernier monstre cosmique
+- [[ZEUS WIKI-NOTES|Zeus]] — Titans enfermés (Apollodore I, 2, 1)
+- [[HADÈS WIKI-NOTES|Hadès]] — demeure d'Hadès, Hésiode v. 767-774
+- [[GAÏA WIKI-NOTES|Gaïa]] — la Terre enfante Typhée « de l'amour du Tartare » (Hésiode v. 820-822) ; [[ÉROS WIKI-NOTES|Éros]] — nommé après le Tartare (Hésiode v. 116-122)
+- [[NYX WIKI-NOTES|Nyx]] — sa demeure près du Tartare (Hésiode v. 744-766) ; [[CHAOS PRIMORDIAL WIKI-NOTES|Chaos]] — « beyond gloomy Chaos » (v. 814)
+- [[OCÉANOS WIKI-NOTES|Océanos]] · [[HYPÉRION WIKI-NOTES|Hypérion]] · [[JAPET WIKI-NOTES|Japet]] · [[RHÉA WIKI-NOTES|Rhéa]]
+- [[PROMÉTHÉE WIKI-NOTES|Prométhée]] · [[ATLAS WIKI-NOTES|Atlas]]

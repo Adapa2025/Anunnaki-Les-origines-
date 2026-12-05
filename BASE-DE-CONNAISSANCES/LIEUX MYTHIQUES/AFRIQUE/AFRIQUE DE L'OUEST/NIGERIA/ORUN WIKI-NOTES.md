@@ -50,9 +50,9 @@ Cette image n'est pas métaphorique — les calebasses sont des objets rituels s
 - Deux catégories :
   - **Irunmọlẹ** — êtres primordiaux divins, existant depuis le début du monde, envoyés par Olodumare avec des missions spécifiques. Obatala est le plus ancien
   - **Orishas humanisés** — mortels aux pouvoirs mystiques, déifiés après leur mort (Shango, Oduduwa dans certaines versions)
-- Chaque Orisha gouverne un domaine naturel ou humain : fer et guerre (Ogoun), tonnerre (Shango), eaux douces (Oshun), mer (Yemoja/Olokun), divination (Orunmila)
+- Chaque Orisha gouverne un domaine naturel ou humain : fer et guerre (Ogoun), tonnerre (Shango), eaux douces (Oshun), mer (Yemoja/Olokun), divination ([[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/NIGERIA/ORUNMILA|Orunmila]])
 
-**Iya Nla** — "la Grande Mère" — est le principe féminin primordial d'Orun, identifiée à Odù et Oduduwa dans certaines traditions : la *"Mère de Toutes Choses, y compris des divinités"* (Lawal). Force créatrice antérieure aux Orishas.
+**[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/NIGERIA/IYA NLA|Iya Nla]]** — "la Grande Mère" — est le principe féminin primordial d'Orun, identifiée à Odù et Oduduwa dans certaines traditions : la *"Mère de Toutes Choses, y compris des divinités"* (Lawal). Force créatrice antérieure aux Orishas.
 
 ---
 
@@ -61,7 +61,7 @@ Cette image n'est pas métaphorique — les calebasses sont des objets rituels s
 Le mythe central de la cosmogonie yoruba est la **descente d'Orun vers Ayé** via une chaîne d'or — acte de création du monde physique.
 
 **Version 1 (Obatala)** :
-Olodumare charge Obatala (*"Roi du Tissu Blanc"*) de créer la terre. Il reçoit une chaîne d'or, une coquille d'escargot remplie de sable sacré, une poule blanche et un chat noir. Il accroche la chaîne à un coin du ciel et descend **sept jours** jusqu'à l'extrémité. En dessous — l'océan primordial (*Olokun*). Sur instruction d'Orunmila (devin), il verse le sable sur les eaux : la poule le gratte et l'étend — les collines et vallées se forment. Il pose le pied sur cette terre et la nomme **Ife** (*"lieu qui divise les eaux"*). Il façonne ensuite les premiers humains avec de l'argile.
+Olodumare charge Obatala (*"Roi du Tissu Blanc"*) de créer la terre. Il reçoit une chaîne d'or, une coquille d'escargot remplie de sable sacré, une poule blanche et un chat noir. Il accroche la chaîne à un coin du ciel et descend **sept jours** jusqu'à l'extrémité. En dessous — l'océan primordial (*[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/NIGERIA/OLOKUN|Olokun]]*). Sur instruction d'Orunmila (devin), il verse le sable sur les eaux : la poule le gratte et l'étend — les collines et vallées se forment. Il pose le pied sur cette terre et la nomme **Ife** (*"lieu qui divise les eaux"*). Il façonne ensuite les premiers humains avec de l'argile.
 
 **Version 2 (Oduduwa)** :
 Obatala, en chemin, boit du vin de palme et s'endort. Olodumare envoie Oduduwa récupérer sa mission. Oduduwa descend la chaîne de fer avec une calebasse de sable et une poule à cinq doigts. Le sable versé sur les eaux primordiales forme une butte (*Oke Ora*) — première terre. Oduduwa devient le premier roi d'Ile-Ife.
@@ -125,7 +125,7 @@ Cette structure — ciel spirituel au-dessus / eaux primordiales en dessous / cr
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES\|NUN]] | Égyptien | Eaux primordiales sous le ciel créateur — même structure |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Abîme aquatique + dieux du ciel = création par séparation |
+| [[APSÛ WIKI-NOTES\|APSU]] · [[ABZU WIKI-NOTES\|ABZÛ]] | Sumérien | Abîme aquatique + dieux du ciel = création par séparation |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES\|TEHOM]] | Hébreu | Chaos aquatique primordial, Elohim au-dessus — Genèse 1:2 |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Nordique | Vide primordial entre ciel et abîme, création par descente |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE CENTRALE/KONGO/KALUNGA WIKI-NOTES\|KALUNGA]] | Kongo | Frontière ciel/monde des ancêtres — même dualité cosmique |
@@ -143,8 +143,12 @@ Cette structure — ciel spirituel au-dessus / eaux primordiales en dessous / cr
 
 **Ciels primordials et eaux sous-jacentes :**
 
-[[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]]
+[[APSÛ WIKI-NOTES|APSU]] · [[ABZU WIKI-NOTES|ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]]
 
 **Figures associées :**
 
 OLODUMARE · OBATALA · ODUDUWA · ORUNMILA · OLOKUN · IYA NLA · ORISHAS · EGUNGUN
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -284,6 +284,6 @@ La fenêtre entre le 1er passage (~2027) et le 2ème (~2034) est d'environ 7 ans
 - [[PIERO SAN GIORGIO WIKI-NOTES]]
 - [[VOL WEST WIKI-NOTES]]
 - [[CAL - Communautés Altruistes Locales - Analyse]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]]
 - [[AFTERTIME - Monde d'après - Analyse]]

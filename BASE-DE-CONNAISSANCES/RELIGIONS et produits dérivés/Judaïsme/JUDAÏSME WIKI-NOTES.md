@@ -141,6 +141,7 @@ Population mondiale estimée : ~15 millions (2024), dont ~7 millions en Israël 
 Le judaïsme a engendré ou profondément influencé : le christianisme, l'islam, et indirectement toute la civilisation occidentale. Les concepts abrahamiques (monothéisme strict, Alliance, prophétisme, eschatologie, Messie) sont le substrat commun de ces trois traditions.
 
 Influence du zoroastrisme perse sur le judaïsme du Second Temple : dualisme bien/mal, anges et démons nommés, résurrection des morts, jugement dernier — éléments absents ou mineurs dans le yahvisme archaïque, attestés après l'exil babylonien (539–332 av. J.-C.). Voir : [[ZOROASTRISME WIKI-NOTES]].
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — *ṭebilah* et *mikveh*.
 
 ---
 
@@ -154,3 +155,4 @@ Influence du zoroastrisme perse sur le judaïsme du Second Temple : dualisme bie
 - [[FRANKISME WIKI-NOTES]] — dérivé antinomiste XVIIIe s.
 - [[HASSIDISME WIKI-NOTES]] — mouvement mystique XVIIIe s.
 - [[ZOROASTRISME WIKI-NOTES]] — influence perse sur le judaïsme du Second Temple
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — déportations de 597 et 587 av. J.-C., naissance de la diaspora et du judaïsme du Second Temple

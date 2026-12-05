@@ -1,6 +1,6 @@
 ﻿<span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
-# LA CROIX — WIKIPEDIA
+# LA CROIX
 
 ## Définition et étymologie
 
@@ -68,7 +68,7 @@ Dans l'astrologie et l'astronomie grecques héritières de la tradition babyloni
 
 L'Égypte ancienne offre plusieurs formes de croix à haute valeur symbolique.
 
-**L'ankh** (☥) est la forme la plus célèbre : croix à bras égaux surmontée d'une boucle. Il désigne la vie, et plus précisément la vie éternelle. C'est l'attribut principal des dieux, du pharaon, et de la déesse [[HATOR WIKI-NOTES]] notamment dans ses représentations liées à la fertilité et à la protection.
+**L'ankh** (☥) est la forme la plus célèbre : croix à bras égaux surmontée d'une boucle. Il désigne la vie, et plus précisément la vie éternelle. C'est l'attribut principal des dieux, du pharaon, et de la déesse[[HATHOR WIKI-NOTES]]] notamment dans ses représentations liées à la fertilité et à la protection.
 
 **Le djed** est un pilier à barres horizontales multiples, souvent interprété comme la colonne vertébrale d'Osiris. Il symbolise la stabilité et la permanence.
 
@@ -157,3 +157,15 @@ La recherche contemporaine distingue plusieurs couches chronologiques dans l'his
 5. **Moyen Âge** : développement exponentiel des variantes héraldiques et liturgiques.
 
 6. **XIXe–XXe siècle** : redécouverte archéologique des origines pré-chrétiennes, récupération par les mouvements occultistes et nationalistes, réinterprétation ésotérique globale.
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[LA CROIX synthèse]] — la fiche Synthèse du symbole
+- [[ÉTOILE DE DAVID WIKI-NOTES]] — autre symbole majeur du dossier LES SYMBOLES
+- [[SCEAU DE SALOMON WIKI-NOTES]] — autre figure géométrique lue par Éliphas Lévi
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[ALPHA ET OMÉGA WIKI-NOTES|ALPHA ET OMÉGA]] : l'alpha et l'oméga sous les bras de la croix, sur le cierge pascal.
+- [[MONOGRAMMES DU CHRIST WIKI-NOTES|MONOGRAMMES DU CHRIST]] : le staurogramme (tau-rho), le Chi-Rho et le labarum.

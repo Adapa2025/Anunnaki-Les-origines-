@@ -31,7 +31,7 @@ La Terra Australis naît de deux arguments théoriques distincts, hérités de l
 
 Aristote pose dans ses *Météorologiques* que la Terre est une sphère et que les zones climatiques de l'hémisphère nord doivent avoir un **symétrique** dans l'hémisphère sud. Les terres tempérées habitées du nord (*oikoumène*) impliquent logiquement des terres tempérées habitées au sud — par symétrie cosmique. Ce raisonnement est purement déductif : aucun navigateur n'a vu ces terres australes, mais la logique de l'équilibre sphérique les exige.
 
-**Ptolémée** (*Géographie*, IIe siècle ap. J.-C.) développe et cartographie cette intuition : il représente l'Afrique sans limite méridionale — le continent se prolongerait vers le sud jusqu'au pôle et rejoindrait l'Asie, enfermant l'océan Indien dans un bassin fermé. Sa *Géographie*, redécouverte et diffusée en Europe à la Renaissance, ancre définitivement la Terra Australis dans l'imaginaire cartographique.
+**Ptolémée** (*[[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/PTOLEMEE GEOGRAPHIE|Géographie]]*, IIe siècle ap. J.-C.) développe et cartographie cette intuition : il représente l'Afrique sans limite méridionale — le continent se prolongerait vers le sud jusqu'au pôle et rejoindrait l'Asie, enfermant l'océan Indien dans un bassin fermé. Sa *Géographie*, redécouverte et diffusée en Europe à la Renaissance, ancre définitivement la Terra Australis dans l'imaginaire cartographique.
 
 ### Théorie des isthmes — L'équilibre des masses
 
@@ -49,7 +49,7 @@ La Terra Australis est un objet cartographique avant d'être un objet d'explorat
 
 **1520 — Johann Schöner :** mappemonde situant une *Terra Australis* de part et d'autre du détroit de Magellan. Ses contours évoquent à la fois l'Antarctique et l'Australie — intuition géographique remarquable, sans aucune base empirique.
 
-**1570 — Abraham Ortelius**, *Theatrum Orbis Terrarum* : atlas de référence de la Renaissance. La Terra Australis y occupe un tiers de la surface du globe — masse continentale gigantesque dont la côte part du sud du détroit de Magellan, monte en direction du Pacifique, englobe l'Australie, la Nouvelle-Zélande, la Nouvelle-Guinée, et se referme vers l'Afrique du Sud. C'est la représentation la plus expansive et la plus influente. Cet atlas circule largement en Angleterre, alimentant les rêves d'explorateurs et de marchands.
+**1570 — Abraham [[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/ORTELIUS|Ortelius]]**, *Theatrum Orbis Terrarum* : atlas de référence de la Renaissance. La Terra Australis y occupe un tiers de la surface du globe — masse continentale gigantesque dont la côte part du sud du détroit de Magellan, monte en direction du Pacifique, englobe l'Australie, la Nouvelle-Zélande, la Nouvelle-Guinée, et se referme vers l'Afrique du Sud. C'est la représentation la plus expansive et la plus influente. Cet atlas circule largement en Angleterre, alimentant les rêves d'explorateurs et de marchands.
 
 **1569/1587 — Gerardus Mercator** puis son fils Rumold : la projection Mercator révolutionne la cartographie. La Terra Australis y figure toujours comme masse continentale imposante au sud — représentation qui sera copiée dans toute l'Europe pendant un siècle.
 
@@ -71,7 +71,7 @@ La Terra Australis se rétrécit à chaque grand voyage — mais résiste. Chaqu
 
 **1738-1739 — Bouvet de Lozier :** officier français de la Compagnie des Indes, part de Lorient avec deux navires pour trouver la Terra Australis. Il aperçoit une côte enneigée dans l'Atlantique Sud — il croit avoir trouvé le continent. Il s'agit d'une minuscule île volcanique couverte de glace, aujourd'hui **Île Bouvet** — l'île la plus isolée du monde (à 2 600 km des côtes les plus proches). Le continent se dérobe encore.
 
-**1769-1773 — James Cook, première et deuxième expéditions :**
+**1769-1773 — [[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/JAMES COOK|James Cook]], première et deuxième expéditions :**
 
 *Première expédition (1769-1771) :* Cook cartographie intégralement les côtes de la Nouvelle-Zélande — deux îles distinctes, non un promontoire continental. Il explore les côtes orientales de l'Australie. Ces découvertes réduisent drastiquement l'espace où la Terra Australis pourrait se trouver.
 
@@ -122,9 +122,9 @@ La Terra Australis est un cas d'école en histoire des sciences et en épistémo
 | Lieu | Nature | Trait commun |
 |------|--------|--------------|
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE DU SUD/ELDORADO WIKI-NOTES|EL DORADO]] | Cité d'or imaginaire | Fantasme géographique cherché activement, recule à mesure qu'on l'approche |
-| [[LIEUX MYTHIQUES/EUROPE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] | Île-continent engloutie | Continent imaginaire avec une géographie précise, cherché sans être trouvé |
-| [[LIEUX MYTHIQUES/EUROPE/THULE WIKI-NOTES|THULE]] | Île hyperboréenne | Terre mythique aux marges de l'oikoumène, repoussée vers le nord à mesure que les navigateurs avancent |
-| [[LIEUX MYTHIQUES/MOYEN-ORIENT/OPHIR WIKI-NOTES|OPHIR]] | Pays de l'or de Salomon | Absorbé dans la Terra Australis par les cartographes du XVIe siècle |
+| [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] | Île-continent engloutie | Continent imaginaire avec une géographie précise, cherché sans être trouvé |
+| [[ORPHAN LINKS/GRAND NORD/THULE|THULE]] | Île hyperboréenne | Terre mythique aux marges de l'oikoumène, repoussée vers le nord à mesure que les navigateurs avancent |
+| [[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/OPHIR|OPHIR]] | Pays de l'or de Salomon | Absorbé dans la Terra Australis par les cartographes du XVIe siècle |
 
 **Spécificités de la Terra Australis :**
 
@@ -139,11 +139,11 @@ La Terra Australis est un cas d'école en histoire des sciences et en épistémo
 
 **Lieux mythiques géographiques comparables :**
 
-[[LIEUX MYTHIQUES/EUROPE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[LIEUX MYTHIQUES/EUROPE/THULE WIKI-NOTES|THULE]] · [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE DU SUD/ELDORADO WIKI-NOTES|EL DORADO]]
+[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[ORPHAN LINKS/GRAND NORD/THULE|THULE]] · [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE DU SUD/ELDORADO WIKI-NOTES|EL DORADO]]
 
 **Connexions bibliques absorbées :**
 
-[[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/OPHIR|OPHIR]] · [[BIBLE/PERSONNAGES BIBLIQUES/SALOMON/SALOMON WIKI-NOTES|SALOMON]]
+[[ORPHAN LINKS/OCEANIE/TERRA AUSTRALIS/OPHIR|OPHIR]] · [[SALOMON WIKI-NOTES|SALOMON]]
 
 **Océanie — continent réel découvert lors de la même quête :**
 

@@ -4,7 +4,7 @@
 **Créé :** 6 avril 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 **Vault :** Base de Connaissances — LES SYMBOLES
-**Liens :** [[ÉTOILE DE DAVID WIKI-NOTES]] · [[1 Mer-Ki-Va WIKI-NOTES]] · [[ODIN - Saga complète Harmonyum - Analyse]]
+**Liens :** [[ÉTOILE DE DAVID WIKI-NOTES]] · [[1 Mer-Ki-Va WIKI-NOTES]] · [[ODIN - Saga complète Harmonyum - Analyse]] · [[SCEAU DE SALOMON WIKI-NOTES]] · [[SCEAU DE SALOMON Analyse]]
 
 ---
 

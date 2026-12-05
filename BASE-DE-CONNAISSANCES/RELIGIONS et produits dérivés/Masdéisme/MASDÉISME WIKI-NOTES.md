@@ -101,3 +101,4 @@ L'influence du mazdéisme sur le judaïsme du Second Temple, le christianisme et
 ## 🔗 Connexions dans le vault
 
 - [[ZOROASTRISME WIKI-NOTES]] — forme réformée et prophétique du mazdéisme (Zarathoustra)
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — contact des exilés juifs avec le monde iranien, de l'exil à la domination perse

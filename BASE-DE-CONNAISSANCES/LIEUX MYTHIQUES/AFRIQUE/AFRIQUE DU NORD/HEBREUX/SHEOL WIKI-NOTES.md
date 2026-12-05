@@ -41,7 +41,7 @@ Le Sheol illustre une **évolution théologique majeure** au sein du judaïsme :
 
 **Période monarchique (~X-VIe s. av. J.-C.)** : Sheol = séjour universel et définitif, sans rétribution. Vision proche de KUR mésopotamien et de Huangquan chinois.
 
-**Période perse (~Ve-IVe s. av. J.-C.)** : sous influence zoroastrienne ([[AHURA MAZDA|Ahura Mazda]], dualisme bien/mal), émergence d'idées de rétribution post-mortem.
+**Période perse (~Ve-IVe s. av. J.-C.)** : sous influence zoroastrienne ([[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|Ahura Mazda]], dualisme bien/mal), émergence d'idées de rétribution post-mortem.
 
 **Période hellénistique (~IIIe-Ier s. av. J.-C.)** : le Sheol se subdivise en zones (bons vs mauvais) dans certains textes apocryphes. *1 Hénoch* décrit quatre cavités dans le Sheol selon la vertu des morts.
 
@@ -84,5 +84,5 @@ Le Sheol, KUR, Huangquan et les Asphôdèles constituent un groupe remarquableme
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec
 - [[HELHEIM WIKI-NOTES|HELHEIM]] — parallèle nordique
 - [[ADLIVUN WIKI-NOTES|ADLIVUN]] — parallèle inuit
-- [[AHURA MAZDA|AHURA MAZDA]] — influence zoroastrienne sur l'évolution du Sheol vers la rétribution
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — influence zoroastrienne sur l'évolution du Sheol vers la rétribution
 - [[NEPHILIM WIKI-NOTES|NEPHILIM]] — les Nephilim et leur rapport à la mort dans les traditions connexes

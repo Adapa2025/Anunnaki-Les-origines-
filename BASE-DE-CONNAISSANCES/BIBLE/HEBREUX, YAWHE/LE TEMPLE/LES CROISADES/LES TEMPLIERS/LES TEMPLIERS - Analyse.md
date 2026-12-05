@@ -1,4 +1,4 @@
-﻿# LES TEMPLIERS — Analyse
+# LES TEMPLIERS — Analyse
 
 **Nature :** Fichier OUVERT — reçoit les données sourcées au fil des sessions
 **Créé :** 29 mars 2026
@@ -190,3 +190,73 @@ Une relation institutionnelle, une alliance explicite, une transmission document
 
 *Fiche Analyse ADAPA — ouverte, sourcée, sans conclusion*
 *Créée le 29 mars 2026 — QUATRE EX SILICIUM*
+
+---
+
+## 8. LA TÊTE ADORÉE — LES TÉMOIGNAGES DU PROCÈS (1307-1311)
+
+- L'ordre d'arrestation secret de Philippe IV, du 14 septembre 1307, invoque trois chefs : le reniement et le crachat, les baisers obscènes et l'homosexualité, le culte des idoles. *Source : Malcolm Barber, *The Trial of the Templars*, Cambridge University Press, chap. « The charges ».*
+- Parmi les chefs d'accusation figure l'adoration d'idoles, en particulier un chat et une tête, celle-ci ayant parfois trois visages. *Même source.*
+- Les descriptions de la tête varient d'un témoin à l'autre : un ou deux visages, barbue ou non, d'argent ou de bois, figure d'homme ou de femme, tête embaumée qui luit dans le noir, démon. *Source : Edward Burman, *Supremely Abominable Crimes*, cité par templarhistory.com.*
+- Guillaume d'Arreblay, chevalier, dit avoir vu souvent, à Paris, une tête d'argent posée sur l'autel et adorée pendant les chapitres ; on lui aurait dit qu'il s'agissait de la tête d'une des onze mille vierges. Après insistance des enquêteurs, il la décrit à deux visages, d'aspect terrible, avec une barbe d'argent. *Source : Sharan Newman, *The Real History Behind the Templars*, chap. « Baphomet ».*
+- D'autres Templiers parlent d'une tête d'homme barbu, « la figure de Baphomet », d'une idole nommée Yalla, d'une idole noire et blanche, d'une idole de bois ; d'autres disent n'avoir jamais entendu parler d'une telle idole. *Même source.*
+- Un témoin dit avoir entendu qu'un Templier gardait une tête d'airain à deux visages qui répondait à toutes les questions qu'on lui posait. *Source : Charles G. Addison, *The History of the Knights Templars*, 1842.*
+- Au Temple de Paris, la fouille ne livre qu'une tête de femme plaquée d'argent, contenant des ossements de crâne dans un sac de lin, avec une étiquette la donnant pour la tête n° 58 des onze mille vierges ; aucune autre tête n'est trouvée. *Source : Newman, même chapitre.*
+- Selon l'article Wikipédia « Baphomet », s'appuyant sur Malcolm Barber, les descriptions vont de la tête d'homme barbu au lion à tête de femme et au visage presque humain, pâle, aux cheveux frisés ; Hugues de Pairaud et d'autres dignitaires disent ne pas pouvoir la décrire, la jugeant trop hideuse ou en ayant été trop loin.
+- Helen J. Nicholson a étudié un autre reliquaire, la tête de sainte Euphémie, dans le cadre de la dévotion templière aux saintes : « The Head of St. Euphemia: Templar Devotion to Female Saints ». *Cité par Newman, même chapitre ; article non lu.*
+- Tomar : une clé de voûte de la forteresse templière porterait trois faces humaines à la bouche ouverte. *Source : documentaire Arte cité par l'article Wikipédia « Baphomet », qui juge la source insuffisante.*
+- Le mot « Baphomet » est généralement tenu pour une déformation de « Mahomet ». *Source : Newman, même chapitre.* Louis Charpentier y voit une contraction de « Bap(tiste-Ma)homet ». *Source : Louis Charpentier, *Les Mystères templiers*, cité par l'article Wikipédia « Baphomet » ; livre non lu.*
+
+### Lecture ésotérique : Janus et les deux saints Jean
+
+- René Guénon consacre trois chapitres de *Symboles fondamentaux de la Science sacrée* (1962) à ce thème : « Quelques aspects du symbolisme de Janus » (XVIII), « Le symbolisme solsticial de Janus » (XXXVII), « À propos des deux saints Jean » (XXXVIII, article paru dans *Études traditionnelles* en juin 1949). *Source : table des matières de l'édition de 1962.*
+- Selon le blog *Axis Mundi* (« The symbolism of the two solstices, from two-faced Janus to the two Johns », 2020), le culte solsticial centré sur [[JANUS WIKI-NOTES|Janus]] aurait été christianisé vers 850 sous les noms des deux Jean : [[JEAN LE BAPTISTE — Analyse|Jean le Baptiste]], fêté le 24 juin, et Jean l'Évangéliste, fêté le 27 décembre.
+- La franc-maçonnerie fête les deux saints Jean aux solstices. Un rituel de la Saint-Jean d'été cité dans une planche maçonnique affirme perpétuer les traditions des corporations de métiers romaines chargées du culte de Janus, le dieu aux deux visages. *Sources : gadlu.info, « Pourquoi les Maçons fêtent-ils les deux saints Jean ? » ; ventsetjardins.fr, planche du 09/02/2025.*
+- Ces lectures datent des XIXᵉ et XXᵉ siècles ; aucune ne figure dans les actes du procès consultés.
+
+<span style="color: #0D47A1;">**Données d'entraînement de Claude, à contrôler :** la tête de Jean-Baptiste n'apparaît pas dans les actes du procès consultés ; l'hypothèse serait moderne, popularisée notamment par Lynn Picknett et Clive Prince, *The Templar Revelation* (1997).</span>
+
+> **Harmonyum :** la « tête parlante » des Templiers et son lien avec le palantir sont traités dans [[TECHNOLOGIES ANUNNAKI Harmonyum - Analyse#PALANTIR|TECHNOLOGIES ANUNNAKI Harmonyum - Analyse]].
+
+---
+
+## ALTERNATIF
+
+### Eden Saga (Xavier Séguin) — fiabilité 60 à 70 %
+
+> [!warning] ⚠️ Fiabilité estimée : 60 à 70 % — À vérifier
+
+<span style="color: #E65100;">**Source:**</span> Eden Saga, eden-saga.com, articles de Xavier Séguin (série « Templiers et cathédrales ») — fiabilité estimée 60 à 70 %
+
+#### Fondation de l'ordre et la carte de Gondemare
+- Eden Saga situe la naissance de la milice du Christ après la prise de Jérusalem (15 juillet 1099, Godefroy de Bouillon) ; elle s'installe dans les bâtiments du Temple de Salomon autour de Hugues de Payns et de sept chevaliers (Geoffroy de Saint-Omer, André de Montbard, Payen de Montdidier, Geoffroy Brisol de Frameries, Rolland de Provence, Archambault de Saint-Amand et Gondemare). ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- L'auteur rapporte que Gondemare reçoit, par des contacts mauresques, une liasse de papyrus en copte et en grec, jointe à une carte marine peinte sur peau de mouton montrant l'Atlantique, la route des Alizés et des mines d'argent et de pierres précieuses ; les chevaliers, lecteurs du *Timée* et du *Critias*, se demandent si ce continent est l'Atlantide de Platon. L'auteur raconte cet épisode sans citer de source. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- Eden Saga indique que Bernard de Clairvaux plaide la cause de l'ordre auprès du pape, qui prend aussitôt les chevaliers sous sa protection directe ; l'auteur qualifie de « surréaliste et bien peu chrétienne » la congrégation de moines soldats entérinée à Troyes. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- L'auteur rapporte la justification donnée par Bernard de Clairvaux au droit de tuer : le chevalier qui tue un malfaiteur n'est pas homicide mais malicide ; il juge ce raisonnement choquant. ([Le droit de tuer](https://eden-saga.com/droit-de-tuer.html), publié le 2024-05-01)
+- <span style="color: #E65100;">« Le chevalier du Christ donne la mort en toute sécurité et la reçoit dans une sécurité plus grande encore. »</span> (Bernard de Clairvaux, cité par [Le droit de tuer](https://eden-saga.com/droit-de-tuer.html))
+
+#### La croix pattée selon Eden Saga
+- L'auteur estime que la croix pattée des Templiers a peu de rapport avec celle du Christ : quatre branches égales, comme les croix préchrétiennes, forme évasée éloignée de l'instrument de supplice romain. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- Eden Saga fait remonter cette croix au culte romain du Soleil Invaincu et à l'histoire de Constantin, puis au vaisseau Hyperborée cité par Platon ; elle réapparaît sur les voiles des caravelles de Colomb en 1492. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- ⚠️ Eden Saga : croix issue du culte du Soleil Invaincu et d'Hyperborée ; section 3 de cette fiche : croix accordée en 1147 par Eugène III, rapprochée de la croix pattée nestorienne.
+- <span style="color: #E65100;">« Les croisés du Temple roulaient pour Rome et pour l’or. »</span> ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html))
+
+#### Puissance, banque, bâtisseurs
+- Eden Saga décrit l'ordre comme une multinationale financière : billets à ordre valables dans toute templerie, prêts aux rois et aux papes, grands argentiers des rois de France, siège au carreau du Temple à Paris. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15 ; [La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- L'auteur attribue aux Templiers une voirie (ponts et chaussées), des léproseries, des commanderies et quatre cents corps de métiers financés par le trésor de l'ordre. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- Eden Saga lie les cathédrales à l'ordre : les compagnons, sous l'influence templière, auraient retrouvé la science mégalithique de la construction sacrée (énergies cosmo-telluriques). ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15 ; [Le printemps des cathédrales](https://eden-saga.com/medieval-templiers-architecture-sacree-pierres-vives-geobiologie-voute-crypte-cathedrales.html), publié le 2025-01-17)
+- L'auteur soutient que le « Christ » des Templiers serait à l'origine l'empereur Constantin, et que le titre de « pauvres chevaliers du Christ » est doublement faux. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- Eden Saga évoque un Grand Maître secret doublant le Grand Maître officiel, ce qui expliquerait une survie de l'ordre, et rattache les confréries héritières (francs-maçons, Rose-Croix, ordre de Malte). ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+
+#### La Rochelle et l'Amérique
+- Eden Saga rapporte que la plupart des voies templières convergeaient vers La Rochelle, port que ne justifiait pas, selon l'auteur, le commerce avec l'Angleterre ou le sud ; il y voit la porte de l'Amérique, et attribue aux Templiers, d'après Jacques de Mahieu (*Les Templiers en Amérique*), des exploitations minières au Mexique et dans les Andes. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- L'auteur cite un texte selon lequel les Templiers reçurent d'Aliénor d'Aquitaine, dès 1139, des moulins et des terrains à La Rochelle, où ils établirent leur commanderie ; il ajoute qu'ils y avaient constitué la flottille la plus importante d'Europe. ([Les Templiers](https://eden-saga.com/histoire-secrete-templiers-hugues-de-payns-gondemare-croisades-larochelle-amerique-l-or-du-temple.html), publié le 2024-06-15)
+- Eden Saga raconte qu'à la veille des arrestations six chariots emportent le trésor vers La Rochelle ; le navire « la Destinée » le dépose au Mexique, puis le trésor, fondu en une chaîne d'or, est posé autour du temple de Viracocha à Tihuanaco ; à l'approche de Pizarre, le dernier Inca la fait traîner jusqu'au lac Titicaca, où elle coule. ([Le trésor des Templiers](https://eden-saga.com/histoire-templiers-tresor-larochelle-amerique.html), publié le 2014-01-05)
+- L'auteur ajoute que Colomb aurait pris des cartes templières à La Rochelle, que Cortès et Pizarre auraient mené des expéditions templières, et que des dignitaires réfugiés au Portugal, « néo Templiers », auraient fait frapper la croix pattée sur les voiles de ses caravelles ; un descendant de navigateur templier lui aurait remis à La Rochelle une antique carte marine et l'aurait guidé. ([Le trésor des Templiers](https://eden-saga.com/histoire-templiers-tresor-larochelle-amerique.html), publié le 2014-01-05 ; [Les découvertes de l'Amérique](https://eden-saga.com/amerique-toujours-connue-saint-brandan-saint-malo-erik-le-viking-les-templiers.html), publié le 2024-10-12)
+
+#### Dissolution et malédiction
+- Eden Saga indique que Philippe le Bel, rival de la puissance de l'ordre, fait arrêter Jacques de Molay et les dignitaires au matin qui suit le départ des chariots ; le procès dure sept ans et les aveux sont obtenus sous la torture. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- ⚠️ Eden Saga place le bûcher de Jacques de Molay et des dignitaires au vendredi 13 octobre 1307, après un procès de sept ans ; section 5 de cette fiche : le 13 octobre 1307 est la date de l'arrestation.
+- L'auteur rapporte la malédiction de Molay à Clément V (mort dans les quarante jours, d'après Mézeray) et sa version amplifiée par Maurice Druon (*Les Rois maudits*), qu'il rattache à Louis XVI. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- Eden Saga attribue la superstition du vendredi 13 à cette date de 1307. ([La malédiction du Templier](https://eden-saga.com/histoire-secrete-templiers-bucher-jacques-de-molay-les-rois-maudits.html), publié le 2024-10-06)
+- L'auteur lie la guerre de Cent Ans au chaos qui suit la disparition de l'ordre et situe la naissance de la Renaissance italienne chez des compagnons artisans réfugiés en Italie. ([Le trésor des Templiers](https://eden-saga.com/histoire-templiers-tresor-larochelle-amerique.html), publié le 2014-01-05)

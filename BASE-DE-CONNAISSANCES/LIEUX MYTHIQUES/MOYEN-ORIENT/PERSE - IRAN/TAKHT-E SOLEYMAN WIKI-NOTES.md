@@ -80,9 +80,9 @@ Takht-e Soleyman s'inscrit dans un réseau de **montagnes et lieux sacrés** ass
 | Tradition | Lieu | Trait commun |
 |-----------|------|--------------|
 | Perse/Iran | Takht-e Soleyman | Feu éternel, trône royal, lac sacré |
-| Hébraïque | [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB\|Mont Horeb/Sinaï]] | Montagne de la révélation divine |
+| Hébraïque | [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB\|Mont Horeb/Sinaï]] | Montagne de la révélation divine |
 | Grecque | [[OLYMPE WIKI-NOTES\|OLYMPE]] | Siège des dieux, espace sacré inaccessible |
-| Zoroastrisme | [[AHURA MAZDA\|Ahura Mazda]] | Dieu du feu et de la lumière, présence dans le feu éternel |
+| Zoroastrisme | [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES\|Ahura Mazda]] | Dieu du feu et de la lumière, présence dans le feu éternel |
 
 ---
 
@@ -90,7 +90,11 @@ Takht-e Soleyman s'inscrit dans un réseau de **montagnes et lieux sacrés** ass
 
 - [[ZENDAN-E SOLEYMAN WIKI-NOTES|ZENDAN-E SOLEYMAN]] — site adjacent, "Prison de Salomon"
 - [[OLYMPE WIKI-NOTES|OLYMPE]] — parallèle structural (siège sacré inaccessible)
-- [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB|Mont Horeb/Sinaï]] — montagne sacrée hébraïque, même motif de présence divine
-- [[AHURA MAZDA|AHURA MAZDA]] — divinité zoroastrienne associée au feu éternel d'Adur Gushnasp
-- [[ZARATHOUSTRA|ZARATHOUSTRA]] — prophète fondateur du zoroastrisme, doctrine du feu sacré
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB|Mont Horeb/Sinaï]] — montagne sacrée hébraïque, même motif de présence divine
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — divinité zoroastrienne associée au feu éternel d'Adur Gushnasp
+- [[LES ORIGINES/LES ANUNNAKI/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]] — prophète fondateur du zoroastrisme, doctrine du feu sacré
 - [[SALOMON WIKI-NOTES|SALOMON]] — figure islamique/hébraïque associée au site
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau qui donnait à Salomon autorité sur les djinns
+- [[CHAR DE SALOMON Analyse]] — le trône volant de Salomon et de Jamshid
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

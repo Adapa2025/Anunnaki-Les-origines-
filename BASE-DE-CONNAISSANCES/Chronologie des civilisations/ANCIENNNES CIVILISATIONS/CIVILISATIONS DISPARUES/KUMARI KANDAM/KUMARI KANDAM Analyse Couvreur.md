@@ -137,6 +137,14 @@ Couvreur cite l'épisode bien documenté : lors du tsunami de décembre 2004, le
 
 ---
 
+## 🟣 Réflexion de Marc
+
+<span style="color: #6A1B9A;">🟣 **Marc (IN), 2 décembre 2026 :** « Selon les théories, Enki était en Afrique du Sud, au Zimbabwe, et le Zimbabwe se trouve presque en face de Madagascar. Et Madagascar, c'est ce qu'il reste du continent submergé. Il est possible que le continent submergé ait été l'Éden. »</span>
+
+Voir [[ENKI WIKI-NOTES|ENKI]] · [[ABZU WIKI-NOTES|ABZU]] · [[APSU ABZÛ Analyse]] · [[JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]] · dossier `LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/` ([[DZIVAGURU WIKI-NOTES|DZIVAGURU]] · [[DSIVOA WIKI-NOTES|DSIVOA]]) · [[LÉMURIE Analyse]]
+
+---
+
 ## 🌍 Connexions dans le vault
 
 **Fiche encyclopédique :**
@@ -149,19 +157,19 @@ Couvreur cite l'épisode bien documenté : lors du tsunami de décembre 2004, le
 
 **Source clipping :**
 
-[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/KUMARI KANDAM JULIE COUVREUR.md|Kumari Kandam — clipping Couvreur]]
+Kumari Kandam — clipping Couvreur : vault PDF livres, `CLIPPINGS/BIBLIOTHÈQUE EN COURS DE TRAITEMENT/LA TERRE/KUMARI KANDAM.md`
 
 **Connexions ADAPA :**
 
-[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] (abîme des eaux primordiales — même thématique) · [[GILGAMESH synthèse|GILGAMESH]] (déluge universel)
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] (abîme des eaux primordiales — même thématique) · [[GILGAMESH WIKI-NOTES|GILGAMESH]] (déluge universel)
 
 **Sites et vestiges mentionnés :**
 
-[[ORPHAN LINKS/CIVILISATIONS DISPARUES/POOMPUHAR|POOMPUHAR]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/MAHABALIPURAM|MAHABALIPURAM]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/DOGGERLAND|DOGGERLAND]]
+[[ORPHAN LINKS/CIVILISATIONS DISPARUES/POOMPUHAR|POOMPUHAR]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/MAHABALIPURAM|MAHABALIPURAM]] · [[DOGGERLAND WIKI-NOTES|DOGGERLAND]]
 
 **Auteure :**
 
-[[ORPHAN LINKS/AUTEURS/JULIE COUVREUR|JULIE COUVREUR]]
+[[Chronologie des civilisations/Période Moderne/Personnages période moderne/ECRIVAINS - CHERCHEURS/JULIE COUVREUR/JULIE COUVREUR WIKI-NOTES|JULIE COUVREUR]]
 
 **Atlantide — coïncidence des dates :**
 

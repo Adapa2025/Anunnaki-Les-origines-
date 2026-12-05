@@ -19,4 +19,4 @@ Possiblement à déplacer dans `YAWHE\KYRIOS\` (dossier déjà préparé) — à
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/SEPTANTE|SEPTANTE]] — vecteur principal de la substitution
-- [[ORPHAN LINKS YHWH/ADONAÏ|ADONAÏ]] — modèle hébreu de la substitution
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/ADONAI|ADONAÏ]] — modèle hébreu de la substitution

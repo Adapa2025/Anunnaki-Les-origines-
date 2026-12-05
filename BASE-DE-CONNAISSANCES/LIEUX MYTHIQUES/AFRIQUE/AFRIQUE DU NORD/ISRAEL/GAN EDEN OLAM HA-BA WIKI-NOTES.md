@@ -91,3 +91,6 @@ Cette structure correspond à la structure des **Sefirot** — l'Éden supérieu
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/ISLAM/JANNA WIKI-NOTES|JANNA]] — parallèle structural direct : même terme (*janna* = *gan*), même concept de paradis des justes
 - [[LIEUX MYTHIQUES/EUROPE/CHRISTIANISME MEDIEVAL/DIVINE COMEDIE DANTE WIKI-NOTES|PARADIS DE DANTE]] — parallèle structural : paradis en niveaux selon le mérite
 - [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] — parallèle structural : plénitude divine comme espace d'accueil des âmes libérées
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — lecture kabbalistique de l'Éden supérieur
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

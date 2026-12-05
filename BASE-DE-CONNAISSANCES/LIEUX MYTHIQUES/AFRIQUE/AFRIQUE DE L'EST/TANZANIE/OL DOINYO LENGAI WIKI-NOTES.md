@@ -78,7 +78,7 @@ Enkai crée le monde et forme **trois groupes d'humains** :
 
 ## ⚔️ Le Laibon — Intermédiaire entre Enkai et les vivants
 
-Le **Laibon** (pluriel : *Laiboni*) est le grand prêtre-devin maasai — l'intermédiaire institutionnel entre Enkai et la communauté :
+Le **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/TANZANIE/LAIBON|Laibon]]** (pluriel : *Laiboni*) est le grand prêtre-devin maasai — l'intermédiaire institutionnel entre Enkai et la communauté :
 
 - **Haute prêtrise et divination** — organise les cérémonies, sacrifices et libations
 - **Guérison** — physique et spirituelle
@@ -108,7 +108,7 @@ Ol Doinyo Lengai est unique dans le corpus des montagnes sacrées africaines : c
 
 Le mythe maasai de l'immortalité perdue :
 
-Enkai crée le premier guerrier **Le-eyo** et lui donne un chant magique à réciter sur les enfants morts pour les ressusciter et les rendre immortels. Mais Le-eyo ne récite pas le chant quand un enfant étranger meurt dans son village — il attend que son propre fils meure. Trop tard — à cause de son égoïsme, la mort a désormais un pouvoir permanent sur les humains.
+Enkai crée le premier guerrier **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/TANZANIE/LE-EYO|Le-eyo]]** et lui donne un chant magique à réciter sur les enfants morts pour les ressusciter et les rendre immortels. Mais Le-eyo ne récite pas le chant quand un enfant étranger meurt dans son village — il attend que son propre fils meure. Trop tard — à cause de son égoïsme, la mort a désormais un pouvoir permanent sur les humains.
 
 Même structure que le mythe de l'Unwaba zulu (caméléon qui arrive trop tard), le Holawaka oromo (oiseau qui rate le message), et le mythe d'Adapa (refuse la nourriture d'immortalité). **L'immortalité perdue par une erreur humaine** est l'un des archétypes les plus universels du corpus mondial.
 

@@ -24,10 +24,10 @@ Le terme regroupe des communautés très distinctes qui n'ont pas nécessairemen
 ## 🌍 Principales communautés Mizrahim
 
 ### Juifs d'Irak (Babylone)
-L'une des plus anciennes diaspora au monde — continuité depuis l'exil babylonien (586 av. J.-C.). Bagdad fut un centre intellectuel juif majeur au Moyen Âge (académies de Soura et Pumbedita, rédaction du Talmud de Babylone). Population estimée à 150 000 en 1948 — quasi-totalité émigre vers Israël entre 1948 et 1952. Voir fiche dédiée : [[ORPHAN LINKS/JUIFS D'IRAK|Juifs d'Irak]].
+L'une des plus anciennes diaspora au monde — continuité depuis l'exil babylonien (586 av. J.-C.). Bagdad fut un centre intellectuel juif majeur au Moyen Âge (académies de Soura et Pumbedita, rédaction du Talmud de Babylone). Population estimée à 150 000 en 1948 — quasi-totalité émigre vers Israël entre 1948 et 1952. Voir fiche dédiée : [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS D'IRAK/JUIFS D'IRAK WIKI-NOTES|Juifs d'Irak]].
 
 ### Juifs du Yémen
-Communauté ancienne, tradition distincte. Préservent certaines pratiques considérées comme très proches du judaïsme pré-rabbinique. Opération **Tapis volant** (1949–1950) : rapatriement d'environ 49 000 Juifs yéménites vers Israël. Voir fiche dédiée : [[ORPHAN LINKS/JUIFS DU YÉMEN|Juifs du Yémen]].
+Communauté ancienne, tradition distincte. Préservent certaines pratiques considérées comme très proches du judaïsme pré-rabbinique. Opération **Tapis volant** (1949–1950) : rapatriement d'environ 49 000 Juifs yéménites vers Israël. Voir fiche dédiée : [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/MIZRAHIM/JUIFS DU YÉMEN WIKI-NOTES|Juifs du Yémen]].
 
 ### Juifs de Syrie
 Communautés d'Alep (Aram-Tsova) et Damas — tradition liturgique et musicale propre. Alep conservait une version de la Bible hébraïque (Codex d'Alep) considérée comme la plus authentique.
@@ -50,11 +50,14 @@ Classés parfois comme Séfarades (rite séfarade adopté), parfois comme Mizrah
 
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
-- [[ORPHAN LINKS/JUIFS D'IRAK|Juifs d'Irak]] — fiche dédiée (Communautés Anciennes)
-- [[ORPHAN LINKS/JUIFS DU YÉMEN|Juifs du Yémen]] — fiche dédiée
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS D'IRAK/JUIFS D'IRAK WIKI-NOTES|Juifs d'Irak]] — fiche dédiée (Communautés Anciennes)
+- [[JUIFS DU YÉMEN WIKI-NOTES|Juifs du Yémen]] — fiche dédiée
 - [[JUIFS SÉFARADES WIKI-NOTES|Juifs Séfarades]] — chevauchement partiel (rite, Maghreb)
-- [[ORPHAN LINKS/JUIFS ASHKÉNAZES|Juifs Ashkénazes]] — tension Mizrahim/Ashkénazes en Israël
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/ASHKÉNAZES/JUIFS ASHKÉNAZES WIKI-NOTES|Juifs Ashkénazes]] — tension Mizrahim/Ashkénazes en Israël
+- [[TAPIS VOLANTS Analyse]] — le motif qui a donné son nom à l'Opération Tapis volant
 
 ---
 
 *Fiche fermée — snapshot au 12 mai 2026*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

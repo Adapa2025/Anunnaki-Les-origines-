@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, mali, dogon, cosmogonie, arche, nommo, a
 
 ## 📍 Identification
 
-**Aduno Koro** (dogon : *aduno* = monde, univers ; *koro* = arche, vaisseau, conteneur ancien) — littéralement **"l'Arche du Monde"** ou **"le Ventre du Monde"** — est le vaisseau cosmique central de la cosmogonie dogon du Mali. C'est l'arche envoyée par Amma le Créateur pour transporter les huit ancêtres originels de l'humanité, les animaux et les plantes depuis le ciel vers la Terre, guidée par l'étoile Sirius (*Sigi Tolo*).
+**Aduno Koro** (dogon : *aduno* = monde, univers ; *koro* = arche, vaisseau, conteneur ancien) — littéralement **"l'Arche du Monde"** ou **"le Ventre du Monde"** — est le vaisseau cosmique central de la cosmogonie dogon du Mali. C'est l'arche envoyée par [[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/MALI/AMMA|Amma]] le Créateur pour transporter les huit ancêtres originels de l'humanité, les animaux et les plantes depuis le ciel vers la Terre, guidée par l'étoile Sirius (*Sigi Tolo*).
 
 Le terme désigne simultanément un **lieu mythique** (l'arche cosmique), un **objet rituel** (le récipient zoomorphe utilisé lors du rituel *goru*), et une **structure cosmologique** (le modèle du monde organisé en niveaux superposés).
 
@@ -31,7 +31,7 @@ La cosmogonie dogon, telle que documentée principalement par **Marcel Griaule**
 
 **Amma** — le dieu créateur suprême, androgyne, sans forme définie — existe seul dans le vide. Il crée l'**Œuf du Monde** (*aduno tal*) — un œuf cosmique contenant les germes de toute existence, organisé en deux placentas, chacun contenant une paire de jumeaux Nommo.
 
-**La rupture primordiale :** Avant que la création soit complète, l'un des jumeaux mâles — **Ogo** (aussi appelé **Yurugu**, le Renard Pâle) — rompt prématurément l'œuf, vole un fragment de son placenta et descend vers la Terre pour créer son propre monde incomplet. Cet acte d'impatience et de rébellion introduit le **désordre** (*yuguru*), l'impureté et l'incomplétude dans la création. Ogo/Yurugu erre seul dans la brousse — symbole permanent du chaos, du mensonge, de la divination désordonnée.
+**La rupture primordiale :** Avant que la création soit complète, l'un des jumeaux mâles — **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/MALI/OGO YURUGU|Ogo]]** (aussi appelé **Yurugu**, le Renard Pâle) — rompt prématurément l'œuf, vole un fragment de son placenta et descend vers la Terre pour créer son propre monde incomplet. Cet acte d'impatience et de rébellion introduit le **désordre** (*yuguru*), l'impureté et l'incomplétude dans la création. Ogo/Yurugu erre seul dans la brousse — symbole permanent du chaos, du mensonge, de la divination désordonnée.
 
 **La réparation par le sacrifice :** Amma sacrifie **Nommo** — le génie de l'eau, frère jumeau du Renard — puis le ressuscite en rassemblant ses membres épars. Le sang de Nommo inonde l'espace vide et la première étoile s'allume : **Sirius** (*Sigi Tolo*, l'étoile du Sigui). Nommo ressuscité devient le maître des eaux et de la parole.
 
@@ -104,7 +104,7 @@ L'objet est à la fois une cosmogonie sculptée, un calendrier rituel et un acte
 
 - **Marcel Griaule**, *Masques Dogons*, 1938 — première documentation de la cosmogonie, source considérée comme la plus authentique par les anthropologues modernes
 - **Marcel Griaule & Germaine Dieterlen**, *Le Renard pâle* (vol. 1), 1965 — version élaborée avec détails astronomiques (Po Tolo, Sirius B), plus contestée
-- **Marcel Griaule**, *Dieu d'eau : entretiens avec Ogotemmêli*, 1948 — entretiens avec le sage aveugle Ogotemmêli, récit intérieur de la cosmologie
+- **Marcel Griaule**, *Dieu d'eau : entretiens avec [[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'OUEST/MALI/OGOTEMMELI|Ogotemmêli]]*, 1948 — entretiens avec le sage aveugle Ogotemmêli, récit intérieur de la cosmologie
 - **Metropolitan Museum of Art**, notice collection Aduno Koro (n°312231) — description rituelle et mythologique de l'objet
 
 ---
@@ -114,7 +114,7 @@ L'objet est à la fois une cosmogonie sculptée, un calendrier rituel et un acte
 | Lieu / concept | Tradition | Trait commun |
 |----------------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES\|NUN]] | Égyptien | Eaux primordiales antérieures à la création |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Eaux souterraines, séparation des eaux et de la terre |
+| [[ABZU WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Eaux souterraines, séparation des eaux et de la terre |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Nordique | Vide primordial, émergence par opposition de forces |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES\|DSIVOA]] | Shona | Eaux primordiales, cycle de création et retour |
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TAMOANCHAN WIKI-NOTES\|TAMOANCHAN]] | Aztèque/Maya | Jardin/arche primordiale, transgression, descente vers le monde |

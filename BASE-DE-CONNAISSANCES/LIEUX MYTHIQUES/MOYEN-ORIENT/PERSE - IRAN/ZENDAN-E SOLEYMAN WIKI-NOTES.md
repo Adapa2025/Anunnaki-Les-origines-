@@ -80,4 +80,7 @@ Zendan-e Soleyman est un gouffre réel qui a été mythologisé en prison des fo
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (profondeur obscure)
 - [[ÉRÈBE WIKI-NOTES|ÉRÈBE]] — parallèle grec (ténèbres profondes)
 - [[SALOMON WIKI-NOTES|SALOMON]] — figure associée aux deux sites
-- [[AHURA MAZDA|AHURA MAZDA]] — contexte zoroastrien du site
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — contexte zoroastrien du site
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau par lequel Salomon soumettait et enfermait les djinns
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

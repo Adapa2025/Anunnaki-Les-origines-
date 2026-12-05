@@ -33,7 +33,7 @@ Réservation — datation des ères, caractéristiques, transitions.
 - `Chan Thomas - Adam et Eve Story.md` (fiche pointeur Chan Thomas)
 
 **`Cataclysmes passés/`**
-- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]]
+- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]] — ⚠️ déplacée par Marc le 15 novembre 2026 dans `BIBLE/HEBREUX, YAWHE/L'EXODE/PLAIES D'EGYPTE/` (réécrite en Wiki-Notes Étendue) ; son pendant [[LES DIX PLAIES D'ÉGYPTE Analyse]] (lectures de Velikovsky et de Nibiru) est dans le même dossier
 - `La Guerre des Dieux/` → [[L'Énigme Égyptienne - Collision planétaire - Lefebvre]], [[La Terre, les différentes ères et les cataclysmes/3 Cataclysmes/Cataclysmes passés/La Guerre des Dieux/La science secrète, André Lefebvre]]
 - `Chan Thomas - Adam et Eve Story.md`
 
@@ -75,7 +75,7 @@ Réservation — datation des ères, caractéristiques, transitions.
 ### `5 Calendrier datations/` — ⬜ dossier vide
 Réservation — chronologies comparées, cycles de Nibiru, 3×666 ans, 3600 ans, datations croisées.
 
-### `6 Effets de NIBIRU/` — 🟢 peuplé
+### `6 Effets de NIBIRU/` — ➡️ déplacé le 2 décembre 2026 dans `ALTERNATIF/NIBIRU (ALTERNATIF)/LES EFFETS DE NIBIRU/` (sources Arnaud Meunier, Harmonyum, ZetaTalk) ; TSUNAMI EUROPEEN WIKI-NOTES rejoint `3 Cataclysmes/Cataclysmes futurs/Tsunami Européen/`. Liste ci-dessous conservée pour mémoire.
 
 **Racine :**
 - [[1 PREMIER PASSAGE NIBIRU - Analyse]]
@@ -122,7 +122,7 @@ Réservation — croisement Genèse / Atrahasis / Gilgamesh / Enuma Elish.
 
 **À qualifier avec Marc, non résolues automatiquement** (pour mémoire, en cohérence avec la section "Anomalies connues" d'ARBORESCENCE_BDC) :
 
-1. **Dispersion TSUNAMI EUROPÉEN** : présent dans `3 Cataclysmes/Cataclysmes futurs/Tsunami Européen/` (avec Analyse) **ET** dans `6 Effets de NIBIRU/TSUNAMI EUROPEEN/` (avec WIKI-NOTES + ZETATALK). Pas un doublon strict mais dispersion. Décision Marc : fusionner ou conserver les deux perspectives (futur géologique / effet Nibiru spécifique) ?
+1. ✅ **RÉSOLU (2 décembre 2026)** — WIKI-NOTES regroupée avec l'Analyse dans `Cataclysmes futurs/Tsunami Européen/` ; la fiche ZetaTalk est dans `ALTERNATIF/`. ~~**Dispersion TSUNAMI EUROPÉEN** : présent dans `3 Cataclysmes/Cataclysmes futurs/Tsunami Européen/` (avec Analyse) **ET** dans `6 Effets de NIBIRU/TSUNAMI EUROPEEN/` (avec WIKI-NOTES + ZETATALK). Pas un doublon strict mais dispersion. Décision Marc : fusionner ou conserver les deux perspectives (futur géologique / effet Nibiru spécifique) ?~~
 2. ✅ **RÉSOLU (18 juillet 2026)** — ~~Imbrication `NOE/NOE/`~~ : Marc a déplacé Noé, Utnapishtim et Ziusudra hors de cette section (voir note dans `4 Déluges/` ci-dessus) — le dossier `NOE/` et son imbrication n'existent plus ici.
 3. **Fiches `Chan Thomas - Adam et Eve Story.md` dupliquées** dans 6 sous-dossiers de `3 Cataclysmes/` — probablement des stubs pointeurs, mais à vérifier : sont-ils identiques ou chacun a-t-il un angle thématique ?
 4. **Dossiers vides à combler ou qualifier** : `1 Création de la Terre/`, `2 Ères géologiques/`, `4 Déluge/Période antédiluvienne/`, `4 Déluge/Période post-diluvienne/`, `5 Calendrier datations/`, `BIBLE vs autres textes/`.
@@ -133,7 +133,7 @@ Réservation — croisement Genèse / Atrahasis / Gilgamesh / Enuma Elish.
 ## 🔗 FICHES CONNEXES HORS SECTION
 
 - [[NIBIRU WIKI-NOTES]] — `L'UNIVERS/LES PLANETES/NIBIRU/`
-- [[NIBIRU - Analyse Harmonyum]] — `HARMONYUM/NIBIRU Harmonyum/` (32 sessions, 100% dépouillées)
+- [[NIBIRU (ALTERNATIF) Analyse]] — `HARMONYUM/NIBIRU Harmonyum/` (32 sessions, 100% dépouillées)
 - [[PLANET NINE WIKI-NOTES]] — racine du vault BdC
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]] — si existe
 - [[CAL - Communautés Altruistes Locales - Analyse]] — `HARMONYUM/`

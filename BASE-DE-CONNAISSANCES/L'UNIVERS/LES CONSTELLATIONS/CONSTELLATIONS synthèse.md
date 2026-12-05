@@ -11,7 +11,7 @@
 - [[CONSTELLATIONS WIKI-NOTES]] — fiche encyclopédique fermée
 - [[NIBIRU WIKI-NOTES]] — Nibiru repéré via les constellations
 - [[TAUREAU WIKI-NOTES]] — constellation du Taureau, ère zodiacale
-- [[HATOR synthèse]] — Hathor = Nibiru cornu = Taureau céleste
+- [[HATHOR Analyse|HATHOR Analyse]] — Hathor = Nibiru cornu = Taureau céleste
 - [[SVASTIKA WIKI-NOTES]] — symbolisme anunnaki connexe
 
 ---

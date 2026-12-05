@@ -128,7 +128,7 @@ Dans le cadre des passages Nibiru, la distinction survivalisme/résilience prend
 
 ### La résilience comme qualification
 
-Selon le corpus Harmonyum/AM ([[NIBIRU - Analyse Harmonyum]]), la sélection lors des passages Nibiru n'est pas uniquement une question de préparation matérielle — c'est une question de **densité intérieure accumulée**. La résilience intérieure — capacité à tenir psychologiquement, à maintenir des valeurs sous pression, à ne pas basculer dans la violence ou la panique — est identifiée comme un facteur de survie distinct des stocks et équipements.
+Selon le corpus Harmonyum/AM ([[NIBIRU (ALTERNATIF) Analyse]]), la sélection lors des passages Nibiru n'est pas uniquement une question de préparation matérielle — c'est une question de **densité intérieure accumulée**. La résilience intérieure — capacité à tenir psychologiquement, à maintenir des valeurs sous pression, à ne pas basculer dans la violence ou la panique — est identifiée comme un facteur de survie distinct des stocks et équipements.
 
 Cette dimension est absente du survivalisme, qui ne s'intéresse qu'à la couche matérielle.
 
@@ -176,6 +176,6 @@ La préparation matérielle (DOS, BAD, walipini, stocks) arrive naturellement ap
 - [[CAL - Communautés Altruistes Locales - Analyse]]
 - [[DOS DOMICILE OPTIMISÉ SURVIVALISTE - Analyse]]
 - [[WALIPINI WIKI-NOTES]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]]
 - [[PREPARATION_22MARS]]

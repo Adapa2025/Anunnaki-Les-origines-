@@ -1,16 +1,16 @@
-﻿# ADAMA - WIKIPEDIA
+﻿# ADAMA
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
 **Liens contextuels :**
-- <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>
-- <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|Androgynie]]</span>
+- [[../ADAM/ADAM WIKI-NOTES|Adam]]
+- [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|Androgynie]]
 
 ---
 
 ## I. DÉFINITION ET ÉTYMOLOGIE
 
-**Adama** (אֲדָמָה, *adamah*) est un terme hébreu aux multiples dimensions sémantiques, étroitement lié au nom <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> (אָדָם, *adam*) :
+**Adama** (אֲדָמָה, *adamah*) est un terme hébreu aux multiples dimensions sémantiques, étroitement lié au nom [[../ADAM/ADAM WIKI-NOTES|Adam]] (אָדָם, *adam*) :
 
 ### A. Signification première : "la terre", "le sol", "la glaise"
 
@@ -49,10 +49,10 @@ Bien que *adamah* désigne grammaticalement "la terre" (nom féminin en hébreu)
 **1. Adama = la Terre-Mère**
 - *Adamah* comme matrice féminine d'où émerge l'humanité
 - Principe réceptif, nourricier, maternel
-- <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> masculin formé à partir d'*adamah* féminine
+- [[../ADAM/ADAM WIKI-NOTES|Adam]] masculin formé à partir d'*adamah* féminine
 
 **2. Adama = l'aspect féminin de l'Adam androgyne**
-- Dans les traditions kabbalistiques sur l'<span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgynie]]</span> primordiale
+- Dans les traditions kabbalistiques sur l'[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgynie]] primordiale
 - **Adam** initial contient deux dimensions :
   - **Adam** (masculin, actif, esprit)
   - **Adama** (féminin, réceptif, corps/matière)
@@ -127,7 +127,7 @@ Dans certains passages bibliques, **adamah** n'est pas seulement un élément pa
 
 **Zohar et Kabbale :**
 
-Certains textes kabbalistiques développent l'idée que l'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> primordial était <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]]</span>, contenant en lui les deux principes masculin et féminin.
+Certains textes kabbalistiques développent l'idée que l'[[../ADAM/ADAM WIKI-NOTES|Adam]] primordial était [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]], contenant en lui les deux principes masculin et féminin.
 
 **Interprétation de Genèse 1:27 :**
 > "Dieu créa l'homme (*ha-adam*) à Son image, à l'image de Dieu Il **le** créa, mâle et femelle Il **les** créa."
@@ -406,13 +406,13 @@ Si Adama représente le principe féminin/matériel et Adam le principe masculin
 - **Sens symbolique** : le principe féminin, la matrice tellurique, la Terre-Mère
 
 **Bien qu'Adama ne soit jamais personnifiée comme une "femme" dans le texte biblique canonique**, elle porte en elle une **dimension féminine puissante** :
-- Elle **enfante** l'humanité (<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> formé de sa poussière)
+- Elle **enfante** l'humanité ([[../ADAM/ADAM WIKI-NOTES|Adam]] formé de sa poussière)
 - Elle **nourrit** (fruits, récoltes)
 - Elle **réagit** (malédiction, bénédiction)
 - Elle **reçoit** les morts (retour au sein maternel)
 
 **Dans les traditions kabbalistiques et ésotériques**, Adama peut être interprétée comme :
-- L'**aspect féminin** de l'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]]</span> primordial
+- L'**aspect féminin** de l'[[../ADAM/ADAM WIKI-NOTES|Adam]] [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]] primordial
 - Le **principe réceptif** face au souffle divin actif
 - La **matière** face à l'esprit, dans une complémentarité sacrée (non hiérarchique)
 
@@ -432,8 +432,15 @@ Si Adama représente le principe féminin/matériel et Adam le principe masculin
 
 *"Car tu es poussière d'Adama, et vers Adama tu retourneras."* (Genèse 3:19, paraphrasé)
 
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Malkhout, Shekhinah, Adam Kadmon
+- [[Adam, Eve, Eden/L'androgynie/ANDROGYNIE WIKI-NOTES|ANDROGYNIE]] — Adam androgyne primordial
+
 ---
 
 **Fin de la fiche ADAMA - WIKIPEDIA**
 
 **Note :** Cette fiche compile les connaissances disponibles sur *adamah* (terre) en tant que concept biblique, et explore les interprétations symboliques, kabbalistiques et ésotériques qui ont vu en Adama un principe ou aspect féminin lié à Adam. Elle distingue clairement les usages bibliques attestés des spéculations mystiques ultérieures.
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

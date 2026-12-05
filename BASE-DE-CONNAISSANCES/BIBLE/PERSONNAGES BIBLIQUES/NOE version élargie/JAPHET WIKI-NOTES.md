@@ -83,6 +83,7 @@ Une note érudite : certains comparatistes du XIXᵉ ont rapproché *Yefet* du t
 - MÈDES / IONIENS / CIMMÉRIENS — peuples descendants traditionnels
 - IAPETOS — titan grec, rapprochement comparatiste
 - FAMILLE INDO-EUROPÉENNE — réalité linguistique distincte de l'usage racial
+- [[JAPET WIKI-NOTES|Japet]]
 
 ---
 

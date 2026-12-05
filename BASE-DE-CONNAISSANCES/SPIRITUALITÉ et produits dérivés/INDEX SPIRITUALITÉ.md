@@ -22,6 +22,10 @@ Index de la zone `SPIRITUALITÉ et produits dérivés\` de la BdC ADAPA. Recense
 ### Chakras\
 - [[CHAKRAS WIKI-NOTES|Chakras]] — Wiki-Note
 
+### Chamanisme\
+- [[SPIRITUALITÉ et produits dérivés/Chamanisme/CHAMANISME Analyse|Chamanisme]] — Analyse, créée 15 novembre 2026 (chamanisme féminin, paléolithique supérieur, capsule SUPRACONSCIENCE n° 4)
+- [[CHAMANISME MONGOL WIKI-NOTES|Chamanisme mongol]] — Wiki-Note ; sous-dossiers TENGRIISME et TENGRIISME KAZAKH
+
 ### Esotérisme\
 - [[ÉSOTÉRISME WIKI-NOTES|Ésotérisme]] — Wiki-Note Simple, créée 15 mai 2026
 

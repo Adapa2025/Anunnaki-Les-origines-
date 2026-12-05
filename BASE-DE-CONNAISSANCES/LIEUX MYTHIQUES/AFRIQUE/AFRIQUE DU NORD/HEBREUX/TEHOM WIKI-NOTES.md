@@ -94,8 +94,8 @@ Tehom s'inscrit directement dans l'ensemble interculturel des eaux primordiales 
 
 | Lieu | Tradition | Lien avec Tehom |
 |------|-----------|-----------------|
-| [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES\|TIAMAT]] | Akkadien | Cognate étymologique direct — Tehom = Tiamat dé-mythologisée |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Tiamat + Apsu = eaux salées + douces, structurellement parallèles à Tehom bi-partite |
+| [[TIAMAT - WIKI-NOTES\|TIAMAT]] | Akkadien | Cognate étymologique direct — Tehom = Tiamat dé-mythologisée |
+| [[APSÛ WIKI-NOTES\|APSÛ]] | Sumérien | Tiamat + Apsu = eaux salées + douces, structurellement parallèles à Tehom bi-partite |
 | [[NUN WIKI-NOTES\|NUN]] | Égyptien | Eaux primordiales chaotiques — même fonction d'antériorité |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Nordique | Béance primordiale antérieure à la création |
 | [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES\|BYTHOS]] | Gnostique | Abîsse silencieux primordial — équivalent structural dans la lecture gnostique de Gen 1:2 |
@@ -122,7 +122,7 @@ Tehom s'inscrit directement dans l'ensemble interculturel des eaux primordiales 
 
 **Lieux mythiques parallèles :**
 
-[[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT]] · [[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[NUN WIKI-NOTES|NUN]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] · [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES|BYTHOS]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES|DSIVOA]]
+[[TIAMAT - WIKI-NOTES|TIAMAT]] · [[APSÛ WIKI-NOTES|APSÛ]] · [[ABZU WIKI-NOTES|ABZU]] · [[NUN WIKI-NOTES|NUN]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] · [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES|BYTHOS]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES|DSIVOA]]
 
 **Lieux mythiques hébreux associés :**
 
@@ -130,4 +130,8 @@ Tehom s'inscrit directement dans l'ensemble interculturel des eaux primordiales 
 
 **Textes et concepts associés :**
 
-[[BIBLE/LE DELUGE/Le déluge versions et analyses/DÉLUGE WIKI-NOTES|DÉLUGE]] · [[ENKI WIKI-NOTES|ENKI]]
+[[La Terre, les différentes ères et les cataclysmes/4 Déluges/Le déluge versions et analyses/DÉLUGE WIKI-NOTES|DÉLUGE]] · [[ENKI WIKI-NOTES|ENKI]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

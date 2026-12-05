@@ -49,3 +49,4 @@ tags: grece, lemnos, hephaïstos, iles-egee, sintiens, volcan, culte, pausanias
 **Feu — symbolique :**
 
 [[LES SYMBOLES/LE FEU/LE FEU WIKI-NOTES|LE FEU]]
+- [[HYPNOS WIKI-NOTES|Hypnos]] — Héra le rencontre à Lemnos (*Iliade* XIV 230-231)

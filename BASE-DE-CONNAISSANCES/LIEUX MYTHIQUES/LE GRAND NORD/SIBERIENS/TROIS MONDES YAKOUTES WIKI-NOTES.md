@@ -82,7 +82,7 @@ Dans la cosmologie yakoute (et dans le tengrisme en général), un **arbre cosmi
 [[LIEUX MYTHIQUES/LE GRAND NORD/SAMI/SAIVOAIMO WIKI-NOTES|SAIVOAIMO]] · [[LIEUX MYTHIQUES/LE GRAND NORD/INUIT/ADLIVUN WIKI-NOTES|ADLIVUN/QUDLIVUN]]
 
 **Corpus Anunnaki — création corrompue :**
-[[APKALLU WIKI-NOTES|ADAPA]] · [[LES ORIGINES/Les Anunnakis/LES GRANDS DIEUX/ENLIL|ENLIL]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[ENLIL WIKI-NOTES|ENLIL]]
 
 **Hyperborée — même zone géographique :**
 [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/HYPERBOREE/HYPERBOREE WIKI-NOTES|HYPERBORÉE]]
@@ -92,3 +92,13 @@ Dans la cosmologie yakoute (et dans le tengrisme en général), un **arbre cosmi
 
 **Placeholders :**
 [[ORPHAN LINKS/GRAND NORD/SIBERIENS/AIYY|AIYY]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/ARSAN DUOLAI|ARSAN DUOLAI]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/ABAAHY|ABAAHY]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/OLONKHO|OLONKHO]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/AAL LUUK MAS|AAL LUUK MAS]]
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[ENLIL WIKI-NOTES|ENLIL]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

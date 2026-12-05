@@ -96,7 +96,7 @@ Cette conception cyclique du temps cosmique — le monde a une durée limitée e
 - [[ORPHAN LINKS/EUROPE/ETRURIE/CHARUN|CHARUN]] — démon psychopompe, distinct du Charon grec
 - [[ORPHAN LINKS/EUROPE/ETRURIE/VANTH|VANTH]] — démon féminin ailé, guide des âmes
 - [[ORPHAN LINKS/EUROPE/ETRURIE/PHERSIPNAI|PHERSIPNAI]] — épouse d'Aita, équivalent étrusque de Perséphone
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural grec voisin, influence documentée
-- [[LIEUX MYTHIQUES/ROME/AVERNE WIKI-NOTES|AVERNE]] — parallèle structural romain, héritier partiel de la tradition étrusque
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural grec voisin, influence documentée
+- [[LIEUX MYTHIQUES/EUROPE/ROME/AVERNE WIKI-NOTES|AVERNE]] — parallèle structural romain, héritier partiel de la tradition étrusque
 - [[LIEUX MYTHIQUES/EUROPE/ALBANIE/BOTA E POSHTME WIKI-NOTES|BOTA E POSHTME]] — parallèle structural : tradition non indo-européenne européenne
 - [[LIEUX MYTHIQUES/EUROPE/BASQUES/DOMAINE DE MARI WIKI-NOTES|DOMAINE DE MARI]] — parallèle structural : isolat culturel non indo-européen européen

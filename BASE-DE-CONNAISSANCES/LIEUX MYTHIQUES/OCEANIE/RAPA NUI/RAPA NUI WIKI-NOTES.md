@@ -37,7 +37,7 @@ Ils abordèrent à **Anakena**, la plage de sable blanc au nord de l'île, qui d
 
 **Hiva aujourd'hui :** aucune île nommée Hiva n'existe dans le Pacifique. Les candidats géographiques les plus plausibles selon les linguistes et les généticiens sont les **Îles Marquises** — dont plusieurs portent le préfixe *Hiva* dans leur nom (*Nuku Hiva*, *Hiva Oa*, *Fatu Hiva*) — ou l'archipel des Gambier/Mangareva, avec lesquels les Rapanui partagent des affinités génétiques. La datation du peuplement de Rapa Nui oscille entre le VIe et le XIIe siècle selon les méthodes. Hiva n'a pas été engloutie physiquement — elle reste dans les traditions comme l'espace-temps d'avant le départ, le paradis perdu de la mémoire collective.
 
-**Connexion avec d'autres terres perdues :** La structure narrative de Hiva — terre d'origine belle et fertile, menacée de destruction, abandonnée par un roi fondateur guidé par un rêve prophétique — est un archétype polynésien répandu. L'équivalent maori est **Hawaiki**, la terre ancestrale mythique dont tous les Polynésiens seraient venus et vers laquelle les morts retournent. La connexion avec l'[[LIEUX MYTHIQUES/EUROPE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] s'est imposée dans la mythographie moderne — île engloutie, civilisation disparue — mais elle est culturellement abusive : Hiva est une tradition orale de peuplement réel, non un mythe cosmogonique.
+**Connexion avec d'autres terres perdues :** La structure narrative de Hiva — terre d'origine belle et fertile, menacée de destruction, abandonnée par un roi fondateur guidé par un rêve prophétique — est un archétype polynésien répandu. L'équivalent maori est **Hawaiki**, la terre ancestrale mythique dont tous les Polynésiens seraient venus et vers laquelle les morts retournent. La connexion avec l'[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] s'est imposée dans la mythographie moderne — île engloutie, civilisation disparue — mais elle est culturellement abusive : Hiva est une tradition orale de peuplement réel, non un mythe cosmogonique.
 
 ---
 
@@ -99,7 +99,7 @@ Ce que le Rongorongo contient probablement : des calendriers liturgiques, des g�
 
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
-| [[LIEUX MYTHIQUES/EUROPE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] | Grec/Platon | Île engloutie, civilisation disparue — mais Hiva est tradition de peuplement réel, non mythe cosmogonique |
+| [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] | Grec/Platon | Île engloutie, civilisation disparue — mais Hiva est tradition de peuplement réel, non mythe cosmogonique |
 | [[LIEUX MYTHIQUES/OCEANIE/TERRA AUSTRALIS/TERRA AUSTRALIS WIKI-NOTES|TERRA AUSTRALIS]] | Occidental | Continent imaginaire du même Pacifique, cherché au même moment que Rapa Nui est découverte (1722) |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]] | Hébreu | Terre d'origine paradisiaque perdue, à laquelle on ne peut revenir — même structure de Hiva |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'OUEST/SENEGAL/JAANIIW WIKI-NOTES|JAANIIW]] | Serer | Île/lieu des âmes, accessible dans certains états — parallèle avec la navigation rituelle vers l'île des oiseaux |
@@ -122,7 +122,7 @@ Ce que le Rongorongo contient probablement : des calendriers liturgiques, des g�
 
 **Terres d'origine perdues :**
 
-[[LIEUX MYTHIQUES/EUROPE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]]
+[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/ATLANTIDE/ATLANTIDE WIKI-NOTES|ATLANTIDE]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]]
 
 **Axis mundi et nombril du monde :**
 
@@ -130,4 +130,4 @@ Ce que le Rongorongo contient probablement : des calendriers liturgiques, des g�
 
 **Figures et concepts associés :**
 
-[[ORPHAN LINKS/OCEANIE/RAPA NUI/MAKE-MAKE|MAKE-MAKE]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/HOTU MATUA|HOTU MATU'A]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/MOAI|MOAI]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/HIVA|HIVA]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/RONGORONGO|RONGORONGO]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/TANGATA MANU|TANGATA MANU]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/MANA|MANA]]
+[[ORPHAN LINKS/OCEANIE/RAPA NUI/MAKE-MAKE|MAKE-MAKE]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/HOTU MATUA|HOTU MATU'A]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/MOAI|MOAI]] · [[LIEUX MYTHIQUES/OCEANIE/HIVA/HIVA WIKI-NOTES|HIVA]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/RONGORONGO|RONGORONGO]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/TANGATA MANU|TANGATA MANU]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/MANA|MANA]]

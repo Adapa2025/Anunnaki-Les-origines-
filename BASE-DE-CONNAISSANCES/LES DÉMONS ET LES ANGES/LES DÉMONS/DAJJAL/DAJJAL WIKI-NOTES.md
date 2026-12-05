@@ -88,3 +88,5 @@ Dans le cadre analytique d'Arnaud Meunier (source externe au vault, non encyclop
 - [[ISSA WIKI-NOTES]] — celui qui tue le Dajjāl
 - [[ANTÉCHRIST WIKI-NOTES]] — figure homologue chrétienne
 - [[ODIN WIKI-NOTES]] — identification AM (cadre analytique externe)
+
+**Voir aussi (ALTERNATIF — Harmonyum) :** [[PROPHÉTIES ISLAMIQUES Harmonyum Analyse]]

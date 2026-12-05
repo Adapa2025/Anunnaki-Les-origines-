@@ -78,7 +78,7 @@ Iconographie textile inca et pré-inca (Paracas, Nazca, Tiwanaku, Wari) — repr
 | Aztèque | [[MICTLAN WIKI-NOTES\|MICTLAN]] | Neuf niveaux souterrains, morts ordinaires |
 | Grecque | [[ROYAUME D'HADÈS WIKI-NOTES\|Royaume d'Hadès]] | Monde structuré des morts, continuité de la vie |
 | Nordique | [[NIFLHEIM WIKI-NOTES\|NIFLHEIM]] | Monde d'en-bas, obscurité, morts ordinaires |
-| Mésopotamienne | [[ORPHAN LINKS LIEUX MYTHIQUES/KUR\|KUR]] | Monde souterrain, continuité post-mortem |
+| Mésopotamienne | [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES\|KUR]] | Monde souterrain, continuité post-mortem |
 
 **Distinction notable :** Contrairement à Mictlan (voyage de 4 ans) ou Xibalba (épreuves), Ukhu Pacha est davantage un prolongement naturel de la vie — les morts y continuent leurs activités terrestres. Cette conception plus continuiste se rapproche davantage du Royaume d'Hadès (Asphôdèles) que d'un parcours initiatique.
 
@@ -92,7 +92,7 @@ Iconographie textile inca et pré-inca (Paracas, Nazca, Tiwanaku, Wari) — repr
 - [[MICTLAN WIKI-NOTES|MICTLAN]] — parallèle aztèque (monde des morts)
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique
-- [[ORPHAN LINKS LIEUX MYTHIQUES/KUR|KUR]] — parallèle mésopotamien
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien
 - [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] — déesse mésopotamienne du monde souterrain (parallèle avec Supay)
 - [[ORPHAN LINKS/AMERIQUE SUD/SUPAY|SUPAY]] — divinité d'Ukhu Pacha
 - [[ORPHAN LINKS/AMERIQUE SUD/VIRACOCHA|VIRACOCHA]] — créateur suprême émergeant du lac Titicaca (passage Ukhu Pacha ↔ Kay Pacha)

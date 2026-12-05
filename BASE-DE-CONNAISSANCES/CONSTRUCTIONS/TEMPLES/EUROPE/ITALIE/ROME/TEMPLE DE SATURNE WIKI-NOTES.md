@@ -79,9 +79,9 @@ Les vestiges du podium républicain, mis au jour à l'intérieur du podium impé
 
 ## 🔗 Connexions dans le vault
 
-<span style="color: #800020;">[[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH WIKI-NOTES|MOLOCH]]</span> — la chaîne d'interpretatio Baal Hammon → Cronos → Saturne, et le rôle de l'Aerarium Saturni comme trésor public romain, sont déjà documentés dans [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH Analyse|MOLOCH Analyse]] (§4 et §6).
+[[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH WIKI-NOTES|MOLOCH]] — la chaîne d'interpretatio Baal Hammon → Cronos → Saturne, et le rôle de l'Aerarium Saturni comme trésor public romain, sont déjà documentés dans [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/MOLOCH Analyse|MOLOCH Analyse]] (§4 et §6).
 
-<span style="color: #800020;">[[SATURNE WIKI-NOTES|SATURNE]]</span> — la figure divine elle-même, distincte du temple qui lui est consacré.
+[[SATURNE WIKI-NOTES|SATURNE]] — la figure divine elle-même, distincte du temple qui lui est consacré.
 
 [[ORPHAN LINKS/SATURNALES|SATURNALES]] — la fête annuelle dont le temple marque le point de départ rituel.
 

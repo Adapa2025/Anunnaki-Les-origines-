@@ -78,15 +78,15 @@ Lotan comme serpent du chaos aquatique vaincu par le dieu ordonnateur = **arché
 - Léviathan dans les Psaumes (74:13-14) : *"C'est toi qui as brisé les têtes du Léviathan"* — **les têtes au pluriel**, directement issues du *šbʿt rašm* ("sept têtes") ougaritique
 
 **Connexion Mésopotamie :**
-- [[LES ORIGINES/Les Anunnakis/LES GRANDS DIEUX/TIAMAT|TIAMAT]] — même archétype, mécanisme distinct (démembrement vs défaite en combat)
+- [[TIAMAT - WIKI-NOTES|TIAMAT]] — même archétype, mécanisme distinct (démembrement vs défaite en combat)
 - [[ENKI WIKI-NOTES|ENKI]] — dieu des eaux souterraines, associé au serpent (*ushumgal*, dragon-serpent) ; le serpent du chaos aquatique relève du même registre que l'Abzu
-- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU / ABZÛ]] — les eaux primordiales souterraines, demeure d'Enki ; registre aquatique d'où surgissent et où résident les puissances serpentines
+- [[ABZU WIKI-NOTES|APSU / ABZÛ]] — les eaux primordiales souterraines, demeure d'Enki ; registre aquatique d'où surgissent et où résident les puissances serpentines
 
 ---
 
 ## 🔗 Connexions dans le vault
 
-[[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|ARETZ/MOT — Canaan]]
+[[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|ARETZ/MOT — Canaan]] · [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]]
 
 [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le serpent/Le serpent - WIKI-NOTES|LE SERPENT — Wiki-Notes général]]
 
@@ -96,3 +96,7 @@ Lotan comme serpent du chaos aquatique vaincu par le dieu ordonnateur = **arché
 
 **Placeholders :**
 [[ORPHAN LINKS/MOYEN-ORIENT/CANAAN/LOTAN|LOTAN]] · [[ORPHAN LINKS/MOYEN-ORIENT/CANAAN/TUNNANU|TUNNANU]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

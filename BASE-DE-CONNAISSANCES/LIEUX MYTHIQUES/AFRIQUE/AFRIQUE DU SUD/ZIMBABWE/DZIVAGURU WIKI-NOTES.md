@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, zimbabwe, shona, eaux-sacrees, pluie, mw
 
 ## 📍 Identification
 
-**Dzivaguru** (shona : *dziva* = bassin, mare, piscine ; *guru* = grand, immense) — littéralement **"le Grand Bassin"** ou **"la Grande Profondeur"** — est à la fois un nom de louange du dieu suprême Mwari dans la tradition Shona, un *mhondoro* (esprit ancestral royal) de première importance, et le nom d'un sanctuaire sacré des eaux lié au contrôle de la pluie et de la fertilité en territoire zimbabwéen.
+**Dzivaguru** (shona : *dziva* = bassin, mare, piscine ; *guru* = grand, immense) — littéralement **"le Grand Bassin"** ou **"la Grande Profondeur"** — est à la fois un nom de louange du dieu suprême [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/MWARI|Mwari]] dans la tradition Shona, un *mhondoro* (esprit ancestral royal) de première importance, et le nom d'un sanctuaire sacré des eaux lié au contrôle de la pluie et de la fertilité en territoire zimbabwéen.
 
 La polysémie du terme est fondamentale : Dzivaguru est simultanément **une entité divine**, **un lieu cosmique**, et **un esprit territorial** — les trois dimensions se superposent sans contradiction dans la cosmologie shona.
 
@@ -31,7 +31,7 @@ Dans la tradition shona la plus élevée, **Mwari** — le dieu suprême créate
 
 - **Mwari** = "le Grand", "Celui qui est" — aspect transcendant
 - **Dzivaguru** = "le Grand Bassin" — aspect immanent, lié aux eaux, à la profondeur, à la source
-- **Musikavanhu** = "Celui qui a créé les humains"
+- **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/MUSIKAVANHU|Musikavanhu]]** = "Celui qui a créé les humains"
 - **Nyadenga** = "Grand Esprit qui vit au ciel"
 
 En nommant Mwari *Dzivaguru*, la tradition shona affirme que **le Créateur est lui-même la profondeur des eaux** — non pas un dieu qui domine les eaux de l'extérieur, mais qui *est* le bassin cosmique primordial. C'est une lecture théologique directe du rapport entre le divin et l'eau dans l'écologie du Zimbabwe.
@@ -42,7 +42,7 @@ Mwari/Dzivaguru est décrit comme **androgyne** — à la fois masculin et fémi
 
 ## 🦁 Dzivaguru comme mhondoro supratribal
 
-Au niveau des esprits ancestraux (*mhondoro* — esprits-lions royaux), Dzivaguru est identifié comme l'un des **cinq mhondoro supratribaux** les plus puissants du Zimbabwe — aux côtés de Chaminuka, Nehanda, Mutota et Karuva. Ces esprits ne protègent pas un seul clan ou chefferie mais **plusieurs chefferies à la fois**, leur autorité transcendant les frontières tribales.
+Au niveau des esprits ancestraux (*mhondoro* — esprits-lions royaux), Dzivaguru est identifié comme l'un des **cinq mhondoro supratribaux** les plus puissants du Zimbabwe — aux côtés de [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/CHAMINUKA|Chaminuka]], [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/NEHANDA|Nehanda]], Mutota et [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/KARUVA|Karuva]]. Ces esprits ne protègent pas un seul clan ou chefferie mais **plusieurs chefferies à la fois**, leur autorité transcendant les frontières tribales.
 
 La particularité de Dzivaguru parmi les mhondoro :
 
@@ -72,7 +72,7 @@ Le bassin de Dzivaguru s'inscrit dans une tradition shona plus large des **bassi
 
 Dans une version du mythe shona transmise oralement, **Dzivaguru** est présentée comme une **déesse** (aspect féminin dominant) de la lumière, des ténèbres et des nuages de pluie. Elle possède des **hirondelles dorées de lumière** (*oiseaux du soleil*) qu'elle libère pour apporter chaleur et lumière aux humains, et qu'elle rappelle pour ramener la nuit et l'air frais — équilibre des saisons.
 
-Le mythe de rupture : **Nosenga**, fils du dieu du ciel, capture les oiseaux du soleil et les libère dans le monde sans que Dzivaguru puisse les reprendre. Sans elle pour les sceller, les oiseaux volent trop vite, trop haut et trop bas — causant des sécheresses. Ce mythe encode la rupture de l'équilibre entre la divinité des eaux-pluie (Dzivaguru) et le dieu céleste, et l'origine des irrégularités climatiques.
+Le mythe de rupture : **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/NOSENGA|Nosenga]]**, fils du dieu du ciel, capture les oiseaux du soleil et les libère dans le monde sans que Dzivaguru puisse les reprendre. Sans elle pour les sceller, les oiseaux volent trop vite, trop haut et trop bas — causant des sécheresses. Ce mythe encode la rupture de l'équilibre entre la divinité des eaux-pluie (Dzivaguru) et le dieu céleste, et l'origine des irrégularités climatiques.
 
 ---
 
@@ -104,7 +104,7 @@ Le terme *dziva* (bassin, mare) est la racine commune. Dans la cosmogonie shona,
 | Lieu / entité | Tradition | Trait commun |
 |---------------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES\|NUN]] | Égyptien | Océan primordial, le dieu *est* les eaux |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Bassin d'eau douce souterrain, demeure divine |
+| [[ABZU WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Bassin d'eau douce souterrain, demeure divine |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/COLLINE PRIMORDIALE WIKI-NOTES\|COLLINE PRIMORDIALE]] | Égyptien | Émergence du créateur depuis les eaux |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES\|DSIVOA]] | Shona | Bassin primordial d'avant la création, même racine *dziva* |
 
@@ -120,7 +120,7 @@ Le terme *dziva* (bassin, mare) est la racine commune. Dans la cosmogonie shona,
 
 **Eaux primordiales parallèles :**
 
-[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]]
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[ABZU WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]]
 
 **Figures associées :**
 

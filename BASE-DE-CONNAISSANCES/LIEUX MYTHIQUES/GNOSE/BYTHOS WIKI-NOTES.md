@@ -78,8 +78,8 @@ Bythos est l'une des formulations les plus abstraites et les plus radicales du c
 |-----------|---------|--------------|
 | Gnostique | Bythos | Abîsse insondable, source silencieuse, inconnaissable |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Béance primordiale silencieuse avant toute création |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux profondes primordiales, silence avant la création |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | L'abîsse des eaux, profondeur silencieuse |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux profondes primordiales, silence avant la création |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | L'abîsse des eaux, profondeur silencieuse |
 | Néoplatonicienne | L'Un (Plotin) | Source transcendante, inconnaissable, d'où procède tout |
 | Hindoue | *Brahman nirguna* | Absolu sans attribut, silence, plénitude |
 
@@ -91,10 +91,14 @@ Bythos est l'une des formulations les plus abstraites et les plus radicales du c
 
 - [[PLEROME WIKI-NOTES|PLÉROME]] — Bythos est la source et le cœur du Plérome
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — parallèle nordique (béance primordiale silencieuse)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (profondeur primordiale)
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — parallèle mésopotamien (profondeur primordiale)
 - [[NUN WIKI-NOTES|NUN]] — parallèle égyptien (eaux primordiales impénétrables)
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/MÍMISBRUNNR WIKI-NOTES|MÍMISBRUNNR]] — parallèle nordique (profondeur de sagesse insondable)
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle grec (béance précréationnelle)
 - [[ORPHAN LINKS/PHILOSOPHIE/YALDABAOTH|YALDABAOTH]] — le Démiurge né de la méconnaissance de Bythos
 - [[ORPHAN LINKS/PHILOSOPHIE/SPINOZA|SPINOZA]] — parallèle philosophique de la source immanente
 - [[TEHOM WIKI-NOTES|Tehom]] — parallèle hébreu (abîsse primordiale)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

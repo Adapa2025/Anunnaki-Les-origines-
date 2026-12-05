@@ -132,3 +132,9 @@ La Kabbale n'a jamais fait l'unanimité dans le judaïsme :
 - [[JACOB FRANK WIKI-NOTES]] — figure messianique frankiste
 - [[BAAL SHEM TOV WIKI-NOTES]] — fondateur du hassidisme
 - [[MENACHEM MENDEL SCHNEERSON WIKI-NOTES]] — figure kabbalistique contemporaine (Loubavitch)
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]] — texte source de la mystique de la Merkava
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — les dix séfirot, Daat, les colonnes et les sentiers
+- [[SCEAU DE SALOMON WIKI-NOTES]] — le double triangle de Salomon chez Éliphas Lévi
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[LES NOMS DE DIEU WIKI-NOTES]] — noms de douze, quarante-deux et soixante-douze lettres · [[LES NOMS DE DIEU Analyse]]

@@ -1,4 +1,4 @@
-﻿# ANDROGYNIE WIKIPEDIA
+﻿# ANDROGYNIE
 
 <span style="color:#E65100">**Source:**</span> Genèse 1-2, Talmud babylonien, Zohar, Platon (Le Banquet), traditions kabbalistiques, mythologie grecque
 
@@ -750,10 +750,12 @@ L'androgynie adamique anticipe les questionnements contemporains sur :
 
 ---
 
-## LIENS ESSENTIELS
+## 🔗 Connexions dans le vault
 
 - [[ADAM WIKI-NOTES]] - Premier homme, androgyne primordial
 - [[ADAMA WIKI-NOTES]] - Forme féminine possible d'Adam
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] - Adam Kadmon et les séfirot
+- [[ATOUM WIKI-NOTES|Atoum]] — dieu créateur d'Héliopolis, père de Shou et de Tefnout, tête de l'Ennéade
 
 ---
 
@@ -774,3 +776,5 @@ L'androgynie adamique anticipe les questionnements contemporains sur :
 - Talmud babylonien
 - Évangile selon Thomas
 - Shekhinah (présence féminine divine)
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

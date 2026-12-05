@@ -165,7 +165,7 @@ Association d'un walipini avec un système aquaponique (poissons + plantes en sy
 
 ## Pertinence dans le cadre des passages Nibiru
 
-Dans le contexte des cataclysmes liés au [[NIBIRU - Analyse Harmonyum]], le walipini présente des avantages spécifiques que les serres hors-sol n'offrent pas :
+Dans le contexte des cataclysmes liés au [[NIBIRU (ALTERNATIF) Analyse]], le walipini présente des avantages spécifiques que les serres hors-sol n'offrent pas :
 
 ### Protection contre les perturbations atmosphériques
 
@@ -226,5 +226,5 @@ Le walipini s'intègre naturellement dans la structure d'une [[BAD BASES AUTONOM
 - [[SURVIVALISME WIKI-NOTES]]
 - [[SURVIVALISME ET CATACLYSMES NIBIRU - Synthèse]]
 - [[CAL - Communautés Altruistes Locales - Analyse]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[AFTERTIME - Monde d'après - Analyse]]

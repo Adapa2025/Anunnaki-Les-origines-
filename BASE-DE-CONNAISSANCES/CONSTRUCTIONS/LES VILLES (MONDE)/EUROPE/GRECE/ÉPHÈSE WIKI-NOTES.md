@@ -54,3 +54,5 @@ L'Artémis d'Éphèse est une figure syncrétique profondément distincte de l'A
 **Lieux mythiques liés :**
 
 [[CONSTRUCTIONS/LES VILLES (MONDE)/EUROPE/GRECE/DÉLOS WIKI-NOTES|DÉLOS]] (lieu de naissance d'Artémis)
+- [[NYX WIKI-NOTES|Nyx]] — statue de femme « appelée Nuit par les Éphésiens » (Pausanias X, 38, 6)
+- [[HÉCATE WIKI-NOTES|Hécate]]

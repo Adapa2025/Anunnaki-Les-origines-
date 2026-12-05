@@ -10,7 +10,7 @@
 
 - [[DESTRUCTION DU SAVOIR - ANALYSE]] — cadre général de la destruction du savoir anunnaki
 - [[TECHNOLOGIES ANCIENNES synthèse]] — artéfacts récupérés et cachés
--[[DÉRIVES ANALYSE]]] — symboles techniques devenus occultes par perte de sens
+- [[DÉRIVES ANALYSE]] — symboles techniques devenus occultes par perte de sens
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel des archives détruites
 - [[harmo-integral3-1.pdf]] — source principale Harmonyum
 
@@ -411,3 +411,8 @@ En 2024, Anthropic a acheté et détruit physiquement (numérisation destructive
 Ce cas se distingue structurellement du panorama ci-dessus : les destructions recensées plus haut (Bagdad 1258, Yucatán 1562, Nalanda 1193, etc.) sont des actes de conquête, de répression religieuse ou politique, ou de génocide culturel — la destruction du savoir de l'autre y est la finalité ou une conséquence assumée du rapport de force. Le Projet Panama est une opération commerciale portant sur des exemplaires achetés légalement, dont l'usage a été jugé licite pour partie par un tribunal fédéral américain (juin 2025) — la destruction des originaux est ici un choix technique (numérisation destructive plus rapide), non une fin revendiquée.
 
 Ce qui alimente malgré tout le rapprochement avec les cas ci-dessus : le secret délibérément entretenu autour du projet (« nous ne voulons pas qu'on sache »), l'irréversibilité de la destruction d'exemplaires potentiellement rares, et le volet distinct — et celui-ci jugé illégal — du recours à des bibliothèques piratées (LibGen) par ailleurs. Détail complet dans la fiche dédiée.
+
+
+## 🔗 Connexions dans le vault
+
+- [[SÉRAPÉUM D'ALEXANDRIE WIKI-NOTES|Sérapéum d'Alexandrie]] — bibliothèque fille et démolition de 391 (à n'ajouter qu'après relecture de l'Analyse, dont le contenu n'a pas été lu)

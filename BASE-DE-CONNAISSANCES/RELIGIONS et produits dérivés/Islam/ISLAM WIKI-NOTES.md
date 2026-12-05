@@ -118,3 +118,8 @@ L'art islamique se distingue par l'arabesque, la calligraphie (art sacré par ex
 - [[NANNA - SIN WIKI-NOTES]] — dieu lunaire sumérien, substrat symbolique du croissant islamique
 - [[JESUS WIKI-NOTES]] — Issa dans l'islam, retour eschatologique attendu
 - [[ENKI WIKI-NOTES]] — figure mésopotamienne liée aux traditions d'Harran et aux origines abrahamiques
+
+
+## 🔗 Connexions dans le vault
+
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — *ghusl* et *wuḍūʾ*.

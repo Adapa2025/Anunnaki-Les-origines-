@@ -59,7 +59,7 @@ Ce motif fait de Tamoanchan non seulement un lieu d'origine des dieux, mais auss
 
 ## 🌍 Tamoanchan et Tlalocan
 
-Tamoanchan est parfois associé ou confondu avec **Tlalocan** ([[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN|Tlalocan]]), le paradis du dieu de la pluie Tlaloc. Dans certaines sources (notamment Sahagún), les deux lieux sont distincts — Tlalocan étant une destination post-mortem (pour les morts par l'eau), Tamoanchan étant un lieu primordial précédant la création. Dans d'autres sources, ils se superposent partiellement comme zones d'abondance végétale et d'eau.
+Tamoanchan est parfois associé ou confondu avec **Tlalocan** ([[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES|Tlalocan]]), le paradis du dieu de la pluie Tlaloc. Dans certaines sources (notamment Sahagún), les deux lieux sont distincts — Tlalocan étant une destination post-mortem (pour les morts par l'eau), Tamoanchan étant un lieu primordial précédant la création. Dans d'autres sources, ils se superposent partiellement comme zones d'abondance végétale et d'eau.
 
 ---
 
@@ -82,10 +82,10 @@ Tamoanchan est parfois associé ou confondu avec **Tlalocan** ([[ORPHAN LINKS LI
 | Tradition | Concept | Trait commun |
 |-----------|---------|--------------|
 | Aztèque/maya | Tamoanchan | Jardin primordial, transgression, expulsion, arbre central |
-| Hébreu | [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin paradisiaque, arbre interdit, transgression, expulsion |
+| Hébreu | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin paradisiaque, arbre interdit, transgression, expulsion |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Espace primordial précédant la création, avant toute forme |
 | Grecque | [[CHAOS PRIMORDIAL WIKI-NOTES\|CHAOS PRIMORDIAL]] | État précréationnel avant l'ordre |
-| Mésopotamienne | [[ORPHAN LINKS/DILMUN\|Dilmun]] | Jardin primordial mésopotamien, lieu de l'innocence originelle |
+| Mésopotamienne | [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/DILMUN/DILMUN WIKI-NOTES\|Dilmun]] | Jardin primordial mésopotamien, lieu de l'innocence originelle |
 
 Le parallèle avec le mythe de l'Éden est particulièrement frappant : dans les deux cas, un jardin primordial d'abondance, un arbre central interdit ou brisé, une transgression commise par les êtres qui l'habitent, et une expulsion conduisant au monde actuel imparfait. La question de savoir si ces parallèles témoignent d'une diffusion historique ou d'une structure mythologique universelle est ouverte.
 
@@ -100,6 +100,7 @@ Le parallèle avec le mythe de l'Éden est particulièrement frappant : dans les
 - [[NUN WIKI-NOTES|NUN]] — eaux primordiales précréationnelles (parallèle égyptien)
 - [[QUETZALCOATL|QUETZALCÓATL]] — présent à Tamoanchan lors de la transgression et créateur de l'humanité
 - [[TLALOC|TLALOC]] — divinité associée à Tamoanchan et à Tlalocan
-- [[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN|TLALOCAN]] — paradis de Tlaloc, parfois confondu avec Tamoanchan dans les sources
-- [[ORPHAN LINKS/DILMUN|Dilmun]] — jardin primordial mésopotamien (parallèle structural)
+- [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES|TLALOCAN]] — paradis de Tlaloc, parfois confondu avec Tamoanchan dans les sources
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/DILMUN/DILMUN WIKI-NOTES|Dilmun]] — jardin primordial mésopotamien (parallèle structural)
 - [[JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] — parallèle hébreu (jardin paradisiaque, arbre, transgression, expulsion)
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|L'AUTRE MONDE CELTIQUE]] : autre lieu mythique, celtique ; MacCulloch (1911, p. 362) glose *Tír na nÓg* par « the Land of Youth » *(trad. : le pays de la Jeunesse)*

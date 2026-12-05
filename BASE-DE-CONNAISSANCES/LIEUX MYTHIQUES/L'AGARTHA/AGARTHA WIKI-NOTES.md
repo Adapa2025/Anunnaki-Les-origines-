@@ -109,3 +109,10 @@ Cette couche de l'histoire d'Agartha est documentée ici pour sa pertinence au c
 - [[RENÉ GUÉNON WIKI-NOTES|GUÉNON]] — *Le Roi du Monde* (1927), analyse et réinterprétation
 - [[LIEUX MYTHIQUES/EUROPE/CELTES/AVALON WIKI-NOTES|AVALON]] — parallèle structural : royaume caché, retour attendu
 - [[LIEUX MYTHIQUES/EUROPE/GRAAL/CORBENIC WIKI-NOTES|CORBENIC]] — parallèle structural : espace inaccessible au commun, accessible aux initiés
+- [[MELCHISÉDECH Analyse]] — Salem, résidence de Melki-Tsedeq, équivalent de l'Agarttha selon Guénon
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[AGARTHA Analyse]] — fiche Analyse (sources attribuées, dont Eden Saga)
+

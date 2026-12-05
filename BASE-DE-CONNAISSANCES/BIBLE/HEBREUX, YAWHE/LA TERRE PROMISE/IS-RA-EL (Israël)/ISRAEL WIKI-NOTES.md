@@ -113,14 +113,22 @@ La page d'Arnaud Meunier sur les comportements humains entre les deux passages d
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 - [[JERUSALEM WIKI-NOTES]] — capitale et cœur eschatologique
 - [[SALOMON WIKI-NOTES]] — constructeur du Premier Temple
 - [[TEMPLE DE JERUSALEM WIKI-NOTES]] — lieu sacré central
 - [[EXODE WIKI-NOTES]] — fondation du peuple
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — chute de Juda, déportations (597, 587 av. J.-C.) et retour sous Cyrus II
 - [[DAJJAL WIKI-NOTES]] — figure eschatologique islamique liée à Israël
 - [[MAHDI WIKI-NOTES]] — figure eschatologique islamique liée à Jérusalem
 - [[ODIN WIKI-NOTES]] — identification AM, objectif : Sceau de Salomon
 - [[NWO WIKI-NOTES]] — projet illuminati centré sur Jérusalem
 - [[AN - ANU WIKI-NOTES]] — El/Anu, substrat sémitique du nom
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le milieu dont Israël est issu selon l'archéologie
+- [[BIBLE/LES JUGES, LES JUGEMENTS/LES JUGES WIKI-NOTES|LES JUGES]] · [[BIBLE/LES JUGES, LES JUGEMENTS/LES JUGES Analyse|LES JUGES Analyse]] — la période des *shoftim*
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES PALESTINIENS/PALESTINIENS WIKI-NOTES|LES PALESTINIENS]] — la Nakba, la population arabe du mandat
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

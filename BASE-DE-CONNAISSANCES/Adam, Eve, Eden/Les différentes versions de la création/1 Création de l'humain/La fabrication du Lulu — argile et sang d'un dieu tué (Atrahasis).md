@@ -19,7 +19,7 @@ Dans l'Épopée d'Atrahasis, les dieux Igigi, épuisés par le travail forcé (c
 
 ## Ce que cela implique pour le lieu et les ingrédients
 
-- **Lieu** : ce façonnage n'est, dans aucune version consultée, situé dans l'Abzu (le domaine propre d'Enki, où sont conçus ou fabriqués Anzu, les Apkallu et Marduk — voir [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ WIKI-NOTES]]). Il se déroule dans un cadre rituel distinct, hors du domaine domestique d'Enki.
+- **Lieu** : ce façonnage n'est, dans aucune version consultée, situé dans l'Abzu (le domaine propre d'Enki, où sont conçus ou fabriqués Anzu, les Apkallu et Marduk — voir [[ABZU WIKI-NOTES|ABZU WIKI-NOTES]]). Il se déroule dans un cadre rituel distinct, hors du domaine domestique d'Enki.
 - **Ingrédients** : contrairement à Anzu (eau de l'Apsû), aux Apkallu (« créés par Enki », sans mention d'argile) et à Marduk (engendré dans l'Abzu, fils d'Ea et Damkina), l'humain est fait d'un **mélange délibéré** de matière terrestre (l'argile) et de matière divine obtenue par la mise à mort d'un dieu (chair et sang de We-ila/Geshtu-e).
 
 📌 Point factuel : le texte associe explicitement l'intelligence humaine à cette origine — We-ila/Geshtu-e étant « le dieu doué de raison », certaines lectures (non approfondies dans cette note) rattachent la faculté de pensée humaine à l'ingrédient divin spécifique utilisé pour ce dieu précis plutôt qu'à un autre.
@@ -31,7 +31,7 @@ Elle ne qualifie pas ce procédé d'« hybridation » — ce terme et sa mise en
 ## Connexions
 
 - [[ANZÛ Analyse|ANZÛ — Analyse]] — comparaison complète avec Anzu, les Apkallu et Marduk
-- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ WIKI-NOTES]] — le domaine d'Enki, lieu de conception d'Anzu/Apkallu/Marduk, absent de ce récit
+- [[ABZU WIKI-NOTES|ABZU WIKI-NOTES]] — le domaine d'Enki, lieu de conception d'Anzu/Apkallu/Marduk, absent de ce récit
 - [[ENKI WIKI-NOTES|ENKI WIKI-NOTES]] — concepteur du protocole de création humaine
 - [[Adam, Eve, Eden/Les différentes versions de la création/1 Création de l'humain/LE LULU/LE LULU WIKI-NOTES|LE LULU WIKI-NOTES]] — fiche dédiée au terme akkadien *lullû* (Enûma Eliš), ajoutée le 21 juillet 2026, avec comparaison textuelle des deux récits
 

@@ -129,3 +129,6 @@ Le monde est brisé (chevirat ha-kelim — bris des vases, développé plus tard
 - [[SABBATÉISME WIKI-NOTES]] — crise messianique issue de la lecture zoharique
 - [[FRANKISME WIKI-NOTES]] — dérivé antinomiste basé sur une interprétation radicale du Zohar
 - [[HASSIDISME WIKI-NOTES]] — popularisation du Zohar dans le judaïsme d'Europe de l'Est
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — la doctrine des séfirot, de ses sources au Zohar et à Safed
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

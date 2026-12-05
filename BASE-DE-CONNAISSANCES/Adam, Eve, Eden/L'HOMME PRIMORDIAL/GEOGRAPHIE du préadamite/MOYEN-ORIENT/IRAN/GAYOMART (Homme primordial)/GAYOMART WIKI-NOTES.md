@@ -35,7 +35,7 @@ S'ouvre alors le second stade cosmique, celui du **Mélange** (*Gumēzišn*) : A
 
 ## 📅 Mort et postérité — la semence, le rhubarbe, Mashya et Mashyana
 
-À sa mort, la semence de Gayōmart est, pour deux parts, purifiée par les rayons du soleil et confiée à la garde de la divinité Nēryōsang ; pour une part, elle tombe sur la terre et est recueillie par Spandārmad, sa créatrice et mère. Cette semence demeure quarante ans dans le sol, d'où pousse lentement une **plante de rhubarbe** (*rivās*), dont la tige se développe en le **premier couple humain**, [[Adam, Eve, Eden/ADAM et EVE/Couples Primordiaux/PERSE - IRAN/MASHYA ET MASHYANA (COUPLE PRIMORDIAL) WIKI-NOTES|Mashya et Mashyana]], ancêtres de toutes les races humaines — dix espèces d'hommes selon le *Bundahišn* 14.1 (vingt-cinq selon *Bundahišn* 14.38) peuplant le Xwanīrah, le continent central de la terre.
+À sa mort, la semence de Gayōmart est, pour deux parts, purifiée par les rayons du soleil et confiée à la garde de la divinité Nēryōsang ; pour une part, elle tombe sur la terre et est recueillie par Spandārmad, sa créatrice et mère. Cette semence demeure quarante ans dans le sol, d'où pousse lentement une **plante de rhubarbe** (*rivās*), dont la tige se développe en le **premier couple humain**, [[MASHYA ET MASHYANA (COUPLE PRIMORDIAL) WIKI-NOTES|Mashya et Mashyana]], ancêtres de toutes les races humaines — dix espèces d'hommes selon le *Bundahišn* 14.1 (vingt-cinq selon *Bundahišn* 14.38) peuplant le Xwanīrah, le continent central de la terre.
 
 À la disparition de Gayōmart, Ohrmazd recueille sa forme idéale (*ēwēnag kerb*, son *frawahr*) et la confie à la station solaire — d'où, depuis lors, elle rayonne à travers le soleil.
 
@@ -101,13 +101,13 @@ Le hérésiographe Šahrestānī rapporte l'existence d'une secte dite **Kayūma
 
 ## 🔗 Connexions dans le vault
 
-- [[Adam, Eve, Eden/ADAM et EVE/Couples Primordiaux/PERSE - IRAN/MASHYA ET MASHYANA (COUPLE PRIMORDIAL) WIKI-NOTES|MASHYA ET MASHYANA WIKI-NOTES]] — couple humain né de la semence de Gayomart
+- [[MASHYA ET MASHYANA (COUPLE PRIMORDIAL) WIKI-NOTES|MASHYA ET MASHYANA WIKI-NOTES]] — couple humain né de la semence de Gayomart
 - [[Adam, Eve, Eden/ADAM et EVE/ADAM/ADAM WIKI-NOTES|ADAM WIKI-NOTES]] — identification à Gayomart/Kayumart dans la tradition islamique (Tabarī, Ghazālī, Borhān-e qāṭeʿ)
-- [[ORPHAN LINKS/ASIE CENTRALE/AHURA MAZDA|AHURA MAZDA]] — créateur de Gayomart (placeholder déjà existant dans ORPHAN LINKS)
-- [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/AHRIMAN|AHRIMAN]] — antagoniste responsable de sa mort (placeholder créé dans cette session)
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/YIMA/YIMA WIKI-NOTES|YIMA WIKI-NOTES]] — fiche créée le 20 juillet 2026 : deux rapports distincts avec Gayomart à ne pas confondre. (1) Dans la généalogie dynastique du Šāh-nāma, Yima/Jamshid est un descendant lointain de Gayomart (roi pishdadien ultérieur, après Hōšang). (2) Dans la couche mythologique/religieuse plus ancienne, c'est l'inverse chronologiquement : Yima portait originellement le statut de premier homme, que la tradition zoroastrienne a ensuite transféré à Gayomart (point sourcé par *Encyclopaedia Britannica* dans la fiche Yima) — Gayomart succède donc à Yima dans ce rôle précis, il n'en descend pas.
-- [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/ZARATHOUSTRA|ZARATHOUSTRA]] — prophète zoroastrien, mentionné aux côtés de Gayomart parmi les grands fravashis (placeholder créé dans cette session)
-- [[LES ORIGINES/Les Anunnakis/LES REINES ET LES ROIS/LISTES DES ROIS/LISTES DES ROIS WIKI-NOTES|LISTES DES ROIS WIKI-NOTES]] — fiche hub créée le 20 juillet 2026 : la dynastie Pishdadienne (Gayomart → Mashya/Mashyana → Sīāmak → Hōšang → ... → Yima/Jamshid) y est citée comme piste de liste royale perse, pas encore développée en fiche dédiée
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — créateur de Gayomart (placeholder déjà existant dans ORPHAN LINKS)
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHRIMAN/AHRIMAN WIKI-NOTES|AHRIMAN]] — antagoniste responsable de sa mort (placeholder créé dans cette session)
+- [[YIMA WIKI-NOTES|YIMA WIKI-NOTES]] — fiche créée le 20 juillet 2026 : deux rapports distincts avec Gayomart à ne pas confondre. (1) Dans la généalogie dynastique du Šāh-nāma, Yima/Jamshid est un descendant lointain de Gayomart (roi pishdadien ultérieur, après Hōšang). (2) Dans la couche mythologique/religieuse plus ancienne, c'est l'inverse chronologiquement : Yima portait originellement le statut de premier homme, que la tradition zoroastrienne a ensuite transféré à Gayomart (point sourcé par *Encyclopaedia Britannica* dans la fiche Yima) — Gayomart succède donc à Yima dans ce rôle précis, il n'en descend pas.
+- [[LES ORIGINES/LES ANUNNAKI/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/ZARATHOUSTRA/ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA]] — prophète zoroastrien, mentionné aux côtés de Gayomart parmi les grands fravashis (placeholder créé dans cette session)
+- [[LISTES DES ROIS WIKI-NOTES|LISTES DES ROIS WIKI-NOTES]] — fiche hub créée le 20 juillet 2026 : la dynastie Pishdadienne (Gayomart → Mashya/Mashyana → Sīāmak → Hōšang → ... → Yima/Jamshid) y est citée comme piste de liste royale perse, pas encore développée en fiche dédiée
 
 📌 **Signalé à Marc :** aucun index BdC ne couvre actuellement la zone `Adam, Eve, Eden/L'HOMME PRIMORDIAL`. Les dossiers vides AHURA MAZDA, AHRIMAN, YIMA/JAMSHID et ZARATHOUSTRA existent aussi dans `LES ORIGINES/.../IRAN/` (cluster du 29-30 décembre 2025, déjà documenté dans notre échange sur les dossiers vides) mais n'ont aucune fiche rédigée à ce jour — reliés ici via ORPHAN LINKS plutôt que directement.
 

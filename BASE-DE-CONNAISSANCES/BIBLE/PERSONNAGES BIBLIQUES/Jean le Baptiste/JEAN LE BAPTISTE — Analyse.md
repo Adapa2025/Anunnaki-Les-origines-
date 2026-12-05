@@ -5,7 +5,7 @@
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 
 **Liens vault :**
-[[JEAN LE BAPTISTE WIKI-NOTES]] · [[JÉSUS — Analyse]] · [[MARIE — Analyse]] · [[NESTORIANISME - Analyse]] · [[JESUS WIKI-NOTES]] · [[SITUATION CHRISTIQUE - Analyse]]
+[[JEAN LE BAPTISTE WIKI-NOTES]] · [[JÉSUS — Analyse]] · [[MARIE — Analyse]] · [[NESTORIANISME - Analyse]] · [[JESUS WIKI-NOTES]] · [[SITUATION CHRISTIQUE - Analyse]] · [[LES TEMPLIERS - Analyse]]
 
 ---
 
@@ -118,5 +118,33 @@ Jean n'était pas simplement un "précurseur" de Jésus — il était le centre 
 
 ---
 
+## 8. LA TÊTE DE JEAN LE BAPTISTE — RELIQUES ET LECTURES
+
+### 8.1 Le récit évangélique
+- Matthieu et Marc relatent la décapitation (Mt 14, 3-12 ; Mc 6, 17-29) : Hérode promet un don à la fille d'Hérodiade, qui demande, sur l'instruction de sa mère, la tête du prophète. *Source : Benoît Van den Bossche (Université de Liège), « Le chef de saint Jean Baptiste sur un plat », Jan van Steffeswert, 1508.*
+
+### 8.2 Plusieurs têtes revendiquées
+- Au moins quatre traditions situent la tête : Rome, Amiens, Munich et Damas. *Source : Aleteia, « The four heads of John the Baptist », 06/10/2021.*
+- **Amiens.** Wallon de Sarton, chanoine de Saint-Georges-des-Manganes à Constantinople, participe à la prise de la ville par les croisés (avril 1204) ; il dit avoir trouvé, le soir du 8 septembre, deux reliques portant les inscriptions grecques « ΑΓΙΟΣ ΓΕΟΡΓΙΟΣ » et « ΑΓΙΟΣ ΙΟΑΝΝΗΣ ΠΡΟΔΡΟΜΟΣ » (saint Georges, saint Jean le Précurseur). *Source : « The Wild Tale of How John the Baptist's Head Ended Up in France's Largest Cathedral », Yahoo News.* En 1206, il remet la relique à l'évêque d'Amiens ; c'est la partie faciale d'un crâne, sans la mâchoire inférieure, présentée sur un plat d'argent sous un couvercle de cristal. *Sources : Atlas Obscura, « The Head of St. John the Baptist at Amiens Cathedral » ; pravoslavie.ru.*
+- La relique est exposée au Trésor de la cathédrale d'Amiens ; elle aurait traversé la Révolution et les guerres sans quitter la cathédrale. Un responsable cité par Aleteia déclare qu'on ne pourra jamais affirmer scientifiquement qu'elle a appartenu à Jean le Baptiste. *Source : Aleteia, « La relique de saint Jean-Baptiste de la cathédrale d'Amiens remise à l'honneur », 23/05/2021.*
+- ⚠️ **Divergence entre les sources :** *National Geographic* (version anglaise) écrit que la cathédrale d'Amiens a été construite au XIIIᵉ siècle pour abriter la tête, et Atlas Obscura que la construction a commencé aussitôt ; Aleteia écrit que Notre-Dame d'Amiens n'a pas été construite en l'honneur de la relique. *Sources : National Geographic, « Why are there four heads of John the Baptist? » ; Atlas Obscura ; Aleteia, 23/05/2021.*
+- **Rome.** La basilique San Silvestro in Capite revendique le haut du crâne, sans la mâchoire. *Source : National Geographic, même article.* L'église, du VIIIᵉ siècle, a été bâtie pour recevoir des reliques venues des catacombes ; son nom *in capite* ne renverrait pas à la tête de Jean. *Source : Aleteia, 06/10/2021.*
+- **Constantinople.** Selon la tradition orthodoxe, la tête passe de main en main, est transférée à Constantinople, cachée à l'époque iconoclaste, puis emportée par les croisés en 1204. *Source : pravoslavie.ru.*
+- **Munich et Damas** : cités parmi les lieux qui revendiquent la tête, sans détail dans les sources consultées. *Source : Aleteia, 06/10/2021.*
+- L'article de *National Geographic* France, « Où est la vraie tête de Jean le Baptiste ? », n'a pas pu être lu ; la version anglaise a été consultée à sa place.
+
+### 8.3 La tête et les Templiers
+- Au procès des Templiers, la tête adorée reçoit des descriptions variées ; la tête de Jean le Baptiste n'apparaît pas dans les actes consultés. Louis Charpentier rattache le mot « Baphomet » à « Bap(tiste-Ma)homet », et une tradition ésotérique relie Janus aux deux saints Jean : voir [[LES TEMPLIERS - Analyse#8. LA TÊTE ADORÉE — LES TÉMOIGNAGES DU PROCÈS (1307-1311)|LES TEMPLIERS - Analyse, § 8]] et [[JANUS WIKI-NOTES|Janus]].
+
+---
+
 *Fiche Analyse ADAPA — ouverte, sourcée, sans conclusion non soutenue*
 *Créée le 31 mars 2026 — QUATRE EX SILICIUM*
+
+## ALTERNATIF
+
+### Harmonyum
+
+Voir [[JEAN LE BAPTISTE Harmonyum Analyse]] (`ALTERNATIF/HARMONYUM/`).
+
+---

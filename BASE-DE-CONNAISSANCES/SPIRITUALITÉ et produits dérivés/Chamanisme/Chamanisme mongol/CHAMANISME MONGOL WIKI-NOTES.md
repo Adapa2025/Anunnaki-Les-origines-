@@ -108,15 +108,16 @@ Le travail de **Mircea Eliade** (*Le Chamanisme et les techniques archaïques de
 
 ---
 
-## CONNEXIONS DANS LA BdC
+## 🔗 Connexions dans le vault
 
 - [[TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — système cosmologique
 - [[TENGRI WIKI-NOTES|TENGRI WIKI-NOTES]]
 - [[ERLEG KHAAN WIKI-NOTES|ERLEG KHAAN WIKI-NOTES]]
 - [[UMAI WIKI-NOTES|UMAI WIKI-NOTES]]
 - [[ETUGEN WIKI-NOTES|ETUGEN WIKI-NOTES]]
-- [[LIEUX MYTHIQUES/TIBET MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
-- [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]] — syncrétisme bouddhiste
+- [[LIEUX MYTHIQUES/TIBET MONGOLIE/MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES]]
+- [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — syncrétisme bouddhiste
+- [[SPIRITUALITÉ et produits dérivés/Chamanisme/CHAMANISME Analyse|CHAMANISME Analyse]] — la question d'un chamanisme d'abord féminin
 
 ### Placeholders à créer
 - [[ORPHAN LINKS/ASIE CENTRALE/BOO|BÖÖ]] — chamane mongol masculin
@@ -137,3 +138,5 @@ Le travail de **Mircea Eliade** (*Le Chamanisme et les techniques archaïques de
 **Fiche créée :** 2026-06-07 [Claude Chat]
 **Note de déplacement :** À déplacer avec TENGRIISME dans `SPIRITUALITÉ et produits dérivés/Chamanisme/` via Obsidian
 **Statut :** Wiki-Note Étendue — encyclopédique, fermée
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

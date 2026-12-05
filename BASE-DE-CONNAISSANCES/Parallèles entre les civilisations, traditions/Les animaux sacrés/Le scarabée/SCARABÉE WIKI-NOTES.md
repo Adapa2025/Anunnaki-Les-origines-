@@ -712,3 +712,13 @@ Le scarabée est le **symbole vivant de l'éternel renouvellement**.
 
 **Concepts importants mentionnés (non encore documentés) :**
 Khépri, Rê, Atoum, Héliopolis, Livre des Morts égyptien, Amdouat, psychostasie, Maât, Ammout, scarabée de cœur, scarabée-amulette, scarabée-sceau, scarabée commémoratif, Amenhotep III, Tiyi, XIIe dynastie, XVIIIe dynastie, Hyksôs, bousier sacré, Scarabaeus sacer, transformation, renaissance, résurrection, protection, alchimie, transmutation, Carl Gustav Jung, synchronicité, archétype, animal totem, lithothérapie, zodiaque de Dendérah, Chilam Balam, Héraclès, druides, hermétisme, franc-maçonnerie, Paléolithique supérieur.
+
+## 🔗 Connexions dans le vault
+
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
+- [[KHEPRI WIKI-NOTES|Khepri]] — dieu-scarabée du soleil levant
+- [[NOUN WIKI-NOTES|Noun]] — les eaux primordiales d'où naît Atoum
+- [[PTAH WIKI-NOTES|Ptah]] — dieu de Memphis
+- [[RÂ WIKI-NOTES|Râ]] — dieu-soleil d'Héliopolis, créateur et roi des dieux
+- [[SHOU WIKI-NOTES|Shou]] — dieu de l'air et du souffle de vie, qui sépare et soutient le ciel
+- [[PATAÏKOS WIKI-NOTES|Pataïkos]] — nain portant un scarabée sur la tête (Global Egyptian Museum)

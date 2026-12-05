@@ -60,3 +60,8 @@ tags: grece, athenes, athena, poseidon, hephaïstos, acropole, parthenon, cite-e
 **Lieux mythiques liés :**
 
 [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+- [[DÉMÉTER WIKI-NOTES|Déméter]] — temples près de l'Enneacrounos (Pausanias I, 14)
+- [[HESTIA WIKI-NOTES|Hestia]] — prytanée (Pausanias I, 18, 3)
+- [[ARÈS WIKI-NOTES|Arès]]
+- [[DIONYSOS WIKI-NOTES|Dionysos]] — plus ancien sanctuaire près du théâtre (Pausanias I 20, 3) · [[HERMÈS WIKI-NOTES|Hermès]] — mutilation des Hermès (Thucydide VI 27, 1)
+- [[RHÉA WIKI-NOTES|Rhéa]] · [[THÉMIS WIKI-NOTES|Thémis]] · [[MNÉMOSYNE WIKI-NOTES|Mnémosyne]]

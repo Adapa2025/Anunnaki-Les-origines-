@@ -76,8 +76,8 @@ L'arbre cosmique reliant les mondes verticaux est un motif parmi les plus répan
 | Hindoue | *Ashvattha* (figuier sacré) | Arbre cosmique inversé, racines en haut (Brahman) |
 | Chamanique sibérien | Arbre chamanique | Axe reliant les trois mondes, montée/descente du chamane |
 | Aztèque | Arbre de [[TAMOANCHAN WIKI-NOTES\|Tamoanchan]] | Arbre primordial brisé, quatre arbres des points cardinaux |
-| Hébraïque | Arbre de vie ([[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]]) | Arbre au centre du jardin primordial |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Axe vertical entre les eaux et le ciel |
+| Hébraïque | Arbre de vie ([[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]]) | Arbre au centre du jardin primordial |
+| Mésopotamienne | [[ABZU WIKI-NOTES\|Apsû/Abzû]] | Axe vertical entre les eaux et le ciel |
 
 ---
 
@@ -93,3 +93,8 @@ L'arbre cosmique reliant les mondes verticaux est un motif parmi les plus répan
 - [[TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — arbre cosmique brisé mésoaméricain (parallèle)
 - [[JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] — arbre de vie hébraïque (parallèle)
 - [[ODIN WIKI-NOTES|ODIN]] — se sacrifie à Yggdrasil pour obtenir les runes
+- [[LIEUX MYTHIQUES/PAYS NORDIQUES/MÍMISBRUNNR WIKI-NOTES|MÍMISBRUNNR]] · [[URÐARBRUNNR WIKI-NOTES|URÐARBRUNNR]] · [[HVERGELMIR WIKI-NOTES|HVERGELMIR]] — les trois sources sous les racines
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

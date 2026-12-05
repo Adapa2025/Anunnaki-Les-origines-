@@ -69,7 +69,7 @@ Cette ambiguïté — géants comme ennemis ET comme porteurs de sagesse primord
 | Nordique | Jotunheim | Monde des forces primordiales chaotiques, à la périphérie |
 | Grecque | [[TARTARE WIKI-NOTES\|TARTARE]] | Prison des Titans, forces primordiales vaincues |
 | Mésopotamienne | Forces du chaos primordial (Tiamat) | Forces antérieures à l'ordre divin |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux chaotiques primordiales contenues par l'ordre créateur |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux chaotiques primordiales contenues par l'ordre créateur |
 
 **Singularité** : dans la plupart des mythologies, les forces du chaos sont définitivement vaincues et exclues. Dans la mythologie nordique, les géants ne sont jamais définitivement vaincus — ils coexistent avec les dieux dans une tension permanente, et ce sont eux qui remporteront finalement le Ragnarök. Vision cosmologique plus cyclique et tragique que triomphaliste.
 

@@ -25,7 +25,7 @@ tags: lieux-mythiques, pays-nordiques, cosmogonie, monde-des-morts
 
 Niflheim est, avec Muspellsheim ([[MUSPELLSHEIM WIKI-NOTES|Muspellsheim]]), l'un des deux mondes précédant toute création. Il est situé au **nord** dans la cosmologie eddique — zone de froid extrême, de glace et de brumes glaciales.
 
-Dans la structure des **neuf mondes** articulés autour de l'[[ORPHAN LINKS LIEUX MYTHIQUES/YGGDRASIL|Yggdrasil]], Niflheim occupe une position inférieure ou septentrionale. Les neuf mondes selon le *Gylfaginning* : Ásgarðr, Vanaheimr, Álfheimr, Miðgarðr, Jötunheimr, Niflheimr, Múspellsheimr, Svartálfaheimr (ou Niðavellir), et Hel.
+Dans la structure des **neuf mondes** articulés autour de l'[[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|Yggdrasil]], Niflheim occupe une position inférieure ou septentrionale. Les neuf mondes selon le *Gylfaginning* : Ásgarðr, Vanaheimr, Álfheimr, Miðgarðr, Jötunheimr, Niflheimr, Múspellsheimr, Svartálfaheimr (ou Niðavellir), et Hel.
 
 ---
 
@@ -70,7 +70,7 @@ Trois notions souvent confondues dans les sources et leur réception moderne :
 | Nordique | Niflheim | Monde primordial de glace/brume, source des eaux créatrices |
 | Grecque | [[ÉRÈBE WIKI-NOTES\|ÉRÈBE]] | Ténèbres primordiales souterraines, profondeur obscure antérieure à la lumière |
 | Grecque | [[ROYAUME D'HADÈS WIKI-NOTES\|Royaume d'Hadès]] | Monde des morts structuré (Asphôdèles, Tartare, Élysée) ↔ distinction Niflhel/Hel |
-| Mésopotamienne | [[ORPHAN LINKS LIEUX MYTHIQUES/KUR\|KUR]] | Monde souterrain des morts, antérieur à la création de l'humanité |
+| Mésopotamienne | [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES\|KUR]] | Monde souterrain des morts, antérieur à la création de l'humanité |
 | Mésopotamienne | [[ERESHKIGAL WIKI-NOTES\|ERESHKIGAL]] | Déesse du monde souterrain — parallèle structurel avec Hel fille de Loki |
 
 ---
@@ -85,5 +85,5 @@ Trois notions souvent confondues dans les sources et leur réception moderne :
 - [[MUSPELLSHEIM WIKI-NOTES|MUSPELLSHEIM]] — monde du feu, pôle opposé de la cosmogonie primordiale
 - [[YMIR WIKI-NOTES|YMIR WIKI-NOTES]] — premier être formé depuis les eaux glacées de Niflheim coulant dans le Ginnungagap
 - [[HEL WIKI-NOTES|HEL]] — déesse du royaume des morts, à distinguer du monde cosmogonique Niflheim
-- [[ORPHAN LINKS LIEUX MYTHIQUES/YGGDRASIL|YGGDRASIL]] — frêne cosmique dont une racine plonge dans Niflheim, vers Hvergelmir
-- [[ORPHAN LINKS LIEUX MYTHIQUES/KUR|KUR]] — parallèle mésopotamien (monde souterrain primordial des morts)
+- [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] — frêne cosmique dont une racine plonge dans Niflheim, vers Hvergelmir
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien (monde souterrain primordial des morts)

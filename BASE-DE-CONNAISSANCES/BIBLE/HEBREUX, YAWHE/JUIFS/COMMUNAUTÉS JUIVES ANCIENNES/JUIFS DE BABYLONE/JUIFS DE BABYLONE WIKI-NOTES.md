@@ -55,11 +55,12 @@ Le Talmud Bavli est supérieur en autorité au Talmud de Jérusalem (*Yerushalmi
 
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
-- [[ORPHAN LINKS/JUIFS D'IRAK|Juifs d'Irak]] — continuité historique jusqu'au XXe siècle
-- [[LES ORIGINES/MESOPOTAMIE|Mésopotamie]] — territoire de la communauté babylonienne
-- [[ORPHAN LINKS/ABRAHAM|Abraham]] — originaire d'Ur des Chaldéens
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS D'IRAK/JUIFS D'IRAK WIKI-NOTES|Juifs d'Irak]] — continuité historique jusqu'au XXe siècle
+- [[LES ORIGINES/MESOPOTAMIE/MÉSOPOTAMIE WIKI-NOTES|Mésopotamie]] — territoire de la communauté babylonienne
+- [[BIBLE/PERSONNAGES BIBLIQUES/ABRAHAM/ABRAHAM WIKI-NOTES|Abraham]] — originaire d'Ur des Chaldéens
 - [[ZOHAR WIKI-NOTES|Zohar]] — tradition mystique dont les racines babyloniennes sont débattues
 - [[MIDRASH WIKI-NOTES|Midrash]] — littérature rabbinique développée en partie en contexte babylonien
+- [[BIBLE/HEBREUX, YAWHE/L'EXIL à Babylone/L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — l'événement qui précède cette communauté (597-538 av. J.-C.).
 
 ---
 

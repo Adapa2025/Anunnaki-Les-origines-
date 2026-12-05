@@ -84,6 +84,6 @@ Le passage entre Yav et Nav se fait par plusieurs voies dans les traditions slav
 - [[ORPHAN LINKS/EUROPE/SLAVES/BABA YAGA|BABA YAGA]] — gardienne du passage vers Nav
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] — parallèle structural : arbre cosmique tripartite
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural : monde des morts nordique
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain des morts
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain des morts
 - [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|YOMI]] — parallèle structural : monde des morts séparé du monde des vivants
 - [[LIEUX MYTHIQUES/COREE/JEOSEUNG WIKI-NOTES|JEOSEUNG]] — parallèle structural : tripartition cosmologique

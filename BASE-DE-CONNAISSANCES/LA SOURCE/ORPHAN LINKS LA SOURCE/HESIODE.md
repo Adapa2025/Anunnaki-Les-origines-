@@ -25,5 +25,5 @@ La ***Théogonie*** ouvre par **Chaos** — la béance, le vide bâillant —, p
 
 ## Fiches liées
 
-- [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] · [[GAIA]] — premières figures de la *Théogonie*
+- [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] · [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|GAIA]] — premières figures de la *Théogonie*
 - [[LA SOURCE Analyse]] · [[LA SOURCE WIKI-NOTES]]

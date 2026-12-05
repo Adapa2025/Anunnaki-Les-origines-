@@ -108,9 +108,9 @@ L'Atlantide a été massivement appropriée par les courants ésotériques depui
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|HIVA]] | Rapa Nui/Polynésie | Île d'origine fertile engloutie, peuple survivant fondant une nouvelle civilisation |
-| [[LIEUX MYTHIQUES/EUROPE/THULE WIKI-NOTES|THULE]] | Grec/Nordique | Île mythique aux marges du monde connu, cherchée mais jamais trouvée |
+| [[ORPHAN LINKS/GRAND NORD/THULE|THULE]] | Grec/Nordique | Île mythique aux marges du monde connu, cherchée mais jamais trouvée |
 | [[LIEUX MYTHIQUES/OCEANIE/TERRA AUSTRALIS/TERRA AUSTRALIS WIKI-NOTES|TERRA AUSTRALIS]] | Occidental | Continent imaginaire persistant malgré l'absence de preuves, cherché deux millénaires |
-| [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MÛ/MÛ WIKI-NOTES|MÛ]] | XIXe s./ésotérique | Continent du Pacifique disparu — parallèle structurel direct, même archétype |
+| [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU WIKI-NOTES|MÛ]] | XIXe s./ésotérique | Continent du Pacifique disparu — parallèle structurel direct, même archétype |
 | [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/LEMURIE/LÉMURIE WIKI-NOTES|LÉMURIE]] | XIXe s./ésotérique | Continent de l'océan Indien disparu — même trajectoire mythique |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]] | Hébreu | Lieu d'origine parfait perdu à cause d'une transgression — même structure narrative |
 
@@ -137,12 +137,16 @@ L'Atlantide a été massivement appropriée par les courants ésotériques depui
 
 **Civilisations disparues :**
 
-[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MÛ/MÛ WIKI-NOTES|MÛ]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/LEMURIE/LÉMURIE WIKI-NOTES|LÉMURIE]]
+[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU WIKI-NOTES|MÛ]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/LEMURIE/LÉMURIE WIKI-NOTES|LÉMURIE]]
 
 **Lieux mythiques comparables :**
 
-[[LIEUX MYTHIQUES/OCEANIE/TERRA AUSTRALIS/TERRA AUSTRALIS WIKI-NOTES|TERRA AUSTRALIS]] · [[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|RAPA NUI/HIVA]] · [[LIEUX MYTHIQUES/EUROPE/THULE WIKI-NOTES|THULE]]
+[[LIEUX MYTHIQUES/OCEANIE/TERRA AUSTRALIS/TERRA AUSTRALIS WIKI-NOTES|TERRA AUSTRALIS]] · [[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|RAPA NUI/HIVA]] · [[ORPHAN LINKS/GRAND NORD/THULE|THULE]]
 
 **Figures et concepts associés :**
 
 [[ORPHAN LINKS/CIVILISATIONS DISPARUES/PLATON|PLATON]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/CRITIAS|CRITIAS]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/SOLON|SOLON]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/ORICHALQUE|ORICHALQUE]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/COLONNES D'HERACLES|COLONNES D'HÉRACLÈS]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/DONNELLY|IGNATIUS DONNELLY]]
+- [[ATLANTIDE Analyse]] — fiche Analyse (sources attribuées, dont Eden Saga)
+- [[DOGGERLAND WIKI-NOTES]] : la plaine noyée de la mer du Nord ; Gaffney et al. (2009) l'opposent à l'Atlantide comme « pays réel ».
+- [[YS WIKI-NOTES|Ys]] : « Atlantide bretonne » (exposition de Quimper, 2002).
+

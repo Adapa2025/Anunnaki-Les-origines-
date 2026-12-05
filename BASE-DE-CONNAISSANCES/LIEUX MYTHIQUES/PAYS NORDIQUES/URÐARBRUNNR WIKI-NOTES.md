@@ -81,5 +81,5 @@ Ce motif — source + conseil divin + droit — est analogue au rôle de l'Apsû
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/MÍMISBRUNNR WIKI-NOTES|MÍMISBRUNNR]] — deuxième source de Yggdrasil (sagesse)
 - [[HVERGELMIR WIKI-NOTES|HVERGELMIR]] — troisième source de Yggdrasil (primordiale)
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — état précréationnel avant le destin
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (conseil divin près des eaux)
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (conseil divin près des eaux)
 - [[ORPHAN LINKS/PAYS NORDIQUES/NORNES|NORNES]] — fileuses du destin siégeant à Urðarbrunnr

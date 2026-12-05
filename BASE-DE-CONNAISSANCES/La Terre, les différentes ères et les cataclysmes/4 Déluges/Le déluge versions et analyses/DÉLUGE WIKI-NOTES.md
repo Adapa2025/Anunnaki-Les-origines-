@@ -461,7 +461,7 @@ Le récit biblique du Déluge est une **réinterprétation monothéiste** des my
 ## LIENS ESSENTIELS
 
 - [[ENKI WIKI-NOTES]] - Créateur et protecteur de l'humanité, sauveur du Déluge
--[[APKALLU WIKI-NOTES]]] - Premier homme créé par Enki avant le Déluge
+- [[APKALLU WIKI-NOTES]] - Premier homme créé par Enki avant le Déluge
 
 ---
 
@@ -489,3 +489,9 @@ Le récit biblique du Déluge est une **réinterprétation monothéiste** des my
 ---
 
 <span style="color:#6A1B9A">**Le déluge n'était pas là QUE pour liquider les Néphilim. Hypothèse : double objectif du Déluge : (1) Éliminer les Néphilim (hybrides divins/humains, Genèse 6:4), (2) Éliminer la lignée de CAÏN (humanité industrieuse, bruyante, bâtisseuse de cités = ce qu'ENLIL déteste). Seul survivant : NOÉ (lignée de SETH, protégé d'ENKI). Lien CAÏN ↔ ENLIL : Caïn bâtit la première cité (Hénoch), sa descendance crée la métallurgie (Tubal-Caïn), la musique, l'agriculture intensive = BRUIT (hubûru) que déteste ENLIL. Lien NOÉ ↔ ENKI : Ziusudra/Atrahasis/Uta-Napishtim sauvés par ENKI qui s'oppose à ENLIL = NOÉ version hébraïque du protégé d'ENKI.**</span>
+
+
+## 🔗 Connexions dans le vault
+
+- [[DOGGERLAND WIKI-NOTES]] : submersion de la plaine de la mer du Nord, datations et débat sur le tsunami de Storegga.
+- [[YS WIKI-NOTES|Ys]] : légende bretonne de ville engloutie et lectures bibliques (Déluge, Sodome).

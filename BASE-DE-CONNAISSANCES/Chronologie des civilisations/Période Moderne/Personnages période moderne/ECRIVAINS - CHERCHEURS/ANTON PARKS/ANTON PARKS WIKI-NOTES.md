@@ -6,29 +6,32 @@
 
 ## Identité et formation
 
-**Anton Parks** est un auteur français né en **1967 à Saint-Mandé** (Val-de-Marne). Il n'a pas de formation académique en sumérologie, archéologie ou histoire ancienne. Il se présente comme un chercheur indépendant dont les travaux sont issus de **réminiscences spontanées** — mémoires de vies antérieures qui lui seraient apparues à partir de **1994** sous forme de visions involontaires.
+**Anton Parks** est un auteur français né en **1967 à Saint-Mandé** (Val-de-Marne). Il n'a pas de formation académique en sumérologie, archéologie ou histoire ancienne. Il se présente comme un chercheur indépendant dont les travaux sont issus de **réminiscences spontanées** — mémoires de vies antérieures qui lui seraient apparues dès les **années 1980** sous forme de visions involontaires.
 
 Il est l'auteur d'une série de livres en langue française présentés à la frontière de l'anamnèse, de la mythologie comparée sumérienne et de la spéculation ufologique.
 
 ---
 
-## Genèse de l'œuvre — les anamnèses (1994–2006)
+## Genèse de l'œuvre — les anamnèses
 
-À partir de **1994**, Parks déclare avoir reçu des séquences de mémoires involontaires qu'il identifie comme les souvenirs d'une existence antérieure en tant qu'être galactique nommé **Sa'am** (ou **Endubsar**, *"serviteur de la connaissance"* en sumérien selon son interprétation). Ces visions, qu'il distingue soigneusement du channeling, lui auraient fourni les bases de son système cosmologique.
+Dès les **années 1980**, Parks déclare avoir reçu des séquences de mémoires involontaires qu'il identifie comme les souvenirs d'une existence antérieure en tant qu'être galactique nommé **Sa'am** (ou **Endubsar**, *"serviteur de la connaissance"* en sumérien selon son interprétation). Ces visions, qu'il distingue soigneusement du channeling, lui auraient fourni les bases de son système cosmologique.
 
-Parks consacre **douze ans** (1994–2006) à croiser ces mémoires avec les textes sumériens cunéiformes, les mythologies comparées et les données ufologiques avant de publier son premier volume.
+Parks consacre plusieurs années à croiser ces mémoires avec les textes sumériens cunéiformes, les mythologies comparées et les données ufologiques avant de publier son premier volume, en 2005. Il dit avoir reconnu vers 2001 que la langue de ses visions était le sumérien, et l'avoir alors étudié en autodidacte (Nuréa TV, émission du 3 mars 2023).
 
 ---
 
 ## Œuvres principales
 
-- ***Ádam Genisiš*** (éditions Silvius / Nouvelle Terre, **2006**) — premier volume de la saga. Présente l'origine de l'humanité à travers le récit de Sa'am-Enki et les guerres des Gina'abul.
-- ***Le Testament de Enki*** (éditions Nouvelle Terre, **2009**) — deuxième volume. Approfondit le rôle d'Enki-Sa'am et la création de l'humanité.
-- ***Ki-Ék*** (éditions Nouvelle Terre, **2010**) — troisième volume. Poursuit la saga.
-- ***Šàtam Ama Û*** et autres volumes de la série — continuation de la cosmologie.
-- ***Le Secret des étoiles sombres*** — ouvrage connexe sur la cosmologie des Gina'abul.
+***Les Chroniques du Gírkù*** (Nouvelle Terre) :
+- tome 0 – *Le Livre de Nuréa* (2018) ;
+- tome 1 – *Le Secret des Étoiles Sombres* (2005 ; réédité dans une « édition intégrale » qui fait le lien avec le tome 0) ;
+- tome 2 – *Ádam Genisiš* (2007) ;
+- tome 3 – *Le Réveil du Phénix* (2010) ;
+- tome 4 – *L'Oracle de l'Oiseau-Tonnerre* (2021).
 
-Parks gère également le site **eden-story.com**, encyclopédie en ligne de sa cosmologie.
+**Essais :** *Le Testament de la Vierge, ou la Nativité décryptée* (Nouvelle Terre, © 2009) ; *Eden* (2011) ; *La Dernière Marche des Dieux* (2013) ; *Le Chaos des origines* (Pahana Books, 2016) ; *Le Continent de Mu : mythes et réalités* ; *Corpus Deae* ; *Du Plérôme à la Matière*, autobiographie croisée avec sa compagne Hanael Parks ; *Les Agents de l'Apocalypse, Project Rising Nibiru* (Nouvelle Terre, 2022), sur le parcours de Zecharia Sitchin.
+
+Depuis 2012, Parks publie aussi sous sa propre maison, Pahana Books, qui édite notamment les traductions anglaises (*The Secret of the Dark Stars*, 2013).
 
 ---
 
@@ -117,6 +120,7 @@ Positionnement des auteurs voisins :
 ### Fiches existantes
 
 - [[ZECHARIA SITCHIN WIKI-NOTES]] — précurseur, comparaison directe
+- [[ZECHARIA SITCHIN Analyse]] — la critique de Sitchin par Anton et Hanael Parks (Nuréa TV, 2023). *(Lien ajouté le 27 novembre 2026 — densification.)*
 - [[XAVIER SÉGUIN WIKI-NOTES]] — auteur se situant dans la lignée Parks/Sitchin
 - [[ANUNNAKI WIKI-NOTES]] — les Anunna dans le cadre sitchinien standard
 - [[YHWH WIKI-NOTES]] · [[YHWH Analyse]] — YHWH comme Démiurge / intermédiaire, convergence avec la thèse Parks sur les dieux sumériens non-créateurs ultimes
@@ -135,3 +139,7 @@ Positionnement des auteurs voisins :
 - [[BLAVATSKY WIKI-NOTES]] — doctrine des races-racines et races stellaires, convergences structurelles
 
 - [[TABLETCRAFT Analyse|TABLETCRAFT Analyse]] — outil de traduction automatique akkadien ↔ anglais, documenté dans le vault le 30 août 2026. Rapprochement de méthode, non de thèse : une traduction produite par apprentissage automatique et une lecture hétérodoxe du sumérien posent la même question sous deux formes — à quoi reconnaît-on qu'une lecture est fondée ? L'outil en question apporte sa propre réponse en refusant de rendre les signes quand sa confiance est basse. *(Lien ajouté le 30 août 2026 — densification, aucun contenu encyclopédique modifié.)*
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes Étendue

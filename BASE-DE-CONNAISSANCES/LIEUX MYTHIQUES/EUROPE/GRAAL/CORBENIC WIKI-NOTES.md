@@ -93,6 +93,7 @@ La synthèse est opérée par Chrétien de Troyes (fin XIIe s.) et ses continuat
 - [[ORPHAN LINKS/EUROPE/GRAAL/GALAAD|GALAAD]] — chevalier qui accomplit la quête, fils de Lancelot
 - [[ORPHAN LINKS/EUROPE/GRAAL/LANCELOT|LANCELOT]] — chevalier empêché par sa faute d'accomplir la quête
 - [[ORPHAN LINKS/EUROPE/GRAAL/TERRE GASTE|TERRE GASTE]] — pays stérile lié à la blessure du Roi Pêcheur
-- [[LIEUX MYTHIQUES/EUROPE/CELTES/AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — substrat celtique de Corbenic : château inaccessible, chaudron magique d'Annwn
-- [[LIEUX MYTHIQUES/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité divine inaccessible au commun, accessible aux élus
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — substrat celtique de Corbenic : château inaccessible, chaudron magique d'Annwn
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité divine inaccessible au commun, accessible aux élus
 - [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] — parallèle structural : plénitude divine accessible seulement par une qualité intérieure
+- [[LES CELTES WIKI-NOTES|LES CELTES]] : les sources insulaires médiévales (Mabinogion, Lady Guest, 1848 sur les noms « celtiques » dans les romans)

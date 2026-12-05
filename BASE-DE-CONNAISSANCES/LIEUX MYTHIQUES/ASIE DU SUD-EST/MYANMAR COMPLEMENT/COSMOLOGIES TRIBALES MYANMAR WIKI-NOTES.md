@@ -23,7 +23,7 @@ Le Myanmar abrite des dizaines de groupes ethniques distincts de la majorité Ba
 
 Les **Chin** (peuple des montagnes de l'ouest du Myanmar, frontalier de l'Inde/Mizoram) ont une tradition animiste ancienne documentée avant leur christianisation massive au XXe s.
 
-**[[ORPHAN LINKS/ASIE DU SUD-EST/MYANMAR COMPLEMENT/KHUA|Khua]]** (ou *Khaw*) — esprit suprême chin, force créatrice première. Distinct des esprits naturels (*Khua* mineurs) qui peuplent chaque élément de la nature.
+**[[ORPHAN LINKS/ASIE DU SUD-EST/KHUA|Khua]]** (ou *Khaw*) — esprit suprême chin, force créatrice première. Distinct des esprits naturels (*Khua* mineurs) qui peuplent chaque élément de la nature.
 
 **Mithi Khua** ("esprits des morts") — les âmes des défunts chin deviennent des *Mithi Khua*, esprits qui séjournent dans un domaine parallèle au monde des vivants. Accessibles lors des rites funéraires.
 
@@ -60,7 +60,7 @@ Spécificités shan :
 
 ## 🔗 Connexions dans le vault
 
-- [[ORPHAN LINKS/ASIE DU SUD-EST/MYANMAR COMPLEMENT/KHUA|KHUA]] — esprit suprême chin
+- [[ORPHAN LINKS/ASIE DU SUD-EST/KHUA|KHUA]] — esprit suprême chin
 - [[LIEUX MYTHIQUES/ASIE DU SUD-EST/BIRMANIE/TAVATIMSA DES NATS WIKI-NOTES|TAVATIMSA DES NATS]] — tradition birmane principale, déjà documentée
 - [[LIEUX MYTHIQUES/ASIE DU SUD-EST/THAILANDE/MEUNG PHI WIKI-NOTES|MEUNG PHI]] — tradition thaïe/shan, même substrat animiste
 - [[LIEUX MYTHIQUES/INDE/INDE CENTRALE TRIBALE/COSMOLOGIES TRIBALES INDE CENTRALE WIKI-NOTES|COSMOLOGIES TRIBALES INDE CENTRALE]] — parallèle structural : animisme tribal des marges montagneuses

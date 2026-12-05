@@ -167,7 +167,7 @@ Ces convergences n'impliquent pas une filiation directe prouvée — mais leur a
 
 ## ZOROASTRISME ET MANICHÉISME
 
-Au IIIe siècle apr. J.-C., **Mani** (216-274) fonde le **manichéisme** — système gnostique dualiste héritant directement du dualisme zoroastrien Lumière/Obscurité mais le radicalisant : la matière elle-même est mauvaise, le salut consiste à libérer les particules de lumière emprisonnées. Saint Augustin fut manichéen avant de se convertir au christianisme. Voir dossier [[RELIGIONS et produits dérivés/Masdéisme|MASDÉISME]].
+Au IIIe siècle apr. J.-C., **Mani** (216-274) fonde le **manichéisme** — système gnostique dualiste héritant directement du dualisme zoroastrien Lumière/Obscurité mais le radicalisant : la matière elle-même est mauvaise, le salut consiste à libérer les particules de lumière emprisonnées. Saint Augustin fut manichéen avant de se convertir au christianisme. Voir dossier [[RELIGIONS et produits dérivés/Masdéisme/MASDÉISME WIKI-NOTES|MASDÉISME]].
 
 ---
 
@@ -187,8 +187,9 @@ Au IIIe siècle apr. J.-C., **Mani** (216-274) fonde le **manichéisme** — sys
 - [[NESTORIANISME WIKI-NOTES]]
 
 ### Parallèles dans la BdC
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRIISME/TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — autre système dualiste des steppes
-- [[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]]
+- [[SPIRITUALITÉ et produits dérivés/Chamanisme/TENGRIISME/TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — autre système dualiste des steppes
+- [[AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]]
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — contact des exilés juifs avec l'empire achéménide, de la chute de Babylone (539) au retour
 
 ### Placeholders liés
 - [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/FARAVAHAR|FARAVAHAR]]

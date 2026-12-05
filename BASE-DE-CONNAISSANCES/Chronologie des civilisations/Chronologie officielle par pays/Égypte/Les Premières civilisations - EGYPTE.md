@@ -6,7 +6,7 @@
 
 ## REPÈRES CHRONOLOGIQUES
 
-- **Vers 3200 av. J.-C.** : Le roi légendaire Ménès unit la Haute et Basse Égypte
+- **Vers 3200 av. J.-C.** : Le roi légendaire [[MÉNÈS WIKI-NOTES|Ménès]] unit la Haute et Basse Égypte
 - **3100 à 2778** : Dynasties thinites (Thinis et Memphis)
 - **2778 à 2263** : Ancien Empire (IIIe à VIe dynasties)
 - **2263 à 2160** : Féodalités (VIIe à Xe dynasties)
@@ -59,7 +59,7 @@ Les dynasties thinites nous sont connues par des fouilles effectuées dans les v
 
 ### LE BUTIN COMME PRINCIPAL OBJECTIF
 
-Les découvertes archéologiques portent la trace des transformations considérables opérées pendant cette époque de transition. On connaît aussi par elles les noms de souverains de ces dynasties, mais on ne sait que fort peu de choses sur les événements de leur règne. Les premières stèles sur lesquelles sont gravées des hiéroglyphes (la plus ancienne remontant à 3200 av. J.-C.) nous font connaître quelques exploits guerriers qui, le plus souvent, ont eu moins pour objet des gains de territoire que des conquêtes de butin. Une stèle de Horus-Narmer, qui fut peut-être le Ménès de la légende, rapporte qu'il aurait ramené d'une expédition 120 000 prisonniers, 400 000 taureaux et 1 422 000 chèvres.
+Les découvertes archéologiques portent la trace des transformations considérables opérées pendant cette époque de transition. On connaît aussi par elles les noms de souverains de ces dynasties, mais on ne sait que fort peu de choses sur les événements de leur règne. Les premières stèles sur lesquelles sont gravées des hiéroglyphes (la plus ancienne remontant à 3200 av. J.-C.) nous font connaître quelques exploits guerriers qui, le plus souvent, ont eu moins pour objet des gains de territoire que des conquêtes de butin. Une tête de massue de Horus-[[NARMER WIKI-NOTES|Narmer]], conservée à l'Ashmolean Museum d'Oxford, qui fut peut-être le Ménès de la légende, rapporte qu'il aurait ramené d'une expédition 120 000 prisonniers, 400 000 taureaux et 1 422 000 chèvres.
 
 ### Sciences, Écriture, Architecture
 

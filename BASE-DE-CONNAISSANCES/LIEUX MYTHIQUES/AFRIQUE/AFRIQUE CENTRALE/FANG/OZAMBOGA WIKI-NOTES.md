@@ -19,7 +19,7 @@ tags: lieux-mythiques, afrique, afrique-centrale, fang, origine, ancetres, migra
 
 **Ozamboga** (aussi *Adzombogha*, *Ondzam-bowa* selon les variantes dialectales) est le **lieu d'origine mythique** du peuple Fang — espace fondateur de la culture Fang d'Afrique centrale équatoriale où le premier conseil des sages fut réuni, le culte des ancêtres (*[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BIERI|BIERI]]*) inauguré, et l'identité collective du peuple Fang constituée avant la grande migration vers l'ouest.
 
-Ozamboga est à la fois un **lieu géographique de départ** (associé aux plateaux du haut Oubangui ou de la Haute-Égypte selon les traditions orales), un **espace de fondation civilisationnelle** et un **mythe d'origine** structurant toute la cosmologie Fang — les mythes d'Eyo, d'Aki Ngos, de Nzame et d'Evus trouvent leur ancrage dans ce lieu primordial.
+Ozamboga est à la fois un **lieu géographique de départ** (associé aux plateaux du haut Oubangui ou de la Haute-Égypte selon les traditions orales), un **espace de fondation civilisationnelle** et un **mythe d'origine** structurant toute la cosmologie Fang — les mythes d'Eyo, d'[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/AKI NGOS|Aki Ngos]], de Nzame et d'[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/EVUS|Evus]] trouvent leur ancrage dans ce lieu primordial.
 
 **Aire culturelle :** Peuple Fang (*Ekang*, *Betsi*, *Pahouin*) — groupe bantou d'Afrique centrale équatoriale, présent au Gabon (nord et ouest), en Guinée équatoriale, au Cameroun (sud). Avec les Beti et les Bulu, ils forment le groupe Pahouin. Société farouchement égalitaire — aucune distinction de classes ou d'ordres. Arrivée au Gabon actuel : fin XVIIIe siècle après une grande migration depuis la savane rive droite de la Sanaga.
 
@@ -41,10 +41,10 @@ Ce mythe est documenté par plusieurs sources orales indépendantes, avec des va
 
 La cosmogonie Fang articule Ozamboga avec le mythe de **l'Œuf de Cuivre** (*Aki Ngos*) :
 
-- Au commencement existait **Eyo** — le souffle primordial dont la parole fit que les choses soient
+- Au commencement existait **[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/EYO|Eyo]]** — le souffle primordial dont la parole fit que les choses soient
 - Cet Eyo créateur se condensa en *Aki Ngos* — l'œuf de cuivre cosmique
 - L'œuf **éclata** — donnant naissance à toute la vie
-- Les trois esprits créateurs émergèrent de cet éclatement : **Nzame** (la force), **Mebere** (la direction/leadership), **Nkwa** (la beauté)
+- Les trois esprits créateurs émergèrent de cet éclatement : **Nzame** (la force), **[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/MEBERE|Mebere]]** (la direction/leadership), **[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/NKWA|Nkwa]]** (la beauté)
 - La trinité Nzame-Mebere-Nkwa créa ensuite la terre, les animaux, et le premier humain
 
 Cette cosmogonie de l'œuf cosmique est un archétype présent dans de nombreuses traditions mondiales — de l'œuf orphique grec à l'œuf d'or (*Hiranyagarbha*) hindou. Chez les Fang, l'œuf est en **cuivre** — métal associé à la chaleur, au soleil, et à la vie dans les cultures bantoues d'Afrique centrale.
@@ -60,7 +60,7 @@ Cette cosmogonie de l'œuf cosmique est un archétype présent dans de nombreuse
 - **Mebere** = la direction et le leadership
 - **Nkwa** = la beauté et l'harmonie
 
-**Le mythe de Fam et la recréation :**
+**Le mythe de [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/FAM|Fam]] et la recréation :**
 Après la création du premier humain (Fam), celui-ci devint un tyran et opprima les animaux. Nzame détruisit la première création par une catastrophe cosmique, enfouit Fam sous la terre, et créa une nouvelle terre par-dessus. Fam resta sous la surface — prisonnier, source de toutes les forces malveillantes et souterraines (*evus*). La deuxième humanité fut créée avec plus d'équilibre — mais mortelle.
 
 Cette structure — première création corrompue, destruction, recréation — est un parallèle direct avec le cycle sumérien des déluges (Atrahasis) et avec la cosmologie aztèque des Cinq Soleils.
@@ -79,7 +79,7 @@ Le **[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BIERI|BIERI]]** est le systèm
 
 Le Bieri représente une **mémoire incarnée et portative** — les ancêtres ne restent pas en un lieu fixe mais accompagnent physiquement leurs descendants. C'est une cosmologie de la mobilité : les morts vivent là où vivent les vivants.
 
-**Fusion avec le Bwiti :** au XXe siècle, le Bieri a fusionné avec le [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BWITI|BWITI]] — système religieux syncrétique centré sur l'iboga (*Tabernanthe iboga*, plante psychédélique) permettant de rencontrer les ancêtres lors des initiations. Le Bwiti est reconnu comme religion officielle au Gabon.
+**Fusion avec le Bwiti :** au XXe siècle, le Bieri a fusionné avec le [[BWITI WIKI-NOTES|BWITI]] — système religieux syncrétique centré sur l'iboga (*Tabernanthe iboga*, plante psychédélique) permettant de rencontrer les ancêtres lors des initiations. Le Bwiti est reconnu comme religion officielle au Gabon.
 
 ---
 
@@ -119,7 +119,7 @@ Cette orientation cosmique donne à la migration Fang une dimension eschatologiq
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'OUEST/MALI/ADUNO KORO WIKI-NOTES|ADUNO KORO]] | Dogon | Arche cosmique d'origine — l'univers commence dans un espace fondateur |
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] | Aztèque | Lieu d'origine mythique avant la migration du peuple — arbre cosmique brisé comme rupture fondatrice |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] | Nordique | Arbre cosmique comme seuil et axis mundi — franchir l'arbre = franchir un monde |
-| [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'EDEN]] | Hébreu | Lieu d'origine avant l'expulsion — jardin fondateur précédant l'histoire humaine |
+| [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'EDEN]] | Hébreu | Lieu d'origine avant l'expulsion — jardin fondateur précédant l'histoire humaine |
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE NORD/TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] | Amérindien | Terre émergée comme lieu d'origine et de fondation — même structure de monde-souche |
 
 **Spécificités d'Ozamboga :**
@@ -147,4 +147,4 @@ Cette orientation cosmique donne à la migration Fang une dimension eschatologiq
 
 **Figures et concepts associés :**
 
-[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/NZAME|NZAME]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BIERI|BIERI]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BWITI|BWITI]]
+[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/NZAME|NZAME]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/FANG/BIERI|BIERI]] · [[BWITI WIKI-NOTES|BWITI]]

@@ -16,7 +16,7 @@ Andrew R. George note que dans la Liste Canonique des Temples, « Sirara » — 
 
 ## 📅 Fondation et reconstructions
 
-Le temple aurait été bâti à l'origine par **Ur-Nanše**, fondateur de la première dynastie de Lagaš (~XXVe siècle av. J.-C.) et dévot notoire de la déesse — une inscription le mentionne comme ayant <span style="color: #E65100;">« bâti l'É-Sirara, son temple de bonheur, et Niĝin, sa ville bien-aimée »</span>. Gebhard Selz observe qu'Ur-Nanše, premier souverain attesté à porter le titre de *lugal* à Lagaš, pourrait être issu d'une famille originaire des environs de Nina.
+Les inscriptions d'**Ur-Nanše**, fondateur de la première dynastie de Lagaš (~XXVe siècle av. J.-C.) et dévot notoire de la déesse, disent qu'il bâtit le temple de Nanše, sans nommer ni Niĝin ni Sirara (corpus ETCSRI, RIME 1.09.01) ; c'est **Eannatum** qui dit avoir bâti Niĝin pour Nanše (RIME 1.09.03.05, 06 et 08), et le nom de Sirara apparaît dans les inscriptions d'**Enmetena** (RIME 1.09.05.26), puis chez Urukagina et Gudea. Gebhard Selz observe qu'Ur-Nanše, premier souverain attesté à porter le titre de *lugal* à Lagaš, pourrait être issu d'une famille originaire des environs de Nina.
 
 Le temple fut ensuite reconstruit à plusieurs reprises. La documentation épigraphique la plus abondante concernant Sirara provient du règne de **Gudea** (IIe dynastie de Lagaš, ~XXIIe siècle av. J.-C.) : des clous de fondation en argile inscrits commémorant la reconstruction du Sirara par Gudea ont été mis au jour dès la campagne de fouilles de Robert Koldewey en 1887 — au moins huit exemplaires, publiés en copie par L. Messerschmidt dans le premier volume des *Vorderasiatische Schriftdenkmäler*. Selon les *Hymnes aux Temples sumériens* (voir [[ABGALS WIKI-NOTES]] pour la citation complète du corpus), le sanctuaire de Niĝin est décrit comme <span style="color: #E65100;">« la Montagne élevée au-dessus de toutes les (autres) maisons »</span>.
 
@@ -43,6 +43,8 @@ Sirara n'est pas le seul sanctuaire de Nanše : la déesse possédait également
 [[NIĜIN (NINA) WIKI-NOTES]] · [[NANŠE WIKI-NOTES]] · [[GIRSU (TEMPLE DE NANŠE) WIKI-NOTES]] · [[ABGALS WIKI-NOTES]] · [[LES PRÊTRES-CARPES DE NANŠE WIKI-NOTES]] · [[KUARA (TEMPLE D'ASARLUHI) WIKI-NOTES]]
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *Fiche Wiki-Notes ADAPA — créée le 17 juillet 2026 par Claude (Claude Sonnet 5), sur demande de Marc (IN)*
 *Fiche fermée — ne pas modifier le corps*

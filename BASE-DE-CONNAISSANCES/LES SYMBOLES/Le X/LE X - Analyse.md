@@ -4,7 +4,7 @@
 **Créé le :** 19 mars 2026
 **Mis à jour :** 19 mars 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
-**Fiches liées :** [[PLANET NINE WIKI-NOTES]] | [[ELON MUSK WIKI-NOTES]] | [[NIBIRU - Analyse Harmonyum]] | [[DAJJAL WIKI-NOTES]]
+**Fiches liées :** [[PLANET NINE WIKI-NOTES]] | [[ELON MUSK WIKI-NOTES]] | [[NIBIRU (ALTERNATIF) Analyse]] | [[DAJJAL WIKI-NOTES]]
 
 ---
 
@@ -239,8 +239,8 @@ Donald Trump a grandi avec cet oncle.
 
 - Chercher connexions réseau Madonna / cercles initiatiques documentés
 - Intégrer données Harmonyum sur Nibiru/Planet X si sessions spécifiques existent
-- Croiser avec [[NIBIRU - Analyse Harmonyum]] section dissimulation institutionnelle
+- Croiser avec [[NIBIRU (ALTERNATIF) Analyse]] section dissimulation institutionnelle
 
 ---
 
-**🔗 Liens vault :** [[PLANET NINE WIKI-NOTES]] | [[ELON MUSK WIKI-NOTES]] | [[NIBIRU - Analyse Harmonyum]] | [[NIBIRU - Visualisation]] | [[DAJJAL WIKI-NOTES]] | [[INCARNATIONS - Le feu d'artifice et les Jeux Olympiques - Analyse]] | [[LES SYMBOLES/La croix]]
+**🔗 Liens vault :** [[PLANET NINE WIKI-NOTES]] | [[ELON MUSK WIKI-NOTES]] | [[NIBIRU (ALTERNATIF) Analyse]] | [[NIBIRU - Visualisation]] | [[DAJJAL WIKI-NOTES]] | [[INCARNATIONS - Le feu d'artifice et les Jeux Olympiques - Analyse]] | [[LES SYMBOLES/La croix/LA CROIX WIKI-NOTES|LES SYMBOLES/La croix]]

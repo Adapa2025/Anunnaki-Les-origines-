@@ -577,7 +577,8 @@ DIVISION EN 4 TERRITOIRES
 
 - [[Les Premières Civilisations - SUMER|SUMER]] (Mésopotamie)
 - [[Les Premières civilisations - EGYPTE|ÉGYPTE]]
-- [[WIKI-NOTES Mésopotamie|MÉSOPOTAMIE]]
+- [[PÉRIODE PRÉDYNASTIQUE WIKI-NOTES|PÉRIODE PRÉDYNASTIQUE]] (Égypte : Badari, Nagada I et II)
+- [[LES ORIGINES/MESOPOTAMIE/MÉSOPOTAMIE WIKI-NOTES|MÉSOPOTAMIE]]
 
 ### Territoires mentionnés (à développer)
 
@@ -657,7 +658,7 @@ DIVISION EN 4 TERRITOIRES
 **Fichiers thématiques connexes** :
 - [[Groupes SERPENTS - FAUCONS/Groupes Serpents - Faucons - La science secrète|Groupes Serpents-Faucons]] (luttes politiques Égypte)
 - Parallèles entre les dieux / La science secrète - André Lefebvre (correspondances divines)
-- L'Apsû (eaux primordiales mésopotamiennes)
+- [[APSÛ WIKI-NOTES|L'Apsû]] (eaux primordiales mésopotamiennes)
 - Le Melammu (force gravitationnelle/brillance divine)
 
 **Sources principales** :
@@ -667,6 +668,8 @@ DIVISION EN 4 TERRITOIRES
 - Temple de Séthy 1er (inscriptions chronologiques)
 - Récits sumériens (Lugal-E, Enuma Elish)
 - Données géologiques Bosphore (Pitman & Ryan)
+
+**Voir aussi :** [[SHEMSU-HOR Analyse|SHEMSU-HOR Analyse]] · [[SHEMSU-HOR WIKI-NOTES|SHEMSU-HOR WIKI-NOTES]]
 
 ---
 

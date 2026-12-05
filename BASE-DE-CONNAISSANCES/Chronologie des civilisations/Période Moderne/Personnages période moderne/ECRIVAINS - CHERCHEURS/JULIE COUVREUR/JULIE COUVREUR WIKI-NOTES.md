@@ -58,11 +58,11 @@ Il s'inscrit dans la série *"Sur les traces des dieux"* — projet de reportage
 
 ---
 
-## 🌍 Connexions dans le vault
+## 🔗 Connexions dans le vault
 
 **Fiches Analyse basées sur ses sources :**
 
-[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU Analyse Couvreur|MU — Analyse Couvreur]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/KUMARI KANDAM Analyse Couvreur|KUMARI KANDAM — Analyse Couvreur]]
+[[MU Analyse Couvreur|MU — Analyse Couvreur]] · [[KUMARI KANDAM Analyse Couvreur|KUMARI KANDAM — Analyse Couvreur]]
 
 **Sujets traités :**
 
@@ -70,4 +70,8 @@ Il s'inscrit dans la série *"Sur les traces des dieux"* — projet de reportage
 
 **Personnages modernes — voisins thématiques :**
 
-[[ORPHAN LINKS/AUTEURS/GRAHAM HANCOCK|GRAHAM HANCOCK]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/DONNELLY|IGNATIUS DONNELLY]] · [[Chronologie des civilisations/Période Moderne/Personnages période moderne/ZECHARIA SITCHIN|ZECHARIA SITCHIN]]
+[[GRAHAM HANCOCK WIKI-NOTES|GRAHAM HANCOCK]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/DONNELLY|IGNATIUS DONNELLY]] · [[Chronologie des civilisations/Période Moderne/Personnages période moderne/ECRIVAINS - CHERCHEURS/ZECHARIA SITCHIN/ZECHARIA SITCHIN WIKI-NOTES|ZECHARIA SITCHIN]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

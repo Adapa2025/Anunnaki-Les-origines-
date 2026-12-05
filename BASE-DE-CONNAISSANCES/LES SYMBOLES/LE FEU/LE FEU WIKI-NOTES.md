@@ -48,7 +48,7 @@ Agni est le **prêtre des dieux** (*purohita*) — il est l'intermédiaire entre
 
 Cette fonction médiatrice est structurellement parallèle à celle du feu dans de nombreuses traditions : le feu monte vers le ciel, emportant les fumées des offrandes — c'est un **axis mundi fumant**, un canal vertical entre le monde humain et le divin.
 
-Voir : [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LES DIEUX/AGNI/AGNI WIKI-NOTES|AGNI]]
+Voir : [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI]]
 
 ---
 
@@ -112,7 +112,7 @@ La convergence de ces récits sur tous les continents témoigne d'une intuition 
 
 **Dieu du feu védique :**
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/LES DIEUX/AGNI/AGNI WIKI-NOTES|AGNI]] (feu médiateur entre humains et dieux dans le védisme)
+[[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/AGNI/AGNI WIKI-NOTES|AGNI]] (feu médiateur entre humains et dieux dans le védisme)
 
 **Feu zoroastrien :**
 
@@ -125,3 +125,7 @@ La convergence de ces récits sur tous les continents témoigne d'une intuition 
 **Épée flamboyante :**
 
 [[Adam, Eve, Eden/L'Eden/L'arbre de vie/ARBRE DE VIE WIKI-NOTES|ARBRE DE VIE]] (Chérubins + épée flamboyante gardant l'accès — feu comme frontière entre humain et divin)
+- [[SEKHMET WIKI-NOTES|Sekhmet]] — « dame de la flamme » ; feu embrasé de Mehenet
+- [[HÉPHAÏSTOS WIKI-NOTES|Héphaïstos]]
+- [[HYPÉRION WIKI-NOTES|Hypérion]] · [[JAPET WIKI-NOTES|Japet]]
+

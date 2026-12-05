@@ -72,8 +72,8 @@ Le Benou est l'équivalent égyptien du **Phénix** grec — oiseau solaire de r
 | Égyptienne | Colline Primordiale | Premier solide émergeant de l'océan primordial, point de création |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Espace précréationnel, émergence du premier être |
 | Nord-américaine | [[TURTLE ISLAND WIKI-NOTES\|Turtle Island]] | Terre émergeant des eaux primordiales |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux primordiales dont émergent les dieux et la création |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux primordiales précédant l'émergence de la terre (*Genèse* 1:9) |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux primordiales dont émergent les dieux et la création |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux primordiales précédant l'émergence de la terre (*Genèse* 1:9) |
 | Hindoue | [[OCEAN DE LAIT WIKI-NOTES\|Océan de Lait]] | Lotus émergeant des eaux cosmiques portant Brahma créateur |
 
 **Convergence remarquable** : dans de nombreuses cosmogonies (égyptienne, hébraïque, mésopotamienne, hindoue, nord-américaine), la **création commence par l'émergence d'un point solide hors des eaux primordiales**. Cette structure narrative est peut-être la forme cosmogonique la plus universellement répandue — la terre comme île dans l'océan du chaos.
@@ -88,8 +88,13 @@ Le Benou est l'équivalent égyptien du **Phénix** grec — oiseau solaire de r
 - [[TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] — parallèle nord-américain (terre émergée des eaux)
 - [[OCEAN DE LAIT WIKI-NOTES|OCÉAN DE LAIT]] — parallèle hindou (lotus émergeant)
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle grec
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — parallèle mésopotamien
 - [[TEHOM WIKI-NOTES|Tehom]] — parallèle hébreu
-- [[ATOUM|ATOUM]] — dieu créateur se manifestant sur la Colline Primordiale
-- [[RE|RÊ]] — fusion Atoum-Rê, soleil créateur
-- [[BENOU|BENOU]] — héron sacré, premier être sur la Colline, ancêtre du Phénix
+- [[ATOUM WIKI-NOTES|ATOUM]] — dieu créateur se manifestant sur la Colline Primordiale
+- [[RÂ WIKI-NOTES|RÊ]] — fusion Atoum-Rê, soleil créateur
+- [[BENOU WIKI-NOTES|BENOU]] — héron sacré, premier être sur la Colline, ancêtre du Phénix
+- [[OCÉANOS WIKI-NOTES|Océanos]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

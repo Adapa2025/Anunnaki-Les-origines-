@@ -14,5 +14,5 @@
 ## Connexions immédiates
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
-- [[ORPHAN LINKS YHWH/TETRAGRAMME|TETRAGRAMME]] — forme YHW attestée
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/TÉTRAGRAMME|TETRAGRAMME]] — forme YHW attestée
 - [[ASHÉRA WIKI-NOTES|ASHERAH]] — syncrétisme analogue à celui de Kuntillet Ajrud

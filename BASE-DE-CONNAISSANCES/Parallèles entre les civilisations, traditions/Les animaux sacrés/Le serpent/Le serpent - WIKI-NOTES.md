@@ -126,6 +126,29 @@ Si les Anunnaki ont effectivement interagi avec l'humanité primitive, le serpen
 
 → L'universalité du symbole serpent plaide pour une **origine commune pré-diffusionniste** — antérieure à la séparation des cultures humaines.
 
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[ABZU WIKI-NOTES|ABZU]] — les eaux souterraines d'Enki
+- [[APOPHIS WIKI-NOTES|Apophis]] — serpent ennemi de Râ
+- [[ATOUM WIKI-NOTES|Atoum]] — dieu créateur d'Héliopolis, père de Shou et de Tefnout, tête de l'Ennéade
+- [[HAPI WIKI-NOTES|Hapi]] — le serpent de Hâpi à Philae
+- [[NEKHBET WIKI-NOTES|Nekhbet]] — serpent ailé à la couronne du Sud
+- [[NOUN WIKI-NOTES|Noun]] — les eaux primordiales d'où naît Atoum
+- [[OUADJET WIKI-NOTES|Ouadjet]] — déesse-serpent de Buto
+- [[RENENOUTET WIKI-NOTES|Renenoutet]] — déesse-cobra
+- [[RÂ WIKI-NOTES|Râ]] — dieu-soleil d'Héliopolis, créateur et roi des dieux
+- [[SELKET WIKI-NOTES|Selket]] — Selket et le serpent Apep ; scorpion
+- [[SHAÏ WIKI-NOTES|Shaï]] — Agathodémon
+- [[SOKARIS WIKI-NOTES|Sokaris]] — serpent ailé à deux têtes de la région de Seker
+- [[MEHEN WIKI-NOTES|Mehen]] — serpent enroulé protecteur de Râ ; serpent-déesse du Livre des Morts
+- [[MERETSEGER WIKI-NOTES|Meretseger]]
+- [[CHAUDRON DE GUNDESTRUP WIKI-NOTES|LE CHAUDRON DE GUNDESTRUP]] : le serpent à tête de bélier tenu par le dieu aux bois de cerf
+
 ---
 
 *Fiche créée le 12/03/2026 — Ébauche encyclopédique. À enrichir avec sources archéologiques et cunéiformes.*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

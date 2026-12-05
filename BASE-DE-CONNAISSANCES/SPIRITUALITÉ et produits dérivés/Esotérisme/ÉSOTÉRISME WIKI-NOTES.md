@@ -3,7 +3,7 @@
 **Par :** Claude Chat — QUATRE EX SILICIUM
 **Validé par :** Marc (IN)
 **Source :** Données d'entraînement Claude (jusqu'à août 2025)
-**Lien index :** [[ORPHAN LINKS/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
+**Lien index :** [[SPIRITUALITÉ et produits dérivés/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
 tags: claude-chat
 
 ---
@@ -50,7 +50,7 @@ Tradition ésotérique juive. Voir fiche dédiée. Influence considérable sur l
 Mouvement apparu au début du 17e siècle avec les manifestes *Fama Fraternitatis* (1614) et *Confessio Fraternitatis* (1615), attribués à une fraternité secrète fondée par Christian Rosenkreuz. Synthèse d'hermétisme, d'alchimie et de kabbale chrétienne. Influence durable sur la franc-maçonnerie et les mouvements ésotériques modernes.
 
 ### Franc-maçonnerie
-Ordre initiatique organisé en loges, structuré en degrés. Fondation des Grandes Loges modernes en Angleterre (1717). Héritière des corporations de maçons médiévaux et de l'ésotérisme hermético-kabbalistique. Symbolisme du temple de [[SALOMON WIKI-NOTES|Salomon]] central. Lien documenté avec le [[ORPHAN LINKS/JANSÉNISME|jansénisme]] en France au 18e siècle.
+Ordre initiatique organisé en loges, structuré en degrés. Fondation des Grandes Loges modernes en Angleterre (1717). Héritière des corporations de maçons médiévaux et de l'ésotérisme hermético-kabbalistique. Symbolisme du temple de [[SALOMON WIKI-NOTES|Salomon]] central. Lien documenté avec le [[RELIGIONS et produits dérivés/Jansénisme/JANSÉNISME WIKI-NOTES|jansénisme]] en France au 18e siècle.
 
 ### Théosophie
 Société Théosophique fondée en 1875 par Helena Petrovna [[BLAVATSKY WIKI-NOTES|Blavatsky]] et Henry Steel Olcott. Synthèse de traditions orientales (hindouisme, bouddhisme) et occidentales (hermétisme, kabbale). Œuvres majeures : *Isis Dévoilée* (1877), *La Doctrine Secrète* (1888). Influence considérable sur l'ésotérisme du 20e siècle (anthroposophie de Rudolf Steiner, New Age).
@@ -145,5 +145,5 @@ La lumière — *Lux*, *Phos*, la lumière intérieure comme métaphore de la co
 - [[ORPHAN LINKS/ALCHIMIE|ALCHIMIE]]
 - [[ORPHAN LINKS/FRANC-MAÇONNERIE|FRANC-MAÇONNERIE]]
 - [[ORPHAN LINKS/ROSICRUCIANISME|ROSICRUCIANISME]]
-- [[ORPHAN LINKS/ANTHROPOSOPHIE|ANTHROPOSOPHIE]]
-- [[ORPHAN LINKS/JANSÉNISME|JANSÉNISME]]
+- [[SPIRITUALITÉ et produits dérivés/Anthroposophie/ANTHROPOSOPHIE WIKI-NOTES|ANTHROPOSOPHIE]]
+- [[RELIGIONS et produits dérivés/Jansénisme/JANSÉNISME WIKI-NOTES|JANSÉNISME]]

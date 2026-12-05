@@ -63,7 +63,7 @@ Caractéristiques de Walaabu :
 
 ## 🌀 Les Ayyaana — Esprits intermédiaires
 
-Entre Waaqa et les humains opèrent les **Ayyaana** (*sing. Ayyaana*) — esprits messagers et gardiens :
+Entre Waaqa et les humains opèrent les **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/AYYAANA|Ayyaana]]** (*sing. Ayyaana*) — esprits messagers et gardiens :
 
 - Créés par Waaqa, ils *"coulent depuis lui"* — extensions de sa volonté
 - Invisibles, ils servent d'intermédiaires entre le divin et le monde humain
@@ -71,7 +71,7 @@ Entre Waaqa et les humains opèrent les **Ayyaana** (*sing. Ayyaana*) — esprit
 - Fonction de gardien personnel : chaque Ayyaana *"se perche sur l'épaule droite"* d'un humain et détermine sa personnalité, ses intérêts, ses dispositions
 - Certains Ayyaana sont identifiés par clan ou lignage parmi les Oromo Ambo
 
-**Le rôle des Qaalluu/Qaallitti** (grands prêtres/prêtresses) : attachés à leur Ayyaana personnel, ils sont considérés comme les messagers vivants de Waaqa. Ils officient dans le **Galma** — la salle rituelle traditionnelle oromo — et gardent les lois de Waaqa.
+**Le rôle des [[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/QAALLUU QAALLITTI|Qaalluu/Qaallitti]]** (grands prêtres/prêtresses) : attachés à leur Ayyaana personnel, ils sont considérés comme les messagers vivants de Waaqa. Ils officient dans le **Galma** — la salle rituelle traditionnelle oromo — et gardent les lois de Waaqa.
 
 ---
 
@@ -79,7 +79,7 @@ Entre Waaqa et les humains opèrent les **Ayyaana** (*sing. Ayyaana*) — esprit
 
 Analogue fonctionnel du mythe du caméléon zulu, la tradition oromo possède son propre récit de l'origine de la mort :
 
-**Waaqa envoie l'oiseau Holawaka** aux humains avec le message : *"vous ne mourrez pas."* Mais l'oiseau, en chemin, rencontre un serpent qui lui demande le message. Holawaka le révèle. Le serpent prend le message pour lui-même — les serpents dès lors changent de peau et "ne meurent pas" (ils se régénèrent). L'oiseau arrive aux humains sans message, ou avec le mauvais. La mort entre dans le monde humain.
+**Waaqa envoie l'oiseau [[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/HOLAWAKA|Holawaka]]** aux humains avec le message : *"vous ne mourrez pas."* Mais l'oiseau, en chemin, rencontre un serpent qui lui demande le message. Holawaka le révèle. Le serpent prend le message pour lui-même — les serpents dès lors changent de peau et "ne meurent pas" (ils se régénèrent). L'oiseau arrive aux humains sans message, ou avec le mauvais. La mort entre dans le monde humain.
 
 Ce motif — l'oiseau/messager qui rate sa mission d'immortalité — est un archétype présent dans toute l'Afrique orientale et australe, confirmant un fonds mythologique commun cushitique/bantou.
 
@@ -124,7 +124,7 @@ L'organisation politico-religieuse oromo (le **système Gadaa** — cycles de 8 
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES\|NUN]] | Égyptien | Eaux primordiales indifférenciées avant toute création |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Eau douce souterraine, substance première du cosmos |
+| [[APSÛ WIKI-NOTES\|APSU]] · [[ABZU WIKI-NOTES\|ABZÛ]] | Sumérien | Eau douce souterraine, substance première du cosmos |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES\|TEHOM]] | Hébreu | Abîme aquatique antérieur à la création (Genèse 1:2) |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/UTHLANGA WIKI-NOTES\|UTHLANGA]] | Zulu | Marécage primordial, même statut de substance-source |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES\|DSIVOA]] | Shona | Bassin primordial, même structure d'eaux-avant-le-monde |
@@ -141,8 +141,12 @@ L'organisation politico-religieuse oromo (le **système Gadaa** — cycles de 8 
 
 **Eaux primordiales parallèles (corpus global) :**
 
-[[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HVERGELMIR WIKI-NOTES|HVERGELMIR]]
+[[APSÛ WIKI-NOTES|APSU]] · [[ABZU WIKI-NOTES|ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HVERGELMIR WIKI-NOTES|HVERGELMIR]]
 
 **Figures associées :**
 
 WAAQA · AYYAANA · HOLAWAKA · QAALLUU · QAALLITTI · OGOTEMMÊLI (Mali — connexion thématique)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

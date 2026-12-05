@@ -112,3 +112,4 @@ Cette continuité philologique sémitique reflète une continuité théologique 
 - [[ABRAHAM WIKI-NOTES]] — prophète fondateur du monothéisme abrahamique
 - [[ISSA WIKI-NOTES]] — Jésus/Issa, prophète d'Allāh selon l'islam
 - [[MAHDI WIKI-NOTES]] — figure eschatologique envoyée par Allāh à la fin des temps
+- [[LES NOMS DE DIEU WIKI-NOTES]] — les quatre-vingt-dix-neuf noms · [[LES NOMS DE DIEU Analyse]] — comparaison des listes d'al-Tirmidhi et d'Ibn Outhaymîne

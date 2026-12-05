@@ -16,3 +16,4 @@ Présence divine immanente dans la tradition rabbinique post-biblique. Du verbe 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[KABBALE WIKI-NOTES]] — développement ésotérique majeur du concept
 - [[ORPHAN LINKS YHWH/MERKABAH|MERKABAH]] — mystique juive ancienne liée à la Présence divine
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Malkhout, dixième séfirah, identifiée à la Shekhinah

@@ -47,7 +47,7 @@ Le poème de la création babylonien Enuma Elish fournit plusieurs attestations 
 
 > « Ea détacha le bandeau frontal d'Apsû et ôta sa couronne, enleva sa brillance (melammu) et la plaça sur lui, puis, l'ayant terrassé, il le mit à mort. »
 
-**Le transfert à Kingu :** après la mort d'Apsû, [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|Tiamat]] confère le melammu de son défunt époux à [[ORPHAN LINKS/KINGU|Kingu]], le chef de ses armées, le désignant ainsi comme son champion.
+**Le transfert à Kingu :** après la mort d'Apsû, [[TIAMAT - WIKI-NOTES|Tiamat]] confère le melammu de son défunt époux à [[KINGU WIKI-NOTES|Kingu]], le chef de ses armées, le désignant ainsi comme son champion.
 
 **Les cinquante rayonnements de Marduk :** au moment où les dieux investissent [[MARDUK WIKI-NOTES|Marduk]] de leur autorité collective avant son affrontement avec Tiamat, le texte précise : « Et cinquante rayonnements terrifiques sont accumulés sur lui ! » — un cumul de melammū marquant l'addition des pouvoirs de plusieurs dieux sur un seul personnage.
 
@@ -85,8 +85,10 @@ Le melammu pourrait trouver une traduction visuelle dans les reliefs assyriens e
 
 ## 🔗 Connexions dans le vault
 
-[[ENKI WIKI-NOTES|ENKI]] · [[MARDUK WIKI-NOTES|MARDUK]] · [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT]] · [[ORPHAN LINKS/KINGU|KINGU]] · [[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOÉ]] · [[ADAM WIKI-NOTES|ADAM]]
+[[ENKI WIKI-NOTES|ENKI]] · [[MARDUK WIKI-NOTES|MARDUK]] · [[APSÛ WIKI-NOTES|APSÛ]] · [[TIAMAT - WIKI-NOTES|TIAMAT]] · [[KINGU WIKI-NOTES|KINGU]] · [[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOÉ]] · [[ADAM WIKI-NOTES|ADAM]] · [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]]
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *© ADAPA Academia — CC BY-NC-SA 4.0*

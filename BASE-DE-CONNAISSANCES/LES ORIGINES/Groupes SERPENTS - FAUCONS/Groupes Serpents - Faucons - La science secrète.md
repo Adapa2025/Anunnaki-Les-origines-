@@ -82,7 +82,7 @@ Selon André Lefebvre, les **Seigneurs civilisés** sont :
 Les Seigneurs civilisés auraient apporté un **"conditionnement psychique"** aux populations :
 - Modification des comportements sociaux
 - Structuration culturelle et religieuse
-- Transmission de connaissances (vo[[LANGUES ET ECRITURES/Les langues parlées/La langue Naga Chan Thomas Adam et Eve Story/Chan Thomas - Adam et Eve Story]]]]])
+- Transmission de connaissances (voir [[LANGUES ET ECRITURES/La langue Naga/Chan Thomas - Adam et Eve Story]])
 
 **Avant ce conditionnement** : Les populations (exemple vers 17 000 av. J.-C.) fonctionnaient selon des schémas différents.
 
@@ -149,7 +149,7 @@ Les civilisations mésopotamiennes et égyptiennes continuent mais :
 - [[ELOHIM WIKI-NOTES|Abraham]] : Époque marquant la fin de la suprématie
 - [[ELOHIM WIKI-NOTES|Sodome]] : Destruction symbolique de cette transition
 
-### Modification de l'humanité[[LANGUES ET ECRITURES/Les langues parlées/La langue Naga Chan Thomas Adam et Eve Story/Chan Thomas - Adam et Eve Story]]]]] : Conditionnement psychique et modification des comportements
+### Modification de l'humanité : Conditionnement psychique et modification des comportements
 
 ---
 
@@ -167,3 +167,5 @@ Les civilisations mésopotamiennes et égyptiennes continuent mais :
 - Nature précise du "conditionnement psychique"
 - Lien avec les ères zodiacales (Ouranos, Cronos, Zeus)
 - Rapport avec l'Enuma Elish et la cosmogonie babylonienne
+
+**Voir aussi :** [[SHEMSU-HOR Analyse|SHEMSU-HOR Analyse]] — Faucons de Nékhen et Serpents de Bouto

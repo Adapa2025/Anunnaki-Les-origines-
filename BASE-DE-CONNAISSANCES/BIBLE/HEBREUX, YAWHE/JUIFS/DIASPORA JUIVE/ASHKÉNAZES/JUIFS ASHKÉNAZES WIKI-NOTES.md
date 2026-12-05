@@ -71,8 +71,8 @@ Les Ashkénazes représentent environ **70 à 80%** de la population juive mondi
 - [[KABBALE WIKI-NOTES|Kabbale]] — tradition mystique
 - [[FRANKISME WIKI-NOTES|Frankisme]] — Jacob Frank, milieu ashkénaze polonais
 - [[SABBATÉISME WIKI-NOTES|Sabbatéisme]] — Sabbataï Tsevi, impact sur monde ashkénaze
-- [[ORPHAN LINKS/JUIFS SÉFARADES|Juifs Séfarades]] — branche parallèle
-- [[ORPHAN LINKS/JUIFS DE POLOGNE|Juifs de Pologne]] — branche majeure ashkénaze
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/SÉFARADES/JUIFS SÉFARADES WIKI-NOTES|Juifs Séfarades]] — branche parallèle
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS DE POLOGNE/JUIFS DE POLOGNE WIKI-NOTES|Juifs de Pologne]] — branche majeure ashkénaze
 
 ---
 

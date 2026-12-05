@@ -6,7 +6,7 @@ created: 2026-05-20
 tags: [wiki-note, sem, noe, deluge, genese, semites, abraham, hebreux, fils-aine]
 ---
 
-# SEM — WIKI-NOTES
+# SEM
 
 **Nature :** Fiche WIKI-NOTES — snapshot encyclopédique fermé
 **Créé le :** 20 mai 2026
@@ -70,12 +70,14 @@ Selon Gen 11:10-11, Sem engendre Arphaxad deux ans après le déluge, à l'âge 
 
 ---
 
-## 🔗 Connexions vault
+## 🔗 Connexions dans le vault
 
+- [[MELCHISÉDECH WIKI-NOTES|MELCHISÉDECH]] et [[MELCHISÉDECH Analyse]] — Melchisédech identifié à Sem par les Targums, le Talmud (*Nedarim* 32b) et la tradition syriaque
 - [[NOE WIKI-NOTES]] — père
 - [[DÉLUGE WIKI-NOTES]] — contexte
 - [[ABRAHAM WIKI-NOTES]] — descendant en dixième génération
 - [[LES SEMITES WIKI-NOTES]] — postérité savante du nom (à venir)
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — Canaan, maudit au profit de Sem (Genèse 9:26)
 
 **Personnages et entités mentionnés sans fiche BdC dédiée :**
 - ÉLAM / ASSUR / ARPHAXAD / LUD / ARAM — fils de Sem
@@ -84,5 +86,7 @@ Selon Gen 11:10-11, Sem engendre Arphaxad deux ans après le déluge, à l'âge 
 - ÉLAMITES / ASSYRIENS / ARAMÉENS — peuples descendants
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *© ADAPA Academia — CC BY-NC-SA 4.0*

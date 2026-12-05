@@ -107,6 +107,19 @@ Ce qui n'est pas documenté : pourquoi cette nuance précise a-t-elle déclench�
 - [ ] Jacques, "frère de Jésus" mentionné dans Marc — si Marie est vierge perpétuelle, qui est ce Jacques ? Fils d'un premier mariage de Joseph ? Cousin ? La réponse change selon la tradition.
 - [ ] Les apparitions de Marie (Lourdes 1858, Fatima 1917, Banneux 1933) — toutes après les dogmes de l'Immaculée Conception (1854) et dans le contexte de leur construction. Coïncidence ou pattern ?
 
+
+## ALTERNATIF
+
+### Harmonyum
+
+Voir [[MARIE Harmonyum Analyse]] (`ALTERNATIF/HARMONYUM/`).
+
+---
+
+## 🔗 Connexions dans le vault
+
+-[[HORUS Analyse|HORUS Analyse]]] ·[[HORUS WIKI-NOTES|HORUS]]] — Isis allaitant et la Vierge allaitant : chronologie de Higgins (2012), utile à la question ouverte sur Isis et Marie
+
 ---
 
 *Fiche Analyse ADAPA — ouverte, sourcée, sans conclusion non soutenue*

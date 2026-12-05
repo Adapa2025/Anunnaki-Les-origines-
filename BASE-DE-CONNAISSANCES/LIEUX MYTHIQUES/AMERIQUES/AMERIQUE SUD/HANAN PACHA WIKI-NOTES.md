@@ -84,10 +84,10 @@ Les morts ordinaires vont vers [[UKHU PACHA WIKI-NOTES|Ukhu Pacha]] ou restent d
 | Tradition | Concept | Trait commun |
 |-----------|---------|--------------|
 | Inca | Hanan Pacha | Monde céleste des dieux et ancêtres glorieux |
-| Aztèque | [[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN\|Tlalocan]] / paradis du Soleil | Destinations célestes selon mode de mort |
+| Aztèque | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES\|Tlalocan]] / paradis du Soleil | Destinations célestes selon mode de mort |
 | Grecque | [[CHAOS PRIMORDIAL WIKI-NOTES\|Élysée]] (futur lieu) | Séjour des héros et des élus |
 | Nordique | Valhöll (futur lieu) | Séjour des guerriers glorieux |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Proximité divine originelle |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Proximité divine originelle |
 
 ---
 
@@ -97,7 +97,7 @@ Les morts ordinaires vont vers [[UKHU PACHA WIKI-NOTES|Ukhu Pacha]] ou restent d
 - [[KAY PACHA WIKI-NOTES|KAY PACHA]] — monde du milieu, interface
 - [[XIBALBA WIKI-NOTES|XIBALBA]] — monde souterrain maya (contraste structurel)
 - [[TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — jardin primordial mésoaméricain (parallèle espace d'origine divine)
-- [[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN|TLALOCAN]] — paradis aztèque (parallèle destination post-mortem)
+- [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES|TLALOCAN]] — paradis aztèque (parallèle destination post-mortem)
 - [[JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] — espace de proximité divine (parallèle structural)
 - [[ORPHAN LINKS/AMERIQUE SUD/INTI|INTI]] — dieu solaire, habitant principal de Hanan Pacha
 - [[ORPHAN LINKS/AMERIQUE SUD/VIRACOCHA|VIRACOCHA]] — créateur suprême

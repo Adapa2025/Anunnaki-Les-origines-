@@ -78,9 +78,9 @@ Dsivoa s'inscrit dans un ensemble interculturel de lieux mythiques d'eaux primor
 
 | Lieu | Tradition | Structure |
 |------|-----------|-----------|
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien/Anunnaki | Océan d'eau douce souterrain, demeure d'Enki |
+| [[ABZU WIKI-NOTES\|APSU ABZÛ]] | Sumérien/Anunnaki | Océan d'eau douce souterrain, demeure d'Enki |
 | [[NUN WIKI-NOTES\|NUN]] | Égyptien | Eaux primordiales chaotiques, antérieures à la colline primordiale |
-| [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] | Hébreu | Abîme aquatique du début de la Genèse |
+| [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] | Hébreu | Abîme aquatique du début de la Genèse |
 | **Dsivoa** | Shona/Zimbabwe | Lac primordial, matrice et terme du cycle de Mwuetsi |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/UTHLANGA WIKI-NOTES\|UTHLANGA]] | Zulu/Afrique du Sud | Marécage primordial des roseaux, émergence d'Unkulunkulu |
 
@@ -112,7 +112,7 @@ Mwari lui-même est décrit comme androgyne — à la fois masculin et féminin,
 
 **Lieux mythiques parallèles (eaux primordiales) :**
 
-[[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[NUN WIKI-NOTES|NUN]] · [[TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/UTHLANGA WIKI-NOTES|UTHLANGA]]
+[[ABZU WIKI-NOTES|APSU ABZÛ]] · [[NUN WIKI-NOTES|NUN]] · [[TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/UTHLANGA WIKI-NOTES|UTHLANGA]]
 
 **Figures associées :**
 

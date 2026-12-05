@@ -63,7 +63,7 @@ La tortue comme support du monde se retrouve aussi dans la cosmologie **hindoue*
 
 ## 🌊 Connexion avec les eaux primordiales
 
-Turtle Island émerge d'un **océan primordial infini** — les eaux préexistant à toute forme, analogues au [[NUN WIKI-NOTES|NUN]] égyptien, à l'[[APSU ABZÛ WIKI-NOTES|Apsû/Abzû]] mésopotamien ou au [[GINNUNGAGAP WIKI-NOTES|Ginnungagap]] nordique. La structure du mythe — chaos aquatique → émergence de la terre — est l'une des formes cosmogoniques les plus universelles.
+Turtle Island émerge d'un **océan primordial infini** — les eaux préexistant à toute forme, analogues au [[NUN WIKI-NOTES|NUN]] égyptien, à l'[[APSÛ WIKI-NOTES|Apsû]]/[[ABZU WIKI-NOTES|Abzû]] mésopotamien ou au [[GINNUNGAGAP WIKI-NOTES|Ginnungagap]] nordique. La structure du mythe — chaos aquatique → émergence de la terre — est l'une des formes cosmogoniques les plus universelles.
 
 La **plongée des animaux** (*Earth Diver* en anglais) est un motif mythologique identifié par les ethnologues dans des dizaines de traditions sur plusieurs continents (Amérique du Nord, Sibérie, Asie centrale, Inde). Claude Lévi-Strauss et Åke Hultkrantz l'ont étudié comme structure narrative fondamentale.
 
@@ -85,7 +85,7 @@ La **plongée des animaux** (*Earth Diver* en anglais) est un motif mythologique
 |-----------|---------|--------------|
 | Iroquois/Algonquin | Turtle Island | Terre émergée d'un océan primordial sur support cosmique |
 | Égyptienne | [[NUN WIKI-NOTES\|NUN]] | Océan primordial d'où émerge la terre (colline primordiale) |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux douces primordiales précédant la création |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux douces primordiales précédant la création |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Espace primordial entre deux pôles, émergence du monde |
 | Hindoue | [[ORPHAN LINKS/INDE/KURMA\|Kurma]] | Tortue cosmique (avatar de Vishnu) supportant la terre |
 | Grecque | [[CHAOS PRIMORDIAL WIKI-NOTES\|CHAOS PRIMORDIAL]] | Espace précréationnel avant l'émergence de la forme |
@@ -95,9 +95,14 @@ La **plongée des animaux** (*Earth Diver* en anglais) est un motif mythologique
 ## 🔗 Connexions dans le vault
 
 - [[NUN WIKI-NOTES|NUN]] — océan primordial égyptien (structure d'émergence identique)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — eaux douces primordiales mésopotamiennes
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — eaux douces primordiales mésopotamiennes
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — espace primordial nordique
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — état précréationnel grec
 - [[TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — lieu d'origine primordiale mésoaméricain
 - [[ORPHAN LINKS/AMERIQUE NORD/NANABOZHO|NANABOZHO]] — Trickster anishinaabe, figure centrale du mythe de recréation
 - [[ORPHAN LINKS/INDE/KURMA|KURMA]] — tortue cosmique hindoue (parallèle structural remarquable)
+- [[L'OIE WIKI-NOTES|L'OIE]] — les oiseaux qui recueillent la Femme du Ciel
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

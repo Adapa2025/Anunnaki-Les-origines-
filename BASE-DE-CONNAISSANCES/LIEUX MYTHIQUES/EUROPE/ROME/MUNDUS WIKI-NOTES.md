@@ -45,7 +45,7 @@ Pendant ces trois jours, les **Lares** (esprits protecteurs des carrefours et de
 
 ## 🌍 Le Mundus comme axis mundi romain
 
-La fondation du Mundus est attribuée à **Romulus** ([[ROMULUS|Romulus]]) lui-même, lors de la fondation de Rome. Selon la tradition rapportée par Ovide (*Fastes*) et Plutarque (*Vie de Romulus*), Romulus creusa le premier sillon circulaire (*sulcus primigenius*) définissant les limites sacrées de Rome (*pomerium*) — et ce premier sillon commençait au Mundus.
+La fondation du Mundus est attribuée à **Romulus** ([[LES ORIGINES/LES ANUNNAKI/LES REINES ET LES ROIS/PAR PAYS (MONDE)/EUROPE/ITALIE/ROMULUS/ROMULUS WIKI-NOTES|Romulus]]) lui-même, lors de la fondation de Rome. Selon la tradition rapportée par Ovide (*Fastes*) et Plutarque (*Vie de Romulus*), Romulus creusa le premier sillon circulaire (*sulcus primigenius*) définissant les limites sacrées de Rome (*pomerium*) — et ce premier sillon commençait au Mundus.
 
 Le Mundus est donc simultanément :
 - Le **centre géographique et cosmologique** de Rome
@@ -73,7 +73,7 @@ Le Mundus est donc simultanément :
 | Maya | [[XIBALBA WIKI-NOTES\|Cénotes]] | Ouvertures physiques vers le monde souterrain, rituels |
 | Nordique | [[HVERGELMIR WIKI-NOTES\|Hvergelmir]] | Source souterraine, point de jonction des mondes |
 | Japonaise | *Yomotsu Hirasaka* | Passage vers le monde des morts (*Yomi*) ouvert rituellement |
-| Hébraïque | [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB\|Mont Sinaï]] | Point de contact entre le divin et l'humain, lieu fondateur |
+| Hébraïque | [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB\|Mont Sinaï]] | Point de contact entre le divin et l'humain, lieu fondateur |
 
 **Le puits comme axis mundi** : le Mundus s'inscrit dans une tradition universelle du **trou, du puits ou de la cavité** comme point de jonction entre les mondes. Son originalité romaine est d'être **institutionnel et civique** — l'axis mundi n'est pas une montagne ou un arbre mais une infrastructure politique au cœur de la Ville éternelle.
 
@@ -87,6 +87,6 @@ Le Mundus est donc simultanément :
 - [[YGGDRASIL WIKI-NOTES|YGGDRASIL]] — axis mundi nordique (parallèle structural)
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — béance primordiale (même motif du vide cosmique)
 - [[XIBALBA WIKI-NOTES|XIBALBA]] — cénotes mayas comme entrées rituelles vers le monde souterrain
-- [[ROMULUS|ROMULUS]] — fondateur légendaire du Mundus et de Rome
+- [[LES ORIGINES/LES ANUNNAKI/LES REINES ET LES ROIS/PAR PAYS (MONDE)/EUROPE/ITALIE/ROMULUS/ROMULUS WIKI-NOTES|ROMULUS]] — fondateur légendaire du Mundus et de Rome
 - [[MANES|MANES]] — esprits des morts circulant lors des jours Mundus patet
 - [[LEMURES|LEMURES]] — fantômes errants libérés lors des jours sacrés

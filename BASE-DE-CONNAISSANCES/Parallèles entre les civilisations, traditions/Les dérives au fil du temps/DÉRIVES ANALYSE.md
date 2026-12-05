@@ -9,7 +9,7 @@
 ## Liens rapides
 - [[SVASTIKA WIKI-NOTES]] — svastika = symbole anunnaki récupéré, dérivé
 - [[MITHRA WIKI-NOTES]] — tauroctonie = carte céleste dérivée en rituel
-- [[HATOR synthèse]] — Hathor = Nibiru originel, forme dérivée
+- [[HATHOR Analyse|HATHOR Analyse]] — Hathor = Nibiru originel, forme dérivée
 - [[CONSTELLATIONS synthèse]] — constellations comme repères du passage, encodés symboliquement
 - [[NIBIRU WIKI-NOTES]] — source originelle de toute la symbolique
 - [[TAUREAU WIKI-NOTES]] — taureau sacré = dérive du symbole Nibiru cornu
@@ -67,7 +67,7 @@
 3. **Groupes occultes pré-nazis** — conservation fragmentaire de la connaissance anunnaki
 4. **Choix nazi délibéré** — svastika gauche = symbole de Némésis/Soleil Noir, choix occulte non fortuit
 
-→ Voir [[SVASTIKA WIKI-NOTES]] et[[SOLEIL NOIR ANALYSE]]]
+→ Voir [[SVASTIKA WIKI-NOTES]] et [[SOLEIL NOIR ANALYSE]]
 
 ---
 

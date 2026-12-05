@@ -80,7 +80,7 @@ Ces deux plans correspondent à ce que Blavatsky désigne comme les plans de l'*
 - [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — auteure du système
 - [[KAMALOKA WIKI-NOTES|KAMALOKA]] — équivalent steinerien du Plan Astral post-mortem
 - [[DEVACHAN WIKI-NOTES|DEVACHAN]] — équivalent steinerien des Plans Mental/Causal/Bouddhique
-- [[AKASHA WIKI-NOTES|AKASHA]] — registre cosmique, commun aux deux systèmes
+- [[AKASHA WIKI-NOTES|AKASHA]] — registre cosmique, commun aux deux systèmes · [[ANNALES AKASHIQUES Analyse]]
 - [[LIEUX MYTHIQUES/L'AGARTHA/AGARTHA WIKI-NOTES|AGARTHA]] — contexte ésotérique occidental commun
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/SHAMBHALA WIKI-NOTES|SHAMBHALA]] — Blavatsky situe les Mahatmas dans le contexte tibétain
 - [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] — parallèle structural : émanations successives depuis la plénitude divine

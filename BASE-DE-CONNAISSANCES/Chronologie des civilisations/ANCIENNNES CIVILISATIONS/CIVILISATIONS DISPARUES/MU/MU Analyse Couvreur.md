@@ -86,7 +86,7 @@ Couvreur aborde trois sites comme *"vestiges potentiels"* d'une civilisation pac
 
 **Source clipping :**
 
-[[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/La civilisation disparue de MU.md|La civilisation disparue de MU — clipping]]
+La civilisation disparue de MU — clipping : vault PDF livres, `CLIPPINGS/BIBLIOTHÈQUE EN COURS DE TRAITEMENT/LA TERRE/La civilisation disparue de MU.md`
 
 **Sites mentionnés :**
 
@@ -98,7 +98,7 @@ Couvreur aborde trois sites comme *"vestiges potentiels"* d'une civilisation pac
 
 **Auteure :**
 
-[[ORPHAN LINKS/AUTEURS/JULIE COUVREUR|JULIE COUVREUR]]
+[[Chronologie des civilisations/Période Moderne/Personnages période moderne/ECRIVAINS - CHERCHEURS/JULIE COUVREUR/JULIE COUVREUR WIKI-NOTES|JULIE COUVREUR]]
 
 **Civilisations comparables :**
 

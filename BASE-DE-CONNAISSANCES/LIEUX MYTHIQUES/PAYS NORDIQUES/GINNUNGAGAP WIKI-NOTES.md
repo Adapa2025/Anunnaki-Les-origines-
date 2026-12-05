@@ -65,8 +65,8 @@ Le Ginnungagap s'inscrit dans une série transversale de représentations de l'e
 | Nordique | Ginnungagap | Béance entre deux pôles opposés (feu/glace) précédant toute création |
 | Grecque | [[CHAOS PRIMORDIAL WIKI-NOTES\|Chaos primordial]] | Béance hésiodique précédant tous les êtres (*Théogonie* v. 116) |
 | Égyptienne | [[NUN WIKI-NOTES\|NUN]] | Eaux primordiales amorphes précédant la création d'Atoum |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux douces primordiales avant la naissance des premiers dieux |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|tehom]] | "L'abîme" des eaux en *Genèse* 1:2, précédant l'acte créateur |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux douces primordiales avant la naissance des premiers dieux |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|tehom]] | "L'abîme" des eaux en *Genèse* 1:2, précédant l'acte créateur |
 | Grecque | [[TARTARE WIKI-NOTES\|TARTARE]] | Gouffre abyssal co-émergent avec le Chaos hésiodique |
 
 ---
@@ -76,9 +76,13 @@ Le Ginnungagap s'inscrit dans une série transversale de représentations de l'e
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — monde de glace primordial, source des Élivágar qui alimentent le Ginnungagap
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle grec direct (béance hésiodique)
 - [[NUN WIKI-NOTES|NUN]] — parallèle égyptien (eaux primordiales précréationnelles)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (eaux douces primordiales)
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — parallèle mésopotamien (eaux douces primordiales)
 - [[TARTARE WIKI-NOTES|TARTARE]] — parallèle grec (gouffre abyssal primordial)
 - [[ODIN WIKI-NOTES|ODIN]] — source principale des récits cosmogoniques nordiques (Eddas) ; issu de la lignée née du Ginnungagap
 - [[YMIR WIKI-NOTES|YMIR WIKI-NOTES]] — premier être formé dans le Ginnungagap par la rencontre feu/glace
 - [[MUSPELLSHEIM WIKI-NOTES|MUSPELLSHEIM]] — monde du feu, pôle sud de la cosmogonie nordique
 - [[TEHOM WIKI-NOTES|tehom]] — parallèle hébreu des eaux abyssales primordiales (*Genèse* 1:2)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

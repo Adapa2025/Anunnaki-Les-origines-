@@ -163,7 +163,7 @@ Dilmun est parfois associé au **jardin originel des dieux**, lieu de naissance 
 **Produits importés à Dilmun** :
 - Mésopotamie : céréales, textiles, huile
 - Vallée de l'Indus : perles, ivoire, bois précieux
-- [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MAGAN WIKI-NOTES|Magan]] (Oman) : cuivre, diorite
+- [[MAGAN WIKI-NOTES|Magan]] (Oman) : cuivre, diorite
 
 **Produits exportés depuis Dilmun** :
 - **Perles** : Réputation exceptionnelle des perles de Dilmun
@@ -460,12 +460,12 @@ Le royaume moderne de **Bahreïn** valorise son identité historique comme Dilmu
 
 - [[ZIUSUDRA WIKI-NOTES|Ziusudra]] - Héros du déluge exilé à Dilmun
 - [[UTNAPISHTIM WIKI-NOTES|Utnapishtim]] - Version akkadienne, vit à l'embouchure des fleuves
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|Enki]] - Dieu qui fait jaillir l'eau douce à Dilmun
-- [[APSU ABZÛ WIKI-NOTES|Apsû]] - Océan primordial dont provient l'eau de Dilmun
-- [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MAGAN WIKI-NOTES|Magan]] - Deuxième pôle du même réseau commercial (Dilmun-Magan-Meluhha), fournisseur du cuivre raffiné à Dilmun
-- [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/MELUHHA WIKI-NOTES|Meluhha]] - Troisième pôle du réseau, vallée de l'Indus
-- [[LES ORIGINES/Les Anunnakis/LES TERRITOIRES/L'INDUS/VALLÉE DE L'INDUS WIKI-NOTES|Vallée de l'Indus]] - Civilisation harappéenne, partenaire commercial via Dilmun
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/Les déplacements et voyages d'Enki/LES DÉPLACEMENTS ET VOYAGES D'ENKI WIKI-NOTES|Les déplacements et voyages d'Enki]] - Bateaux de Dilmun bénis aux côtés de ceux de Magan et Meluhha (« Enki et l'Ordre du Monde »)
+- [[ENKI WIKI-NOTES|Enki]] - Dieu qui fait jaillir l'eau douce à Dilmun
+- [[ABZU WIKI-NOTES|Apsû]] - Océan primordial dont provient l'eau de Dilmun
+- [[MAGAN WIKI-NOTES|Magan]] - Deuxième pôle du même réseau commercial (Dilmun-Magan-Meluhha), fournisseur du cuivre raffiné à Dilmun
+- [[MELUHHA WIKI-NOTES|Meluhha]] - Troisième pôle du réseau, vallée de l'Indus
+- [[VALLÉE DE L'INDUS WIKI-NOTES|Vallée de l'Indus]] - Civilisation harappéenne, partenaire commercial via Dilmun
+- [[LES DÉPLACEMENTS ET VOYAGES D'ENKI WIKI-NOTES|Les déplacements et voyages d'Enki]] - Bateaux de Dilmun bénis aux côtés de ceux de Magan et Meluhha (« Enki et l'Ordre du Monde »)
 
 ---
 

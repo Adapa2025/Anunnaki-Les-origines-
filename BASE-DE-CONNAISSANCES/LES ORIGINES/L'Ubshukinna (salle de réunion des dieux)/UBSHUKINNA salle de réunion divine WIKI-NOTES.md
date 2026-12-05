@@ -194,3 +194,7 @@ La notion de "fixation des destins" dans l'Ubshukinna est fondamentale dans la p
 **Fichier créé :** 26 décembre 2024  
 **Type :** Fiche encyclopédique Wikipedia  
 **Sources :** Recherches web + connaissances de base Claude
+
+## 🔗 Connexions dans le vault
+
+- [[ENNÉADE WIKI-NOTES|Ennéade]] — la compagnie des neuf dieux d'Héliopolis

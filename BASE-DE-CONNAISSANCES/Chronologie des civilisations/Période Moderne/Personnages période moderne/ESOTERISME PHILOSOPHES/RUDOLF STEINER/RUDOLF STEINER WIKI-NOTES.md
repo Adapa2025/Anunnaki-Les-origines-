@@ -166,6 +166,7 @@ Sur les vingt écoles Steiner-Waldorf en France répertoriées par la Fédérati
 
 ## 🔗 Connexions dans le vault
 
+- [[AKASHA WIKI-NOTES|AKASHA]] — annales akashiques ; usage par Eden Saga dans [[ANNALES AKASHIQUES Analyse]]
 - [[BLAVATSKY WIKI-NOTES|Helena Blavatsky]] — fondatrice de la théosophie, dont Steiner a dirigé la section allemande de 1902 à 1913 avant de fonder l'anthroposophie en rupture.
 - [[ANTHROPOSOPHIE WIKI-NOTES|Anthroposophie]] — doctrine fondée par Steiner, fiche dédiée (créée 22 mai 2026).
 - [[THEOSOPHIE WIKI-NOTES|Théosophie]] — courant ésotérique dont Steiner s'est séparé, fiche dédiée (créée 22 mai 2026).

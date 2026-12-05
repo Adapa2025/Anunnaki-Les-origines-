@@ -169,6 +169,7 @@ Les principaux courants néo-esséniens contemporains sont :
 - [[JEAN LE BAPTISTE WIKI-NOTES|Jean le Baptiste]] — hypothèse historique d'une formation essénienne ou d'un voisinage essénien dans le désert de Judée.
 - [[JESUS WIKI-NOTES|Jésus]] — environnement contemporain ; hypothèse minoritaire d'une formation essénienne, hypothèse majoritaire d'un voisinage essénien sans appartenance.
 - [[ABRAHAM WIKI-NOTES|Abraham]] — figure de référence du judaïsme antique antérieur dont les Esséniens se réclament comme dépositaires fidèles.
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — bains quotidiens selon Josèphe.
 
 ---
 

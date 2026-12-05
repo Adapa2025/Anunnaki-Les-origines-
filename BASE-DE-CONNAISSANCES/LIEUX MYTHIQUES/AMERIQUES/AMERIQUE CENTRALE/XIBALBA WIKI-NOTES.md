@@ -94,7 +94,7 @@ Le récit central du *Popol Vuh* met en scène **Hunahpu et Xbalanqué** ([[HUNA
 | Maya | Xibalba | Monde souterrain à niveaux, seigneurs de la mort, épreuves |
 | Grecque | [[ROYAUME D'HADÈS WIKI-NOTES\|Royaume d'Hadès]] | Monde souterrain structuré, figures de la mort, traversée |
 | Nordique | [[NIFLHEIM WIKI-NOTES\|NIFLHEIM]] / Niflhel | Monde d'en-bas, obscurité, morts ordinaires |
-| Mésopotamienne | [[ORPHAN LINKS LIEUX MYTHIQUES/KUR\|KUR]] | Descente aux enfers, épreuves, retour impossible |
+| Mésopotamienne | [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES\|KUR]] | Descente aux enfers, épreuves, retour impossible |
 | Aztèque | [[MICTLAN WIKI-NOTES\|MICTLAN]] | Monde des morts à 9 niveaux, même zone culturelle |
 | Grecque | [[TARTARE WIKI-NOTES\|TARTARE]] | Zone de châtiment dans le monde souterrain |
 
@@ -104,7 +104,7 @@ Le récit central du *Popol Vuh* met en scène **Hunahpu et Xbalanqué** ([[HUNA
 
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec structurel (monde souterrain à régions, juges, épreuves)
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (monde d'en-bas, morts ordinaires)
-- [[ORPHAN LINKS LIEUX MYTHIQUES/KUR|KUR]] — parallèle mésopotamien (descente aux enfers, irréversibilité)
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien (descente aux enfers, irréversibilité)
 - [[TARTARE WIKI-NOTES|TARTARE]] — parallèle grec (zone abyssale de châtiment)
 - [[MICTLAN WIKI-NOTES|MICTLAN]] — monde des morts aztèque, même espace culturel
 - [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] — déesse mésopotamienne du monde souterrain (parallèle avec les seigneurs de Xibalba)

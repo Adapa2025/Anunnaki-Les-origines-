@@ -15,5 +15,5 @@ Traduction grecque de la Bible hébraïque (LXX), réalisée à Alexandrie à pa
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/KYRIOS|KYRIOS]] — traduction LXX du tétragramme
-- [[ORPHAN LINKS YHWH/TETRAGRAMME|TETRAGRAMME]] — forme transmise ou substituée
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/TÉTRAGRAMME|TETRAGRAMME]] — forme transmise ou substituée
 - [[ORPHAN LINKS YHWH/QUMRAN|QUMRAN]] — manuscrits contenant LXX avec YHWH en paléo-hébreu

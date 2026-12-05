@@ -116,6 +116,6 @@ Le survivalisme pratique reste néanmoins utile dans le cadre ADAPA pour tout ce
 - [[VOL WEST WIKI-NOTES]]
 - [[PIERO SAN GIORGIO WIKI-NOTES]]
 - [[RÉCENTISME WIKI-NOTES]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[CAL - Communautés Altruistes Locales - Analyse]]
 - [[NWO WIKI-NOTES]]

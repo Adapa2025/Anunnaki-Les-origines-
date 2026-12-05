@@ -113,3 +113,4 @@ Ces canons sont entérinés par le pape Zosime en 418 — le pélagianisme est o
 **Orphan links à créer :**
 
 [[ORPHAN LINKS/CHRISTIANISME/AUGUSTIN|AUGUSTIN D'HIPPONE]] · [[ORPHAN LINKS/CHRISTIANISME/CONCILE-CARTHAGE|CONCILE DE CARTHAGE (418)]] · [[ORPHAN LINKS/CHRISTIANISME/CONCILE-ORANGE|CONCILE D'ORANGE (529)]]
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — lien baptême et péché originel (Augustin, Trente, CCC §1263).

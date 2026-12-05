@@ -59,3 +59,12 @@ Opposant récurrent : le « dragon », identifié à Satan/le diable (Apocalypse
 - [[BIBLE/LE LIVRE D'ENOCH/LIVRE D'HÉNOCH WIKI-NOTES|Livre d'Hénoch]] — texte source des premiers archanges nommés et hiérarchisés.
 - [[BIBLE/LES MALACHIM/MALACHIM WIKI-NOTES|Malachim]] — Michaël comme cas particulier et nommé du *malʼākh* générique.
 - [[GABRIEL WIKI-NOTES|Gabriel]] — l'autre archange le plus fréquemment cité, rôle complémentaire (messager plutôt que guerrier).
+- [[SCEAU DE SALOMON Analyse|Sceau de Salomon — Analyse]] — dans le *Testament de Salomon*, Michel apporte à Salomon l'anneau qui soumet les démons.
+- [[MELCHISÉDECH Analyse]] — Mikaël consacre Melki-Tsedeq et porte la balance et l'épée du « Roi de Justice » (Guénon)
+- [[TAPIS VOLANTS Analyse]] — dans le *Kebra Nagast*, Michel élève au-dessus du sol les chariots qui emportent l'Arche
+- [[CHAR DE SALOMON Analyse]] — les chariots de Bayna-Lehkem portés par Michel (Kebra Nagast, chap. 52)
+- [[MÉNÉLIK IER Analyse]] — Michel marche avec les chariots de Ménélik, sur terre et sur la mer Rouge (Kebra Nagast, chap. 52 et 55)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

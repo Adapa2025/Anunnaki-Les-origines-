@@ -1,17 +1,17 @@
-﻿# LILITH WIKIPEDIA
+﻿# LILITH
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
 **Liens contextuels :**
-- <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>
-- <span style="color: #800020;">[[EVE WIKI-NOTES|Ève]]</span>
-- <span style="color: #800020;"[[INANNA WIKI-NOTES|Inanna]]]</span>
+- [[../ADAM/ADAM WIKI-NOTES|Adam]]
+- [[EVE WIKI-NOTES|Ève]]
+- [[INANNA WIKI-NOTES|Inanna]]
 
 ---
 
 ## I. DÉFINITION ET IDENTITÉ
 
-**Lilith** (hébreu : לילית, *Lilit* ; akkadien : 𒀭𒆤𒆤, *Līlītu* ; sumérien : 𒆤, *Lil*) est une figure complexe et multiforme présente dans diverses traditions du Proche-Orient ancien, évoluant d'un **démon femelle mésopotamien** à la **première femme d'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>** dans la tradition juive médiévale.
+**Lilith** (hébreu : לילית, *Lilit* ; akkadien : 𒀭𒆤𒆤, *Līlītu* ; sumérien : 𒆤, *Lil*) est une figure complexe et multiforme présente dans diverses traditions du Proche-Orient ancien, évoluant d'un **démon femelle mésopotamien** à la **première femme d'[[../ADAM/ADAM WIKI-NOTES|Adam]]** dans la tradition juive médiévale.
 
 **Dimensions multiples :**
 - **Mésopotamie (Sumer, Akkad)** : Démon femelle nocturne, esprit du vent, attaquant femmes enceintes et nouveau-nés
@@ -82,7 +82,7 @@ L'Épopée de Gilgamesh est le **premier récit écrit de l'Humanité**. La tabl
 **1. L'arbre malmené par le fleuve :**
 Aux tout premiers jours de la création, un **arbre Huluppu** (espèce non identifiée, peut-être saule ou peuplier) est planté sur les rives de l'Euphrate. Le **Vent du Sud** tourbillonnant arrache ses racines et déchire ses branches. Les **eaux de l'Euphrate** emportent l'arbre.
 
-**2. <span style="color: #800020;"[[INANNA WIKI-NOTES|Inanna]]]</span> sauve l'arbre :**
+**2. [[INANNA WIKI-NOTES|Inanna]] sauve l'arbre :**
 La déesse **Inanna** (déesse sumérienne de l'amour, guerre, fertilité) marche sur les rives et voit l'arbre emporté. Elle le **sauve**, l'arrache au fleuve, et le **plante dans son jardin sacré** à Uruk.
 
 **Intentions d'Inanna :**
@@ -670,7 +670,7 @@ Dans un monde en quête d'**égalité des genres**, Lilith interroge :
 **Lilith demeure, par-delà les siècles, la Femme qui refusa, la Nocturne qui séduisit, la Sauvage qui choisit le désert plutôt que la domestication, la Rebelle qui prononça le Nom de Dieu et s'envola.**
 
 **Première dans l'Arbre Huluppu avec le serpent, chassée par Gilgamesh.**
-**Première femme d'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>, partie avant <span style="color: #800020;">[[EVE WIKI-NOTES|Ève]]</span>.**
+**Première femme d'[[../ADAM/ADAM WIKI-NOTES|Adam]], partie avant [[EVE WIKI-NOTES|Ève]].**
 **Première rebelle, éternelle fugitive.**
 
 *"Pourquoi devrais-je me coucher en dessous de toi ? Je suis ton égale."* (Alphabet de Ben Sira)
@@ -694,3 +694,10 @@ Dans un monde en quête d'**égalité des genres**, Lilith interroge :
 8. **MER ROUGE** (lieu d'exil de Lilith)
 
 **Note :** Marc décidera de créer ou non des dossiers pour ces concepts selon les priorités du projet ADAPA.
+
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — qliphoth, revers des séfirot
+- [[LA SOURCE/ORPHAN LINKS LA SOURCE/QLIPHOTH|QLIPHOTH]]
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

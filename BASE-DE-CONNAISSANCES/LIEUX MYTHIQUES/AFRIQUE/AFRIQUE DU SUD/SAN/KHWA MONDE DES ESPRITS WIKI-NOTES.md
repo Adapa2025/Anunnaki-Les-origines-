@@ -31,7 +31,7 @@ La cosmologie San organise l'existence en **trois niveaux superposés** et inter
 
 | Niveau | Contenu | Accès |
 |--------|---------|-------|
-| **Monde du dessus** | Domaine de Kaggen (le Dieu-Mante), des esprits des morts, des puissances cosmiques | Via la transe — le chamane monte en esprit |
+| **Monde du dessus** | Domaine de [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/KAGGEN\|Kaggen]] (le Dieu-Mante), des esprits des morts, des puissances cosmiques | Via la transe — le chamane monte en esprit |
 | **Monde du milieu** | Monde habitable des vivants — campements, chasse, eau, animaux | Monde ordinaire |
 | **Monde du dessous** | Monde aquatique des esprits — accessible via les points d'eau, les failles dans la roche, les cavernes | Via la transe — le chamane plonge dans les eaux |
 

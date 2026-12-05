@@ -23,7 +23,7 @@ La langue basque (*euskara*) est un isolat linguistique — non apparentée aux 
 
 ## Définition
 
-Le **Domaine de Mari** désigne l'espace cosmologique non physique gouverné par **[[ORPHAN LINKS/EUROPE/BASQUES/MARI|Mari]]** — déesse suprême de la mythologie basque, maîtresse des phénomènes atmosphériques et des forces naturelles. Ce domaine n'est pas localisé dans une montagne précise mais dans l'ensemble des **espaces intérieurs** de la Terre basque : grottes, sommets, entrailles de la montagne.
+Le **Domaine de Mari** désigne l'espace cosmologique non physique gouverné par **[[MARI (DÉESSE BASQUE)|Mari]]** — déesse suprême de la mythologie basque, maîtresse des phénomènes atmosphériques et des forces naturelles. Ce domaine n'est pas localisé dans une montagne précise mais dans l'ensemble des **espaces intérieurs** de la Terre basque : grottes, sommets, entrailles de la montagne.
 
 Mari réside alternativement dans différentes grottes et sommets du Pays Basque selon les saisons et les traditions locales — Anboto, Txindoki, Murumendi, Aketegi sont cités selon les régions. Sa résidence n'est pas un lieu fixe mais un **espace mobile** qui se déplace dans le paysage mythologique.
 
@@ -86,10 +86,10 @@ Le domaine de Mari est peuplé de créatures mythologiques basques dont les prin
 
 ## 🔗 Connexions dans le vault
 
-- [[ORPHAN LINKS/EUROPE/BASQUES/MARI|MARI]] — déesse suprême basque, gouvernante du domaine
+- [[MARI (DÉESSE BASQUE)|MARI (DÉESSE BASQUE)]] — déesse suprême basque, gouvernante du domaine
 - [[ORPHAN LINKS/EUROPE/BASQUES/SUGAAR|SUGAAR]] — époux chthonien de Mari, serpent des profondeurs
 - [[ORPHAN LINKS/EUROPE/BASQUES/BASAJAUN|BASAJAUN]] — géant forestier du domaine de Mari
 - [[ORPHAN LINKS/EUROPE/BASQUES/LAMINAK|LAMINAK]] — créatures féminines des grottes et cours d'eau
 - [[ORPHAN LINKS/EUROPE/BASQUES/GAUEKO|GAUEKO]] — esprit de la nuit
-- [[LIEUX MYTHIQUES/EUROPE/CELTES/AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — parallèle structural voisin : espace non physique accessible par des portes dans le paysage
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — parallèle structural voisin : espace non physique accessible par des portes dans le paysage
 - [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/VENDA/LAKE FUNDUDZI WIKI-NOTES|LAKE FUNDUDZI]] — parallèle structural : lac comme espace de présence divine non physique accessible par rituel

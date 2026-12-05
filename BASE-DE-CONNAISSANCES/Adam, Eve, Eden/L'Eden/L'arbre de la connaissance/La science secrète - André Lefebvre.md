@@ -157,9 +157,9 @@ La stratégie du Seigneur échoue : les humains ne redeviennent pas primitifs.
 - [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/La science secrète - André Lefebvre]] (dans Les ME) - Les ME sumériens, tablettes de destinées identifiées à l'arbre de la connaissance
 - [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/La science secrète - André Lefebvre]] (dans Les ères ZODIACALES) - Les ères cosmiques et le zodiaque comme horloge universelle
 - [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/La science secrète - André Lefebvre]] (dans La Croix gammée) - Les 4 bras du fleuve d'Éden = Force centrifuge cosmique
-- [[ENKI]] - Gardien et maître des ME
-- [[ENLIL]] - Détient les tablettes de destinées
-- [[INANNA]] - Vol des ME à Enki
+- [[ENKI WIKI-NOTES|ENKI]] - Gardien et maître des ME
+- [[ENLIL WIKI-NOTES|ENLIL]] - Détient les tablettes de destinées
+- [[INANNA WIKI-NOTES|INANNA]] - Vol des ME à Enki
 - [[ADAPA, Apkallu, Abgals]] - Les 7 sages transmetteurs de la science secrète
 
 ---

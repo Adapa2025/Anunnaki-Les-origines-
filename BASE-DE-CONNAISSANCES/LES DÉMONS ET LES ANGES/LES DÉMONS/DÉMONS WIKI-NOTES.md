@@ -38,3 +38,6 @@
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES WIKI-NOTES|ANGES]] — fiche jumelle, frontière conceptuelle démon/ange.
 - [[BIBLE/LE LIVRE D'ENOCH/LIVRE D'HÉNOCH WIKI-NOTES|Livre d'Hénoch]] — texte-clé de la démonologie juive intertestamentaire.
 - [[LES DÉMONS ET LES ANGES/LES DÉMONS/ASMODÉE/ASMODÉE WIKI-NOTES|Asmodée]] — exemple de démon nommé issu de cette littérature.
+- [[BES WIKI-NOTES|Bès]] — dieu nain classé parmi les démons à demi animaux
+- [[AMMOUT WIKI-NOTES|Ammout]] — monstre composite de l'au-delà (proposition de classement : démons)
+

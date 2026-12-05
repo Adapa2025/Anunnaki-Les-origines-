@@ -78,5 +78,5 @@ Dans les traditions qui intègrent la doctrine de la réincarnation, l'accès au
 ## 🔗 Connexions dans le vault
 
 [[RÉINCARNATION WIKI-NOTES]] — doctrine et traditions comparées
-[[ET ALTAÏRANS Harmonyum Analyse]] — vies antérieures Harmonyum et ET Altaïrans
+[[ALTAÏRANS Analyse]] — vies antérieures Harmonyum et ET Altaïrans
 [[CHAKRAS WIKI-NOTES]]

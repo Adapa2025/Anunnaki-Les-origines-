@@ -54,14 +54,14 @@ L'**Amdouat** (*Imydwȝt*, "Ce qui est dans la Duat") est le texte funéraire d�
 
 ## ⚖️ Le Jugement des morts — La Salle des Deux Vérités
 
-À l'intérieur de la Duat se trouve la **Salle des Deux Vérités** (*Maât Kheru*) — lieu du jugement des âmes défuntes présidé par **Osiris** ([[OSIRIS|Osiris]]) et ses 42 assesseurs.
+À l'intérieur de la Duat se trouve la **Salle des Deux Vérités** (*Maât Kheru*) — lieu du jugement des âmes défuntes présidé par **Osiris** ([[OSIRIS WIKI-NOTES|Osiris]]) et ses 42 assesseurs.
 
 Le défunt prononce la **Déclaration négative** — liste de 42 péchés qu'il affirme ne pas avoir commis. Puis son **cœur** (*ib*) est pesé sur la Balance de Maât contre la **plume de Maât** (vérité/justice) :
 
 - **Cœur léger** (= vie juste) → accès aux [[CHAMPS D'IAROU WIKI-NOTES|Champs d'Iarou]]
-- **Cœur lourd** (= vie injuste) → dévoré par **Ammout** ([[AMMOUT|Ammout]]), la Dévoreuse (corps de lionne, tête de crocodile, arrière-train d'hippopotame) → mort définitive, seconde mort (*mwt*), annihilation totale
+- **Cœur lourd** (= vie injuste) → dévoré par **Ammout** ([[AMMOUT WIKI-NOTES|Ammout]]), la Dévoreuse (corps de lionne, tête de crocodile, arrière-train d'hippopotame) → mort définitive, seconde mort (*mwt*), annihilation totale
 
-**Anubis** ([[ANUBIS|Anubis]]) surveille la balance. **Thot** ([[THOT|Thot]]) note le résultat.
+**Anubis** ([[ANUBIS WIKI-NOTES|Anubis]]) surveille la balance. **Thot** ([[THOT WIKI-NOTES|Thot]]) note le résultat.
 
 ---
 
@@ -110,8 +110,14 @@ Ce combat nocturne quotidien est l'un des mythes cosmologiques les plus importan
 - [[DIYU WIKI-NOTES|DIYU]] — parallèle chinois (jugement moral)
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec
 - [[HELHEIM WIKI-NOTES|HELHEIM]] — parallèle nordique
-- [[OSIRIS|OSIRIS]] — dieu des morts, juge de la Duat
-- [[ANUBIS|ANUBIS]] — psychopompe, surveille la pesée du cœur
-- [[THOT|THOT]] — scribe, note le résultat du jugement
-- [[AMMOUT|AMMOUT]] — la Dévoreuse, engloutit les cœurs impurs
-- [[RE|RÊ]] — dieu solaire qui traverse la Duat chaque nuit
+- [[OSIRIS WIKI-NOTES|OSIRIS]] — dieu des morts, juge de la Duat
+- [[ANUBIS WIKI-NOTES|ANUBIS]] — psychopompe, surveille la pesée du cœur
+- [[THOT WIKI-NOTES|THOT]] — scribe, note le résultat du jugement
+- [[AMMOUT WIKI-NOTES|AMMOUT]] — la Dévoreuse, engloutit les cœurs impurs
+- [[RÂ WIKI-NOTES|RÊ]] — dieu solaire qui traverse la Duat chaque nuit
+- [[GEB WIKI-NOTES|Geb]] — dieu de la terre, époux de Nout, père d'Osiris, d'Isis, de Seth et de Nephtys
+- [[HEH WIKI-NOTES|Heh]] — Amdouat, douzième heure : naissance du soleil entre Nu, Nut, Hehu et Hehut
+- [[NOUN WIKI-NOTES|Noun]] — les eaux primordiales d'où naît Atoum
+- [[NOUT WIKI-NOTES|Nout]] — déesse du ciel, mère d'Osiris, d'Isis, de Seth et de Nephtys
+- [[SELKET WIKI-NOTES|Selket]] — Selket et l'enchaînement d'Apep dans le Tuat
+

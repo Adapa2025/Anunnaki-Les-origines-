@@ -172,7 +172,7 @@ Dieu lui parle directement et l'invite à se relever. L'archange Michaël le rev
 | [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] | Gnostique | Archontes gardant les sphères célestes que l'âme doit traverser pour atteindre le divin — même topographie ascensionnelle |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DUAT WIKI-NOTES|DUAT]] | Égyptien | Douze heures/salles que Rê traverse — même logique de zones gardées à franchir |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] | Hébreu | Demeure divine au ciel — aboutissement de la montée céleste |
-| [[LIEUX MYTHIQUES/AMERIQUES/INDE/MONT MERU WIKI-NOTES|MONT MERU]] | Hindou | Axis mundi vertical reliant les différents niveaux cosmiques |
+| [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|MONT MERU]] | Hindou | Axis mundi vertical reliant les différents niveaux cosmiques |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/ASGARD WIKI-NOTES|ASGARD]] | Nordique | Résidence divine inaccessible aux mortels ordinaires — même exclusivité |
 
 **Spécificités des Sept Cieux d'Hénoch :**
@@ -201,4 +201,4 @@ Dieu lui parle directement et l'invite à se relever. L'archange Michaël le rev
 
 **Figures associées :**
 
-[[ORPHAN LINKS/LIVRE D'HENOCH/METATRON|MÉTATRON]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]]
+[[ORPHAN LINKS/LIVRE D'HENOCH/METATRON|MÉTATRON]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]] (ophanim)

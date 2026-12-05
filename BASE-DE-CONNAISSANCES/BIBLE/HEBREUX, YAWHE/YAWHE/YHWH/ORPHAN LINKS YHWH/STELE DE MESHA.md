@@ -15,4 +15,4 @@ Stèle de basalte noir (XIXe s. découverte 1868, Dhiban/Jordanie), datée ~840 
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/KUNTILLET AJRUD|KUNTILLET AJRUD]] — site épigraphique parallèle
-- [[ORPHAN LINKS YHWH/TETRAGRAMME|TETRAGRAMME]] — attestation directe du nom
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/TÉTRAGRAMME|TETRAGRAMME]] — attestation directe du nom

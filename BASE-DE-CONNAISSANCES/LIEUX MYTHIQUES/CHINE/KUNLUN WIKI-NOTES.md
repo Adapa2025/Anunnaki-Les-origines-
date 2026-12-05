@@ -46,7 +46,7 @@ Le mythe le plus célèbre : le roi Mu de Zhou (~1001-947 av. J.-C.) se rend à 
 
 ## 🌊 Kunlun comme source des fleuves
 
-Kunlun est la source mythique des grands fleuves de Chine — notamment le Fleuve Jaune (*Huang He*) et le Fleuve Bleu (*Yangtze*). Cette fonction de source des fleuves est analogue à celle de [[HVERGELMIR WIKI-NOTES|Hvergelmir]] dans la mythologie nordique et de l'[[APSU ABZÛ WIKI-NOTES|Apsû/Abzû]] mésopotamien.
+Kunlun est la source mythique des grands fleuves de Chine — notamment le Fleuve Jaune (*Huang He*) et le Fleuve Bleu (*Yangtze*). Cette fonction de source des fleuves est analogue à celle de [[HVERGELMIR WIKI-NOTES|Hvergelmir]] dans la mythologie nordique et de l'[[ABZU WIKI-NOTES|Apsû/Abzû]] mésopotamien.
 
 ---
 
@@ -67,9 +67,9 @@ Kunlun est la source mythique des grands fleuves de Chine — notamment le Fleuv
 | Grecque | [[OLYMPE WIKI-NOTES\|OLYMPE]] | Demeure des dieux, inaccessible aux mortels |
 | Nordique | [[ASGARD WIKI-NOTES\|ASGARD]] | Cité des dieux, monde d'en-haut |
 | Mésopotamienne | [[MONTAGNE COSMIQUE\|Montagne cosmique]] | Lieu de résidence divine, axe ciel/terre |
-| Hébraïque | [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB\|Mont Horeb/Sinaï]] | Montagne de révélation divine |
+| Hébraïque | [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB\|Mont Horeb/Sinaï]] | Montagne de révélation divine |
 | Perso-iranienne | [[TAKHT-E SOLEYMAN WIKI-NOTES\|Takht-e Soleyman]] | Montagne sacrée, feu divin, royauté |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin paradisiaque, quatre fleuves, immortalité perdue |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin paradisiaque, quatre fleuves, immortalité perdue |
 
 ---
 
@@ -79,7 +79,7 @@ Kunlun est la source mythique des grands fleuves de Chine — notamment le Fleuv
 - [[ASGARD WIKI-NOTES|ASGARD]] — parallèle nordique (cité des dieux)
 - [[HANAN PACHA WIKI-NOTES|HANAN PACHA]] — parallèle andin (monde céleste des dieux)
 - [[HVERGELMIR WIKI-NOTES|HVERGELMIR]] — parallèle nordique (source des fleuves cosmiques)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (source des eaux primordiales)
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (source des eaux primordiales)
 - [[TAKHT-E SOLEYMAN WIKI-NOTES|TAKHT-E SOLEYMAN]] — parallèle iranien (montagne sacrée, feu divin)
 - [[JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] — parallèle hébreu (jardin, quatre fleuves, immortalité)
 - [[ORPHAN LINKS/CHINE/XI WANGMU|XI WANGMU]] — Reine Mère de l'Ouest, gardienne de Kunlun

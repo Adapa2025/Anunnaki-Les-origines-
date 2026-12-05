@@ -72,7 +72,7 @@ Traditions orales haïda transmises par les familles de conteurs (*gidansda*).
 | Inuit | [[ADLIVUN WIKI-NOTES\|Adlivun]] / Sedna | Monde sous-marin, animaux marins comme esprits, réciprocité rituelle |
 | Japonaise | *Ryūgū-jō* (futur lieu) | Palais sous-marin du Dragon, visiteurs humains transformés |
 | Grecque | [[ROYAUME D'HADÈS WIKI-NOTES\|Royaume d'Hadès]] | Visite du monde souterrain, retour transformé |
-| Mésopotamienne | Descente d'Inanna dans [[ORPHAN LINKS LIEUX MYTHIQUES/KUR\|KUR]] | Voyage dans l'autre monde, transformation au retour |
+| Mésopotamienne | Descente d'Inanna dans [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES\|KUR]] | Voyage dans l'autre monde, transformation au retour |
 
 **Singularité** : Le Monde du Saumon est l'un des rares lieux mythiques dont la fonction première est **écologique et éthique** — il encode des règles de comportement envers les animaux dans un récit cosmologique. Le monde mythique comme charte de relation avec le vivant.
 
@@ -83,7 +83,7 @@ Traditions orales haïda transmises par les familles de conteurs (*gidansda*).
 - [[ADLIVUN WIKI-NOTES|ADLIVUN]] — autre monde sous-marin de la même région géographique
 - [[TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] — cosmogonie des nations voisines, même espace
 - [[PAYS DES AMES WIKI-NOTES|PAYS DES AMES]] — monde des morts des nations continentales voisines
-- [[ORPHAN LINKS LIEUX MYTHIQUES/KUR|KUR]] — parallèle mésopotamien (visite de l'autre monde)
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien (visite de l'autre monde)
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec (visite, retour transformé)
-- [[ORPHAN LINKS/AMERIQUE NORD/SEDNA|SEDNA]] — déesse inuit des profondeurs marines, figure analogue
+- [[ORPHAN LINKS/GRAND NORD/INUIT/SEDNA|SEDNA]] — déesse inuit des profondeurs marines, figure analogue
 - [[ORPHAN LINKS/AMERIQUE NORD/SALMON CHIEF|CHEF DES SAUMONS]] — gouvernant du Monde du Saumon

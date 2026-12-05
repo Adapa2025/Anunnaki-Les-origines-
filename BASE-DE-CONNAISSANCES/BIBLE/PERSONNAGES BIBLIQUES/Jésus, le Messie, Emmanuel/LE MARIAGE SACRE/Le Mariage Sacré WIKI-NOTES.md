@@ -26,7 +26,7 @@ Union rituelle/symbolique entre :
 - **Régénération** : Renouvellement cycles (annuel, saisonnier)
 - **Mystique** : Union âme humaine avec divin
 
-**Voir aussi :** [[JESUS WIKI-NOTES|Jésus de Nazareth]], [[../../Jésus, le Messie, Emmanuel/CHRIST/WIKI-NOTES|Le Christ]], [[MARIE- MADELEINE WIKI-NOTES|Marie-Madeleine]]
+**Voir aussi :** [[JESUS WIKI-NOTES|Jésus de Nazareth]], [[CHRIST WIKI-NOTES|Le Christ]], [[MARIE- MADELEINE WIKI-NOTES|Marie-Madeleine]]
 
 ---
 
@@ -152,7 +152,7 @@ Dieu (Amon) + Reine (humaine) = Pharaon (dieu-homme)
 
 ### Amon et Mout : Triade thébaine
 
-*[[AMON WIKI-NOTES|Amon]]]** (dieu suprême de Thèbes) et *[[MOUT - WIKI-NOTES|Mout]]]** (déesse mère) forment le couple divin central du Nouvel Empire égyptien.
+**[[AMON WIKI-NOTES|Amon]]** (dieu suprême de Thèbes) et *[[MOUT WIKI-NOTES|Mout]]]** (déesse mère) forment le couple divin central du Nouvel Empire égyptien.
 
 **Amon :**
 - "Le Caché" (Jmn)
@@ -645,7 +645,7 @@ Mot manquant = bouche ? front ? (lacune manuscrit)
 
 <span style="color: #0D47A1;">[OBSERVATION CLAUDE] : L'hypothèse **"Jésus devient Christ par union avec Marie-Madeleine"** est audacieuse mais structurellement cohérente avec archétype Hieros Gamos. Dans TOUTES traditions anciennes (Mésopotamie, Égypte, Inde), roi/dieu **n'atteint plénitude** que par union avec déesse/shakti. Inanna sacre Dumuzi roi par union sexuelle. Shiva immobile (ascète) devient créateur par union Parvati. Osiris mort ressuscite par union Isis. **Si Jésus = archétype universel**, pourquoi échapperait-il à cette structure ? Objections historiques/théologiques : (1) Silence sources canoniques (si mariage, pourquoi caché ?), (2) Christologie orthodoxe (Christ = Dieu incarné, pas divinisé par femme). MAIS défense possible : (1) **Mariage spirituel/mystique**, non charnel (donc non mentionné explicitement), (2) Résurrection = accomplissement messianité, Marie = **premier témoin/partenaire** de cet accomplissement → Union non charnelle mais **testimoniale** (elle porte première annonce, donc co-créatrice Christ ressuscité dans Histoire). Jean 20:17 "Va trouver mes frères" = **Mission conjointe** commencée (Christ ressuscité + Marie annonciatrice = couple apostolique originel).</span>
 
-**Voir aussi :** [[JESUS WIKI-NOTES|Jésus de Nazareth]], [[../../Jésus, le Messie, Emmanuel/CHRIST/WIKI-NOTES|Le Christ]], [[MARIE- MADELEINE WIKI-NOTES|Marie-Madeleine]]
+**Voir aussi :** [[JESUS WIKI-NOTES|Jésus de Nazareth]], [[CHRIST WIKI-NOTES|Le Christ]], [[MARIE- MADELEINE WIKI-NOTES|Marie-Madeleine]]
 
 ### Mystiques chrétiens : Union sponsale (mariage mystique)
 
@@ -936,5 +936,16 @@ Continuité union physique ET spirituelle (tantra, fang zhong shu)
 
 ---
 
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Tiferet et Malkhout, l'union du masculin et du féminin du divin
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] — Shekhinah et Tiferet
+-[[HORUS Analyse|HORUS Analyse]]] — la conception divine du roi, rapprochée de la filiation divine de Jésus (Feyer, « Jesus as Heru »)
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
+
+---
+
 **Fiche créée :** 28 décembre 2024  
 **Dernière mise à jour :** 28 décembre 2024
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

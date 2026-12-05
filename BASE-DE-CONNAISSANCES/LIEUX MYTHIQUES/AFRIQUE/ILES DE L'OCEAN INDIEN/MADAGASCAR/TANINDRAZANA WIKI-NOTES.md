@@ -31,7 +31,7 @@ La cosmogonie malgache repose sur un **pacte entre deux divinités** :
 
 ### Zanahary — Le Ciel et l'Âme
 
-**Zanahary** (aussi *Andrianahary*, *Andriananahary*, *Andriamanitra* — "Seigneur Parfumé") est la divinité suprême malgache — le **ciel personnifié et créateur** :
+**[[ORPHAN LINKS/AFRIQUE/MADAGASCAR/ZANAHARY|Zanahary]]** (aussi *Andrianahary*, *Andriananahary*, *Andriamanitra* — "Seigneur Parfumé") est la divinité suprême malgache — le **ciel personnifié et créateur** :
 
 - **Autocréé** (*ex nihilo*) — Zanahary n'a pas de créateur
 - **Androgyne ou sans genre** — à la fois masculin et féminin selon les sources
@@ -41,11 +41,11 @@ La cosmogonie malgache repose sur un **pacte entre deux divinités** :
 
 Zanahary possède un **couteau-arc-en-ciel** avec lequel il sculpte la terre (montagnes, plaines, forêts) et un **panier de lumière** qu'il descend vers les humains. Dans la version merina, il crée son fils Razanajanahary qui, en voulant explorer, déclenche la création géographique du monde.
 
-**Le mythe de l'interdit brisé** : Zanahary envoie son fils Andrianerinerina sur terre pour jouer avec les Vazimba (premiers habitants). Ceux-ci lui cuisent des moutons qu'il n'a pas le droit de manger. En les mangeant par inadvertance, Andrianerinerina ne peut plus remonter au ciel. Zanahary lui envoie sa fille comme épouse et fonde la lignée royale Merina. *Structure narrative identique au mythe d'Adapa* : le fils du dieu céleste mange la nourriture interdite et perd l'immortalité/la capacité à retourner au ciel.
+**Le mythe de l'interdit brisé** : Zanahary envoie son fils [[ORPHAN LINKS/AFRIQUE/MADAGASCAR/ANDRIANERINERINA|Andrianerinerina]] sur terre pour jouer avec les [[ORPHAN LINKS/AFRIQUE/MADAGASCAR/VAZIMBA|Vazimba]] (premiers habitants). Ceux-ci lui cuisent des moutons qu'il n'a pas le droit de manger. En les mangeant par inadvertance, Andrianerinerina ne peut plus remonter au ciel. Zanahary lui envoie sa fille comme épouse et fonde la lignée royale Merina. *Structure narrative identique au mythe d'Adapa* : le fils du dieu céleste mange la nourriture interdite et perd l'immortalité/la capacité à retourner au ciel.
 
 ### Ratovantany — La Terre et le Corps
 
-**Ratovantany** (aussi *Andriantompo*) est le dieu de la terre — autocréé comme Zanahary, mais associé au sol, à la matière, à la décomposition :
+**[[ORPHAN LINKS/AFRIQUE/MADAGASCAR/RATOVANTANY|Ratovantany]]** (aussi *Andriantompo*) est le dieu de la terre — autocréé comme Zanahary, mais associé au sol, à la matière, à la décomposition :
 
 - Sculpe les premiers êtres à partir d'**argile** — mais ses créatures restent sans vie
 - **Désespéré**, il implore Zanahary de leur insuffler la vie

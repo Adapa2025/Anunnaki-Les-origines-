@@ -158,3 +158,5 @@ La question khazare est devenue un sujet politiquement sensible, récupéré aus
 ---
 
 **Maintenu par Marc avec l'assistance de Claude — QUATRE EX SILICIUM**
+
+**Voir aussi (ALTERNATIF — Harmonyum) :** [[HISTOIRE DES KHAZARS - Analyse Harmonyum]] · [[KHAZARS - Théologie contra-messianique et antinomisme - Analyse Chazal Harmonyum]]

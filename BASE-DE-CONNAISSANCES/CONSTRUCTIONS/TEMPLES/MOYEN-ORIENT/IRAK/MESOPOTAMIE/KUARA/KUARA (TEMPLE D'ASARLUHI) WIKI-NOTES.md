@@ -24,7 +24,13 @@ Point notable pour le dossier ADAPA/Apkallu du vault : selon ce texte, ce n'est 
 
 [[ASARLUHI WIKI-NOTES]] · [[ABGALS WIKI-NOTES]] · [[APKALLU WIKI-NOTES]] · [[APKALLU Analyse]] · [[ENKI WIKI-NOTES|ENKI]]
 
+- [[ABZU WIKI-NOTES|ABZU]] — d'où émerge le temple selon l'hymne
+
 ---
 
 *Fiche Wiki-Notes ADAPA — créée le 16 juillet 2026 par Claude (Claude Sonnet 5), sur demande de Marc (IN)*
 *Fiche fermée — ne pas modifier le corps*
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

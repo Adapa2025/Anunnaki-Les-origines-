@@ -146,13 +146,15 @@ Dans le langage politique et philosophique contemporain, « Moloch » est utilis
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 - [[BAAL WIKI-NOTES]] — divinité cananéenne connexe, Baal-Moloch, lien tophet
 - [[TAUREAU WIKI-NOTES]] — taureau comme animal sacrificiel suprême, sacrifices Apis
 - [[MITHRA WIKI-NOTES]] — parallèle sacrificiel, tauroctonie comme rite cosmologique
 - [[HATOR synthèse]] — sacrifices taureaux Apis comme geste propitiatoire
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel, colère des dieux lors des passages
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le milieu cananéen et phénicien du culte
+- [[KRONOS WIKI-NOTES|Cronos]] — identification grecque Cronos-Moloch notée par Farnell I, p. 24
 
 
 ---
@@ -160,3 +162,7 @@ Dans le langage politique et philosophique contemporain, « Moloch » est utilis
 ## Addendum — 14 juillet 2026
 
 Fiche dédiée créée pour le lieu précis du culte biblique : [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TOPHET WIKI-NOTES|TOPHET — Wiki-Notes]] (chronologie Achaz/Manassé/Josias, débat archéologique Jérusalem vs. tophets puniques, transformation en Géhenne). Voir aussi [[LES DÉMONS ET LES ANGES/LES DÉMONS/MOLOCH/LE CULTE DE MOLOCH/LE CULTE DE MOLOCH Analyse|LE CULTE DE MOLOCH Analyse]] pour l'actualisation 2024-2026 du débat et l'hypothèse Molek/Yahvé.
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

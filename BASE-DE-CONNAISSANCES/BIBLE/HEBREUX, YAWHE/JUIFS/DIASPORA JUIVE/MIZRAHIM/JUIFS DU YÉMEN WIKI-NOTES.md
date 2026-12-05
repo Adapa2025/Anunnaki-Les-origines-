@@ -53,9 +53,12 @@ La communauté juive du Yémen est l'une des plus anciennes et des plus isolées
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUIFS MIZRAHIM WIKI-NOTES|Juifs Mizrahim]] — classement administratif israélien
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
-- [[ORPHAN LINKS/REINE DE SABA|Reine de Saba]] — tradition d'origine commune avec les Juifs éthiopiens
+- [[REINE DE SABA WIKI-NOTES|Reine de Saba]] — tradition d'origine commune avec les Juifs éthiopiens
 - [[JUIFS ÉTHIOPIENS WIKI-NOTES|Juifs Éthiopiens]] — thèse d'origine salomonienne partagée
+- [[TAPIS VOLANTS Analyse]] — le motif qui a donné son nom à l'Opération Tapis volant
 
 ---
 
 *Fiche fermée — snapshot au 12 mai 2026*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

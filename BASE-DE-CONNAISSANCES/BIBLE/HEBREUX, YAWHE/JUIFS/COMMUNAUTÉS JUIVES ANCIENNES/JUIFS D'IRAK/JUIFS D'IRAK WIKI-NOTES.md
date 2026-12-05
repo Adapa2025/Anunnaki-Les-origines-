@@ -61,9 +61,10 @@ La communauté juive d'Irak est la **continuité directe** de la communauté bab
 
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUIFS DE BABYLONE WIKI-NOTES|Juifs de Babylone]] — antécédent direct, même communauté
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — les déportations du VIe s. av. J.-C., origine de la présence juive en Mésopotamie
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
 - [[JUIFS MIZRAHIM WIKI-NOTES|Juifs Mizrahim]] — classement administratif israélien
-- [[LES ORIGINES/MESOPOTAMIE|Mésopotamie]] — territoire historique
+- [[LES ORIGINES/MESOPOTAMIE/MÉSOPOTAMIE WIKI-NOTES|Mésopotamie]] — territoire historique
 - [[ORPHAN LINKS/TALMUD DE BABYLONE|Talmud de Babylone]] — produit majeur de cette communauté
 
 ---

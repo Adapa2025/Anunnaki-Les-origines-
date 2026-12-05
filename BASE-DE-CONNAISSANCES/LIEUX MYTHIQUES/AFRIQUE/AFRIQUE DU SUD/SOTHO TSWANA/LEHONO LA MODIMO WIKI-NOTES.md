@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, afrique-du-sud, sotho, tswana, emergence
 
 ## 📍 Identification
 
-**Lehono la Modimo** (sesotho : *lehono* = trou, ouverture dans la terre ; *la Modimo* = de Dieu, du Créateur) — littéralement **"le Trou de Dieu"** ou **"la Place de Dieu"** — est le lieu mythique d'émergence de l'humanité dans la cosmogonie Sotho-Tswana : la bouche de terre par laquelle les premiers humains ont surgi du monde souterrain vers la surface. C'est l'équivalent sotho de l'Uthlanga zulu — non pas un marécage de roseaux mais une **ouverture dans la terre**, une naissance tellurique.
+**Lehono la [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SOTHO TSWANA/MODIMO|Modimo]]** (sesotho : *lehono* = trou, ouverture dans la terre ; *la Modimo* = de Dieu, du Créateur) — littéralement **"le Trou de Dieu"** ou **"la Place de Dieu"** — est le lieu mythique d'émergence de l'humanité dans la cosmogonie Sotho-Tswana : la bouche de terre par laquelle les premiers humains ont surgi du monde souterrain vers la surface. C'est l'équivalent sotho de l'Uthlanga zulu — non pas un marécage de roseaux mais une **ouverture dans la terre**, une naissance tellurique.
 
 **Aire culturelle :** Peuples Sotho-Tswana — Basotho (Lesotho, Afrique du Sud), Batswana (Botswana, Afrique du Sud), Bapedi (Afrique du Sud). Groupe linguistique Bantu des hauts plateaux d'Afrique australe.
 
@@ -37,7 +37,7 @@ La cosmologie Sotho-Tswana s'organise autour de **Modimo** — dieu créateur su
 
 ## 👥 Les Badimo — Ancêtres gardiens
 
-Si Modimo est transcendant et lointain, les **Badimo** (*sing. modimo* — les ancêtres déifiés) sont les présences actives de la cosmologie sotho-tswana :
+Si Modimo est transcendant et lointain, les **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SOTHO TSWANA/BADIMO|Badimo]]** (*sing. modimo* — les ancêtres déifiés) sont les présences actives de la cosmologie sotho-tswana :
 
 - **Intermédiaires entre Modimo et les vivants** — on ne prie pas Modimo directement, on passe par les Badimo
 - **Arbitres moraux** — la sécheresse, la maladie, la malchance signalent des Badimo offensés

@@ -115,11 +115,11 @@ La Géhenne **n'est pas un développement du Sheol** — c'est une catégorie es
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] | Hébreu | Monde des morts — mais sans jugement moral, distinct de la Géhenne |
-| [[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] | Grec | Lieu de punition des âmes condamnées après jugement — même fonction eschatologique |
+| [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] | Grec | Lieu de punition des âmes condamnées après jugement — même fonction eschatologique |
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/XIBALBA WIKI-NOTES|XIBALBA]] | Maya | Neuf niveaux de châtiment souterrains, seigneurs de la mort cruels — même structure de l'enfer hiérarchisé |
 | [[LIEUX MYTHIQUES/INDE/NARAKA WIKI-NOTES|NARAKA]] | Hindou | Lieu de punition temporaire avant réincarnation — parallèle avec Gehinnom rabbinique des 12 mois |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SEPT CIEUX D'HENOCH WIKI-NOTES|SEPT CIEUX D'HÉNOCH]] | Hébreu | Le troisième ciel de 2 Hénoch contient une Géhenne de glace et de feu simultanés — la Géhenne projetée dans le cosmos |
-| [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] | Sumérien | Monde des morts — mais sans dimension punitive aussi explicite |
+| [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] | Sumérien | Monde des morts — mais sans dimension punitive aussi explicite |
 
 **Spécificités de la Géhenne :**
 
@@ -139,11 +139,11 @@ La Géhenne **n'est pas un développement du Sheol** — c'est une catégorie es
 
 **Enfers et lieux de châtiment :**
 
-[[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] · [[LIEUX MYTHIQUES/INDE/NARAKA WIKI-NOTES|NARAKA]] · [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/XIBALBA WIKI-NOTES|XIBALBA]] · [[LIEUX MYTHIQUES/CHINE/DIYU WIKI-NOTES|DIYU]]
+[[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] · [[LIEUX MYTHIQUES/INDE/NARAKA WIKI-NOTES|NARAKA]] · [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/XIBALBA WIKI-NOTES|XIBALBA]] · [[LIEUX MYTHIQUES/CHINE/DIYU WIKI-NOTES|DIYU]]
 
 **Figures et concepts associés :**
 
-[[MOLOCH WIKI-NOTES|MOLOCH]] · [[BAAL WIKI-NOTES|BAAL]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MOISE|JOSIAS]] · [[ORPHAN LINKS/GEHENNE/TOPHETH|TOPHETH]] · [[ORPHAN LINKS/GEHENNE/JAHANNAM|JAHANNAM]]
+[[MOLOCH WIKI-NOTES|MOLOCH]] · [[BAAL WIKI-NOTES|BAAL]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MOISE|JOSIAS]] · [[ORPHAN LINKS/GEHENNE/TOPHETH|TOPHETH]] · [[LIEUX MYTHIQUES/MOYEN-ORIENT/ISLAM/JAHANNAM WIKI-NOTES|JAHANNAM]]
 
 
 ---

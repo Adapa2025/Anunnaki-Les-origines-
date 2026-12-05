@@ -104,6 +104,14 @@ Cette lecture, développée d'abord sur le cas d'Anzu (voir [[ANZÛ Analyse|ANZ�
 
 <span style="color: #0D47A1;">🔵 [OBSERVATION IA] : cette réserve rejoint le §3 de cette même fiche, qui documente déjà l'élaboration très progressive et tardive de la figure angélique (Septante → Hénoch → Pseudo-Denys → Thomas d'Aquin, IIᵉ s. av. è.c. à XIIIᵉ s. è.c.) à partir d'un mot hébreu, malach, qui ne désignait à l'origine qu'une fonction (« celui qui est envoyé »), sans aucun trait visuel. La lecture véhicule/pilote de Marc ne prétend donc pas qu'il existe une image continue depuis la Mésopotamie jusqu'à l'ange médiéval, mais que le même mécanisme narratif (manifestations/capacités d'un véhicule additionnées au personnage) pourrait se rejouer indépendamment à chaque étape de cette élaboration, sur des figures et dans des cultures différentes — une hypothèse structurelle, pas une filiation iconographique directe.</span>
 
+## ALTERNATIF
+
+### Harmonyum
+
+Voir [[MÉTATRON - Analyse Harmonyum]] · [[SANDALPHON - Analyse Harmonyum]] (`ALTERNATIF/HARMONYUM/`).
+
+---
+
 ## ❓ Questions ouvertes
 
 - [ ] Le Livre d'Hénoch, non canonique dans la plupart des traditions chrétiennes, occupe-t-il une place légitime dans le cadrage officiel du dossier UAP par une élue siégeant sur une commission de déclassification fédérale ? La source note l'anomalie sans la commenter davantage.
@@ -137,6 +145,7 @@ Cette lecture, développée d'abord sur le cas d'Anzu (voir [[ANZÛ Analyse|ANZ�
 
 
 - [[LES DÉMONS ET LES ANGES/LES ANGES/TRÔNES/TRÔNES WIKI-NOTES|Trônes]], [[LES DÉMONS ET LES ANGES/LES ANGES/VERTUS/VERTUS WIKI-NOTES|Vertus]], [[LES DÉMONS ET LES ANGES/LES ANGES/PRINCIPAUTÉS/PRINCIPAUTÉS WIKI-NOTES|Principautés]] — les trois derniers des neuf ordres de la hiérarchie de Pseudo-Denys (§3), complétant Séraphins/Chérubins/Dominations/Puissances déjà reliés ci-dessus.
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|Les visions d'Ézéchiel]] — fiche encyclopédique sur les vivants, les roues et les chérubins d'Ézéchiel 1 et 10.
 
 ## À compléter
 

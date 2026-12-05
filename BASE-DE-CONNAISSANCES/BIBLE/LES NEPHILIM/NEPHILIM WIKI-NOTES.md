@@ -1,4 +1,4 @@
-# WIKIPEDIA
+# NEPHILIM
 
 ---
 
@@ -550,3 +550,17 @@ Quelle que soit leur nature historique, les Nephilim représentent dans la tradi
 - Flavius Josèphe, *Antiquités judaïques*
 - Commentaires rabbiniques (Midrash, Aggadah, Targums)
 - Recherches académiques modernes (Ronald Hendel, Michael Heiser, Brian Doak)
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[ELOHIM WIKI-NOTES|ELOHIM]] — les « fils des elohim » de Genèse 6
+- [[LIVRE D'HÉNOCH WIKI-NOTES|LIVRE D'HÉNOCH]] — le Livre des Veilleurs
+- [[MICHAEL HEISER WIKI-NOTES|MICHAEL HEISER]] — lecture surnaturelle de Genèse 6, critique de la lecture de Sitchin
+- [[ZECHARIA SITCHIN WIKI-NOTES|ZECHARIA SITCHIN]] — les Nephilim lus comme « ceux qui sont descendus »
+- [[FILS DE DIEU WIKI-NOTES|FILS DE DIEU]] : Genèse 6,1-4
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -76,4 +76,4 @@ Tlaloc partage le Grand Temple de Tenochtitlan (*Templo Mayor*) avec Huitzilopoc
 - [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — autre espace paradisiaque aztèque/mésoaméricain
 - [[LIEUX MYTHIQUES/INDE/SVARGA WIKI-NOTES|SVARGA]] — parallèle structural : paradis réservé selon le mérite/la nature de la mort
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/VALHALLA WIKI-NOTES|VALHALLA]] — parallèle structural : paradis réservé selon la nature de la mort (au combat)
-- [[LIEUX MYTHIQUES/EGYPTE/CHAMPS D'IAROU WIKI-NOTES|CHAMPS D'IAROU]] — parallèle structural : espace d'abondance perpétuelle pour les morts
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/CHAMPS D'IAROU WIKI-NOTES|CHAMPS D'IAROU]] — parallèle structural : espace d'abondance perpétuelle pour les morts

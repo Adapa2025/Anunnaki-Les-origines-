@@ -1,4 +1,4 @@
-﻿# KACHINA
+# KACHINA
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025) + Prophétie Blue Star Kachina (document Scribd)
 
@@ -724,3 +724,9 @@ Que l'on interprète cette prophétie de manière **littérale** (événement co
 - ProphecyKeepers.com
 - Poganghoya et Palongawhoya (jumeaux gardiens des pôles)
 - Cinq Mondes (cosmologie Hopi)
+## 🔗 Connexions dans le vault
+
+- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES|LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]] — le récit biblique des plaies, évoqué dans la section « Synthèse : Le cycle cosmique révélé ».
+- [[L'UNIVERS/LES PLANETES/NIBIRU/NIBIRU WIKI-NOTES|NIBIRU]] — cosmologie sumérienne.
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

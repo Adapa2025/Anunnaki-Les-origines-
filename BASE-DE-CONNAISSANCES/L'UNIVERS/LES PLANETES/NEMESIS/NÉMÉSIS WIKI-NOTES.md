@@ -203,8 +203,15 @@ La réalité et la précision de cette périodicité sont contestées. Certaines
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 - [[NIBIRU WIKI-NOTES]]
 - [[SVASTIKA WIKI-NOTES]]
-- [[TIAMAT WIKI-NOTES]]
+- [[TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]]
+- [[L'OIE WIKI-NOTES|L'OIE]] — Némésis changée en oie
+- [[NYX WIKI-NOTES|Nyx]] — mère de Némésis (Hésiode v. 223-224 ; Pausanias VII, 5, 3) ; [[ÉROS WIKI-NOTES|Éros]] — les artistes tardifs donnent des ailes à Némésis « comme à Éros » (Pausanias I, 33, 7)
+- [[OCÉANOS WIKI-NOTES|Océanos]] · [[THÉMIS WIKI-NOTES|Thémis]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

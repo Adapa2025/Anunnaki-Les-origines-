@@ -65,7 +65,11 @@ Fiabilités de référence :
 - 90% non exploré — datation des niveaux profonds inconnue
 - Découverte accidentelle 1963 — oubliée pendant des siècles
 
-**Donnée brute :** L'accès documenté à la nappe phréatique depuis les niveaux intérieurs est une caractéristique technique précise qui correspond exactement à la définition de l'Abzu terrestre — eaux douces souterraines.
+**Donnée brute :** Des puits intérieurs atteignent la nappe phréatique depuis les niveaux inférieurs. Son rapport avec l'[[ABZU WIKI-NOTES|Abzu]], les eaux douces souterraines des textes mésopotamiens, reste une question ouverte : voir [[APSU ABZÛ Analyse]], section « L'Abzu et la nappe phréatique ».
+
+<span style="color: #6A1B9A;">Marc (IN) : pour une ville souterraine destinée à survivre à un cataclysme, descendre jusqu'à la nappe phréatique assure une eau potable quand les eaux de surface sont polluées. Dans les villes souterraines anciennes, cette descente pourrait aussi relever d'un accès à l'océan d'eau douce primordial. La nature et la qualité de l'eau atteinte restent, pour l'instant, inconnues.</span>
+
+Voir aussi : [[LES PUITS SACRÉS WIKI-NOTES|LES PUITS SACRÉS]]
 
 ---
 

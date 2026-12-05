@@ -55,10 +55,10 @@ Hvergelmir comme source primordiale de toutes les eaux est l'équivalent nordiqu
 | Tradition | Concept | Trait commun |
 |-----------|---------|--------------|
 | Nordique | Hvergelmir | Source primordiale de tous les fleuves, dans le monde d'en-bas |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux souterraines primordiales, source de toute vie |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux souterraines primordiales, source de toute vie |
 | Égyptienne | [[NUN WIKI-NOTES\|NUN]] | Océan primordial d'où émergent toutes les eaux |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Béance primordiale alimentée par les eaux de Hvergelmir |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux abyssales primordiales sous la terre |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|Tehom]] | Eaux abyssales primordiales sous la terre |
 
 ---
 
@@ -69,6 +69,11 @@ Hvergelmir comme source primordiale de toutes les eaux est l'équivalent nordiqu
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — béance alimentée par les Élivágar issus de Hvergelmir
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/MÍMISBRUNNR WIKI-NOTES|MÍMISBRUNNR]] — deuxième source de Yggdrasil (sagesse)
 - [[URÐARBRUNNR WIKI-NOTES|URÐARBRUNNR]] — première source de Yggdrasil (destin)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (eaux primordiales souterraines)
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — parallèle mésopotamien (eaux primordiales souterraines)
 - [[NUN WIKI-NOTES|NUN]] — parallèle égyptien (eaux primordiales)
 - [[YMIR WIKI-NOTES|YMIR WIKI-NOTES]] — premier être né des eaux issues de Hvergelmir
+- [[OCÉANOS WIKI-NOTES|Océanos]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -106,3 +106,4 @@ Condamné en 418, le pélagianisme ne disparaît pas :
 **Arbre de la Connaissance — fiche mère :**
 
 [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/ARBRE DE LA CONNAISSANCE WIKI-NOTES|ARBRE DE LA CONNAISSANCE]] (section péché originel — Augustin vs Pélage)
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — Pélage et le baptême des petits enfants.

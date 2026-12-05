@@ -381,3 +381,8 @@ Ville antique de Galilée sur la rive nord-ouest du lac de Tibériade (mer de Ga
 ---
 
 **Source** : Synthèse des récits bibliques (Genèse, Évangiles), traditions religieuses, données archéologiques et recherches historiques.
+
+
+## 🔗 Connexions dans le vault
+
+- [[YS WIKI-NOTES|Ys]] : rapprochement de la légende d'Ys avec Sodome (Souvestre, Déguignet, Le Bot).

@@ -122,6 +122,7 @@ Religion majoritaire en Inde et au Népal, l'hindouisme s'est diffusé historiqu
 - CIVILISATION DE L'INDUS — substrat archéologique débattu
 - SYSTÈME DES CASTES (VARṆA / JĀTI) — structure sociale
 - VIVEKANANDA / NÉO-HINDOUISME — réforme moderne
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — *Rigveda* I, 23, 22.
 
 ---
 

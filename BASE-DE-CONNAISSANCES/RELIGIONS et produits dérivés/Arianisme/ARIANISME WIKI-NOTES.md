@@ -73,3 +73,5 @@ Par capillarité culturelle et politique, l'arianisme se répandit chez la plupa
 **Fiches à créer :**
 - CONCILE DE NICÉE WIKI-NOTES — acte fondateur du christianisme institutionnel
 - WULFILA WIKI-NOTES — traducteur de la Bible en gothique, vecteur de l'arianisme germanique
+- [[LOGOS WIKI-NOTES|LOGOS]]
+- [[ALPHA ET OMÉGA WIKI-NOTES|ALPHA ET OMÉGA]] : le symbole vu avec défaveur par les ariens d'après la *Catholic Encyclopedia*.

@@ -68,8 +68,8 @@ Ce motif de la quête impossible de l'île des Immortels structure toute une tra
 | Tradition | Concept | Trait commun |
 |-----------|---------|--------------|
 | Chinoise | Penglai | Île paradisiaque inaccessible, immortels, fruits d'immortalité |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Dilmun]] | Île/jardin paradisiaque, immortalité, inaccessibilité |
-| Hébraïque | [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin perdu, immortalité originelle |
+| Mésopotamienne | [[DILMUN WIKI-NOTES\|Dilmun]] | Île/jardin paradisiaque, immortalité, inaccessibilité |
+| Hébraïque | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] | Jardin perdu, immortalité originelle |
 | Grecque | Élysée (futur lieu) | Île des Bienheureux, immortalité des élus |
 | Nordique | [[VALHALLA WIKI-NOTES\|VALHALLA]] | Séjour de félicité perpétuelle pour les élus |
 | Irlandaise/Celtique | Tír na nÓg | Île des Jeunes, immortalité, inaccessible aux mortels |
@@ -84,8 +84,12 @@ Ce motif de la quête impossible de l'île des Immortels structure toute une tra
 - [[HUANGQUAN WIKI-NOTES|HUANGQUAN]] — contraste (monde des morts vs île des vivants immortels)
 - [[TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — parallèle mésoaméricain (lieu d'origine paradisiaque)
 - [[JARDIN D'EDEN WIKI-NOTES|Jardin d'Éden]] — parallèle hébreu (paradis perdu)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
 - [[TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] — motif de l'île sur tortues (parallèle structural)
 - [[VALHALLA WIKI-NOTES|VALHALLA]] — parallèle nordique (séjour de félicité)
 - [[ORPHAN LINKS/CHINE/XI WANGMU|XI WANGMU]] — déesse de l'immortalité, présente aussi à Kunlun
 - [[ORPHAN LINKS/CHINE/HUIT IMMORTELS|HUIT IMMORTELS]] — habitants/visiteurs de Penglai
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

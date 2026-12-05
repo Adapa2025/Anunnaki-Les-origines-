@@ -37,3 +37,4 @@ Repris ensuite par la **théosophie moderne** : **Helena P. Blavatsky** (*Isis U
 - [[HERMETISME]] · [[CORPUS HERMETICUM]]
 - [[BLAVATSKY WIKI-NOTES]] — théosophie moderne
 - [[LA SOURCE Analyse]] · [[LA SOURCE WIKI-NOTES]]
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Kabbale, les séfirot

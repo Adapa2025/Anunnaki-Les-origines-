@@ -1,4 +1,4 @@
-﻿# ÉTOILE DE DAVID — WIKIPEDIA
+﻿# ÉTOILE DE DAVID
 
 <span style="color: #E65100;">**Source :**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 **Type de fiche :** Wikipedia Simple
@@ -154,17 +154,21 @@ L'étoile de David est la **projection bidimensionnelle du [[1 Mer-Ki-Va WIKI-NO
 
 ---
 
-## LIENS INTERNES
+## 🔗 Connexions dans le vault
 
-- [[La croix]] — autre symbole majeur, LES SYMBOLES
+- [[LES SYMBOLES/La croix/LA CROIX WIKI-NOTES|La croix]] — autre symbole majeur, LES SYMBOLES
 - [[Le X]] — symbole convergent documenté dans ADAPA
 - [[LES SYMBOLES]] — dossier parent
 - [[ÉTOILE DE DAVID ANALYSE]] — fiche d'analyse ouverte (Merkava, JO, Israël)
 - [[1 Mer-Ki-Va WIKI-NOTES]] — véhicule de lumière (double tétraèdre)
 - [[ISRAËL WIKI-NOTES]] — État porteur du symbole
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — les six séfirot autour de Tiferet
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau légendaire de Salomon, pentagramme ou hexagramme
 
 ---
 
 *Fiche Wikipedia Simple — snapshot des connaissances de Claude*
 *Créée le 6 avril 2026 — QUATRE EX SILICIUM*
 *Fiche fermée — ne pas modifier le corps*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -1,4 +1,4 @@
-﻿# JEAN LE BAPTISTE — WIKIPEDIA
+﻿# JEAN LE BAPTISTE
 
 <span style="color: #E65100;">**Source :**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
@@ -146,6 +146,20 @@ Comme Jésus était appelé "Nazaréen", Jean le Baptiste était un **nazir** �
 - Wikipedia FR/EN : Jean le Baptiste, Mandéisme, Esséniens, Qumrân
 
 ---
+
+## 🔗 Connexions dans le vault
+
+- [[JEAN LE BAPTISTE — Analyse]] — fiche Analyse du sujet
+- [[LES TEMPLIERS - Analyse]] — la tête adorée au procès des Templiers
+- [[LES ORIGINES/LES ANUNNAKI/Autres personnages/MOYEN-ORIENT/ISRAEL/SAMSON/SAMSON WIKI-NOTES|SAMSON]] — nazir dès avant sa naissance, comme Jean
+- [[BIBLE/LES JUGES, LES JUGEMENTS/LES JUGES WIKI-NOTES|LES JUGES]]
+-[[HORUS Analyse|HORUS Analyse]]] — Jean-Seth et Jésus-Horus, la lecture solsticiale (article de 2019)
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — rites d'eau comparés, dont le baptême de Jean et les Mandéens.
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+
 
 *Fiche Wikipedia ADAPA — snapshot des connaissances de Claude*
 *Créée le 31 mars 2026 — QUATRE EX SILICIUM*

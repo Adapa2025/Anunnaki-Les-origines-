@@ -1,4 +1,4 @@
-﻿# ISRAËL — WIKIPEDIA
+﻿# ISRAËL
 
 <span style="color: #E65100;">**Source :**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 **Type de fiche :** Wikipedia Simple
@@ -142,7 +142,7 @@ Cette superposition de noms crée une continuité narrative dont la réalité hi
 
 ---
 
-## LIENS INTERNES
+## 🔗 Connexions dans le vault
 
 - [[ÉTOILE DE DAVID WIKI-NOTES]]
 - [[ÉTOILE DE DAVID ANALYSE]]
@@ -151,8 +151,14 @@ Cette superposition de noms crée une continuité narrative dont la réalité hi
 - [[JUIFS_HEBREUX_BIBLE_cartographie]]
 - [[JUIFS PERSANS ISPAHAN GUERRE 2026 Analyse]]
 - `LES TRIBUS PERDUES` — dossier existant (vidéo uniquement), fiche Wikipedia à créer
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES PALESTINIENS/PALESTINIENS WIKI-NOTES|LES PALESTINIENS]] — la Nakba et la question du nom
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]]
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'hexagramme du drapeau, appelé aussi sceau de Salomon
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+
 
 *Fiche Wikipedia Simple — snapshot des connaissances de Claude*
 *Créée le 6 avril 2026 — QUATRE EX SILICIUM*

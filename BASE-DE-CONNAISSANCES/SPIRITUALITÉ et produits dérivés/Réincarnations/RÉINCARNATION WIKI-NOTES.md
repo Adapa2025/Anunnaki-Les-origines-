@@ -124,7 +124,8 @@ La croyance en une forme de renaissance ou de réincarnation est documentée dan
 
 ## 🔗 Connexions dans le vault
 
+- [[RÉINCARNATION ET MONDE ASTRAL - Analyse Harmonyum]] — ALTERNATIF : Harmonyum
 [[VIES ANTÉRIEURES WIKI-NOTES]] — techniques d'accès aux vies passées (régression, souvenirs spontanés)
 [[CHAKRAS WIKI-NOTES]] — système énergétique lié aux pratiques spirituelles hindoues
-[[ET ALTAÏRANS Harmonyum Analyse]] — vies antérieures Harmonyum et ET Altaïrans
+[[ALTAÏRANS Analyse]] — vies antérieures Harmonyum et ET Altaïrans
 [[ZOROASTRISME WIKI-NOTES]] — position zoroastrienne sur l'âme et l'au-delà

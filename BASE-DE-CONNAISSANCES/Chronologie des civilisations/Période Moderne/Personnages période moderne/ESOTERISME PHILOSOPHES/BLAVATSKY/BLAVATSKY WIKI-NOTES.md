@@ -165,9 +165,13 @@ Blavatsky est une figure **profondément controversée** :
 
 ## 🔗 Connexions dans le vault
 
+- [[AKASHA WIKI-NOTES|AKASHA]] — annales akashiques ; usage par Eden Saga dans [[ANNALES AKASHIQUES Analyse]]
 - [[KABBALE WIKI-NOTES]] — HPB puise abondamment dans la kabbale chrétienne (Knorr von Rosenroth) et juive
 - [[ZOHAR WIKI-NOTES]] — matériau kabbalistique intégré dans *Isis Dévoilée* et *La Doctrine Secrète*
 - [[HYKSOS WIKI-NOTES]] et [[KHAZARS WIKI-NOTES]] — HPB évoque les origines perdues de l'humanité, thème croisé avec l'histoire des peuples
 - [[ZOROASTRISME WIKI-NOTES]] — l'une des sources de la Sagesse Antique selon HPB
 - [[LUCIFER WIKI-NOTES]] — HPB a fondé en 1887 une revue intitulée *Lucifer* (« Porteur de Lumière »), à l'origine de malentendus durables
 - [[NWO WIKI-NOTES]] — certains courants complotistes contemporains associent théosophie et projets globalistes (lecture à manier avec prudence)
+- [[HORUS Analyse|HORUS Analyse]] — Horus, « le Christ gnostique », et Massey dans *La Doctrine secrète*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

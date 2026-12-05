@@ -85,8 +85,14 @@ Les sceaux harappéens documentent des figures récurrentes sans qu'on puisse le
 ## 🔗 Connexions dans le vault
 
 - [[ORPHAN LINKS/INDE/INDUS HARAPPA/PROTO-SHIVA|PROTO-SHIVA/PASHUPATI]] — figure méditative harappéenne
-- [[ORPHAN LINKS/INDE/INDUS HARAPPA/SARASVATI|SARASVATI]] — rivière sacrée disparue, axe cosmique des Sapta Sindhu
+- [[SARASVATI WIKI-NOTES|SARASVATI]] — rivière sacrée disparue, axe cosmique des Sapta Sindhu
 - [[LIEUX MYTHIQUES/INDE/INDE DU SUD/SIX DEMEURES DE MURUGAN WIKI-NOTES|MURUGAN]] — tradition dravidienne du Sud, substrat potentiellement commun
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/APSU ABZÛ WIKI-NOTES|APSÛ/ABZÛ]] — parallèle structural : eaux primordiales sacrées comme espace cosmologique
-- [[LIEUX MYTHIQUES/EGYPTE/NUN WIKI-NOTES|NUN]] — parallèle structural : eaux primordiales, piscine rituelle
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|ABZÛ]] — parallèle structural : eaux primordiales sacrées comme espace cosmologique
+- [[NUN WIKI-NOTES|NUN]] — parallèle structural : eaux primordiales, piscine rituelle
 - [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/KUMARI KANDAM WIKI-NOTES|KUMARI KANDAM]] — civilisation contemporaine de l'Indus, Inde du Sud
+- [[LES PUITS SACRÉS WIKI-NOTES|LES PUITS SACRÉS]] — le Grand Bain de Mohenjo-daro et le réservoir à degrés de Dholavira, parmi les bassins et puits sacrés
+- [[VALLÉE DE L'INDUS WIKI-NOTES|VALLÉE DE L'INDUS]] — la civilisation harappéenne
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -142,3 +142,5 @@ Le jugement juste est présenté comme participation à l'ordre divin. Le jugeme
 **Liens orphelins — fiches à créer**
 - [[ORPHAN LINKS/L'APOCALYPSE|L'APOCALYPSE]]
 - [[YHWH WIKI-NOTES|DIEU - YAHWÉ]]
+- [[AMMOUT WIKI-NOTES|Ammout]] — la dévoreuse qui attend le condamné à la pesée du cœur
+- [[MESKHENET WIKI-NOTES|Meskhenet]] — déesse de la naissance présente à la pesée

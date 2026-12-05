@@ -165,9 +165,9 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 
 | Texte | Tradition | Parallèle |
 |-------|-----------|-----------|
-| [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ADAPA WIKI-NOTES|ADAPA]] | Sumérien | Sage antédiluvien initié aux secrets célestes, transporté devant le trône divin |
-| [[LES ORIGINES/Les Anunnakis/Autres personnages/GILGAMESH/GILGAMESH synthèse|GILGAMESH]] | Sumérien | Quête de l'immortalité — Hénoch = l'immortel hébreu, Utnapishtim = l'immortel mésopotamien |
-| [[BIBLE/HEBREUX, YAWHE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NEPHILIM]] | Hébreu | Géants issus des unions Veilleurs/femmes — 1 Hénoch est la source principale de cette tradition |
+| [[LES ORIGINES/LES ANUNNAKI/ADAPA, Apkkalu, Abgals/ADAPA/ADAPA WIKI-NOTES|ADAPA]] | Sumérien | Sage antédiluvien initié aux secrets célestes, transporté devant le trône divin |
+| [[GILGAMESH WIKI-NOTES\|GILGAMESH]] | Sumérien | Quête de l'immortalité — Hénoch = l'immortel hébreu, Utnapishtim = l'immortel mésopotamien |
+| [[BIBLE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NEPHILIM]] | Hébreu | Géants issus des unions Veilleurs/femmes — 1 Hénoch est la source principale de cette tradition |
 | [[BIBLE/HEBREUX, YAWHE/LES ESSENIENS/LES ESSENIENS WIKI-NOTES|LES ESSÉNIENS]] | Hébreu | Qumrân = communauté qui utilisait massivement 1 Hénoch ; calendrier solaire de 364 jours |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] | Hébreu | 1 Hénoch 22 = développement le plus détaillé de la topographie du Sheol dans la littérature juive |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'EDEN]] | Hébreu | Hénoch visite le jardin des justes (1 Hénoch 24-25) — arbre de vie identifié, lien avec Eden |
@@ -175,7 +175,7 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 
 **Connexion fondamentale ADAPA :** La tradition des Apkallu mésopotamiens (sept sages antédiluviens envoyés par Enki pour enseigner la civilisation aux humains) est le parallèle structurel direct des Veilleurs hénochiens — mais inversé : là où les Apkallu *apportent* le savoir divin aux humains avec l'accord des dieux, les Veilleurs *transmettent* un savoir interdit contre la volonté divine. Hénoch lui-même est rapproché d'un apkallu nommé [[UTUABZU WIKI-NOTES|Utuabzu]], « celui qui monta au ciel ».
 
-⚠️ **Statut d'Utuabzu — contradiction interne au vault signalée le 20 juillet 2026 :** cette fiche (30 mai 2026) le présente comme « le huitième Apkallu (post-diluvien) ». La fiche dédiée [[UTUABZU WIKI-NOTES|UTUABZU WIKI-NOTES]] et [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Généalogie Adapa et suivi chronologique des hommes poissons/GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES|GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES]] (sourcées Bīt Mēseri/van Dijk/Lenzi) le présentent au contraire comme le **septième et dernier des sept apkallu antédiluviens**. La source Bīt Mēseri paraît mieux attestée dans la littérature spécialisée, mais l'origine de la mention « huitième/post-diluvien » de cette fiche (30 mai 2026, source non précisée parmi la bibliographie listée plus bas) n'a pas été retrouvée ce soir. Point non tranché — à vérifier avant réutilisation en fiche Analyse.
+⚠️ **Statut d'Utuabzu — contradiction interne au vault signalée le 20 juillet 2026 :** cette fiche (30 mai 2026) le présente comme « le huitième Apkallu (post-diluvien) ». La fiche dédiée [[UTUABZU WIKI-NOTES|UTUABZU WIKI-NOTES]] et [[GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES|GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES]] (sourcées Bīt Mēseri/van Dijk/Lenzi) le présentent au contraire comme le **septième et dernier des sept apkallu antédiluviens**. La source Bīt Mēseri paraît mieux attestée dans la littérature spécialisée, mais l'origine de la mention « huitième/post-diluvien » de cette fiche (30 mai 2026, source non précisée parmi la bibliographie listée plus bas) n'a pas été retrouvée ce soir. Point non tranché — à vérifier avant réutilisation en fiche Analyse.
 
 ---
 
@@ -183,7 +183,7 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 
 **Personnages bibliques liés :**
 
-[[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOÉ]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MOISE|MOÏSE]] · [[BIBLE/HEBREUX, YAWHE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]
+[[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOÉ]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MOISE|MOÏSE]] · [[BIBLE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]
 
 **Lieux célestes visités :**
 
@@ -191,12 +191,17 @@ Le voyage cosmique d'Hénoch (1 Hénoch 17-36) décrit une topographie de l'univ
 
 **Corpus ADAPA — parallèles directs :**
 
-[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH synthèse|GILGAMESH]] · [[UTUABZU WIKI-NOTES|UTUABZU]] (fiche dédiée, 20 juillet 2026 — voir contradiction de statut signalée ci-dessus)
+[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH WIKI-NOTES|GILGAMESH]] · [[UTUABZU WIKI-NOTES|UTUABZU]] (fiche dédiée, 20 juillet 2026 — voir contradiction de statut signalée ci-dessus)
 
 **Textes et traditions liés :**
 
-[[BIBLE/HEBREUX, YAWHE/LES ESSENIENS/LES ESSENIENS WIKI-NOTES|LES ESSÉNIENS]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] · [[RELIGIONS et produits dérivés/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]]
+[[BIBLE/HEBREUX, YAWHE/LES ESSENIENS/LES ESSENIENS WIKI-NOTES|LES ESSÉNIENS]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] · [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]]
 
 **Figures et concepts associés :**
 
-[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL|SHÉOL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/METATRON|MÉTATRON]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[ORPHAN LINKS/LIVRE D'HENOCH/FILS DE L'HOMME|FILS DE L'HOMME]]
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHÉOL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/METATRON|MÉTATRON]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[FILS DE L'HOMME WIKI-NOTES|FILS DE L'HOMME]] · [[MELCHISÉDECH WIKI-NOTES|MELCHISÉDECH]] (naissance et exaltation dans *2 Hénoch*)
+- [[FILS DE DIEU WIKI-NOTES|FILS DE DIEU]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

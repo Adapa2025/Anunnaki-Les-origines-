@@ -84,8 +84,10 @@ Les San sont aujourd'hui une **minorité marginalisée** au Botswana et en Namib
 
 [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/KENYA/KIRINYAGA WIKI-NOTES|KIRINYAGA]] (Kenya — montagne sacrée, demeure divine dans un élément naturel)
 
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'OUEST/NIGERIA/ORUN WIKI-NOTES|ORUN]] (Yoruba — monde céleste, lieu de passage entre les mondes)
+
 **Dossier serpent BdC :**
 [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le serpent/Le serpent - WIKI-NOTES|LE SERPENT — WIKI-NOTES]] (python comme animal sacré de création — 70 000 ans de continuité rituelle)
 
 **Placeholders :**
-[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/PYTHON BLANC|PYTHON BLANC]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/N-OM POTENCY|N/OM POTENCY]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/DAVID LEWIS-WILLIAMS|DAVID LEWIS-WILLIAMS]]
+[[PYTHON BLANC (SAN)|PYTHON BLANC (SAN)]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/N-OM POTENCY|N/OM POTENCY]] · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SAN/DAVID LEWIS-WILLIAMS|DAVID LEWIS-WILLIAMS]]

@@ -25,7 +25,7 @@ tags: lieux-mythiques, amerique-centrale, monde-des-morts, azteque
 
 La cosmologie aztèque distribue les morts selon leur mode de décès, non selon leur conduite morale :
 
-- **Tlalocan** ([[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN|Tlalocan]]) — paradis de Tlaloc, pour les morts par l'eau (noyés, foudroyés, lépreux)
+- **Tlalocan** ([[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES|Tlalocan]]) — paradis de Tlaloc, pour les morts par l'eau (noyés, foudroyés, lépreux)
 - **Tonatiuh Ichan** — maison du Soleil, pour les guerriers morts au combat et les femmes mortes en couches
 - **Chichihualcuauhco** — jardin paradisiaque pour les enfants morts en bas âge
 - **Mictlan** — pour tous les autres (morts de maladie, de vieillesse) — la grande majorité
@@ -99,7 +99,7 @@ Dans le mythe de la création de l'humanité (*Leyenda de los Soles*), c'est à 
 | Maya | [[XIBALBA WIKI-NOTES\|XIBALBA]] | Monde souterrain à niveaux, seigneurs de la mort, épreuves |
 | Nordique | [[NIFLHEIM WIKI-NOTES\|NIFLHEIM]] / Niflhel | Domaine des morts ordinaires, froid, obscurité |
 | Grecque | [[ROYAUME D'HADÈS WIKI-NOTES\|Royaume d'Hadès]] | Monde souterrain structuré, monde des Asphôdèles = repos des morts ordinaires |
-| Mésopotamienne | [[ORPHAN LINKS LIEUX MYTHIQUES/KUR\|KUR]] | Monde souterrain des morts, errance dans l'obscurité |
+| Mésopotamienne | [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES\|KUR]] | Monde souterrain des morts, errance dans l'obscurité |
 | Grecque | [[ÉRÈBE WIKI-NOTES\|ÉRÈBE]] | Ténèbres profondes associées au séjour des morts |
 
 Le parallèle avec le chien psychopompe est notable : le Xoloitzcuintle aztèque fait écho au rôle de **Cerbère** dans la tradition grecque (gardien du passage vers les morts) et à **Anubis** dans la tradition égyptienne.
@@ -112,9 +112,9 @@ Le parallèle avec le chien psychopompe est notable : le Xoloitzcuintle aztèque
 - [[ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec (monde des morts structuré)
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (monde des morts ordinaires)
 - [[ÉRÈBE WIKI-NOTES|ÉRÈBE]] — parallèle grec (ténèbres souterraines des morts)
-- [[ORPHAN LINKS LIEUX MYTHIQUES/KUR|KUR]] — parallèle mésopotamien
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien
 - [[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] — déesse du monde souterrain mésopotamien (parallèle avec Mictlantecuhtli)
 - [[MICTLANTECUHTLI|MICTLANTECUHTLI]] — seigneur de Mictlan
 - [[QUETZALCOATL|QUETZALCÓATL]] — descend à Mictlan pour récupérer les ossements des hommes anciens
-- [[ORPHAN LINKS LIEUX MYTHIQUES/TLALOCAN|TLALOCAN]] — paradis de Tlaloc, destination alternative des morts par l'eau
+- [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE CENTRALE/TLALOCAN WIKI-NOTES|TLALOCAN]] — paradis de Tlaloc, destination alternative des morts par l'eau
 - [[XOLOITZCUINTLE|XOLOITZCUINTLE]] — chien psychopompe, guide du défunt à travers le premier niveau

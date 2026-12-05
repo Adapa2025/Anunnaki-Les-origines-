@@ -23,7 +23,7 @@ Le Zoroastrisme est né en Asie centrale (Bactriane/Sogdiane, actuel Ouzbékista
 
 La cosmologie zoroastrienne articule deux principes et deux espaces fondamentaux en tension permanente :
 
-**[[ORPHAN LINKS/ASIE CENTRALE/AHURA MAZDA|Ahura Mazda]]** ("Seigneur Sage") — principe du bien, de la lumière, de la vérité (*Asha*). Créateur du monde bon. Réside dans la lumière infinie — **Anagra Raocha** ("Lumières Sans Fin"), espace céleste de la vérité absolue.
+**[[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|Ahura Mazda]]** ("Seigneur Sage") — principe du bien, de la lumière, de la vérité (*Asha*). Créateur du monde bon. Réside dans la lumière infinie — **Anagra Raocha** ("Lumières Sans Fin"), espace céleste de la vérité absolue.
 
 **[[ORPHAN LINKS/ASIE CENTRALE/ANGRA MAINYU|Angra Mainyu]]** (ou Ahriman, "Esprit Destructeur") — principe du mal, des ténèbres, du mensonge (*Druji*). Réside dans les ténèbres infinies — **Anagra Temah** ("Ténèbres Sans Fin"), abîme souterrain du mal.
 
@@ -51,7 +51,7 @@ Distinct de l'enfer bouddhiste ou chrétien par sa nature dualiste — Anagra Te
 
 **Pont Chinvat** (*Chinvato Peretu*) — pont cosmique que traversent les âmes après la mort. Pour les justes, il est large et lumineux. Pour les impurs, il se rétrécit jusqu'à devenir un fil de rasoir, et l'âme tombe dans Anagra Temah.
 
-Les trois juges : **[[ORPHAN LINKS/ASIE CENTRALE/MITHRA|Mithra]]**, **[[ORPHAN LINKS/ASIE CENTRALE/SRAOSHA|Sraosha]]** et **[[ORPHAN LINKS/ASIE CENTRALE/RASHNU|Rashnu]]** pèsent les actes de chaque âme.
+Les trois juges : **[[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|Mithra]]**, **[[LES ORIGINES/LES ANUNNAKI/Autres personnages/MOYEN-ORIENT/IRAN/PERSE/SRAOSHA/SRAOSHA WIKI-NOTES|Sraosha]]** et **[[ORPHAN LINKS/ASIE CENTRALE/RASHNU|Rashnu]]** pèsent les actes de chaque âme.
 
 ---
 
@@ -75,10 +75,10 @@ La cosmologie zoroastrienne sogdienne est documentée par les **peintures murale
 
 ## 🔗 Connexions dans le vault
 
-- [[ORPHAN LINKS/ASIE CENTRALE/AHURA MAZDA|AHURA MAZDA]] — principe du bien, créateur
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — principe du bien, créateur
 - [[ORPHAN LINKS/ASIE CENTRALE/ANGRA MAINYU|ANGRA MAINYU]] — principe du mal
-- [[ORPHAN LINKS/ASIE CENTRALE/MITHRA|MITHRA]] — juge des morts sur le Pont Chinvat
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/MITHRA/MITHRA WIKI-NOTES|MITHRA]] — juge des morts sur le Pont Chinvat
 - [[ORPHAN LINKS/ASIE CENTRALE/PONT CHINVAT|PONT CHINVAT]] — espace de jugement post-mortem
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/PERSE - IRAN/TAKHT-E SOLEYMAN WIKI-NOTES|TAKHT-E SOLEYMAN]] — site physique zoroastrien iranien déjà documenté
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine des morts, influence zoroastrienne sur le judaïsme du Second Temple documentée
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine des morts, influence zoroastrienne sur le judaïsme du Second Temple documentée
 - [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] — parallèle structural : lumière divine comme espace ontologique supérieur

@@ -57,7 +57,7 @@ Ce mécanisme est au cœur de la connexion entre [[NIBIRU WIKI-NOTES]] et les Po
 
 ### Traces dans les traditions orales et textuelles
 
-- **Traditions amérindiennes Hopi** : cycles de destructions successives par les éléments (eau, feu, vent) avec survivants rescapés à chaque fois →[[KACHINA WIKI-NOTES]]]
+- **Traditions amérindiennes Hopi** : cycles de destructions successives par les éléments (eau, feu, vent) avec survivants rescapés à chaque fois → [[KACHINA WIKI-NOTES]]
 - **Mythe de Phaéton** (grec) : le Soleil dévie de sa course habituelle, brûle la Terre — interprété par Platon (*Timée*) comme mémoire d'un événement réel
 - **Texte égyptien** (*Papyrus Ipuwer*) : le Nil rouge comme du sang, le Soleil se levant à l'ouest → [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]]
 - **Textes sumériens** : le Déluge comme cataclysme cosmique lié au passage d'un astre → [[DÉLUGE WIKI-NOTES]]
@@ -131,10 +131,10 @@ La chanson *Two Suns in the Sunset* de Roger Waters (Pink Floyd, *The Final Cut*
 - [[NIBIRU WIKI-NOTES]]
 - [[La Terre, les différentes ères et les cataclysmes/3 Cataclysmes/Cataclysmes futurs/Chan Thomas - Adam et Eve Story]]
 - [[DÉLUGE WIKI-NOTES]]
--[[KACHINA WIKI-NOTES]]]
+- [[KACHINA WIKI-NOTES]]
 - [[NÉMÉSIS WIKI-NOTES]]
 - [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]]
 - [[EXODE WIKI-NOTES]]
-- [[NIBIRU - Analyse Harmonyum]] — mécanismes du passage de Nibiru et déclenchement du PS
+- [[NIBIRU (ALTERNATIF) Analyse]] — mécanismes du passage de Nibiru et déclenchement du PS
 - [[AFTERTIME - Monde d'après - Analyse]] — géographie post-PS et survie
-- [[NEW MADRID Harmonyum Analyse]] — séismes précurseurs et phase semi-finale avant le PS
+- [[NEW MADRID Analyse]] — séismes précurseurs et phase semi-finale avant le PS

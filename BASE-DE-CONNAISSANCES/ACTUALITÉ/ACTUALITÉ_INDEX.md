@@ -52,7 +52,7 @@ Pas de fiche dédiée dans ACTUALITÉ. Fiches voisines pertinentes :
 Pas de fiche dédiée dans ACTUALITÉ. Fiches voisines :
 - [[FAILLE DE NEW MADRID WIKI-NOTES]], [[FAILLE DE SAN ANDREAS WIKI-NOTES]] (`La Terre.../3 Cataclysmes/Cataclysmes futurs/`)
 - [[POLE SHIFT WIKI-NOTES]], [[POLE SHIFT Analyse]] (`La Terre.../3 Cataclysmes/POLE SHIFT/`)
-- Séismes médiatisés USA — voir [[NEW MADRID Harmonyum Analyse]]
+- Séismes médiatisés USA — voir [[NEW MADRID Analyse]]
 
 ### 🌬️ VENT
 Pas encore documenté.
@@ -78,13 +78,13 @@ Lectures profondes complémentaires : [[GUERRES PROFONDES Harmonyum Analyse]], [
 - [[BAAL WIKI-NOTES]], [[MOLOCH WIKI-NOTES]], [[LUCIFER WIKI-NOTES]], [[SATAN WIKI-NOTES]], [[BEELZEBUTH WIKI-NOTES]], [[ASMODÉE WIKI-NOTES]]
 
 **LA SOURCE/**
--[[LA SOURCE/La science secrète - André Lefebvre]]]
+- [[LA SOURCE/La science secrète - André Lefebvre]]
 
 **HARMONYUM/**
 - [[GUERRES PROFONDES Harmonyum Analyse]]
 - [[ISRAËL-PALESTINE 2023 - Analyse Harmonyum]]
 - [[COVID-19 Harmonyum Analyse]]
-- [[NEW MADRID Harmonyum Analyse]]
+- [[NEW MADRID Analyse]]
 
 **Parallèles / Transversal**
 - [[PARALLELES_DIVINITES_MATRICE]] (si existe) — matrice comparative

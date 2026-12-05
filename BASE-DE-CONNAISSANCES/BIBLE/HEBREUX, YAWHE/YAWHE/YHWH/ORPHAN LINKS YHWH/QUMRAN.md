@@ -14,6 +14,6 @@ Site archéologique au bord de la mer Morte (Cisjordanie), lié à la communaut�
 ## Connexions immédiates
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
-- [[LES ESSENIENS]] — communauté associée au site
-- [[ORPHAN LINKS YHWH/TETRAGRAMME|TETRAGRAMME]] — traitement spécifique dans les manuscrits
+- [[BIBLE/HEBREUX, YAWHE/LES ESSENIENS/LES ESSENIENS WIKI-NOTES|LES ESSENIENS]] — communauté associée au site
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/TÉTRAGRAMME|TETRAGRAMME]] — traitement spécifique dans les manuscrits
 - [[ORPHAN LINKS YHWH/SEPTANTE|SEPTANTE]] — manuscrits LXX trouvés à Qumrân

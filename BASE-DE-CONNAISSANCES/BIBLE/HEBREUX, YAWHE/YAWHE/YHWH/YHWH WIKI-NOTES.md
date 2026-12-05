@@ -391,13 +391,14 @@ Les points encore débattus incluent :
 
 ## 🔗 Connexions dans le vault
 
-- [[EXODE]] — récit de la révélation du nom à Moïse, sortie d'Égypte, Sinaï
+- [[BIBLE/HEBREUX, YAWHE/L'EXODE/EXODE WIKI-NOTES|EXODE]] — récit de la révélation du nom à Moïse, sortie d'Égypte, Sinaï
 - [[ABRAHAM/ABRAHAM WIKI-NOTES|ABRAHAM]] — patriarche, alliance, El Shaddaï
-- [[LES SEMITES]] — descendance de Sem, contexte linguistique et ethnique
-- [[LES ESSENIENS]] — communauté du Second Temple, manuscrits de la mer Morte, écriture du tétragramme en paléo-hébreu
-- [[ANTISEMITISME]] — réception et instrumentalisation moderne du « nom juif »
+- [[BIBLE/HEBREUX, YAWHE/LES SEMITES/LES SEMITES WIKI-NOTES|LES SEMITES]] — descendance de Sem, contexte linguistique et ethnique
+- [[BIBLE/HEBREUX, YAWHE/LES ESSENIENS/LES ESSENIENS WIKI-NOTES|LES ESSENIENS]] — communauté du Second Temple, manuscrits de la mer Morte, écriture du tétragramme en paléo-hébreu
+- [[BIBLE/HEBREUX, YAWHE/LES SEMITES/ANTISEMITISME/ANTISEMITISME WIKI-NOTES|ANTISEMITISME]] — réception et instrumentalisation moderne du « nom juif »
 - [[ELOHIM WIKI-NOTES|ÉLOHIM]] — autre désignation divine, panthéon primitif
 - [[ORPHAN LINKS YHWH/EL|EL]] — dieu suprême ougaritique et cananéen
+- [[ÉLYON WIKI-NOTES|ÉLYON]] — *El Élyon*, épiclèse associée à YHWH ; Deutéronome 32, 8-9
 - [[BAAL WIKI-NOTES|BAAL]] — antagoniste cultuel principal
 - [[ASHÉRA WIKI-NOTES|ASHERAH]] — parèdre de YHWH dans le yahwisme populaire pré-monothéiste, attestée épigraphiquement
 - [[ORPHAN LINKS YHWH/TÉTRAGRAMME|TÉTRAGRAMME]] — fiche dédiée à la forme graphique et phonétique
@@ -417,9 +418,22 @@ Les points encore débattus incluent :
 - [[ORPHAN LINKS YHWH/SEPTANTE|SEPTANTE]] — traduction grecque, transmission du tétragramme
 - [[ORPHAN LINKS YHWH/QUMRAN|QUMRAN]] — manuscrits de la mer Morte, écriture paléo-hébraïque du nom
 - [[ORPHAN LINKS YHWH/ELEPHANTINE|ELEPHANTINE]] — temple à YHW en diaspora perse
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]] — théophanie d'Ézéchiel 1 et ses reprises (Ez 8–11, 43)
+- [[L'EXIL À BABYLONE WIKI-NOTES|L'EXIL À BABYLONE]] — contexte de l'exil (597–539 av. J.-C.) où se fixent le monothéisme exclusif et le culte sans Temple
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — les noms divins rapportés aux dix séfirot
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le milieu cananéen de l'hypothèse cananéenne
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[LES NOMS DE DIEU WIKI-NOTES]] — panorama des noms divins (hébreu, grec, islam)
+- [[ALPHA ET OMÉGA WIKI-NOTES|ALPHA ET OMÉGA]] : « Moi, le premier et le dernier » (Ésaïe 44, 6), aleph et tav dans le Talmud.
 
 ---
 
 *Fiche encyclopédique fermée. Les éléments interprétatifs (mise en tension avec le corpus Harmonyum, lecture Anunnaki, exégèse non-académique) relèvent d'une fiche [[YHWH Analyse|Analyse]] distincte à construire séparément.*
 
 *© ADAPA Academia — CC BY-NC-SA 4.0*
+
+---
+
+> [!danger] 🚩 Récupération par l'extrême droite
+> Ce dieu et sa terminologie ont été repris par l'enkisme et par Joy of Satan, un courant lié au néonazisme américain. Voir [[ENKISME - Analyse]].

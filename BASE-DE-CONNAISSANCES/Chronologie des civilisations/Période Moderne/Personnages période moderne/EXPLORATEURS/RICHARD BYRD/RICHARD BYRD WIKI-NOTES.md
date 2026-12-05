@@ -130,4 +130,4 @@ L'interruption prématurée est la principale source des spéculations ultérieu
 
 **Explorateurs comparables :**
 
-[[ORPHAN LINKS/EXPLORATEURS/HUI TE RANGIORA|HUI TE RANGIORA]] *(navigateur maori, même zone, 650 ap. J.-C.)*
+[[ORPHAN LINKS/OCEANIE/ANTARCTIQUE MAORI/HUI TE RANGIORA|HUI TE RANGIORA]] *(navigateur maori, même zone, 650 ap. J.-C.)*

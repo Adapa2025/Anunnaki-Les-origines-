@@ -1,4 +1,4 @@
-# WIKIPEDIA
+# ELOHIM
 <span style="color: #E65100;">**Source:**</span> Données d'entraînement du modèle + recherche web (date de création non enregistrée — fiche antérieure au 9 avril 2026, en-tête ajoutée le 13 juillet 2026 pour mise en conformité protocole)
 
 ---
@@ -546,3 +546,13 @@ Au-delà des débats grammaticaux, *Elohim* exprime le concept de **PUISSANCE SO
 - [[BIBLE/LES MALACHIM/MALACHIM WIKI-NOTES|Malachim]] — terminologie hébraïque proche mais distincte : « fils d'Elohim » (statut/filiation, cf. Job 1:6, 2:1) vs *malʼākh* (fonction de messager).
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES Analyse|Anges — Analyse]] — pour le développement du récit des Veilleurs (Livre d'Hénoch) issu de la lecture « êtres divins » de Genèse 6:2,4.
 - [[YHWH Analyse]] — YHWH divinité régionale parmi d'autres avant le monothéisme ; la thèse de Sitchin sur YHWH, « grand roi au-dessus de tous les Elohim » (Psaume 95:3), discutée par Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le panthéon cananéen de la théorie 4
+- [[MELCHISÉDECH WIKI-NOTES|MELCHISÉDECH]] — prêtre d'*El ʿElyôn*, le Dieu Très-Haut (Genèse 14, 18-22)
+- [[ÉLYON WIKI-NOTES|ÉLYON]] — le Très-Haut ; les « fils de ʿElyôn » du Psaume 82
+- [[MICHAEL HEISER WIKI-NOTES|MICHAEL HEISER]] — le conseil divin, *The Unseen Realm*
+- [[LES NOMS DE DIEU WIKI-NOTES]] — tableau des noms divins et rendu d'Elohim par la Septante et la Vulgate
+- [[FILS DE DIEU WIKI-NOTES|FILS DE DIEU]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

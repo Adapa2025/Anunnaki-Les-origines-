@@ -130,3 +130,7 @@ Le christianisme naît en Palestine, se diffuse rapidement dans les grandes vill
 - CATHOLICISME WIKI-NOTES — branche dominante (1,3 milliard)
 - PROTESTANTISME WIKI-NOTES — famille de 800 millions
 - ORTHODOXIE WIKI-NOTES — 260 millions
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — baptême chrétien et rites d'eau comparés.
+- [[MONOGRAMMES DU CHRIST WIKI-NOTES|MONOGRAMMES DU CHRIST]] : Chi-Rho, IHS, ΙΧΘΥΣ, *nomina sacra*.
+

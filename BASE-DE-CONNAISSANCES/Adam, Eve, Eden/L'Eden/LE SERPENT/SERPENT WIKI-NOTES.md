@@ -1,14 +1,14 @@
-﻿# SERPENT WIKIPEDIA
+﻿# SERPENT
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
 **Liens contextuels :**
-- <span style="color: #800020;">[[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]]</span>
-- <span style="color: #800020;">[[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]]</span>
-- <span style="color: #800020;">[[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]]</span>
-- <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>
-- <span style="color: #800020;">[[../../../LES ORIGINES/Groupes SERPENTS - FAUCONS/Groupes Serpents - Faucons - La science secrète|Groupes Serpents-Faucons]]</span>
-- <span style="color: #800020;">[[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]]</span>
+- [[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]]
+- [[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]]
+- [[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]]
+- [[ENKI WIKI-NOTES|Enki]]
+- [[../../../LES ORIGINES/Groupes SERPENTS - FAUCONS/Groupes Serpents - Faucons - La science secrète|Groupes Serpents-Faucons]]
+- [[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]]
 
 ---
 
@@ -21,14 +21,14 @@
 - **Négatif** : Tromperie, mort, chaos, danger, tentation, corruption, forces chthoniennes
 
 **Dans le contexte biblique (Genèse 3) :**
-Le Serpent est le **tentateur** d'<span style="color: #800020;">[[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]]</span> et <span style="color: #800020;">[[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]]</span> dans le Jardin d'Éden, provoquant la **Chute** de l'humanité par sa ruse.
+Le Serpent est le **tentateur** d'[[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]] et [[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]] dans le Jardin d'Éden, provoquant la **Chute** de l'humanité par sa ruse.
 
 **Identifications multiples du Serpent biblique :**
 - **Littérale** : Un serpent réel (animal créé par Dieu)
 - **Symbolique** : La tentation incarnée, le désir de connaissance interdite
 - **Théologique (judaïsme, christianisme, islam)** : **Satan** / Iblis, ange déchu déguisé en serpent
 - **Gnostique** : Porteur de **vraie connaissance**, libérateur contre un Dieu-créateur tyrannique
-- **Comparatiste** : Écho de divinités-serpents mésopotamiennes (<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>), égyptiennes, indo-européennes
+- **Comparatiste** : Écho de divinités-serpents mésopotamiennes ([[ENKI WIKI-NOTES|Enki]]), égyptiennes, indo-européennes
 
 ---
 
@@ -462,14 +462,14 @@ Le judaïsme rabbinique **ne voit PAS** Genèse 3:15 comme annonce du Messie.
 
 **Récit fondateur (Tablette XII de l'Épopée de Gilgamesh) :**
 
-**Voir fiche <span style="color: #800020;">[[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]]</span> pour détails complets.**
+**Voir fiche [[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]] pour détails complets.**
 
 **Résumé :**
 La déesse Inanna sauve un **arbre Huluppu** emporté par l'Euphrate, le plante dans son **jardin sacré**. Après 10 ans, trois créatures habitent l'arbre :
 
 **1. Serpent "qui ne peut être charmé" (*mushussu*) dans les RACINES**
 **2. Oiseau Anzû dans les BRANCHES**
-**3. <span style="color: #800020;">[[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]]</span> (*ki-sikil-lil-la-ke*) dans le TRONC**
+**3. [[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]] (*ki-sikil-lil-la-ke*) dans le TRONC**
 
 **Inanna pleure**, veut utiliser l'arbre pour en faire trône et lit, mais les créatures refusent de partir.
 
@@ -494,7 +494,7 @@ La déesse Inanna sauve un **arbre Huluppu** emporté par l'Euphrate, le plante 
 
 **⚠️ PARALLÈLES FRAPPANTS AVEC GENÈSE 3 (2000 ANS PLUS TÔT) :**
 - **Jardin sacré** (Inanna) → Jardin d'Éden
-- **Arbre** central, convoité → <span style="color: #800020;">[[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]]</span>
+- **Arbre** central, convoité → [[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]]
 - **Serpent** dans/autour de l'arbre → Serpent tentateur
 - **Femme** (Lilith/Inanna) → Ève (et Lilith comme "première femme" dans tradition médiévale)
 - **Expulsion/destruction** → Chute, exil d'Éden
@@ -579,37 +579,37 @@ La déesse Inanna sauve un **arbre Huluppu** emporté par l'Euphrate, le plante 
 
 **Textes magiques akkadiens :** Nombreuses formules pour repousser serpents démoniaques.
 
-### C. <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> et le Serpent — Dieu de la Sagesse
+### C. [[ENKI WIKI-NOTES|Enki]] et le Serpent — Dieu de la Sagesse
 
-**<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> (sumérien) / Ea (akkadien) :**
+**[[ENKI WIKI-NOTES|Enki]] (sumérien) / Ea (akkadien) :**
 - Dieu de la **sagesse**, de l'**eau douce** (Abzu), de la **magie**, de la **création**
 - Créateur de l'humanité (avec Ninhursag/Nintu)
 - **Ami des humains**, bienfaiteur
 
 **Associations avec le serpent :**
 
-**1. Symbole d'<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> : Serpent entrelacé**
-- <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> souvent représenté avec **serpents sortant de ses épaules**
+**1. Symbole d'[[ENKI WIKI-NOTES|Enki]] : Serpent entrelacé**
+- [[ENKI WIKI-NOTES|Enki]] souvent représenté avec **serpents sortant de ses épaules**
 - Ou : Trône avec serpents
 - Serpent = **Sagesse**, **connaissance secrète**
 
-**2. <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> révèle secrets aux humains :**
+**2. [[ENKI WIKI-NOTES|Enki]] révèle secrets aux humains :**
 - Avertit **Ziusudra/Atrahasis** du Déluge (sauve l'humanité)
 - Donne **arts**, **savoirs**, **civilisation** aux humains
 - S'oppose parfois à **Enlil** (dieu autoritaire, punitif)
 
 **Hypothèse comparatiste (controversée) :**
 
-**<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>-Serpent (Mésopotamie) ≈ Serpent d'Éden (Bible) ?**
+**[[ENKI WIKI-NOTES|Enki]]-Serpent (Mésopotamie) ≈ Serpent d'Éden (Bible) ?**
 
 **Arguments :**
-- **<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>** : Donne connaissance, sagesse, bienfaiteur des humains
+- **[[ENKI WIKI-NOTES|Enki]]** : Donne connaissance, sagesse, bienfaiteur des humains
 - **Serpent Genèse 3** : Promet connaissance ("vous serez comme Dieu, connaissant...")
-- **<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>** : Associé au serpent (symbole, iconographie)
+- **[[ENKI WIKI-NOTES|Enki]]** : Associé au serpent (symbole, iconographie)
 - **Serpent Genèse 3** : Plus rusé, sait des choses cachées
 
 **Lecture gnostique (minoritaire) :**
-- Le serpent d'Éden = Figure **positive**, libératrice (comme <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>)
+- Le serpent d'Éden = Figure **positive**, libératrice (comme [[ENKI WIKI-NOTES|Enki]])
 - YHWH = Dieu tyrannique (comme Enlil)
 - Serpent donne vraie connaissance contre volonté du Démiurge
 
@@ -617,7 +617,7 @@ La déesse Inanna sauve un **arbre Huluppu** emporté par l'Euphrate, le plante 
 - Lecture gnostique rejetée par judaïsme, christianisme, islam
 - Serpent reste tentateur maléfique, Satan
 
-**Mais lien <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span>-Serpent-Sagesse dans mythologie mésopotamienne influence peut-être symbolisme biblique du serpent "rusé/avisé".**
+**Mais lien [[ENKI WIKI-NOTES|Enki]]-Serpent-Sagesse dans mythologie mésopotamienne influence peut-être symbolisme biblique du serpent "rusé/avisé".**
 
 ---
 
@@ -755,7 +755,7 @@ La déesse Inanna sauve un **arbre Huluppu** emporté par l'Euphrate, le plante 
 
 **1. Sagesse et connaissance :**
 - Genèse 3 : Serpent "rusé/avisé" (*arum*)
-- <span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> mésopotamien : Dieu-serpent de la sagesse
+- [[ENKI WIKI-NOTES|Enki]] mésopotamien : Dieu-serpent de la sagesse
 - Nagas indiens : Gardiens de connaissances secrètes
 - Quetzalcoatl : Apporte civilisation
 
@@ -978,11 +978,11 @@ Serpent associé à la **vraie connaissance**, opposé au Démiurge créateur.
 
 **1. Dans l'Arbre Huluppu mésopotamien (~2000 av. J.-C.) :**
 - Serpent **dans les racines**, invincible
-- Association **Serpent + <span style="color: #800020;">[[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]]</span> + Arbre + Jardin sacré**
+- Association **Serpent + [[../../ADAM et EVE/LILITH/LILITH WIKI-NOTES|Lilith]] + Arbre + Jardin sacré**
 - **Préfiguration** du récit biblique 2000 ans plus tard
 
 **2. Dans Genèse 3 (Jardin d'Éden) :**
-- **Tentateur rusé** d'<span style="color: #800020;">[[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]]</span> et <span style="color: #800020;">[[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]]</span>
+- **Tentateur rusé** d'[[../../ADAM et EVE/EVE/EVE WIKI-NOTES|Ève]] et [[../../ADAM et EVE/ADAM/ADAM WIKI-NOTES|Adam]]
 - Promet **connaissance** ("vous serez comme Dieu") → **Vérité partielle**
 - Provoque **Chute** de l'humanité
 - **Maudit** : Ramper, manger poussière, inimitié avec humanité
@@ -992,7 +992,7 @@ Serpent associé à la **vraie connaissance**, opposé au Démiurge créateur.
 - **Littérale** : Animal créé par Dieu
 - **Théologique** : **Satan** déguisé (Apocalypse 12:9, 20:2)
 - **Gnostique** : **Libérateur**, porteur de vraie connaissance
-- **Comparatiste** : Écho d'<span style="color: #800020;"[[ENKI WIKI-NOTES|Enki]]]</span> (dieu-serpent mésopotamien de la sagesse)
+- **Comparatiste** : Écho d'[[ENKI WIKI-NOTES|Enki]] (dieu-serpent mésopotamien de la sagesse)
 
 **4. Polarités symboliques universelles :**
 
@@ -1001,7 +1001,7 @@ Serpent associé à la **vraie connaissance**, opposé au Démiurge créateur.
 | Sagesse, connaissance | Tromperie, ruse |
 | Guérison, régénération (mue) | Mort, venin mortel |
 | Immortalité (Ouroboros, cycle) | Chaos primordial (Tiamat, Apep) |
-| Pouvoir divin (<span style="color: #800020;">[[../../../LES ORIGINES/Les Anunnakis/Les Grands Dieux/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|Enki]]</span>, Nagas, Quetzalcoatl) | Mal incarné (Satan) |
+| Pouvoir divin ([[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ENKI - EA/ENKI WIKI-NOTES|Enki]], Nagas, Quetzalcoatl) | Mal incarné (Satan) |
 | Fertilité, énergie vitale (Kundalini) | Danger, destruction |
 | Gardien de trésors, secrets | Obstacle, ennemi |
 
@@ -1010,7 +1010,7 @@ Serpent associé à la **vraie connaissance**, opposé au Démiurge créateur.
 **Le serpent n'est ni totalement bon, ni totalement mauvais.**
 
 Il incarne la **complexité**, la **dualité**, les **zones grises** :
-- <span style="color: #800020;">[[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]]</span> du bien **et** du mal → Serpent apporte cette connaissance ambiguë
+- [[../L'arbre de la connaissance/La science secrète - André Lefebvre|Arbre de la Connaissance]] du bien **et** du mal → Serpent apporte cette connaissance ambiguë
 - **Sagesse** peut mener au bien (illumination) **ou** au mal (orgueil, rébellion)
 - **Connaissance** libère **et** corrompt
 
@@ -1063,3 +1063,22 @@ Il incarne la **complexité**, la **dualité**, les **zones grises** :
 9. **TIAMAT** (déesse-dragon primordiale mésopotamienne)
 
 **Note :** Marc décidera de créer ou non des dossiers pour ces concepts selon les priorités du projet ADAPA.
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[REPTILIENS Analyse]] — sujet distinct (ALTERNATIF, Eden Saga)
+- [[ABZU WIKI-NOTES|ABZU]] — le monde d'en bas
+- [[APSÛ WIKI-NOTES|APSÛ]] — l'époux de Tiamat dans l'*Enuma Elish*
+- [[RENENOUTET WIKI-NOTES|Renenoutet]] — déesse-cobra
+- [[SHAÏ WIKI-NOTES|Shaï]] — Agathodémon, serpent protecteur
+- [[SOKARIS WIKI-NOTES|Sokaris]] — serpents de l'Amdouat
+- [[MEHEN WIKI-NOTES|Mehen]] — serpent enroulé protecteur de Râ (Amdouat)
+- [[MERETSEGER WIKI-NOTES|Meretseger]] — déesse-serpent de la nécropole thébaine
+- [[CHAUDRON DE GUNDESTRUP Analyse]] — serpent à tête de bélier du chaudron de Gundestrup, lu par Marie-Hélène Abreu (2021)
+- [[PILIER DES NAUTES WIKI-NOTES|PILIER DES NAUTES]] : Smertrios du pilier parisien, lu comme un dieu à la massue frappant un serpent (Duval), avec les autres lectures
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

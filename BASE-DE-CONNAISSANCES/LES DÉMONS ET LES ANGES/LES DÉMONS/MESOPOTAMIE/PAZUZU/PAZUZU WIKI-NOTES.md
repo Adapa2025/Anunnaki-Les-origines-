@@ -68,8 +68,11 @@ Pazuzu est aujourd'hui surtout connu du grand public occidental via le roman *L'
 ## 🔗 Connexions dans le vault
 
 [[LE VENT DE L'OUEST WIKI-NOTES|LE VENT DE L'OUEST]] · [[LE VENT DU SUD WIKI-NOTES|LE VENT DU SUD]] · [[LES QUATRE VENTS WIKI-NOTES|LES QUATRE VENTS]] · [[ADAPA Analyse|ADAPA Analyse]] · [[LES DÉMONS ET LES ANGES/LES DÉMONS/DÉMONS Analyse|DÉMONS Analyse]] · [[LES DÉMONS ET LES ANGES/LES DÉMONS/DÉMONS WIKI-NOTES|DÉMONS WIKI-NOTES]] · [[ANZÛ WIKI-NOTES|ANZÛ]] · [[The_Four_Winds_and_the_Origins_of_Pazuzu|Wiggermann 2007, texte intégral]] · LAMASHTU (fiche non encore créée) · HUMBABA (fiche non encore créée) · BÈS (fiche non encore créée)
+- [[LAHMU (LE VELU) WIKI-NOTES|LAHMU (LE VELU)]] : les inscriptions comparables des portiers apotropaïques lahmu et kusarikku (Wiggermann, RlA 10)
 
 ---
+
+- [[LAMASHTU WIKI-NOTES|LAMASHTU]] · [[INDEX LES GRANDS DIEUX DE MÉSOPOTAMIE|Index des grands dieux de Mésopotamie]] (démons apparentés aux dieux)
 
 ## Addendum — 21 juillet 2026 (texte primaire Wiggermann 2007)
 

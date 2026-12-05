@@ -115,7 +115,17 @@ Au-delà des juges humains, la Bible présente Dieu lui-même comme le juge supr
 - [[NEPHILIM WIKI-NOTES|LES NEPHILIM]] — contexte de la période pré-monarchique
 - [[LES ANGES synthèse|LES ANGES]] — le *Mal'ak YHWH* appelle plusieurs juges (Gédéon, Samson)
 - [[BAAL WIKI-NOTES|BAAL]] — divinité cananéenne dont le culte déclenche le cycle des Juges
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — Yabin, Sisera, les peuples du pays face aux tribus
+- [[LES ORIGINES/LES ANUNNAKI/Autres personnages/MOYEN-ORIENT/ISRAEL/SAMSON/SAMSON WIKI-NOTES|SAMSON]] · [[DAGON WIKI-NOTES|DAGON]] — le temple de Gaza
+
+**Autres lectures**
+- [[BIBLE/LES JUGES, LES JUGEMENTS/LES JUGES Analyse|LES JUGES Analyse]] — les *shoftim* chez l'auteur de SUPRACONSCIENCE
+- [[SHEMSU-HOR Analyse|SHEMSU-HOR Analyse]] — une ascendance des *shoftim* chez l'auteur de SUPRACONSCIENCE
 
 **Liens orphelins — fiches à créer**
 - [[YHWH WIKI-NOTES|DIEU - YAHWÉ]]
 - [[ORPHAN LINKS/LA MONARCHIE EN ISRAËL|LA MONARCHIE EN ISRAËL]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

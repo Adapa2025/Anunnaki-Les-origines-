@@ -36,7 +36,7 @@
 
 ## Fiches liées
 
-- [[BYTHOS]] · [[VALENTIN]] · [[PLEROME]] — gnose voisine (Valentiniens)
+- [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES|BYTHOS]] · [[VALENTIN]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLEROME]] — gnose voisine (Valentiniens)
 - [[DÉMIURGE|DÉMIURGE]] · [[YALDABAOTH|YALDABAOTH]]
 - [[Mythos WIKI-NOTES]] · [[Logos et Création - Analyse]] — Logos comme médiateur
 - [[LA SOURCE Analyse]] · [[YHWH Analyse]]

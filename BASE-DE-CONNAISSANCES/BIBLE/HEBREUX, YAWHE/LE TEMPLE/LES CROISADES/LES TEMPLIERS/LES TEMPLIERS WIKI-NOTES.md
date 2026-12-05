@@ -222,7 +222,7 @@ Le Languedoc fut un territoire templier important. Les théories liant le tréso
 
 ---
 
-## LIENS VAULT
+## 🔗 Connexions dans le vault
 
 - [[TEMPLE DE JERUSALEM WIKI-NOTES]] — lieu d'installation des Templiers à Jérusalem
 - [[SALOMON WIKI-NOTES]] — roi dont le Temple fut la base des Templiers
@@ -234,7 +234,10 @@ Le Languedoc fut un territoire templier important. Les théories liant le tréso
 - [[NEPHILIM WIKI-NOTES]] — géants liés aux traditions de la Terre Sainte
 - [[NWO WIKI-NOTES]] — certains chercheurs font un lien entre l'héritage templier et les réseaux de pouvoir modernes
 - [[ODIN - Saga complète Harmonyum - Analyse]] — selon Harmonyum, Odin a manipulé les Templiers pour retrouver l'Arche d'Alliance
+- [[L'ARCHE D'ALLIANCE WIKI-NOTES|L'ARCHE D'ALLIANCE]] — l'Arche, que Louis Charpentier rattache aux Templiers (cathédrale de Chartres)
 
 ---
 
 **Maintenu par Marc avec l'assistance de Claude — QUATRE EX SILICIUM**
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

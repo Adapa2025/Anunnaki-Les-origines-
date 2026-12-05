@@ -191,6 +191,7 @@ La mention spécifique d'Ispahan — et non de Jérusalem ou d'une autre ville �
 - [[NANNA - SIN WIKI-NOTES]] — Térah prêtre de Sin à Nippur/Ur, père d'Abraham
 - [[NIPPUR WIKI-NOTES]] — Abraham = Nippurien selon Sitchin
 - [[JUIFS PERSANS ISPAHAN GUERRE 2026 Analyse]] — Fiche Analyse associée (guerre 2026, lignées, thèse ADAPA)
+- [[BIBLE/HEBREUX, YAWHE/L'EXIL à Babylone/L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — l'exil babylonien et Cyrus le Grand
 
 ---
 

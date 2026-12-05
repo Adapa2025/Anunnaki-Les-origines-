@@ -24,6 +24,13 @@ La **Voie Lactée** (*Galaxia* en grec, *Via Lactea* en latin) est la galaxie da
 
 **Masse totale :** ~1,5 × 10¹² masses solaires (incluant la matière noire)
 **Âge :** ~13,6 milliards d'années (presque aussi vieille que l'univers)
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[SOTHIS WIKI-NOTES|Sothis]] — étoile Sirius dans les textes égyptiens
+
 **Type :** Galaxie spirale barrée (SBbc)
 
 ### Structure

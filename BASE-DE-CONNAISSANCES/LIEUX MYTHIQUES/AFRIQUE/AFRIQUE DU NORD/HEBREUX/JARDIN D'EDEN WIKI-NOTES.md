@@ -33,7 +33,7 @@ Le texte de la *Genèse* localise l'Éden avec une précision apparente :
 | Tigre | חִדֶּקֶל (*Hiddeqel*) | Tigre (identification certaine) |
 | Euphrate | פְּרָת | Euphrate (identification certaine) |
 
-La mention du Tigre et de l'Euphrate a conduit de nombreux exégètes à placer l'Éden en **Mésopotamie** — en lien direct avec la civilisation sumérienne et le concept de [[APSU ABZÛ WIKI-NOTES|Dilmun]] comme jardin primordial.
+La mention du Tigre et de l'Euphrate a conduit de nombreux exégètes à placer l'Éden en **Mésopotamie** — en lien direct avec la civilisation sumérienne et le concept de [[DILMUN WIKI-NOTES|Dilmun]] comme jardin primordial.
 
 ---
 
@@ -41,7 +41,7 @@ La mention du Tigre et de l'Euphrate a conduit de nombreux exégètes à placer 
 
 Deux arbres occupent une place centrale dans l'Éden :
 
-**L'arbre de vie** (*etz ha-chayyim*, עֵץ הַחַיִּים) — au centre du jardin. Ses fruits confèrent l'immortalité. Après l'expulsion, des [[CHERUBINS|chérubins]] et une épée de feu tournoyante en gardent l'accès (*Genèse* 3:24).
+**L'arbre de vie** (*etz ha-chayyim*, עֵץ הַחַיִּים) — au centre du jardin. Ses fruits confèrent l'immortalité. Après l'expulsion, des [[LES DÉMONS ET LES ANGES/LES ANGES/CHÉRUBINS/CHÉRUBINS WIKI-NOTES|chérubins]] et une épée de feu tournoyante en gardent l'accès (*Genèse* 3:24).
 
 **L'arbre de la connaissance du bien et du mal** (*etz ha-da'at tov va-ra*, עֵץ הַדַּעַת טוֹב וָרָע) — dont le fruit est interdit par [[YHWH WIKI-NOTES|YHWH]]. Sa consommation par [[EVE WIKI-NOTES|Ève]] puis [[ADAM WIKI-NOTES|Adam]], sous l'influence du [[SERPENT WIKI-NOTES|Serpent]], déclenche l'expulsion. Dans la BdC ADAPA, voir aussi : [[LA SOURCE/La science secrète - André Lefebvre|La science secrète - André Lefebvre]] et [[Le serpent - André Lefebvre|Le serpent - André Lefebvre]].
 
@@ -83,13 +83,16 @@ Cette convergence est au cœur du projet ADAPA Academia.
 |-----------|---------|--------------|
 | Hébraïque | Jardin d'Éden | Jardin primordial, transgression, expulsion, arbre interdit |
 | Aztèque | [[TAMOANCHAN WIKI-NOTES\|TAMOANCHAN]] | Jardin primordial, arbre brisé, transgression, expulsion |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Dilmun]] | Jardin paradisiaque, immortalité, eaux primordiales |
+| Mésopotamienne | [[DILMUN WIKI-NOTES\|Dilmun]] | Jardin paradisiaque, immortalité, eaux primordiales |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Espace précréationnel avant l'ordre du monde |
 | Chinoise | [[PENGLAI WIKI-NOTES\|PENGLAI]] | Île paradisiaque, immortalité inaccessible |
 
 ---
 
 ## 🔗 Connexions dans le vault
+
+- [[KUMARI KANDAM Analyse Couvreur]] — continent englouti de l'océan Indien ; réflexion de Marc reliant Enki, le Zimbabwe, Madagascar et l'Éden
+- [[JARDIN D'EDEN Analyse]] — Dhorme 1907 : les deux arbres à l'orient, le fleuve *id-edin*, le *'ēd* de Gn 2,6
 
 - [[ADAM WIKI-NOTES|ADAM]] — premier habitant du jardin
 - [[EVE WIKI-NOTES|ÈVE]] — seconde habitante, première transgresseure
@@ -101,7 +104,11 @@ Cette convergence est au cœur du projet ADAPA Academia.
 - [[LA SOURCE/La science secrète - André Lefebvre|La science secrète]] — analyse de l'Arbre de la connaissance
 - [[Le serpent - André Lefebvre|Le serpent - André Lefebvre]] — analyse du serpent dans l'Éden
 - [[TAMOANCHAN WIKI-NOTES|TAMOANCHAN]] — parallèle mésoaméricain (jardin + transgression + expulsion)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
 - [[PENGLAI WIKI-NOTES|PENGLAI]] — parallèle chinois (paradis inaccessible)
-- [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB|Mont Horeb/Sinaï]] — autre lieu de présence directe de YHWH
-- [[CHERUBINS|CHÉRUBINS]] — gardiens de l'arbre de vie après l'expulsion
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB|Mont Horeb/Sinaï]] — autre lieu de présence directe de YHWH
+- [[CHÉRUBINS WIKI-NOTES|CHÉRUBINS]] — gardiens de l'arbre de vie après l'expulsion
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -34,3 +34,4 @@ Troisième et dernier rang de la première triade selon Pseudo-Denys l'Aréopagi
 - [[LES DÉMONS ET LES ANGES/LES ANGES/ANGES Analyse|Anges — Analyse]] — §3, hiérarchie de Pseudo-Denys.
 - [[CHÉRUBINS WIKI-NOTES|Chérubins]] — associés aux trônes dans la vision d'Ézéchiel 1 et 10 (créatures vivantes et roues décrites ensemble).
 - [[DOMINATIONS WIKI-NOTES|Dominations]] — catégorie suivante dans la liste de Colossiens 1:16.
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|Les visions d'Ézéchiel]] — les roues (ophanim) d'Ézéchiel 1 et 10.

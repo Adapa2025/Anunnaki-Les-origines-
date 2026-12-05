@@ -1,0 +1,77 @@
+**FICHE ANALYSE — Protocole strict**
+
+**Sources mobilisées :**
+- Eden Saga (eden-saga.com), articles de Xavier Séguin — fiabilité estimée 60 à 70 %
+
+*Créée le 1er décembre 2026 par Claude (Sonnet 5.5) [Cowork] — validée par Marc (IN) — Wiki-Notes de référence : [[HYPERBOREE WIKI-NOTES]]*
+
+**Fiches liées :** [[ATLANTIDE WIKI-NOTES]] · [[NIBIRU WIKI-NOTES]] · [[TUATHA DE DANANN]] · [[LÉMURIE WIKI-NOTES]] · [[MU WIKI-NOTES]]
+
+---
+
+# HYPERBOREE — ANALYSE
+
+## ALTERNATIF
+
+### Eden Saga (Xavier Séguin) — fiabilité 60 à 70 %
+
+> [!warning] ⚠️ Fiabilité estimée : 60 à 70 % — À vérifier
+
+<span style="color: #E65100;">**Source:**</span> Eden Saga, eden-saga.com, articles de Xavier Séguin — fiabilité estimée 60 à 70 %
+
+#### Le nom et la localisation
+- Eden Saga explique que le mot Hyperborée, compris d'ordinaire comme « au-delà de Borée », signifie littéralement « au-dessus du pôle nord » ; l'auteur en conclut qu'il s'agirait d'une terre suspendue dans le ciel. ([« Les dieux venaient d’Hyperborée »](https://eden-saga.com/dieux-hyperboree.html), publié le 2023-03-31) ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- L'auteur attribue à Platon la formule <span style="color: #E65100;">« Les dieux venaient d’Hyperborée »</span> et la description d'Hyperborée comme <span style="color: #E65100;">« un temple dans le ciel »</span> ; la même formule ouvre la citation d'Alfred Weysen (L'île des Veilleurs, 1986) que l'article reproduit. ([« Les dieux venaient d’Hyperborée »](https://eden-saga.com/dieux-hyperboree.html), publié le 2023-03-31)
+- L'auteur écrit : <span style="color: #E65100;">« Hyperborée n’est pas une île, c’est une terre dans le ciel. »</span> ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- Eden Saga la décrit comme un vaisseau-mère en vol stationnaire à la verticale du pôle Nord, à 200 km d'altitude ([Après l’Atlantide, Hyperborée](https://eden-saga.com/vaisseau-mere-hyperboree.html), publié le 2023-07-09) ; l'article de 2025 la place aussi à 200 km au-dessus du pôle nord, tout en la disant ailleurs en orbite géostationnaire. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- ⚠️ Dans le cycle narratif « Mémoires du Centre Terre » (récit), le vaisseau-mère est dit en vol stationnaire sur une orbite distante de 100 km. ([Les Hommes Taupes](https://eden-saga.com/les-hommes-taupes.html), publié le 2018-12-24)
+- L'auteur écrit que de nombreuses traditions localisent ce continent des dieux au pôle Nord ; il cite la carte polaire de Mercator, qui montre quatre îles autour d'une montagne centrale (mont Meru ou Olympe), et juge impossible que de telles îles aient existé sous la banquise. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+
+#### Sources antiques et savantes rapportées par Eden Saga
+- L'auteur cite Pline l'Ancien (Histoire naturelle, IV, 11) : nation heureuse, grande vieillesse, soleil donnant, selon ce texte, une lumière de six mois, exempte de tout souffle nuisible, culte d'Apollon, prémices envoyées à Délos, mort volontaire par saut dans la mer à la satiété de la vie. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Eden Saga rapporte, d'après Fabre d'Olivet, que Pindare avouait déjà ignorer entièrement dans quelle région se trouvait le pays des Hyperboréens ; l'auteur y voit le signe que ce continent n'en était pas un, mais un vaisseau-mère posé sur la mer libre du pôle ou en vol stationnaire au-dessus. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- L'auteur rapporte, d'après Fabre d'Olivet, les localisations proposées par Eschyle (monts Riphées), Aristée de Proconnèse (nord-est de la Haute-Asie, Sibérie) et Hécatée d'Abdère (île Elixoïa, Nouvelle-Zemble), et l'avis de Diodore de Sicile, pour qui leur pays était le plus voisin de la lune ; l'auteur juge tous ces auteurs dignes de foi, l'île volante étant accessible par l'Europe du Nord comme par la Sibérie. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Eden Saga rappelle les étapes de la recherche savante telles que l'article les donne : Gesner (1759), Rohde (vers 1890, lien avec Abaris et Aristée), Meuli (lecture chamanique), puis Blavatsky dans La Doctrine secrète, dont l'auteur juge les révélations totalement erronées. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- L'auteur rapporte la thèse de René Guénon : de multiples « Atlantides » seraient des centres spirituels secondaires raccordés à un centre primordial polaire, hyperboréen. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Eden Saga rapporte que, d'après Fabre d'Olivet, Moïse parle des « Ghiboréens » au chapitre 6 de la Genèse ; l'auteur reproche à Fabre d'Olivet de confondre Boréens et Hyperboréens. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- L'auteur s'appuie sur Alfred Weysen (L'île des Veilleurs, 1986), pour qui l'île des Veilleurs, Aeria, s'identifie au temple volant d'Hyperborée (pterinos naos) cher à Platon ; il y voit une confirmation de l'île volante, Weysen situant pour sa part Hyperborée chez les Celtes. L'auteur écrit pourtant n'avoir aucun souvenir que Platon mentionne ce temple volant, regrette que Weysen ne cite pas ses sources et lance un appel aux lecteurs pour retrouver la référence. ([L’île volante](https://eden-saga.com/lile-volante.html), publié le 2023-04-25)
+- Eden Saga reprend les arguments de l'érudit indien Tilak (The Arctic Home in the Vedas, 1903), dont il juge la thèse d'une origine arctique de la civilisation védique discutable, pour soutenir la sienne ; il lit dans le « nord supérieur » des Védas la traduction exacte d'Hyperborée. ([Le paradis retrouvé](https://eden-saga.com/paradis-retrouve.html), publié le 2024-04-18)
+- L'auteur cite le journal de bord de Pythéas (330 AEC), d'après Ferdinand Lallemand (1955) : le navigateur veut partir du nord de la Bretagne vers le Trône du Soleil, en Hyperborée. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- Eden Saga cite à plusieurs reprises l'ethnologue Jean Malaurie ; à propos de son livre Les Derniers Rois de Thulé, l'auteur écrit que cette île disparue est Hyperborée, l'île des quatre maîtres. ([L’île des Quatre Maîtres](https://eden-saga.com/ile-quatre-maitres.html), publié le 2025-01-29)
+
+#### Hyperborée selon Eden Saga : le vaisseau-mère
+- Eden Saga présente Hyperborée comme un gigantesque vaisseau-mère d'un diamètre proche de celui de la Terre, capable d'accueillir dans ses soutes quatre vaisseaux-îles de 3 300 km, dont trois seulement se sont posés sur les océans (Atlantide, Mu, Pount ou Lémurie). ([Après l’Atlantide, Hyperborée](https://eden-saga.com/vaisseau-mere-hyperboree.html), publié le 2023-07-09)
+- Un autre article donne au globe de cristal d'Hyperborée la taille de la planète Vénus. ([L’île volante](https://eden-saga.com/lile-volante.html), publié le 2023-04-25)
+- ⚠️ L'article « Le Grand Soleil du nord » donne en revanche à ce nouveau soleil un diamètre de 3 333 km, celui que d'autres articles donnent aux vaisseaux-îles. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- Eden Saga dit que la quatrième île serait restée dans les soutes faute d'océan assez vaste ([Ils sont venus du ciel](https://eden-saga.com/theodicee-dieux-extraterrestres-jacobs-tolkien-pleiades.html), publié le 2025-08-10) ; un autre article, qui dit de même qu'elle n'a pas été utilisée, envisage sous forme de question qu'elle ait pu se poser dans l'océan Arctique, alors libre de glaces. ([Merkaba](https://eden-saga.com/merkaba.html), publié le 2022-02-19)
+- Eden Saga décrit la structure du vaisseau : quatre quartiers continents, les « quatre îles du nord » des Celtes, séparés par quatre fleuves et dominés par une montagne centrale. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24) ([L’île volante](https://eden-saga.com/lile-volante.html), publié le 2023-04-25)
+- L'auteur reprend la tradition irlandaise selon laquelle les Tuatha Dé Danann viennent de quatre îles du nord (Falias, Gorias, Findias, Murias) ; il y voit quatre collèges d'activité : prêtresses guérisseuses, géants guerriers, guildes marchandes, nains artisans. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- Eden Saga rapporte que la forme de l'arche serait reflétée par la croix celtique vue d'en haut et par le compas de marine à globe de verre. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+- L'auteur écrit que l'Arche solaire Hyperborée revient chaque fois qu'une grave menace pèse sur la planète qu'elle a aménagée. ([L’Arche Solaire](https://eden-saga.com/larche-solaire.html), publié le 2022-01-25)
+- Eden Saga situe l'origine du vaisseau dans la Grande Ourse, le système d'Alcor, et fait d'Ana la Déesse Mère venue de la Grande Ourse la reine du royaume d'Hyperborée. ([Après l’Atlantide, Hyperborée](https://eden-saga.com/vaisseau-mere-hyperboree.html), publié le 2023-07-09) ([L’île volante](https://eden-saga.com/lile-volante.html), publié le 2023-04-25)
+- L'auteur identifie la Merkaba à un astronef triplace des émissaires d'Hyperborée ou au vaisseau lui-même, et lit les quatre roues d'Ézéchiel comme les quatre îles circulaires. ([Merkaba](https://eden-saga.com/merkaba.html), publié le 2022-02-19)
+
+#### Les noms d'Hyperborée
+- Eden Saga dresse une liste de noms que l'auteur donne à Hyperborée : Eden et jardins d'Eden, Nibiru (planète vagabonde des Sumériens), Olympe, Gwenwed, Avalon (ou Atlantide), Yggdrasil, Asgaard, Walhalla, Tlalocan, mont Meru, mont Kailash, Uttara-Kuru, île des Veilleurs (Aeria), temple dans le ciel, arche solaire ou char du Soleil, paradis chrétien et paradis d'Allah. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24) ([L’Arche Solaire](https://eden-saga.com/larche-solaire.html), publié le 2022-01-25)
+- L'auteur écrit que le « Soleil » avec majuscule, titre des « Fils du Soleil », désigne le vaisseau-mère et non l'astre. ([Les Fils d’Hyperborée](https://eden-saga.com/fils-d-hyperboree.html), publié le 2020-06-20) ([L’île des Quatre Maîtres](https://eden-saga.com/ile-quatre-maitres.html), publié le 2025-01-29)
+- Eden Saga rapporte que le paradis de Shiva est Hyperborée, dont il aurait été le premier visiteur divin sur Terra. ([L’île des Quatre Maîtres](https://eden-saga.com/ile-quatre-maitres.html), publié le 2025-01-29)
+- L'auteur voit Indra et le Soleil Invaincu (Mithra) dans Hyperborée, à partir de textes védiques et du livre de Josué que cite l'article. ([Le paradis retrouvé](https://eden-saga.com/paradis-retrouve.html), publié le 2024-04-18)
+
+#### Habitants
+- Eden Saga écrit que les habitants d'Hyperborée sont décrits comme des êtres d'une grande longévité, et que tous les dieux ou demi-dieux de l'Antiquité (Apollon, Orphée, Rama, Gilgamesh, Enki, Zeus) sont, selon l'auteur, hyperboréens. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Reprochant à Fabre d'Olivet de confondre Boréens, ancêtres de la race blanche, et Hyperboréens, l'auteur écrit de ces derniers : <span style="color: #E65100;">« Ils appartiennent à une autre race. Ils mesurent plus de 4m et certains d’entre eux, bien davantage. Ils vivent 2000 ans. »</span> Il les tient pour les derniers représentants de la quatrième humanité, celle des géants. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Un autre article décrit Hyperborée comme une île volante <span style="color: #E65100;">« peuplée de surhommes noirs et divins »</span>, plus grands, plus forts et plus beaux que les humains. ([L’Arche Solaire](https://eden-saga.com/larche-solaire.html), publié le 2022-01-25)
+- « Souvenirs d'Hyperborée » est un récit autobiographique : le narrateur, né sur le vaisseau-mère en l'an 16 300 du règne de l'impératrice Anna, du clan du Loup, ami d'Aorn parti pour le Centre Terre, a choisi de vivre chez les géants. ([Souvenirs d’Hyperborée](https://eden-saga.com/iles-du-ciel.html), publié le 2023-05-19)
+- Eden Saga ajoute que les dieux d'Hyperborée employaient des humains pour la terraformation (champs, mines, constructions, canaux) et choisissaient les meilleurs artisans, comptables, éleveurs et surtout les plus jolies filles. ([Le Grand Soleil du nord](https://eden-saga.com/vaisseau-ile-hyperboree-audessus-polenord.html), publié le 2025-04-24)
+
+#### Chronologie
+- Eden Saga écrit qu'Hyperborée n'apparaît dans les textes légendaires qu'entre 4000 et 2000 AEC, alors que l'Atlantide disparaît vers 10 500 AEC (Platon) ; l'auteur explique l'écart par une maison-mère commune, Alcor, Hyperborée étant présente dès l'époque atlante sous un nom plus ancien. ([Après l’Atlantide, Hyperborée](https://eden-saga.com/vaisseau-mere-hyperboree.html), publié le 2023-07-09)
+- L'auteur écrit qu'à l'époque où le vaisseau s'est posé sur les mers polaires, dégagées par la chaleur de ses moteurs, la Terre était « ortho-axée » : le soleil y brillait jour et nuit toute l'année, d'où des récoltes continues ; Pline décrirait un climat vrai de son temps, non de cette époque. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+- Eden Saga formule, comme une hypothèse, un prélèvement brutal d'énergie-chaleur par l'engin à son arrivée au-dessus du pôle, d'où une chute des températures ([Le Grand Déluge](https://eden-saga.com/mythologie-hebraique-deluge-universel-prediluviens-cayce-tsunami-cataclysme-le-deluge.html), publié le 2009-01-03) ; l'auteur attribue aussi au départ d'Hyperborée, vers 2500 AEC, l'engloutissement de Dogger Bank et de l'Empire d'Occident. ([Une vague démesurée](https://eden-saga.com/deluge-comete-velikovsky-maree-planetaire-quatre-km-hauteur-la-vague.html), publié le 2012-02-16)
+- Dans l'article en forme de récit sur la chute de l'Atlantide, Zeus, dieu des dieux, commande le vaisseau-mère Hyperborée et le place, invisible, au-dessus de l'Atlantide. ([La chute de l’Atlantide](https://eden-saga.com/fin-atlantide.html), publié le 2023-05-10)
+
+❓ Eden Saga s'interroge : <span style="color: #E65100;">« Est-il possible que ce vaisseau-île se pose et s’en aille à son gré ? »</span> L'auteur ajoute que les aventures de l'amiral Byrd l'incitent à croire qu'il est revenu se poser au pôle à une époque plus proche. ([Omniprésente Hyperborée](https://eden-saga.com/ou-situer-hyperboree.html), publié le 2020-05-31)
+
+## À COMPLÉTER
+- Autres sources à verser dans cette Analyse (la fiche est ouverte).
+- Articles Eden Saga non lus ou lus partiellement : « Nibiru planète vagabonde », « La vérité sur Nibiru », « L'éternel printemps », « Les dieux venaient d'Hyperborée » (fin), et les récits de la série « Le règne d'Ana ».

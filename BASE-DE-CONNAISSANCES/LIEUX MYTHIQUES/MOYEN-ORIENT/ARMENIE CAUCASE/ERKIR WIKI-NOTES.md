@@ -81,6 +81,6 @@ Les **Aralez** (Արալեզ) — créatures célestes en forme de chien qui lè
 - [[ORPHAN LINKS/ARMENIE CAUCASE/ARALEZ|ARALEZ]] — créatures frontière entre monde des vivants et monde souterrain
 - [[ORPHAN LINKS/ARMENIE CAUCASE/ARA|ARA]] — héros arménien lié au cycle mort/résurrection (Ara le Beau / Aralez)
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|ARETZ MOT]] — parallèle structural : domaine souterrain de la mort, tradition sémitique voisine
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain mésopotamien, espace de profondeur chthonienne
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain mésopotamien, espace de profondeur chthonienne
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural : domaine des morts
-- [[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] — parallèle structural : abîme souterrain primordial
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] — parallèle structural : abîme souterrain primordial

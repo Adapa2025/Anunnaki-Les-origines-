@@ -69,7 +69,7 @@ La théologie politique swazi est explicite : **le roi n'est pas simplement le c
 *"Quand il n'y a pas de roi, il n'y a pas d'Incwala."* — règle fondamentale swazi.
 
 Le roi swazi est :
-- **Mvelamqandi** en puissance — "Celui qui est apparu en premier", force primordiale transcendante au-dessus de lui
+- **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SWAZI/MVELAMQANDI|Mvelamqandi]]** en puissance — "Celui qui est apparu en premier", force primordiale transcendante au-dessus de lui
 - Médiateur entre Mkhulumqandi (premier ancêtre, *mkhulu* = grand-père) et les vivants
 - Corps physique du renouveau de la nation et de la fertilité de la terre
 
@@ -142,4 +142,4 @@ Ce cycle est une **cosmogonie annuelle rejouée** — le monde est recréé chaq
 
 **Figures associées :**
 
-MVELAMQANDI · MKHULUMQANDI · BEMANTI · HILDA KUPER · LUSEKWANE · EMADLOTI (ancêtres swazi)
+MVELAMQANDI · MKHULUMQANDI · BEMANTI · HILDA KUPER · LUSEKWANE · [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/SWAZI/EMADLOTI|EMADLOTI]] (ancêtres swazi)

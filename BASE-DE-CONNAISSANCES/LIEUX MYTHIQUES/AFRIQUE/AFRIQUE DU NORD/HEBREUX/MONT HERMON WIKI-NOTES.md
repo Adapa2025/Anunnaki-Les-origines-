@@ -98,7 +98,7 @@ Cette présence cultuelle ancienne autour d'une divinité céleste masculine ren
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MONT HOREB SINAI WIKI-NOTES|MONT HOREB SINAÏ]] | Hébreu | Montagne comme lieu de contact entre Dieu et l'humanité — mais inversion : Sinaï = montée de Moïse vers Dieu / Hermon = descente des anges vers les humains |
-| [[LIEUX MYTHIQUES/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] | Grec | Résidence des dieux sur une montagne — les dieux grecs descendent aussi s'unir aux humains (Zeus, Poséidon) |
+| [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] | Grec | Résidence des dieux sur une montagne — les dieux grecs descendent aussi s'unir aux humains (Zeus, Poséidon) |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/KENYA/KIRINYAGA WIKI-NOTES|KIRINYAGA]] | Kikuyu | Montagne comme demeure divine de passage, lieu de manifestation des dieux |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/TANZANIE/OL DOINYO LENGAI WIKI-NOTES|OL DOINYO LENGAI]] | Maasai | Volcan actif comme lieu de présence divine — même verticalité sacrée |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'EDEN]] | Hébreu | Lieu de la première transgression — le Hermon est la deuxième transgression fondatrice de la tradition hébraïque |
@@ -124,4 +124,4 @@ Cette présence cultuelle ancienne autour d'une divinité céleste masculine ren
 
 **Figures associées :**
 
-[[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[BIBLE/HEBREUX, YAWHE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]
+[[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[BIBLE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]

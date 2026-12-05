@@ -1,4 +1,4 @@
-﻿# TECHNOLOGIES ANCIENNES — Synthèse
+# TECHNOLOGIES ANCIENNES — Synthèse
 
 **Nature :** Fichier OUVERT — synthèse évolutive, reçoit toutes les sources ADAPA
 **Créé le :** 3 mars 2026
@@ -9,8 +9,12 @@
 ## Liens rapides
 
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel
--[[DÉRIVES ANALYSE]]] — récupération artéfacts = dérive technologique
+- [[DÉRIVES ANALYSE]] — récupération artéfacts = dérive technologique
 - [[NIBIRU - Harmonyum Intégrale - Arnaud Meunier]] — source principale
+- [[TAPIS VOLANTS Analyse]] — dossier Les tapis volants
+- [[CHAR DE SALOMON Analyse]] — les engins de Salomon : chars, litière, trône, et l'engin aérien offert à la reine (Bible, légendes juives, Coran, Kebra Nagast, Jamshid)
+- [[MÉNÉLIK IER Analyse]] — les chariots portés par l'air qui emportent l'Arche, et les déplacements de l'armée de Ménélik (Kebra Nagast)
+- [[L'ARCHE D'ALLIANCE WIKI-NOTES]] — dossier L'arche d'alliance : l'Arche, ses textes, ses traditions et les lectures qui y voient une technologie
 
 ---
 

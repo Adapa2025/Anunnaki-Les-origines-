@@ -81,5 +81,5 @@ Dans la tradition yukaghire, l'**élan** (*choroi*) est une figure cosmologique 
 - [[LIEUX MYTHIQUES/LE GRAND NORD/SIBERIENS/TAMAG WIKI-NOTES|TAMAG]] — monde souterrain tengriste sibérien
 - [[LIEUX MYTHIQUES/LE GRAND NORD/SAMI/ROTAIMO WIKI-NOTES|ROTAIMO]] — monde des morts same, même structure nordique
 - [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/HYPERBOREE/HYPERBOREE WIKI-NOTES|HYPERBORÉE]] — continent nordique légendaire, même espace géographique
-- [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE NORD/ADLIVUN WIKI-NOTES|ADLIVUN]] — parallèle structural inuit : monde des morts arctique
+- [[LIEUX MYTHIQUES/LE GRAND NORD/INUIT/ADLIVUN WIKI-NOTES|ADLIVUN]] — parallèle structural inuit : monde des morts arctique
 - [[LIEUX MYTHIQUES/LE GRAND NORD/INUIT/QUDLIVUN WIKI-NOTES|QUDLIVUN]] — parallèle structural inuit : terres du Nord comme espace des morts

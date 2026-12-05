@@ -85,4 +85,8 @@ Après ces sept dépouillements, l'âme entre dans l'Ogdoade "dépouillée de l'
 - [[LIEUX MYTHIQUES/EUROPE/ESOTERISME OCCIDENTAL/DEVACHAN WIKI-NOTES|DEVACHAN]] — parallèle structural : sphères étagées, ascension post-mortem par dépouillements
 - [[LIEUX MYTHIQUES/EUROPE/ESOTERISME OCCIDENTAL/PLANS COSMIQUES THEOSOPHIQUES WIKI-NOTES|PLANS COSMIQUES THÉOSOPHIQUES]] — parallèle structural : plans étagés du plus dense au plus subtil
 - [[LIEUX MYTHIQUES/HEBREUX/SEPT CIEUX D'HENOCH WIKI-NOTES|SEPT CIEUX D'HÉNOCH]] — parallèle structural : ascension à travers sept cieux avec gardiens/archontes
-- [[LIEUX MYTHIQUES/EGYPTE/DUAT WIKI-NOTES|DUAT]] — substrat égyptien de la cosmologie hermétique alexandrine
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DUAT WIKI-NOTES|DUAT]] — substrat égyptien de la cosmologie hermétique alexandrine
+- [[ENNÉADE WIKI-NOTES|ENNÉADE ÉGYPTIENNE]] — la *pesedjet*, groupe de dieux, à distinguer de la neuvième sphère hermétique
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[HEQET WIKI-NOTES|Heqet]] — Heqet membre de l'Ogdoade, associée à Nehmetaway d'Hermopolis

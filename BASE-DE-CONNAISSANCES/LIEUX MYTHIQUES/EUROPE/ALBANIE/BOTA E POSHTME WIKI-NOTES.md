@@ -100,5 +100,5 @@ Dans la cosmologie albanaise, les forces de Bota e Sipërme et de Bota e Poshtme
 - [[ORPHAN LINKS/EUROPE/ALBANIE/SHTOJZOVETET|SHTOJZOVËTET]] — esprits féminins nocturnes interstitiels
 - [[LIEUX MYTHIQUES/EUROPE/SLAVES/NAV TRIPARTITION SLAVE WIKI-NOTES|NAV]] — parallèle structural voisin : tripartition cosmologique slave
 - [[LIEUX MYTHIQUES/EUROPE/BALTES/VELU MATE DAUSAS WIKI-NOTES|VELU MĀTE]] — parallèle structural : monde des morts comme espace de séjour sans jugement moral
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural voisin géographique : monde souterrain grec
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural voisin géographique : monde souterrain grec
 - [[LIEUX MYTHIQUES/EUROPE/BASQUES/DOMAINE DE MARI WIKI-NOTES|DOMAINE DE MARI]] — parallèle structural : isolat culturel européen préservant un substrat pré-indo-européen

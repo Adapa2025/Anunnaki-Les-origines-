@@ -213,7 +213,7 @@ Dans la **Kabbale** juive médiévale, Asmodée est associé à la *qliphah* de 
 
 ---
 
-## LIENS VAULT
+## 🔗 Connexions dans le vault
 
 - [[SATAN WIKI-NOTES]] — prince des ténèbres dans la tradition chrétienne
 - [[LUCIFER WIKI-NOTES]] — ange déchu, distinct d'Asmodée
@@ -230,7 +230,10 @@ Dans la **Kabbale** juive médiévale, Asmodée est associé à la *qliphah* de 
 - [[TEMPLE DE JERUSALEM WIKI-NOTES]] — temple que construisit Salomon avec l'aide d'Asmodée
 - [[HYKSOS WIKI-NOTES]] — peuple sémitique lié à l'histoire du trésor de Salomon
 - [[ODIN - Saga complète Harmonyum - Analyse]] — identifié à Asmodée dans les sources Harmonyum
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau qu'Ashmedai obtient de Salomon (Talmud, Gittin 68b)
 
 ---
 
 **Maintenu par Marc avec l'assistance de Claude — QUATRE EX SILICIUM**
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

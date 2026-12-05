@@ -10,11 +10,11 @@
 
 ## Avertissement de cadrage
 
-Girsu (site archéologique de Tello) ne dispose pas encore, dans la Base de Connaissances, d'une fiche Wiki-Notes de ville qui lui soit propre : elle est actuellement documentée comme composante du territoire de l'État de Lagaš au sein de [[LAGASH WIKI-NOTES]]. Cette fiche se limite donc au recensement des sanctuaires de Nanše attestés à Girsu — pas à une monographie complète du site, qui relèverait d'une future fiche de ville dédiée.
+Le site de Girsu (Tello) a sa fiche de ville : [[GIRSU WIKI-NOTES]]. Cette fiche-ci se limite au recensement des sanctuaires de Nanše attestés à Girsu.
 
 ## Définition
 
-Contrairement à Niĝin (Nina), où Nanše possède son sanctuaire matriciel, le Sirara (voir [[NIĜIN (TEMPLE DE NANŠE) WIKI-NOTES]]), sa présence cultuelle à **Girsu** — la capitale administrative et religieuse de l'État de Lagaš, distincte de la ville de Lagaš proprement dite — prend la forme de **chapelles secondaires** plutôt que d'un temple matriciel unique. Deux noms sont attestés :
+Contrairement à Niĝin (Nina), où Nanše possède son sanctuaire matriciel, le Sirara (voir [[NIĜIN (TEMPLE DE NANŠE) WIKI-NOTES]]), sa présence cultuelle à **Girsu** — l'une des trois villes principales de l'État de Lagaš, avec Lagaš (Al-Hiba) et Niĝin ; la question de sa capitale est débattue (voir [[GIRSU WIKI-NOTES]]) — prend la forme de **chapelles secondaires** plutôt que d'un temple matriciel unique. Deux noms sont attestés :
 
 - **Šeš-garra** — « la maison établie par le frère » (traduction littérale rapportée par la littérature secondaire ; l'identité du « frère » en question n'est pas précisée dans les sources consultées).
 - **É-agasulim** — « la salle de radiance/splendeur ».
@@ -37,9 +37,11 @@ Un troisième site est attesté par la littérature secondaire : **Gu'abba**, o�
 
 ## 🔗 Connexions dans le vault
 
-[[LAGASH WIKI-NOTES]] · [[NANŠE WIKI-NOTES]] · [[NIĜIN (TEMPLE DE NANŠE) WIKI-NOTES]] · [[ABGALS WIKI-NOTES]] · [[ABGALS Analyse]] · [[LES PRÊTRES-CARPES DE NANŠE WIKI-NOTES]]
+[[GIRSU WIKI-NOTES]] · [[LAGASH WIKI-NOTES]] · [[NANŠE WIKI-NOTES]] · [[NIĜIN (TEMPLE DE NANŠE) WIKI-NOTES]] · [[ABGALS WIKI-NOTES]] · [[ABGALS Analyse]] · [[LES PRÊTRES-CARPES DE NANŠE WIKI-NOTES]]
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *Fiche Wiki-Notes ADAPA — créée le 17 juillet 2026 par Claude (Claude Sonnet 5), sur demande de Marc (IN)*
 *Fiche fermée — ne pas modifier le corps*

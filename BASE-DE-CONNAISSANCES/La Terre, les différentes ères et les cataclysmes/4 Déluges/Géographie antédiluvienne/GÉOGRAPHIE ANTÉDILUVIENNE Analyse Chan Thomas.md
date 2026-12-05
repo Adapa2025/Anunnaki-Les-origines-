@@ -138,7 +138,7 @@ La tradition Rapanui dit que Hiva fut engloutie par **montée des eaux** (*kadat
 
 **Déluges :**
 
-[[La Terre, les différentes ères et les cataclysmes/4 Déluges/DÉLUGE - Analyse]] · [[La Terre, les différentes ères et les cataclysmes/4 Déluges/Le déluge versions et analyses/DÉLUGE WIKI-NOTES]] · [[La Terre, les différentes ères et les cataclysmes/4 Déluges/Géographie antédiluvienne/Le Déluge de Noah - Chan Thomas]]
+[[La Terre, les différentes ères et les cataclysmes/4 Déluges/DÉLUGE - Analyse]] · [[La Terre, les différentes ères et les cataclysmes/4 Déluges/Le déluge versions et analyses/DÉLUGE WIKI-NOTES]] · [[La Terre, les différentes ères et les cataclysmes/4 Déluges/Le déluge versions et analyses/Le Déluge de Noah - Chan Thomas|La Terre, les différentes ères et les cataclysmes/4 Déluges/Géographie antédiluvienne/Le Déluge de Noah - Chan Thomas]]
 
 **Civilisations disparues :**
 
@@ -146,11 +146,11 @@ La tradition Rapanui dit que Hiva fut engloutie par **montée des eaux** (*kadat
 
 **Hiva — Rapa Nui :**
 
-[[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|RAPA NUI — TE PITO O TE HENUA]] · [[ORPHAN LINKS/OCEANIE/RAPA NUI/HIVA|HIVA]]
+[[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|RAPA NUI — TE PITO O TE HENUA]] · [[LIEUX MYTHIQUES/OCEANIE/HIVA/HIVA WIKI-NOTES|HIVA]]
 
 **Auteurs :**
 
-[[GRAHAM HANCOCK WIKI-NOTES|GRAHAM HANCOCK]] · [[Chronologie des civilisations/Période Moderne/Personnages période moderne/CHAN THOMAS|CHAN THOMAS]]
+[[GRAHAM HANCOCK WIKI-NOTES|GRAHAM HANCOCK]] · [[Chronologie des civilisations/Période Moderne/Personnages période moderne/ECRIVAINS - CHERCHEURS/CHAN THOMAS/CHAN THOMAS WIKI-NOTES|CHAN THOMAS]]
 
 **Sites mentionnés :**
 

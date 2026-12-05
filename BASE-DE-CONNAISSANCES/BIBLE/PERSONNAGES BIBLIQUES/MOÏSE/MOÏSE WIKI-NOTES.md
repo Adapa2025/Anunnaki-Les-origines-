@@ -119,7 +119,7 @@ Deux prophètes approximativement contemporains (~1500-1200 av. J.-C.), dans deu
 
 ---
 
-## CONNEXIONS DANS LA BdC
+## 🔗 Connexions dans le vault
 
 ### Fiches existantes directement liées
 - [[AHURA MAZDA WIKI-NOTES|AHURA MAZDA WIKI-NOTES]] — parallèle divin YHWH/Ahura Mazda
@@ -129,11 +129,13 @@ Deux prophètes approximativement contemporains (~1500-1200 av. J.-C.), dans deu
 - [[BIBLE/PERSONNAGES BIBLIQUES/ABRAHAM/ABRAHAM WIKI-NOTES|ABRAHAM WIKI-NOTES]]
 - [[ZARATHOUSTRA WIKI-NOTES|ZARATHOUSTRA WIKI-NOTES]] — prophète contemporain
 - [[YHWH WIKI-NOTES|YHWH WIKI-NOTES]] · [[YHWH Analyse]] — dieu révélé à Moïse ; hypothèse kénite-madianite (Jéthro, prêtre de Madian). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES|LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]] — le récit des plaies, lectures juive, chrétienne et islamique *(lien ajouté le 15 novembre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[L'ARCHE D'ALLIANCE WIKI-NOTES|L'ARCHE D'ALLIANCE]] — le coffre des tables, fait sur l'ordre reçu au Sinaï
 
 ### Placeholders à créer
-- [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/SINAÏ|SINAÏ]] — lieu de la révélation
-- [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/EXODE|EXODE]] — événement fondateur
-- [[ORPHAN LINKS/MOYEN-ORIENT/HEBREUX/AKHENATON|AKHENATON]] — parallèle monothéiste égyptien
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/SINAÏ|SINAÏ]] — lieu de la révélation
+- [[EXODE WIKI-NOTES|EXODE]] — événement fondateur
+- [[AKHENATON WIKI-NOTES|AKHENATON]] — parallèle monothéiste égyptien
 
 ## SOURCES
 
@@ -148,3 +150,4 @@ Deux prophètes approximativement contemporains (~1500-1200 av. J.-C.), dans deu
 
 **Fiche créée :** 2026-06-07 [Claude Chat]
 **Statut :** Wiki-Note Étendue — encyclopédique, fermée
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

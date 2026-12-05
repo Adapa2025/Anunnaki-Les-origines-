@@ -103,8 +103,8 @@ Cette structure — cosmos blessé en attente de guérison finale — est fondat
 | Lieu | Tradition | Trait commun |
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] | Nordique | Espace de relégation — ni punition définitive ni liberté, attente cosmologique |
-| [[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] | Grec | Prison des Titans enchaînés — Cronos et les Titans dans le Tartare, Azazel dans Dudaël, même structure de relégation des forces vaincues |
-| [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] | Sumérien | Monde souterrain sombre où les morts attendent — proximité avec l'obscurité de Dudaël |
+| [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] | Grec | Prison des Titans enchaînés — Cronos et les Titans dans le Tartare, Azazel dans Dudaël, même structure de relégation des forces vaincues |
+| [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] | Sumérien | Monde souterrain sombre où les morts attendent — proximité avec l'obscurité de Dudaël |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] | Hébreu | Lieu obscur d'attente — mais Sheol est pour les morts, Dudaël pour l'ange déchu vivant |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/NIFLHEIM WIKI-NOTES|NIFLHEIM]] | Nordique | Monde de brume et d'obscurité, espace primordial négatif — même tonalité cosmologique |
 
@@ -126,7 +126,7 @@ Cette structure — cosmos blessé en attente de guérison finale — est fondat
 
 **Prisons cosmologiques parallèles :**
 
-[[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/NIFLHEIM WIKI-NOTES|NIFLHEIM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]]
+[[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/NIFLHEIM WIKI-NOTES|NIFLHEIM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]]
 
 **Fiche-mère :**
 
@@ -134,4 +134,4 @@ Cette structure — cosmos blessé en attente de guérison finale — est fondat
 
 **Figures associées :**
 
-[[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[BIBLE/HEBREUX, YAWHE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]
+[[ORPHAN LINKS/LIVRE D'HENOCH/AZAZEL|AZAZEL]] · [[ORPHAN LINKS/LIVRE D'HENOCH/SHEMHAZAI|SHEMHAZAÏ]] · [[ORPHAN LINKS/LIVRE D'HENOCH/GRIGORI|GRIGORI]] · [[BIBLE/LES NEPHILIM/NEPHILIM WIKI-NOTES|NÉPHILIM]]

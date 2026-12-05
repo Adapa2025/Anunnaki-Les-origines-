@@ -117,7 +117,7 @@ Le Tjukurpa ne s'enseigne pas par des textes écrits — il n'a jamais eu d'écr
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/KENYA/KIRINYAGA WIKI-NOTES|KIRINYAGA]] | Kikuyu | Lieu physique réel = présence divine permanente, pas seulement symbole |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] | Nordique | Axis mundi reliant tous les niveaux du cosmos — le paysage comme structure cosmique |
 | [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE NORD/TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] | Amérindien | La terre comme être vivant, non propriété — responsabilité de la maintenir |
-| [[LIEUX MYTHIQUES/INDE/AKASHA WIKI-NOTES|AKASHA]] | Hindou | Dimension subtile permanente qui sous-tend le monde physique visible |
+| [[LIEUX MYTHIQUES/EUROPE/ESOTERISME OCCIDENTAL/AKASHA WIKI-NOTES|AKASHA]] | Hindou | Dimension subtile permanente qui sous-tend le monde physique visible |
 
 **Spécificités absolues du Tjukurpa :**
 
@@ -154,4 +154,4 @@ Le Tjukurpa ne s'enseigne pas par des textes écrits — il n'a jamais eu d'écr
 
 **Figures et concepts associés :**
 
-[[ORPHAN LINKS/OCEANIE/AUSTRALIE/SERPENT ARC-EN-CIEL|SERPENT ARC-EN-CIEL]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/ALTJIRA|ALTJIRA]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/BAIAME|BAIAME]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/ULURU|ULURU]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/SONGLINES|SONGLINES]]
+[[ORPHAN LINKS/OCEANIE/AUSTRALIE/SERPENT ARC-EN-CIEL|SERPENT ARC-EN-CIEL]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/ALTJIRA|ALTJIRA]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/BAIAME|BAIAME]] · [[LIEUX MYTHIQUES/OCEANIE/AUSTRALIE/ULURU WIKI-NOTES|ULURU]] · [[ORPHAN LINKS/OCEANIE/AUSTRALIE/SONGLINES|SONGLINES]]

@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, afrique-du-sud, zulu, xhosa, eaux-primor
 
 ## 📍 Identification
 
-**Uthlanga** (isiZulu : *uthlanga* / *uhlanga* ; aussi *Uhlanga*) est le marécage primordial des roseaux de la cosmogonie zulu — le lieu d'avant la création, d'où émergent Unkulunkulu, le premier ancêtre/créateur, et l'ensemble de l'humanité et du bétail. C'est à la fois un espace géographique mythique, une entité cosmique, et une racine sémantique profonde de la culture nguni d'Afrique australe.
+**Uthlanga** (isiZulu : *uthlanga* / *uhlanga* ; aussi *Uhlanga*) est le marécage primordial des roseaux de la cosmogonie zulu — le lieu d'avant la création, d'où émergent [[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZULU/UNKULUNKULU|Unkulunkulu]], le premier ancêtre/créateur, et l'ensemble de l'humanité et du bétail. C'est à la fois un espace géographique mythique, une entité cosmique, et une racine sémantique profonde de la culture nguni d'Afrique australe.
 
 **Aire culturelle :** Zulu (province du KwaZulu-Natal, Afrique du Sud), Xhosa, Ndebele du Sud, Swati — l'ensemble du groupe linguistique nguni du sous-continent austral.
 
@@ -38,7 +38,7 @@ La racine *uhlanga* en isiZulu recouvre plusieurs champs de sens liés :
 
 ## 🌍 Position cosmologique
 
-Dans la cosmogonie zulu, avant toute chose, il y a l'obscurité absolue. En cette obscurité réside **Umvelinqangi** (*"Celui qui était avant toute chose"*, dieu du ciel et du tonnerre), entité transcendante sans forme définie, qui envoie vers la Terre une graine unique — la première vie compressée en un seul point.
+Dans la cosmogonie zulu, avant toute chose, il y a l'obscurité absolue. En cette obscurité réside **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZULU/UMVELINQANGI|Umvelinqangi]]** (*"Celui qui était avant toute chose"*, dieu du ciel et du tonnerre), entité transcendante sans forme définie, qui envoie vers la Terre une graine unique — la première vie compressée en un seul point.
 
 Cette graine germe dans le sol humide et devient un roseau. Ce roseau produit d'autres roseaux, qui couvrent un vaste marécage au nord : **Uthlanga**, "la source de toutes choses".
 
@@ -66,7 +66,7 @@ Dans ce marécage de roseaux :
 
 L'un des mythes centraux associés à Uthlanga est celui de l'**origine de la mort**, directement lié au départ de ses habitants hors du marécage primordial :
 
-Unkulunkulu envoie le **caméléon** (*Unwaba*) porter aux hommes le message : *"Allez, caméléon, et dites : que les hommes ne meurent pas !"* Mais le caméléon marche lentement, s'arrête en chemin pour manger des baies.
+Unkulunkulu envoie le **caméléon** (*[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZULU/UNWABA|Unwaba]]*) porter aux hommes le message : *"Allez, caméléon, et dites : que les hommes ne meurent pas !"* Mais le caméléon marche lentement, s'arrête en chemin pour manger des baies.
 
 Impatient, Unkulunkulu envoie un **lézard** avec un second message : *"La mort sera la fin, les hommes ne renaîtront pas."* Le lézard, rapide, arrive le premier. Les hommes reçoivent le message de mort avant le message de vie.
 
@@ -81,7 +81,7 @@ Le caméléon arrive trop tard — le message de vie ne peut plus être délivr�
 Uthlanga présente une dualité de genre documentée dans les sources ethnographiques :
 
 - **Version féminine** : Uthlanga comme *Déesse du Marais* — Umvelinqangi tombe amoureux de la beauté du marécage aux roseaux multicolores et l'épouse. Uthlanga est alors matrice, ventre du monde, principe maternel.
-- **Version masculine** : Uthlanga comme père cosmique — père d'Unsondo (dans la variante Amabakca rapportée par Callaway, 1870 : *"Qui a envoyé le caméléon ? — Unsondo. — Qui est Unsondo ? — Celui qui est sorti en premier lors de la rupture de toutes choses. — Et qu'est-ce qu'Uthlanga ? — Celui qui a engendré Unsondo."*)
+- **Version masculine** : Uthlanga comme père cosmique — père d'[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/ZULU/UNSONDO|Unsondo]] (dans la variante Amabakca rapportée par Callaway, 1870 : *"Qui a envoyé le caméléon ? — Unsondo. — Qui est Unsondo ? — Celui qui est sorti en premier lors de la rupture de toutes choses. — Et qu'est-ce qu'Uthlanga ? — Celui qui a engendré Unsondo."*)
 - **Version neutre/lieu** : Uthlanga comme espace géographique mythique — le marécage au nord, source de toute émergence, sans genre assigné.
 
 Cette ambiguïté est caractéristique des sources primordiales dans les mythologies africaines australe — le lieu et la source sont souvent la même entité, sans que la distinction genrée soit tranchée.
@@ -123,7 +123,7 @@ Uthlanga s'inscrit dans l'ensemble interculturel des lieux/matrices primordiales
 |------|-----------|--------------|
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES\|DSIVOA]] | Shona/Zimbabwe | Eaux primordiales, cycle de Mwuetsi — même structure régionale |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES\|NUN]] | Égyptien | Océan primordial antérieur à toute forme |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien/Anunnaki | Océan d'eau douce souterrain, matrice des dieux |
+| [[APSÛ WIKI-NOTES\|APSU]] · [[ABZU WIKI-NOTES\|ABZÛ]] | Sumérien/Anunnaki | Océan d'eau douce souterrain, matrice des dieux |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES\|TEHOM]] | Hébreu | Abîme aquatique antérieur à la création (Genèse 1:2) |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/HVERGELMIR WIKI-NOTES\|HVERGELMIR]] | Nordique | Source primordiale de tous les fleuves dans le marécage de Niflheim |
 
@@ -135,8 +135,12 @@ Uthlanga s'inscrit dans l'ensemble interculturel des lieux/matrices primordiales
 
 **Lieux mythiques parallèles :**
 
-[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES|DSIVOA]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HVERGELMIR WIKI-NOTES|HVERGELMIR]]
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/ZIMBABWE/DSIVOA WIKI-NOTES|DSIVOA]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[APSÛ WIKI-NOTES|APSU]] · [[ABZU WIKI-NOTES|ABZÛ]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HVERGELMIR WIKI-NOTES|HVERGELMIR]]
 
 **Figures associées :**
 
 UNKULUNKULU · UMVELINQANGI · UNWABA (caméléon) · UNSONDO
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

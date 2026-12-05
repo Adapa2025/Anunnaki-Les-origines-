@@ -101,7 +101,7 @@ La déesse sumérienne [[NISABA WIKI-NOTES|NISABA]] est la patronne de l'écritu
 
 ### Mésopotamie : Tiamat vaincue par Marduk
 
-Dans l'*Énuma Eliš* (épopée babylonienne de la création, ~1 200 av. J.-C. dans sa forme écrite, mais reflétant des traditions antérieures), [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — la déesse-mère primordiale, l'océan salé cosmogonique — est vaincue et démembrée par [[MARDUK WIKI-NOTES|MARDUK]]. De son corps est créé le ciel et la terre. Ce mythe fonctionne symboliquement comme récit fondateur du basculement : la création du monde implique la mise à mort de la puissance féminine primordiale par le dieu masculin guerrier.
+Dans l'*Énuma Eliš* (épopée babylonienne de la création, ~1 200 av. J.-C. dans sa forme écrite, mais reflétant des traditions antérieures), [[TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — la déesse-mère primordiale, l'océan salé cosmogonique — est vaincue et démembrée par [[MARDUK WIKI-NOTES|MARDUK]]. De son corps est créé le ciel et la terre. Ce mythe fonctionne symboliquement comme récit fondateur du basculement : la création du monde implique la mise à mort de la puissance féminine primordiale par le dieu masculin guerrier.
 
 ### Grèce : Zeus héritier du modèle
 
@@ -175,7 +175,7 @@ Les textes fondateurs des trois grandes religions monothéistes — Torah, Nouve
 
 ### Placeholders liés (fiches à construire)
 
-- [[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — déesse-mère primordiale vaincue par Marduk dans l'Énuma Eliš
+- [[TIAMAT - WIKI-NOTES|TIAMAT WIKI-NOTES]] — déesse-mère primordiale vaincue par Marduk dans l'Énuma Eliš
 - [[ASHÉRA WIKI-NOTES|ASHÉRA WIKI-NOTES]] — parèdre féminin de YHWH effacée par la réforme deutéronomiste
 - [[ORPHAN LINKS/GRECE/CYBELE|CYBÈLE]] — Grande Mère anatolienne, survivance du culte prépatriarcal dans le monde hellénistique et romain
 
@@ -183,3 +183,7 @@ Les textes fondateurs des trois grandes religions monothéistes — Torah, Nouve
 
 **Fiche créée :** 8 juin 2026 [Claude Chat]
 **Statut :** Wiki-Notes Étendue — encyclopédique, fermée
+
+## 🔗 Connexions dans le vault
+
+- [[LE PATRIARCAT Analyse]] — fiche Analyse (sources attribuées, dont Eden Saga)

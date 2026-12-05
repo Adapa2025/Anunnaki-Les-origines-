@@ -80,7 +80,7 @@ Mais après le Ragnarök, un monde nouveau émerge — et certains dieux surviva
 | Grecque | [[OLYMPE WIKI-NOTES\|OLYMPE]] | Demeure des dieux, sommet inaccessible aux mortels |
 | Inca | [[HANAN PACHA WIKI-NOTES\|Hanan Pacha]] | Monde d'en-haut, dieux et ancêtres glorieux |
 | Mésopotamienne | [[MONTAGNE COSMIQUE\|Montagne cosmique]] | Résidence divine, axe vertical ciel/terre |
-| Hébraïque | [[ORPHAN LINKS LIEUX MYTHIQUES/HOREB\|Mont Horeb/Sinaï]] | Montagne de présence divine |
+| Hébraïque | [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/HOREB\|Mont Horeb/Sinaï]] | Montagne de présence divine |
 
 ---
 

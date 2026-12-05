@@ -3,7 +3,7 @@
 <span style="color: #E65100;">**Nature :** Fiche ANALYSE — fichier ÉVOLUTIF</span>
 **Créé le :** 19 mars 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
-**Fiches liées :** `LES SYMBOLES/Le X/LE X - Analyse.md` | [[NIBIRU - Analyse Harmonyum]] | [[DAJJAL WIKI-NOTES]]
+**Fiches liées :** `LES SYMBOLES/Le X/LE X - Analyse.md` | [[NIBIRU (ALTERNATIF) Analyse]] | [[DAJJAL WIKI-NOTES]]
 **Fiche croisée Trump :** `Chronologie des civilisations/Période Moderne/Personnages/TRUMP/TRUMP - Analyse.md`
 
 ---
@@ -124,4 +124,4 @@ Tous deux tombent en arrière à la fin en disant "WAKE UP" — ensemble, simult
 
 ---
 
-**🔗 Liens vault BDC :** [[MADONNA WIKI-NOTES]] | [[MET GALA 2026 Analyse]] | `LES SYMBOLES/Le X/LE X - Analyse.md` | [[NIBIRU - Analyse Harmonyum]] | [[INCARNATIONS - Le feu d'artifice et les Jeux Olympiques - Analyse]] | `Personnages/TRUMP/TRUMP - Analyse.md`
+**🔗 Liens vault BDC :** [[MADONNA WIKI-NOTES]] | [[MET GALA 2026 Analyse]] | `LES SYMBOLES/Le X/LE X - Analyse.md` | [[NIBIRU (ALTERNATIF) Analyse]] | [[INCARNATIONS - Le feu d'artifice et les Jeux Olympiques - Analyse]] | `Personnages/TRUMP/TRUMP - Analyse.md`

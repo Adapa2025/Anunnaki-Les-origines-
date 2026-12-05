@@ -42,7 +42,7 @@ Le cosmos est tripartite : ciel (dieux jeunes), terre (humains), monde souterrai
 
 ## 👴 Les Anciens Dieux — Les Vaincus du Monde Souterrain
 
-Les scribes hittites utilisent le terme **Anunnaki** pour désigner les anciennes divinités chassées et recluses dans le monde souterrain. Dans les traditions hourrites, ils sont appelés **"Anciens Dieux antiques"** ou **"dieux de la Terre"**. Ils sont **toujours au nombre de huit** dans les textes hittites-hourrites.
+Les scribes hittites utilisent le terme **Anunnaki** pour désigner les anciennes divinités chassées et recluses dans le monde souterrain. Dans les traditions hourrites, ils sont appelés **"Anciens Dieux antiques"** ou **"dieux de la Terre"**. Leur nombre **varie d'un texte à l'autre**, et les textes hourro-hittites n'en fixent pas de liste unique. Les sept les mieux attestés sont Nara, Namšara, Minki, Ammunki, Ammizzadu, Tuḫuši et Alalu ; à l'époque impériale, le groupe est porté à douze par l'ajout d'Anu, Antu, Apantu, Enlil et Ninlil. Le rituel cité ci-dessous en nomme huit.
 
 Noms dans un rituel hittite :
 - **Aduntarri** — le devin
@@ -72,13 +72,21 @@ Structure exacte : disparition → stérilité universelle → recherche → ret
 
 ---
 
-## 🌍 Connexions dans le vault
+## 🔗 Connexions dans le vault
 
 [[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|ARETZ/MOT — Canaan]] · [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR — Mésopotamie]]
 
 [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|HADÈS]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]]
 
-[[LES ORIGINES/Les Anunnakis/LES GRANDS DIEUX/ERESHKIGAL|ERESHKIGAL]] (même archétype que Lelwani)
+[[ERESHKIGAL WIKI-NOTES|ERESHKIGAL]] (même archétype que Lelwani)
+
+[[ALALU WIKI-NOTES|ALALU]] (premier roi du ciel du *Chant de Kumarbi*, compté parmi les anciens dieux) · [[KUMARBI WIKI-NOTES|KUMARBI]] (le père des dieux hourrites, héros du cycle qui porte son nom)
 
 **Placeholders :**
-[[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/LELWANI|LELWANI]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/TELEPINU|TÉLIPINU]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/ILLUYANKA|ILLUYANKA]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/TARHUN|TARHUN]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/TESHUB|TESHUB (Hourrite)]]
+[[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/LELWANI|LELWANI]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/TELEPINU|TÉLIPINU]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/ILLUYANKA|ILLUYANKA]] · [[ORPHAN LINKS/MOYEN-ORIENT/ANATOLIE/TARHUN|TARHUN]] · [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ORPHAN LINKS/TESHUB|TESHUB (Hourrite)]]
+
+---
+
+*Correction du 18 novembre 2026, à la demande de Marc : le nombre des anciens dieux, donné jusque-là comme toujours égal à huit. Sources : Alfonso Archi, « The Names of the Primeval Gods », *Orientalia* 59 (1990) ; Gernot Wilhelm, *Reallexikon der Assyriologie* 14 (2014).*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

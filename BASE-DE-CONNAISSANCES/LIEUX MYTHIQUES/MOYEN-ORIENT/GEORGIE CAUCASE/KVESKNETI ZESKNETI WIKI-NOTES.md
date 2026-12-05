@@ -77,6 +77,6 @@ Dans les versions géorgiennes, les héros descendent dans Kveskneti pour récup
 - [[ORPHAN LINKS/GEORGIE CAUCASE/GATSI|GATSI]] — divinité secondaire de Zeskneti
 - [[ORPHAN LINKS/GEORGIE CAUCASE/DALI|DALI]] — déesse de la chasse, liée aux sommets et aux espaces intermédiaires
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/ARMENIE CAUCASE/ERKIR WIKI-NOTES|ERKIR]] — parallèle structural : cosmologie arménienne voisine
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente initiatique d'un héros
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente initiatique d'un héros
 - [[LIEUX MYTHIQUES/EUROPE/FINNO-OUGRIENS/TUONELA WIKI-NOTES|TUONELA]] — parallèle structural : descente d'un héros vivant dans le monde des morts
 - [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|YOMI]] — parallèle structural : monde souterrain, séparation définitive

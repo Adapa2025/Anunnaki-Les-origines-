@@ -1,7 +1,7 @@
 # La science secrète - André Lefebvre - L'Apsû/Abzû
 
 **Source** : André Lefebvre, *La science secrète* (Tome I de *Les hommes d'avant le déluge*)  
-**Thématique** : [[L'Apsû]], [[Cosmogonie]], [[Enuma Elish]], [[Mythologie grecque]]
+**Thématique** : [[APSÛ WIKI-NOTES|L'Apsû]], [[Cosmogonie]], [[Enuma Elish]], [[Mythologie grecque]]
 
 ---
 
@@ -27,7 +27,7 @@ L'Apsû représente :
 2. Les aquifères souterrains
 3. Le nuage de poussière primordial (selon Lefebvre)
 4. La source de toutes les eaux douces : lacs, sources, rivières, puits
-5. La demeure du dieu [[Enki]]/[[Ea]]
+5. La demeure du dieu [[ENKI WIKI-NOTES|Enki]]/[[ENKI WIKI-NOTES|Ea]]
 
 ---
 
@@ -47,7 +47,7 @@ L'Apsû représente :
 - Époux de **Tiamat**/**Gaïa** (principe féminin)
 - Géniteurs des divinités/planètes suivantes
 
-**Lien thématique** : [[Tiamat]], [[Ouranos]], [[Gaïa]], [[Titans]]
+**Lien thématique** : [[TIAMAT - WIKI-NOTES|Tiamat]], [[Ouranos]], [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES|Gaïa]], [[Titans]]
 
 ---
 
@@ -70,7 +70,7 @@ L'Apsû représente :
 2. Pouvoir sexuel masculin → Grèce
 3. Les deux = manifestations du principe de domination
 
-**Lien thématique** : [[Kingu]], [[Melammu]], [[Cronos]], [[Patriarcat]]
+**Lien thématique** : [[KINGU WIKI-NOTES|Kingu]], [[LES ORIGINES/Le MELAMMU, brillance divine/MELAMMU WIKI-NOTES|Melammu]], [[KRONOS WIKI-NOTES|Cronos]], [[Patriarcat]]
 
 ---
 
@@ -182,15 +182,15 @@ L'Apsû est central dans la théorie de Lefebvre car :
 ## Liens et références
 
 ### Liens internes
-- [[L'Apsû]] (note principale)
-- [[Tiamat]]
+- [[APSÛ WIKI-NOTES|L'Apsû]] (note principale) · [[ABZU WIKI-NOTES|L'Abzu]]
+- [[TIAMAT - WIKI-NOTES|Tiamat]]
 - [[Enuma Elish]]
 - [[André Lefebvre - Biographie]]
 - [[Adapa Le mystère sumérien - André Lefebvre]]
 - [[L'énigme égyptienne - André Lefebvre]]
-- [[Kingu]]
-- [[Mummu]]
-- [[Ea - Enki]]
+- [[KINGU WIKI-NOTES|Kingu]]
+- [[MUMMU WIKI-NOTES|Mummu]]
+- [[ENKI WIKI-NOTES|Ea - Enki]]
 
 ### Références externes
 - Lefebvre, André, *La science secrète*, Tome I des *Hommes d'avant le déluge*

@@ -4,7 +4,7 @@
 **Créé le :** 20 mars 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 **Sources croisées :**
-- [[NIBIRU - Analyse Harmonyum]] (H ~60% / AM ~70%)
+- [[NIBIRU (ALTERNATIF) Analyse]] (H ~60% / AM ~70%)
 - [[CAL - Communautés Altruistes Locales - Analyse]] (H ~60%)
 - [[SURVIVALISME WIKI-NOTES]] (connaissances générales)
 - [[VOL WEST WIKI-NOTES]] / [[PIERO SAN GIORGIO WIKI-NOTES]]
@@ -27,7 +27,7 @@ Le survivalisme (San Giorgio, Vol West) et le cadre cosmologique ADAPA (Harmonyu
 
 ## 2. LES CATACLYSMES NIBIRU — COUCHE PHYSIQUE
 
-*(Sources : H ~60% / AM ~70% — voir [[NIBIRU - Analyse Harmonyum]] pour détail complet)*
+*(Sources : H ~60% / AM ~70% — voir [[NIBIRU (ALTERNATIF) Analyse]] pour détail complet)*
 
 ### Précurseurs actuels (phase d'approche)
 
@@ -148,7 +148,7 @@ La question posée par la conférence n'est pas "faut-il se préparer ?" mais "c
 - [[SURVIVALISME WIKI-NOTES]]
 - [[VOL WEST WIKI-NOTES]]
 - [[PIERO SAN GIORGIO WIKI-NOTES]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[CAL - Communautés Altruistes Locales - Analyse]]
 - [[AFTERTIME - Monde d'après - Analyse]]
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]]

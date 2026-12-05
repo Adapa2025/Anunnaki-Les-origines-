@@ -119,7 +119,7 @@ L'**arbre Saas** est l'arbre de vie du monde terrestre diurne dans l'étoile sé
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/SOTHO TSWANA/LEHONO LA MODIMO WIKI-NOTES|LEHONO LA MODIMO]] | Sotho/Tswana | Dieu transcendant (Modimo) + ancêtres (Badimo) intermédiaires — même structure à deux niveaux d'accès au divin |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/WALAABU WIKI-NOTES|WALAABU]] | Oromo | Ayyaana intermédiaires entre Waaqa et les humains — même fonction d'intercession que les Pangool |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] | Nordique | Demeure des morts ordinaires — espace post-mortem ni récompense ni punition, transit avant autre chose |
-| [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] | Grec | Plaines des Asphodèles — séjour neutre des âmes ordinaires ; Jaaniiw = équivalent des Champs Élysées mais transitoire |
+| [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] | Grec | Plaines des Asphodèles — séjour neutre des âmes ordinaires ; Jaaniiw = équivalent des Champs Élysées mais transitoire |
 | [[LIEUX MYTHIQUES/INDE/NARAKA WIKI-NOTES|NARAKA]] | Hindou | Cycle de réincarnation (*samsara*) — espace de purification transitoire avant retour à la vie |
 
 **Spécificités de Jaaniiw :**

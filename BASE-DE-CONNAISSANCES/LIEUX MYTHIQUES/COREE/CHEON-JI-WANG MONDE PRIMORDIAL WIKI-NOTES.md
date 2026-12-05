@@ -74,6 +74,10 @@ Cette **explication de l'imperfection du monde par la tromperie originelle** est
 - [[ORPHAN LINKS/COREE/DAEBYEOL|DAEBYEOL]] — fils jumeau, gouvernant de Jeoseung
 - [[ORPHAN LINKS/COREE/SOBYEOL|SOBYEOL]] — fils jumeau tricheur, gouvernant d'Iseung
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — parallèle structural : chaos primordial avant séparation ciel/terre
-- [[LIEUX MYTHIQUES/EGYPTE/NUN WIKI-NOTES|NUN]] — parallèle structural : eaux primordiales indifférenciées avant création
-- [[LIEUX MYTHIQUES/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle structural : béance précédant toute différenciation
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/APSU ABZÛ WIKI-NOTES|APSÛ/ABZÛ]] — parallèle structural : eaux primordiales avant séparation
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] — parallèle structural : eaux primordiales indifférenciées avant création
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle structural : béance précédant toute différenciation
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|ABZÛ]] — parallèle structural : eaux primordiales avant séparation
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

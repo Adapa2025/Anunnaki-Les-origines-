@@ -19,7 +19,7 @@ tags: cowork, lieux-mythiques, afrique, afrique-centrale, kongo, bantu, frontier
 
 **Kalunga** (Kikongo : *kalûnga* — "seuil entre les mondes", "frontière sacrée") est le concept cosmologique central de la tradition Kongo-Bantu d'Afrique centrale — la **ligne-frontière aquatique** qui sépare le monde des vivants (*Ku Nseke*) du monde des ancêtres (*Ku Mpemba*), et simultanément la **force vitale primordiale** qui a engendré l'univers.
 
-Kalunga est à la fois un **lieu cosmique** (la ligne horizontale au cœur du cosmogramme Kongo), une **entité divine** (nom de Nzambi Mpungu chez les Chokwe et le Royaume de Ndongo), et un **principe ontologique** (l'océan, la vastitude, la force de changement perpétuel).
+Kalunga est à la fois un **lieu cosmique** (la ligne horizontale au cœur du cosmogramme Kongo), une **entité divine** (nom de [[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/KONGO/NZAMBI MPUNGU|Nzambi Mpungu]] chez les Chokwe et le Royaume de Ndongo), et un **principe ontologique** (l'océan, la vastitude, la force de changement perpétuel).
 
 **Aire culturelle :** Peuple Bakongo (République Démocratique du Congo, République du Congo, Angola), Mbundu (Angola), Chokwe, Luba, Loango — l'ensemble du complexe culturel bantu d'Afrique centrale et occidentale. Influence diasporique massive : Candomblé Bantu (Brésil), Palo Monte (Cuba), Kumina (Jamaïque).
 
@@ -76,11 +76,11 @@ Le soleil tourne autour de ce cosmogramme — sa trajectoire *est* la vie d'un �
 
 ## 💀 Ku Mpemba — Le monde des ancêtres
 
-*Ku Mpemba* est le monde situé sous Kalunga — le domaine des ancêtres (*bakulu*) :
+*Ku Mpemba* est le monde situé sous Kalunga — le domaine des ancêtres (*[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/KONGO/BAKULU|bakulu]]*) :
 
 - Non pas un enfer ni un paradis — une **continuation** de l'existence sous forme spirituelle
 - Les ancêtres y maintiennent une vie active, conscience et personnalité intactes
-- Ils peuvent intervenir dans Ku Nseke via les rêves, les rituels, les esprits *simbi*
+- Ils peuvent intervenir dans Ku Nseke via les rêves, les rituels, les esprits *[[ORPHAN LINKS/AFRIQUE/AFRIQUE CENTRALE/KONGO/SIMBI|simbi]]*
 - *Mpemba* = blanc en Kikongo — couleur des ancêtres, de l'argile blanche (*mpemba*) utilisée dans les rituels
 
 **Les Simbi** — esprits aquatiques et forestiers qui habitent à la fois les eaux de Ku Nseke et les profondeurs de Ku Mpemba. Intermédiaires naturels entre les deux mondes. Associés aux sources, rivières, et espaces liminaux. Dans la diaspora, les Simbi deviennent des *lwa* dans le vodou haïtien.

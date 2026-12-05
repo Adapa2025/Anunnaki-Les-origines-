@@ -89,7 +89,7 @@ Recrudescence documentée depuis 2016 — attaques dans les synagogues (Pittsbur
 - [[JACQUES ATTALI WIKI-NOTES|Jacques Attali]] — figure mondialiste, connexions transatlantiques
 - [[ORPHAN LINKS/AIPAC|AIPAC]] — lobby pro-israélien, à documenter
 - [[ORPHAN LINKS/HOLLYWOOD|Hollywood]] — fondateurs des grands studios, à documenter
-- [[TRUMP Analyse|Trump]] — liens complexes avec la communauté juive américaine (Jared Kushner, soutien évangélique/sioniste)
+- [[Chronologie des civilisations/Période Moderne/Personnages période moderne/ROIS, DIRIGEANTS ET POLITIQUES/DIRIGEANTS ET POLITIQUES/TRUMP/TRUMP - Analyse|Trump]] — liens complexes avec la communauté juive américaine (Jared Kushner, soutien évangélique/sioniste)
 
 ---
 

@@ -3,7 +3,7 @@
 **Par :** Claude Chat — QUATRE EX SILICIUM
 **Validé par :** Marc (IN)
 **Source :** Données d'entraînement Claude (jusqu'à août 2025)
-**Lien index :** [[ORPHAN LINKS/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
+**Lien index :** [[SPIRITUALITÉ et produits dérivés/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
 tags: claude-chat
 
 ---
@@ -112,6 +112,7 @@ Les grandes religions institutionnelles ont souvent combattu la gnose comme subv
 - [[SABBATÉISME WIKI-NOTES|SABBATÉISME]]
 - [[HASSIDISME WIKI-NOTES|HASSIDISME]] — mystique juive
 - [[BLAVATSKY WIKI-NOTES|BLAVATSKY]] — synthèse gnostique moderne
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]] — texte source de la mystique de la merkavah
 
 **Figures et récits**
 - [[JESUS WIKI-NOTES|JÉSUS]] — révélateur gnostique dans certains textes de Nag Hammadi
@@ -123,9 +124,15 @@ Les grandes religions institutionnelles ont souvent combattu la gnose comme subv
 - [[ANDROGYNIE WIKI-NOTES|ANDROGYNIE]] — état originel que la gnose restaure
 - [[LUCIFER WIKI-NOTES|LUCIFER]] — porteur de lumière, figure réhabilitée dans certaines gnoses
 - [[ENKI WIKI-NOTES|ENKI]] — parallèle mésopotamien du dieu de la connaissance
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — émanations kabbalistiques, rapprochées des éons gnostiques
 
 **Liens orphelins — fiches à créer**
 - [[ORPHAN LINKS/SOUFISME|SOUFISME]]
-- [[ORPHAN LINKS/NÉOPLATONISME|NÉOPLATONISME]]
+- [[LA SOURCE/ORPHAN LINKS LA SOURCE/NEOPLATONISME|NÉOPLATONISME]]
 - [[PLOTIN|PLOTIN]]
 - [[ORPHAN LINKS/NAG HAMMADI|NAG HAMMADI]]
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
+- [[LOGOS WIKI-NOTES|LOGOS]]
+

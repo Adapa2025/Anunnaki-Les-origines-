@@ -78,7 +78,7 @@ Patala n'est pas l'enfer — c'est un monde souterrain de richesse et de beauté
 | Nordique | [[NIFLHEIM WIKI-NOTES\|NIFLHEIM]] | Monde primordial souterrain |
 | Japonaise | *Ryūgū-jō* (futur lieu) | Palais sous-marin du Dragon, richesse, gemmes |
 | Haïda | [[MONDE DU SAUMON WIKI-NOTES\|Monde du Saumon]] | Monde sous-marin riche, êtres serpentins/aquatiques |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Monde souterrain aquatique des dieux, richesse |
+| Mésopotamienne | [[ABZU WIKI-NOTES\|Apsû/Abzû]] | Monde souterrain aquatique des dieux, richesse |
 
 ---
 
@@ -88,7 +88,7 @@ Patala n'est pas l'enfer — c'est un monde souterrain de richesse et de beauté
 - [[MONT MERU WIKI-NOTES|MONT MERU]] — pôle supérieur, Patala est le pôle inférieur
 - [[OCEAN DE LAIT WIKI-NOTES|OCÉAN DE LAIT]] — Vasuki (roi de Patala) est la corde du barattage
 - [[NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (monde souterrain)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (monde souterrain aquatique)
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (monde souterrain aquatique)
 - [[MONDE DU SAUMON WIKI-NOTES|MONDE DU SAUMON]] — parallèle (monde sous-marin riche et lumineux)
 - [[ORPHAN LINKS/INDE/NAGAS|NAGAS]] — habitants de Patala
 - [[ORPHAN LINKS/INDE/SHESHA ANANTA|SHESHA/ANANTA]] — serpent cosmique dont le corps entoure Patala

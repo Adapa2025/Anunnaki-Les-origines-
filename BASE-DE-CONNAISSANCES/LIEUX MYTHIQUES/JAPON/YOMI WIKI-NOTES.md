@@ -25,7 +25,7 @@ tags: lieux-mythiques, japon, monde-des-morts, shinto
 
 Yomi est le monde d'en bas dans la structure verticale du cosmos japonais, en opposition à [[TAKAMAGAHARA WIKI-NOTES|Takamagahara]] (le monde d'en haut) et au monde terrestre (*Ashihara no Nakatsukuni*).
 
-Contrairement à [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|Helheim]] nordique ou au [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|Royaume d'Hadès]] grec, Yomi n'est pas organisé en régions distinctes selon le mérite ou le jugement des morts. C'est un espace uniforme de souillure et d'obscurité où tous les morts séjournent indistinctement — ni récompense ni châtiment différencié dans les sources primaires.
+Contrairement à [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|Helheim]] nordique ou au [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|Royaume d'Hadès]] grec, Yomi n'est pas organisé en régions distinctes selon le mérite ou le jugement des morts. C'est un espace uniforme de souillure et d'obscurité où tous les morts séjournent indistinctement — ni récompense ni châtiment différencié dans les sources primaires.
 
 Yomi communique avec le monde des vivants par une entrée physique — une cavité dans la montagne (*Yomotsu Hirasaka*, 黄泉比良坂, la "pente plate de Yomi") — qui sera scellée par [[ORPHAN LINKS/JAPON/IZANAGI|Izanagi]] avec un rocher après sa fuite.
 
@@ -90,9 +90,9 @@ Voir : [[LIEUX MYTHIQUES/CHINE/HUANGQUAN WIKI-NOTES|HUANGQUAN]] — monde souter
 - [[ORPHAN LINKS/JAPON/IZANAMI|IZANAMI]] — souveraine de Yomi après sa mort, figure de la souillure
 - [[ORPHAN LINKS/JAPON/SHIKOME|SHIKOME]] — vieilles femmes de Yomi lancées à la poursuite d'Izanagi
 - [[ORPHAN LINKS/JAPON/KAGUTSUCHI|KAGUTSUCHI]] — dieu du feu dont la naissance cause la mort d'Izanami
-- [[ORPHAN LINKS/JAPON/NE-NO-KUNI|NE-NO-KUNI]] — domaine souterrain de Susanoo, distinct de Yomi mais voisin structurellement
+- [[LIEUX MYTHIQUES/JAPON/NE-NO-KUNI WIKI-NOTES|NE-NO-KUNI]] — domaine souterrain de Susanoo, distinct de Yomi mais voisin structurellement
 - [[LIEUX MYTHIQUES/CHINE/HUANGQUAN WIKI-NOTES|HUANGQUAN]] — graphie identique, monde des morts chinois
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : monde souterrain des morts
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente d'une divinité (Inanna/Izanagi)
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine indifférencié des morts
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : monde souterrain des morts
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain, descente d'une divinité (Inanna/Izanagi)
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural : domaine indifférencié des morts
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural : monde des morts nordique

@@ -92,9 +92,9 @@ Les thèses de Sitchin sont **unanimement rejetées** par les assyriologues, les
 - Il invente des significations inexistantes pour faire coïncider les textes avec sa thèse
 
 **Exemple majeur — le cylindre VA 243 (Vorderasiatisches Museum, Berlin) :**
-Sitchin interprète ce sceau comme une représentation du système solaire avec 12 planètes. Or, selon les assyriologues :
-- Les points représentent des **étoiles décoratives** (symboles de divinité standard)
-- La scène montre un dignitaire devant un dieu assis — scène administrative courante
+Sitchin interprète ce sceau comme une représentation du système solaire avec 12 planètes.
+- **Description du musée** (Vorderasiatisches Museum, Berlin, inv. VA 00243, notice d'Anja Fügert, https://smb.museum-digital.de/object/141860) : un dieu sur un trône, en robe à volants, tient une charrue dans la main droite levée ; un dieu introducteur conduit par la main un fidèle qui porte un agneau ; entre eux, dans le haut de l'image, le symbole astral
+- **Le symbole astral, deux lectures :** « une étoile entourée de points » pour le catalogue du musée ; « probablement onze planètes (dont la lune) tournant autour du soleil » pour la légende de l'agence photographique bpk / Art Resource
 - Aucun autre document mésopotamien ne représente le système solaire
 
 **Sur la traduction de "Nibiru" :**
@@ -134,8 +134,9 @@ Lieder reprend le cadre sitchinien (Nibiru, 3 600 ans, Anunnaki) mais l'enrichit
 
 ---
 
-## Connexions ADAPA
+## 🔗 Connexions dans le vault
 
+- [[ANUNNAKI OPERA ROCK - Analyse]] : opéra rock brésilien tiré de ses livres
 - [[NIBIRU WIKI-NOTES]] — Sitchin est la source fondatrice de la thèse Nibiru/12e planète moderne
 - [[ANUNNAKI WIKI-NOTES]] — Sitchin est l'auteur ayant popularisé la lecture des Anunnakis comme ET
 - [[NANCY LIEDER WIKI-NOTES]] — Lieder reprend et développe le cadre sitchinien via ZetaTalk
@@ -147,6 +148,11 @@ Lieder reprend le cadre sitchinien (Nibiru, 3 600 ans, Anunnaki) mais l'enrichit
 - [[MARDUK WIKI-NOTES]] — Marduk = Nibiru dans certaines lectures sitchiniennes
 - [[NIBIRU - Harmonyum Intégrale - Arnaud Meunier]] — AM et H s'appuient sur Sitchin comme cadre de référence
 - [[YHWH Analyse]] — la thèse de *Divine Encounters* (1995) sur YHWH, Dieu des Anunnaki et non l'un d'eux, discutée par Lucas M. Kern (2023). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[ALALU WIKI-NOTES]] — Alalu, roi de Nibiru et beau-père d'Enki dans *The Lost Book of Enki* (2002)
+- [[TIMELINES Analyse]] — le tableau de conversion en calendrier nippurien de *The End of Days* (2007), transcrit dans `TIMELINES/`. *(Lien ajouté le 26 novembre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[ZECHARIA SITCHIN Analyse]] — le parcours de Sitchin et la critique de son œuvre selon Anton et Hanael Parks (Nuréa TV, 2023), recoupés avec la notice de *Contemporary Authors*. *(Lien ajouté le 27 novembre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[MICHAEL HEISER WIKI-NOTES]] — son principal contradicteur, auteur de sitchiniswrong.com
+- [[ARÈS (DIEUX PLANÈTES) Analyse|ARÈS]] · [[APHRODITE (DIEUX PLANÈTES) Analyse|APHRODITE]]
 
 ---
 
@@ -154,3 +160,6 @@ Lieder reprend le cadre sitchinien (Nibiru, 3 600 ans, Anunnaki) mais l'enrichit
 *Créée le 15 mars 2026 — QUATRE EX SILICIUM*
 *Fiche fermée — ne pas modifier le corps*
 *Correction du 9 octobre 2026, à la demande de Marc : lieu de conservation du sceau VA 243 (Berlin, et non le British Museum).*
+*Correction du 27 novembre 2026, à la demande de Marc : description du sceau VA 243 d'après la notice du Vorderasiatisches Museum.*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

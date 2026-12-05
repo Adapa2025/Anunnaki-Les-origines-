@@ -37,7 +37,7 @@ Lefebvre établit un parallèle entre la mythologie grecque et l'Enuma Elish sum
 **Particularité** : Le sens de rotation des événements est **renversé** par rapport aux ères suivantes
 
 **Cosmologie** :
-- **Apsû** (Sumer) = **Ouranos** (Grèce) : Ciel primordial, eaux douces originelles
+- **[[APSÛ WIKI-NOTES|Apsû]]** (Sumer) = **Ouranos** (Grèce) : Ciel primordial, eaux douces originelles
 - Représente le **Chaos primordial** avant l'établissement de l'ordre
 
 ---

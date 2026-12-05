@@ -60,3 +60,6 @@ Les **Jeux Olympiques** (*Ὀλύμπια*) sont le festival panhellénique le p
 **Fondation des jeux et figures liées :**
 
 [[ORPHAN LINKS/EUROPE/GRECE/HÉRACLÈS|HÉRACLÈS]] · [[ORPHAN LINKS/EUROPE/GRECE/COURÈTES|COURÈTES]] · [[ORPHAN LINKS/EUROPE/GRECE/NIKÉ|NIKÉ]]
+- [[KRONOS WIKI-NOTES|Cronos]] — Cronion et sacrifice des Basilai (Pausanias VI, 20, 1)
+- [[HESTIA WIKI-NOTES|Hestia]] — foyer du prytanée, cendres de l'autel de Zeus (Pausanias V, 15, 9)
+- [[RHÉA WIKI-NOTES|Rhéa]] · [[THÉMIS WIKI-NOTES|Thémis]]

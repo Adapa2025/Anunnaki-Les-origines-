@@ -1,4 +1,4 @@
-﻿# ADAM WIKIPEDIA
+﻿# ADAM
 
 <span style="color:#E65100">**Source:**</span> Genèse 1-5, sources bibliques, traditions juives, chrétiennes, musulmanes, exégèse, sources anatomiques et sources mésopotamiennes/égyptiennes
 
@@ -67,9 +67,9 @@ Le nom "Adam" ou ses variantes (Adamu, Adapa, Atum, etc.) apparaît dans plusieu
 
 **Contexte :** Semi-nomadisme pastoral avant la fondation de la cité-État d'Assur. Bien que non confirmé archéologiquement, son nom atteste de l'ancienneté du terme "Adam" dans les langues sémitiques, plusieurs siècles avant la rédaction de la Genèse.
 
-### B.[[APKALLU WIKI-NOTES|Adapa]]] - Premier homme sumérien/akkadien
+### B. [[APKALLU WIKI-NOTES|Adapa]] - Premier homme sumérien/akkadien
 
-*[[APKALLU WIKI-NOTES|Adapa]]]** (aussi appelé **Adamu** dans certains textes) est, dans la mythologie sumérienne et akkadienne, le **premier homme créé par le dieu Enki/Ea**.
+**[[APKALLU WIKI-NOTES|Adapa]]** (aussi appelé **Adamu** dans certains textes) est, dans la mythologie sumérienne et akkadienne, le **premier homme créé par le dieu Enki/Ea**.
 
 **Récit mythologique :**
 - Créé à **Eridu** (ville sumérienne entre le Tigre et l'Euphrate)
@@ -141,7 +141,7 @@ Cette hypothèse reste **très controversée** et non acceptée par la recherche
 
 <span style="color:#E65100">« In the story of the great flood, Manu combines the characteristics of the Hebrew Bible figures of Noah, who preserved life from extinction in a great flood, and Adam, the first man. » — *Encyclopaedia Britannica*, article « Manu », consulté le 21 juillet 2026.</span>
 
-Contrairement aux rapprochements Adapa/Alulim listés ci-dessus (B et C), qui sont des hypothèses de chercheurs ou des correspondances relevées par le vault, celui-ci est énoncé directement par la source elle-même : Britannica qualifie Manu, figure indienne protagoniste du déluge (voir [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/MANU/MANU WIKI-NOTES|MANU WIKI-NOTES]]), de figure combinant les traits de Noé **et** d'Adam — l'article ouvre même sa notice en désignant Manu comme « the first man » de la mythologie indienne, avant l'épisode du déluge. Aucune filiation philologique ou historique n'est proposée par la source : seule une similitude fonctionnelle est énoncée.
+Contrairement aux rapprochements Adapa/Alulim listés ci-dessus (B et C), qui sont des hypothèses de chercheurs ou des correspondances relevées par le vault, celui-ci est énoncé directement par la source elle-même : Britannica qualifie Manu, figure indienne protagoniste du déluge (voir [[MANU WIKI-NOTES|MANU WIKI-NOTES]]), de figure combinant les traits de Noé **et** d'Adam — l'article ouvre même sa notice en désignant Manu comme « the first man » de la mythologie indienne, avant l'épisode du déluge. Aucune filiation philologique ou historique n'est proposée par la source : seule une similitude fonctionnelle est énoncée.
 
 ### G. Autres variantes et occurrences
 
@@ -235,3 +235,14 @@ Certains exégètes contemporains (comme Cristina Simonelli) privilégient la tr
 - Eridu (ville sumérienne)
 - Liste Royale Sumérienne
 - Textes des Pyramides
+
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Adam Kadmon, l'homme primordial séfirotique
+- [[LA SOURCE/ORPHAN LINKS LA SOURCE/ADAM KADMON|ADAM KADMON]]
+- [[SCEAU DE SALOMON Analyse|Sceau de Salomon — Analyse]] — chez al-Kisāʾī, le sceau de Salomon avait d'abord appartenu à Adam.
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[ATOUM WIKI-NOTES|Atoum]] — dieu créateur d'Héliopolis, père de Shou et de Tefnout, tête de l'Ennéade
+- [[FILS DE L'HOMME WIKI-NOTES]] : « fils d'Adam » (ben ʾādām) et le « dernier Adam » (1 Co 15)
+

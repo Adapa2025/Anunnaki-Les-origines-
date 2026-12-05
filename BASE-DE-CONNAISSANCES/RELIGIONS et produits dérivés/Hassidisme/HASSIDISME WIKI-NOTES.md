@@ -99,3 +99,6 @@ Le hassidisme s'organise en dynasties transmises de rebbe en rebbe, souvent de p
 - [[MENACHEM MENDEL SCHNEERSON WIKI-NOTES]] — dernier rebbe Loubavitch
 - [[JUDAÏSME WIKI-NOTES]] — contexte religieux d'origine
 - [[SABBATÉISME WIKI-NOTES]] — contexte de crise messianique précédant la naissance du hassidisme
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Hokhmah, Binah, Daat (Habad)
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -58,7 +58,7 @@ Ces trois objets distinguent l'organisation comme une société d'étude libre, 
 
 **1909-1911 — "Découverte" de Krishnamurti.** Charles Webster Leadbeater, théosophe britannique, identifie en 1909 sur la plage d'Adyar le jeune Jiddu Krishnamurti (alors 14 ans), fils d'un employé de la Société, comme futur véhicule terrestre du nouveau Christ ("Maitreya" / "Instructeur du monde"). Annie Besant l'adopte légalement. En janvier 1911, Besant fonde l'Ordre de l'Étoile d'Orient (Order of the Star in the East) pour préparer la venue du nouvel Instructeur.
 
-**1912-1913 — Rupture avec la section allemande.** Rudolf Steiner, chef de la section allemande depuis 1902, refuse l'identification de Krishnamurti au Christ. La section allemande est exclue ; Steiner fonde la Société Anthroposophique en février 1913 (voir [[ORPHAN LINKS/ANTHROPOSOPHIE|Anthroposophie]]).
+**1912-1913 — Rupture avec la section allemande.** Rudolf Steiner, chef de la section allemande depuis 1902, refuse l'identification de Krishnamurti au Christ. La section allemande est exclue ; Steiner fonde la Société Anthroposophique en février 1913 (voir [[SPIRITUALITÉ et produits dérivés/Anthroposophie/ANTHROPOSOPHIE WIKI-NOTES|Anthroposophie]]).
 
 **3 août 1929, Ommen (Pays-Bas)** — Krishnamurti dissout publiquement l'Ordre de l'Étoile, déclarant : "La vérité est un pays sans chemins, et l'on ne peut y accéder par aucun chemin, par aucune religion, par aucune secte". Il quitte la Société Théosophique et poursuit une carrière indépendante de conférencier philosophique jusqu'à sa mort en 1986. C'est un coup dur considérable pour la branche Adyar.
 
@@ -124,7 +124,7 @@ L'exposé complet relève d'études spécialisées ; on retient ici les axes str
 
 **Sur le Nouvel Âge (New Age)** — Le mouvement New Age des années 1970-1990 procède très largement, sur le plan doctrinal, du fonds théosophique reformulé, principalement via Alice Bailey (1880-1949, théosophe ayant rompu avec Adyar en 1920 pour fonder l'Arcane School et publier une nouvelle vague de transmissions attribuées au "Maître Tibétain" Djwhal Khul). Le vocabulaire "Ère du Verseau", "Ascension", "Hiérarchie", "Maîtres ascensionnés", "Plan", est tributaire des reformulations baileyennes.
 
-**Sur l'anthroposophie de Rudolf Steiner** — Voir [[ORPHAN LINKS/ANTHROPOSOPHIE|Anthroposophie]] et [[RUDOLF STEINER WIKI-NOTES|Rudolf Steiner]]. Steiner reprend de la théosophie la structure septénaire des plans et des principes humains, la réincarnation, le karma, l'évolution cosmique en cycles ; mais il y substitue une christologie cosmique, une orientation occidentale et chrétienne explicite, et une revendication de méthode "scientifique" propre.
+**Sur l'anthroposophie de Rudolf Steiner** — Voir [[SPIRITUALITÉ et produits dérivés/Anthroposophie/ANTHROPOSOPHIE WIKI-NOTES|Anthroposophie]] et [[RUDOLF STEINER WIKI-NOTES|Rudolf Steiner]]. Steiner reprend de la théosophie la structure septénaire des plans et des principes humains, la réincarnation, le karma, l'évolution cosmique en cycles ; mais il y substitue une christologie cosmique, une orientation occidentale et chrétienne explicite, et une revendication de méthode "scientifique" propre.
 
 **Sur Krishnamurti** — Bien que séparé de la Société en 1929, l'enseignement de Krishnamurti porte la marque négative de sa formation théosophique : refus de toute organisation, de tout intermédiaire, de toute autorité spirituelle. Krishnamurti reste néanmoins, jusqu'à sa mort en 1986, une figure majeure de la spiritualité contemporaine, lue indépendamment de la théosophie.
 
@@ -154,12 +154,17 @@ L'exposé complet relève d'études spécialisées ; on retient ici les axes str
 
 ## 🔗 Connexions dans le vault
 
+- [[AKASHA WIKI-NOTES|AKASHA]] — annales akashiques ; usage par Eden Saga dans [[ANNALES AKASHIQUES Analyse]]
 - [[BLAVATSKY WIKI-NOTES|Helena Blavatsky]] — fondatrice principale et auteure des textes-piliers de la doctrine.
 - [[RUDOLF STEINER WIKI-NOTES|Rudolf Steiner]] — directeur de la section allemande 1902-1913, fondateur de l'anthroposophie après rupture.
 - [[ANTHROPOSOPHIE WIKI-NOTES|Anthroposophie]] — mouvement issu de la scission de 1912-1913, fiche dédiée (créée 22 mai 2026).
 - [[ÉSOTÉRISME WIKI-NOTES|Ésotérisme]] — catégorie englobante de la littérature académique (Antoine Faivre, Wouter Hanegraaff), dont la théosophie blavatskyenne est l'une des matrices principales pour le XXᵉ siècle.
 - [[GNOSE WIKI-NOTES|Gnose]] / [[GNOSTICISME WIKI-NOTES|Gnosticisme]] — la théosophie blavatskyenne est régulièrement analysée dans la littérature universitaire comme "néo-gnose" moderne (Hans Jonas, *La Religion gnostique*, 1958 ; études d'Antoine Faivre).
+- [[HORUS Analyse|HORUS Analyse]] — la lignée Massey-Blavatsky-Kuhn et le rapprochement Horus-Christ
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
 
 ---
 
 *Fiche Wiki-Note Étendue. Données d'entraînement Claude jusqu'à janvier 2026, complétées par recherche web ciblée le 22 mai 2026 sur : Société Théosophique Adyar (sources : ts-adyar.org, theosophical.org, theosophy.world, theosophical-society.org.uk, casualwalker.com), Société Théosophique Pasadena et Grace F. Knoche (Wikipédia EN), état contemporain et 150ᵉ Convention internationale (convention.ts-adyar.org).*
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

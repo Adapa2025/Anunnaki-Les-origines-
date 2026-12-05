@@ -1,4 +1,4 @@
-# WIKIPEDIA
+# DURMAH
 
 ---
 
@@ -220,8 +220,15 @@ Le concept de décrets cosmiques mésopotamiens a influencé :
 
 **ME** (sumérien) : "Décrets divins" concernant la civilisation
 
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[ABZU WIKI-NOTES|ABZU]] — le domaine d'Enki, gardien des ME
+
 ---
 
 **Fichier créé :** 26 décembre 2024  
-**Type :** Fiche encyclopédique Wikipedia  
+**Type :** Fiche encyclopédique Wiki-Notes  
 **Sources :** Contexte Enuma Elish (Lefebvre) + recherches web sur concepts apparentés + connaissances de base Claude

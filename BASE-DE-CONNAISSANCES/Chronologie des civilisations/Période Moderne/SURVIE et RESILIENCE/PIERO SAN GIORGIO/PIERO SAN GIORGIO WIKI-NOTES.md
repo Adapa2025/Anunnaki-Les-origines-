@@ -96,4 +96,4 @@ Les thèses de San Giorgio sur l'effondrement systémique convergent partielleme
 - [[VOL WEST WIKI-NOTES]]
 - [[SURVIVALISME WIKI-NOTES]]
 - [[NWO WIKI-NOTES]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]

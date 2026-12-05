@@ -166,11 +166,12 @@ Réponse implicite du document : ni l'un ni l'autre au sens classique. Les réci
 - [[JUIFS modernes/]] — note qasars/sabbatéistes
 - [[LANGUE/]] — hébreu, akkadien, sumérien
 - [[PERSONNAGES BIBLIQUES/]] — Abraham, Moïse, Noé, Seth
+- [[MAURO BIGLINO Analyse|MAURO BIGLINO]] — fiche Analyse de l'auteur de *La Bible n'est pas un livre sacré*
 
 **Vault roman :**  
-→ Connexion avec [[Enki]] (ADAPA Les Origines) — Serpent = Enki confirmé  
+→ Connexion avec [[ENKI WIKI-NOTES|Enki]] (ADAPA Les Origines) — Serpent = Enki confirmé  
 → Connexion avec [[Ningishzidda]] — caducée, génétique  
-→ Connexion avec [[Adapa]] (personnage) — origine confirmée par textes sumériens
+→ Connexion avec [[LES ORIGINES/LES ANUNNAKI/ADAPA, Apkkalu, Abgals/ADAPA/ADAPA WIKI-NOTES|Adapa]] (personnage) — origine confirmée par textes sumériens
 
 ---
 

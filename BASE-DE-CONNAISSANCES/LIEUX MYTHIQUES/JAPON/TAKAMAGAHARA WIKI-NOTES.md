@@ -61,11 +61,11 @@ Takamagahara est donc le point d'origine de la mission créatrice, pas le lieu d
 
 ## ☀️ Amaterasu et la gouvernance céleste
 
-Après la création des îles et la mort d'Izanami dans [[ORPHAN LINKS/JAPON/YOMI|Yomi]], Izanagi se purifie et engendre par le rituel de purification (*misogi*) trois divinités majeures :
+Après la création des îles et la mort d'Izanami dans [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|Yomi]], Izanagi se purifie et engendre par le rituel de purification (*misogi*) trois divinités majeures :
 
 - **Amaterasu** (天照大御神) — "Grande Divinité Illuminant le Ciel" : gouvernante de Takamagahara, divinité solaire
 - **Tsukuyomi** (月読命) — "Lecteur de la Lune" : gouvernant de la nuit
-- **Susanoo** (須佐之男命) — "Homme Impétueux" : gouvernant des mers, puis banni dans [[ORPHAN LINKS/JAPON/NE-NO-KUNI|Ne-no-Kuni]]
+- **Susanoo** (須佐之男命) — "Homme Impétueux" : gouvernant des mers, puis banni dans [[LIEUX MYTHIQUES/JAPON/NE-NO-KUNI WIKI-NOTES|Ne-no-Kuni]]
 
 Amaterasu est la divinité principale de Takamagahara. C'est depuis ce domaine qu'elle envoie son petit-fils [[ORPHAN LINKS/JAPON/NINIGI|Ninigi]] sur la terre pour gouverner les îles japonaises — transmission du mandat divin qui fonde la légitimité impériale japonaise (*tennō*).
 
@@ -75,7 +75,7 @@ Amaterasu est la divinité principale de Takamagahara. C'est depuis ce domaine q
 
 Le *Ame-no-Ukihashi* (天浮橋, "Pont Flottant du Ciel") est la structure qui connecte Takamagahara au monde d'en bas. Il n'est pas un accès permanent ni symétrique : c'est l'axe par lequel les kami descendent pour agir dans le monde terrestre, pas un chemin ascendant pour les humains.
 
-Cette structure est fonctionnellement comparable à d'autres axes cosmiques : [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|Yggdrasil]] (arbre-axe nordique reliant les neuf mondes), le [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|Mont Meru]] hindou (axe cosmique entre cieux et terre), ou la [[LIEUX MYTHIQUES/MESOPOTAMIE/APSU ABZÛ WIKI-NOTES|tour ziggourate]] mésopotamienne comme point de contact entre monde divin et monde humain.
+Cette structure est fonctionnellement comparable à d'autres axes cosmiques : [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|Yggdrasil]] (arbre-axe nordique reliant les neuf mondes), le [[LIEUX MYTHIQUES/INDE/MONT MERU WIKI-NOTES|Mont Meru]] hindou (axe cosmique entre cieux et terre), ou la tour ziggourate mésopotamienne comme point de contact entre monde divin et monde humain.
 
 ---
 
@@ -97,10 +97,14 @@ Cette structure est fonctionnellement comparable à d'autres axes cosmiques : [[
 - [[ORPHAN LINKS/JAPON/SUSANOO|SUSANOO]] — banni de Takamagahara vers Ne-no-Kuni
 - [[ORPHAN LINKS/JAPON/AMENOMINAKANUSHI|AMENOMINAKANUSHI]] — première divinité, "Seigneur du Centre", se retire après émergence
 - [[ORPHAN LINKS/JAPON/NINIGI|NINIGI]] — envoyé depuis Takamagahara pour gouverner la terre
-- [[ORPHAN LINKS/JAPON/YOMI|YOMI]] — monde des morts, opposé structural de Takamagahara
-- [[ORPHAN LINKS/JAPON/NE-NO-KUNI|NE-NO-KUNI]] — domaine souterrain de Susanoo
+- [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|YOMI]] — monde des morts, opposé structural de Takamagahara
+- [[LIEUX MYTHIQUES/JAPON/NE-NO-KUNI WIKI-NOTES|NE-NO-KUNI]] — domaine souterrain de Susanoo
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES|YGGDRASIL]] — parallèle structural : axe cosmique reliant plans supérieur/inférieur
 - [[LIEUX MYTHIQUES/INDE/SVARGA WIKI-NOTES|SVARGA]] — parallèle structural : domaine céleste des dieux hindous
-- [[LIEUX MYTHIQUES/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] — parallèle structural : résidence des dieux suprêmes
-- [[LIEUX MYTHIQUES/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : domaine céleste d'origine divine
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]] — parallèle structural : résidence des dieux suprêmes
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : domaine céleste d'origine divine
 - [[LA SOURCE/LA SOURCE WIKI-NOTES|LA SOURCE]] — Amenominakanushi : première divinité qui se retire sans agir — structure à noter
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

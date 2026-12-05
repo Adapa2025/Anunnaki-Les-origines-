@@ -84,7 +84,7 @@ Apis = intermédiaire entre le monde terrestre et le divin. Sa mort et renaissan
 
 ### Hathor — la vache/taurelle divine
 
-**Hathor** (voir [[HATHOR WIKI-NOTES]]) est la déesse-vache par excellence, mais son consort **Montou** ou **Rê** prend parfois forme de taureau. Le couple vache/taureau divin incarne la dualité fertile du cosmos égyptien.
+**Hathor** (voir[[HATHOR WIKI-NOTES|HATHOR WIKI-NOTES]]]) est la déesse-vache par excellence, mais son consort **Montou** ou **Rê** prend parfois forme de taureau. Le couple vache/taureau divin incarne la dualité fertile du cosmos égyptien.
 
 ### Le taureau dans la cosmologie d'Osiris
 
@@ -305,5 +305,26 @@ La session Harmonyum 08/09/2023 ("Préparation Nibiru") mentionne la **taurocton
 ## Liens internes
 
 - [[NIBIRU WIKI-NOTES]]
-- [[HATHOR WIKI-NOTES]]
+-[[HATHOR WIKI-NOTES|HATHOR WIKI-NOTES]]]
 - [[SVASTIKA WIKI-NOTES]]
+
+## 🔗 Connexions dans le vault
+
+- [[AMON WIKI-NOTES|Amon]] — dieu de Thèbes, roi des dieux
+- [[APIS WIKI-NOTES|Apis]] — taureau sacré de Memphis
+- [[ATON WIKI-NOTES|Aton]] — disque solaire, dieu d'Akhenaton
+- [[ATOUM WIKI-NOTES|Atoum]] — dieu créateur d'Héliopolis, père de Shou et de Tefnout, tête de l'Ennéade
+- [[BANEBDJEDET WIKI-NOTES|Banebdjedet]] — Budge compare le bélier de Mendès au taureau Apis
+- [[GEB WIKI-NOTES|Geb]] — dieu de la terre, époux de Nout, père d'Osiris, d'Isis, de Seth et de Nephtys
+- [[HAPI WIKI-NOTES|Hapi]] — Hâpi-Apis, taureau Apis appelé « bœuf Hapi » ; dieu de la crue
+- [[ISIS WIKI-NOTES|Isis]] — déesse sœur-épouse d'Osiris, mère d'Horus
+- [[NEPHTYS WIKI-NOTES|Nephtys]] — déesse sœur d'Isis, pleureuse d'Osiris
+- [[RÂ WIKI-NOTES|Râ]] — dieu-soleil d'Héliopolis, créateur et roi des dieux
+- [[SETH WIKI-NOTES|Seth]] — dieu du désordre, frère et meurtrier d'Osiris
+- [[SHOU WIKI-NOTES|Shou]] — dieu de l'air et du souffle de vie, qui sépare et soutient le ciel
+- [[THOT WIKI-NOTES|Thot]] — dieu de l'écriture et de la lune
+- [[MNÉVIS WIKI-NOTES|Mnévis]] — taureau noir d'Héliopolis, animal d'Atoum-Râ
+- [[LES CELTES WIKI-NOTES|LES CELTES]] : Pline, *Histoire naturelle* XVI, 95 (sacrifice de deux taureaux blancs lors de la cueillette du gui)
+- [[CHAUDRON DE GUNDESTRUP WIKI-NOTES|LE CHAUDRON DE GUNDESTRUP]] : la plaque de fond et la plaque des trois taureaux, avec les lectures rapportées
+- [[CHAUDRON DE GUNDESTRUP Analyse]] — lecture par Marie-Hélène Abreu (2021) des plaques à taureau du chaudron de Gundestrup
+- [[PILIER DES NAUTES WIKI-NOTES|PILIER DES NAUTES]] : le bas-relief du Tarvos Trigaranus (taureau aux trois grues) et les débats sur son nom et sa scène

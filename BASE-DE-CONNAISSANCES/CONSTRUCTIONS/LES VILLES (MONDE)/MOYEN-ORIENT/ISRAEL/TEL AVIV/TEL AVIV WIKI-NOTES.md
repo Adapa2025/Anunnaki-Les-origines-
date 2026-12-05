@@ -1,4 +1,4 @@
-﻿# TEL AVIV
+# TEL AVIV
 
 <span style="color: #E65100;">**Source:** Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)</span>
 
@@ -85,6 +85,8 @@ Le choix de Tel Aviv comme lieu de l'Eurovision 2019 est politique autant que cu
 **Fiche Analyse associée :** `LES VILLES/ISRAËL/TEL AVIV/TEL AVIV - Analyse.md`
 **Fiche croisée Madonna :** `Chronologie des civilisations/Période Moderne/Personnages/MADONNA/MADONNA - Analyse.md`
 **Fiche croisée Le X :** `LES SYMBOLES/Le X/LE X - Analyse.md`
+**Fiche croisée Ézéchiel :** [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|Les visions d'Ézéchiel]] — Tel Abib au bord du canal de Kebar (Ez 3:15)
+**Fiche croisée Exil :** [[L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — implantation des déportés en Babylonie, dont Tel Abib
 
 ---
 

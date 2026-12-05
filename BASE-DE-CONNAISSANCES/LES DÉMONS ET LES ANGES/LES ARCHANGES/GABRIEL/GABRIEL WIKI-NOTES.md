@@ -53,3 +53,8 @@ Lys blanc (pureté, associé à l'Annonciation dans l'art occidental depuis le M
 - [[BIBLE/LE LIVRE D'ENOCH/LIVRE D'HÉNOCH WIKI-NOTES|Livre d'Hénoch]] — texte source des premiers archanges nommés et hiérarchisés.
 - [[BIBLE/LES MALACHIM/MALACHIM WIKI-NOTES|Malachim]] — Gabriel comme cas particulier et nommé du *malʼākh* générique, incarnation la plus aboutie de la fonction de messager.
 - [[MICHAËL WIKI-NOTES|Michaël]] — l'autre archange le plus fréquemment cité, rôle complémentaire (guerrier plutôt que messager).
+- [[SCEAU DE SALOMON Analyse|Sceau de Salomon — Analyse]] — chez al-Thaʿlabī, Gabriel apporte à Salomon le sceau de Dieu.
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

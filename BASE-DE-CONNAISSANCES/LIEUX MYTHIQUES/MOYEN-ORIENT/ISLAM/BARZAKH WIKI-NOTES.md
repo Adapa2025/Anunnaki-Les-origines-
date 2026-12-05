@@ -65,5 +65,5 @@ Au Jugement Dernier, toutes les âmes quittent le Barzakh pour la résurrection.
 - [[ORPHAN LINKS/MOYEN-ORIENT/ISLAM/SIRAT|SIRAT]] — pont de passage entre Barzakh/Jugement et Janna/Jahannam
 - [[ORPHAN LINKS/MOYEN-ORIENT/ISLAM/MUNKAR ET NAKIR|MUNKAR ET NAKIR]] — anges interrogateurs du Barzakh
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]] — parallèle structural : espace intermédiaire entre mort et renaissance/jugement
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural hébreu : séjour indifférencié des morts en attente
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle structural hébreu : séjour indifférencié des morts en attente
 - [[LIEUX MYTHIQUES/ASIE CENTRALE/ANAGRA RAOCHA ANAGRA TEMAH WIKI-NOTES|PONT CHINVAT]] — parallèle structural zoroastrien : pont de jugement post-mortem

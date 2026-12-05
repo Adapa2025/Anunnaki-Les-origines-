@@ -9,7 +9,7 @@ Sujet: COURÈTES — gardiens crétois de Zeus enfant
 Êtres divins crétois à qui Rhéa confie Zeus nouveau-né pour le soustraire à Cronos ; selon la tradition, ils entrechoquent leurs armes pour couvrir ses cris. Pausanias les identifie aux Dactyles de l'Ida et les nomme Héraclès, Paionaios, Épimédès, Iasios et Idas ; l'aîné, Héraclès, organise à Olympie la première course (*Description de la Grèce*, V, 7).
 
 Voir [[ZEUS WIKI-NOTES|ZEUS]]
-Voir [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/EUROPE/GRECE/CRONOS/CRONOS WIKI-NOTES|CRONOS]]
+Voir [[LES ORIGINES/LES ANUNNAKI/Les géants/LES TITANS/GÉNÉRATION 1 - ENFANTS D'OURANOS ET GAÏA/KRONOS WIKI-NOTES|CRONOS]]
 Voir [[LES TITANIDES WIKI-NOTES|LES TITANIDES]] (Rhéa)
 Voir [[OLYMPIE WIKI-NOTES|OLYMPIE]]
 Voir [[ORPHAN LINKS/EUROPE/GRECE/HÉRACLÈS|HÉRACLÈS]]

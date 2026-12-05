@@ -21,7 +21,7 @@ La tradition tamoule du Sud de l'Inde présente une cosmologie distincte de la c
 
 ## Définition
 
-**Aru Padai Veedu** (ஆறுபடை வீடு, "six maisons de l'armée") — les six demeures sacrées de **[[ORPHAN LINKS/INDE/INDE DU SUD/MURUGAN|Murugan]]**, dieu tamoul de la guerre, de la beauté, de la sagesse et des collines. Ces six espaces sont non physiques dans leur dimension mythologique — bien que des sanctuaires physiques leur correspondent dans le Tamil Nadu actuel, c'est l'espace cosmologique qu'ils représentent qui est documenté ici.
+**Aru Padai Veedu** (ஆறுபடை வீடு, "six maisons de l'armée") — les six demeures sacrées de **[[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/MURUGAN/MURUGAN WIKI-NOTES|Murugan]]**, dieu tamoul de la guerre, de la beauté, de la sagesse et des collines. Ces six espaces sont non physiques dans leur dimension mythologique — bien que des sanctuaires physiques leur correspondent dans le Tamil Nadu actuel, c'est l'espace cosmologique qu'ils représentent qui est documenté ici.
 
 ---
 
@@ -101,11 +101,11 @@ Cette structure — civilisation engloutie, gardiens de la connaissance, transmi
 
 ## 🔗 Connexions dans le vault
 
-- [[ORPHAN LINKS/INDE/INDE DU SUD/MURUGAN|MURUGAN]] — dieu tamoul des collines et de la guerre
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/SRI LANKA/MURUGAN/MURUGAN WIKI-NOTES|MURUGAN]] — dieu tamoul des collines et de la guerre
 - [[ORPHAN LINKS/INDE/INDE DU SUD/AGASTYA|AGASTYA]] — premier des 18 Siddhas, survivant de Kumari Kandam
 - [[ORPHAN LINKS/INDE/INDE DU SUD/KALAN|KALAN]] — Yama tamoul, dieu de la mort
 - [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/KUMARI KANDAM/KUMARI KANDAM WIKI-NOTES|KUMARI KANDAM]] — continent englouti tamoul, civilisation disparue documentée dans la BdC
 - [[LIEUX MYTHIQUES/INDE/PATALA WIKI-NOTES|PATALA]] — monde souterrain hindou, tradition sanskrite distincte
 - [[LIEUX MYTHIQUES/INDE/OCEAN DE LAIT WIKI-NOTES|OCÉAN DE LAIT]] — mer cosmologique védique, distincte du Kadal tamoul
 - [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : monde des morts organisé
-- [[LIEUX MYTHIQUES/EUROPE/CELTES/AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — parallèle structural : espace paradisiaque accessible par la mer vers l'ouest
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — parallèle structural : espace paradisiaque accessible par la mer vers l'ouest

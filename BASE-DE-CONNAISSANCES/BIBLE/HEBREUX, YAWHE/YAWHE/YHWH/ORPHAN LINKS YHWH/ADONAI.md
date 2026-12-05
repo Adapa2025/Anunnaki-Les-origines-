@@ -14,5 +14,5 @@ Substitut liturgique hébreu du tétragramme YHWH, lu à la place du nom divin d
 ## Connexions immédiates
 
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
-- [[ORPHAN LINKS YHWH/TETRAGRAMME|TETRAGRAMME]] — forme graphique dont Adonai est le substitut oral
+- [[BIBLE/HEBREUX, YAWHE/YAWHE/YHWH/ORPHAN LINKS YHWH/TÉTRAGRAMME|TETRAGRAMME]] — forme graphique dont Adonai est le substitut oral
 - [[ORPHAN LINKS YHWH/KYRIOS|KYRIOS]] — équivalent grec

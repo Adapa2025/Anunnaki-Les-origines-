@@ -81,5 +81,5 @@ Aucun de ces royaumes n'est permanent — le cycle continue jusqu'à la libérat
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/SHAMBHALA WIKI-NOTES|SHAMBHALA]] — espace tibétain complémentaire, même tradition vajrayana
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN]] — parallèle structural mongol, assimilé au Yama du Bardo
 - [[LIEUX MYTHIQUES/INDE/NARAKA WIKI-NOTES|NARAKA]] — source doctrinale : enfers hindous/bouddhistes, présents dans le Samsara
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : jugement des morts, pesée des actes
-- [[LIEUX MYTHIQUES/EGYPTE/DUAT WIKI-NOTES|DUAT]] — parallèle structural : espace de transition post-mortem avec épreuves et jugement
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle structural : jugement des morts, pesée des actes
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/DUAT WIKI-NOTES|DUAT]] — parallèle structural : espace de transition post-mortem avec épreuves et jugement

@@ -118,7 +118,7 @@ La géologie confirme une montée des eaux post-glaciaire dans l'océan Indien (
 
 **Théosophie et Anthroposophie :**
 
-[[RUDOLF STEINER WIKI-NOTES|RUDOLF STEINER]] · [[RELIGIONS et produits dérivés/SPIRITUALITÉ et produits dérivés/Théosophie/THEOSOPHIE WIKI-NOTES|THÉOSOPHIE]] · [[RELIGIONS et produits dérivés/SPIRITUALITÉ et produits dérivés/Anthroposophie/ANTHROPOSOPHIE WIKI-NOTES|ANTHROPOSOPHIE]]
+[[RUDOLF STEINER WIKI-NOTES|RUDOLF STEINER]] · [[SPIRITUALITÉ et produits dérivés/Théosophie/THEOSOPHIE WIKI-NOTES|THÉOSOPHIE]] · [[SPIRITUALITÉ et produits dérivés/Anthroposophie/ANTHROPOSOPHIE WIKI-NOTES|ANTHROPOSOPHIE]]
 
 **Connexion Îles de l'Océan Indien :**
 
@@ -127,3 +127,5 @@ La géologie confirme une montée des eaux post-glaciaire dans l'océan Indien (
 **Figures et concepts associés :**
 
 [[ORPHAN LINKS/CIVILISATIONS DISPARUES/SCLATER|PHILIP SCLATER]] · [[BLAVATSKY WIKI-NOTES|HELENA BLAVATSKY]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/GONDWANA|GONDWANA]] · [[ORPHAN LINKS/CIVILISATIONS DISPARUES/MAURITIA|MAURITIA]]
+- [[LÉMURIE Analyse]] — fiche Analyse (sources attribuées, dont Eden Saga)
+

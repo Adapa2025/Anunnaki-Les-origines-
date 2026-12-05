@@ -1,17 +1,17 @@
-﻿# EVE WIKIPEDIA
+﻿# EVE
 
 <span style="color: #E65100;">**Source:**</span> Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)
 
 **Liens contextuels :**
-- <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>
-- <span style="color: #800020;">[[../ADAMA/ADAMA WIKI-NOTES|Adama]]</span>
-- <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|Androgynie]]</span>
+- [[../ADAM/ADAM WIKI-NOTES|Adam]]
+- [[../ADAMA/ADAMA WIKI-NOTES|Adama]]
+- [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|Androgynie]]
 
 ---
 
 ## I. DÉFINITION ET IDENTITÉ
 
-**Ève** (hébreu : חַוָּה, *Chavah* ; grec : Εὕα, *Heua* ; latin : *Eva* ; arabe : حَوَّاء, *Hawwa*) est, selon la tradition biblique (Genèse), la **première femme**, créée par Dieu comme compagne d'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span>. Elle est la **mère de toute l'humanité vivante**, donnant naissance à Caïn, Abel, Seth et de nombreux autres enfants.
+**Ève** (hébreu : חַוָּה, *Chavah* ; grec : Εὕα, *Heua* ; latin : *Eva* ; arabe : حَوَّاء, *Hawwa*) est, selon la tradition biblique (Genèse), la **première femme**, créée par Dieu comme compagne d'[[../ADAM/ADAM WIKI-NOTES|Adam]]. Elle est la **mère de toute l'humanité vivante**, donnant naissance à Caïn, Abel, Seth et de nombreux autres enfants.
 
 **Position théologique :**
 - **Judaïsme** : Première femme, mère de l'humanité, co-responsable de la Chute
@@ -96,7 +96,7 @@ La Bible présente **deux récits** de la création de l'humanité, soulevant de
 > "Dieu créa l'homme (*ha-adam*) à Son image, à l'image de Dieu Il le créa, **mâle et femelle Il les créa**."
 
 **Interprétation 1 :** Création **simultanée** de l'homme et de la femme
-**Interprétation 2 :** Création d'un être <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]]</span> contenant les deux sexes (tradition kabbalistique)
+**Interprétation 2 :** Création d'un être [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]] contenant les deux sexes (tradition kabbalistique)
 
 **Genèse 2:18-25 (Second récit, tradition yahviste) :**
 Récit **séquentiel** : Adam créé d'abord, Ève formée **ensuite** de la "côte" d'Adam.
@@ -136,7 +136,7 @@ Le mot *tsela* apparaît **41 fois** dans la Bible hébraïque. Dans **40 occurr
 
 **Hypothèse alternative (tradition kabbalistique) :**
 - *Tsela* = "côté" (moitié d'un être androgyne)
-- <span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> primordial était <span style="color: #800020;">[[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]]</span> : deux faces/côtés (masculin et féminin)
+- [[../ADAM/ADAM WIKI-NOTES|Adam]] primordial était [[../../L'androgynie/ANDROGYNIE WIKI-NOTES|androgyne]] : deux faces/côtés (masculin et féminin)
 - Dieu **sépare** les deux côtés : un devient Adam (masculin), l'autre devient Ève (féminin)
 
 **2. *Banah* (בָּנָה) - "construire", "édifier"**
@@ -790,7 +790,7 @@ Hypothèse controversée, difficile à prouver. Mais influence culturelle des cu
 
 **2. L'ambiguïté féminine :**
 Ève est à la fois :
-- **Compagne** parfaite d'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> ("os de mes os, chair de ma chair")
+- **Compagne** parfaite d'[[../ADAM/ADAM WIKI-NOTES|Adam]] ("os de mes os, chair de ma chair")
 - **Tentatrice** (dans lectures misogynes)
 - **Victime** manipulée par le serpent
 - **Héroïne** courageuse cherchant la connaissance (lectures féministes)
@@ -818,7 +818,7 @@ Dans un monde en quête de **rééquilibrage des genres**, Ève interroge :
 - Peut-on honorer sa quête de connaissance sans nier la dimension de transgression ?
 - Peut-on la célébrer comme **Mère** sans l'enfermer dans ce seul rôle ?
 
-**Ève demeure, par-delà les siècles, la Première Femme, la Mère de tous les vivants, l'Audacieuse qui goûta le fruit défendu, la Vivante qui enfanta dans la douleur, la Compagne d'<span style="color: #800020;">[[../ADAM/ADAM WIKI-NOTES|Adam]]</span> dans l'exil, et l'Espoir que la Vie persiste malgré la Mort.**
+**Ève demeure, par-delà les siècles, la Première Femme, la Mère de tous les vivants, l'Audacieuse qui goûta le fruit défendu, la Vivante qui enfanta dans la douleur, la Compagne d'[[../ADAM/ADAM WIKI-NOTES|Adam]] dans l'exil, et l'Espoir que la Vie persiste malgré la Mort.**
 
 *"Elle fut la mère de tous les vivants."* (Genèse 3:20)
 
@@ -843,3 +843,9 @@ Dans un monde en quête de **rééquilibrage des genres**, Ève interroge :
 - **JARDIN D'ÉDEN** (lieu de création et Chute)
 
 **Note :** Marc décidera de créer ou non des dossiers pour ces concepts selon les priorités du projet ADAPA.
+
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Shekhinah et séfirot supérieures
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

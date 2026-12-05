@@ -117,7 +117,7 @@ Le déluge sumérien n'est **pas une destruction totale de l'humanité**, mais u
 ### Localisation selon les textes
 
 **Citation du texte sumérien** :
-> "La fin du récit nous informe que [[ZIUSUDRA WIKI-NOTES|Ziusudra]] est récompensé par **l'immortalité** et il fut installé dans une contrée **transmarine** que les Sumériens appellent **« [[WIKI-NOTES DILMUN|Dilmun]] »** où le Soleil se lève."
+> "La fin du récit nous informe que [[ZIUSUDRA WIKI-NOTES|Ziusudra]] est récompensé par **l'immortalité** et il fut installé dans une contrée **transmarine** que les Sumériens appellent **« [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/DILMUN/DILMUN WIKI-NOTES|Dilmun]] »** où le Soleil se lève."
 
 ### Interprétation géographique (Lefebvre)
 
@@ -153,7 +153,7 @@ Le déluge sumérien n'est **pas une destruction totale de l'humanité**, mais u
 > "En fin de compte, les écrits sumériens sont strictement des textes qui rapportent [des événements réels]."
 
 **Trois versions convergentes** :
-1. **Version sumérienne** : [[WIKI-NOTES DILMUN|Dilmun]] à l'est, transmarin
+1. **Version sumérienne** : [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/DILMUN/DILMUN WIKI-NOTES|Dilmun]] à l'est, transmarin
 2. **Version de Bérose** : Groupe de survivants, récupération des écrits à [[SIPPAR WIKI-NOTES|Sippar]], recivilisation
 3. **Version d'Abydène** : Arménie, près de la Mer Noire
 
@@ -215,10 +215,10 @@ Le déluge sumérien n'est **pas une destruction totale de l'humanité**, mais u
 
 ### Continuité de la mission civilisatrice
 
-**Les sept[[APKALLU WIKI-NOTES|Apkallu]]]** :
-> "Nous savons qu'il y eut sept apkalus qui ont succédé à[[APKALLU WIKI-NOTES|Adapa]]]. **Le dernier a vécu après le déluge.**"
+**Les sept [[APKALLU WIKI-NOTES|Apkallu]]** :
+> "Nous savons qu'il y eut sept apkalus qui ont succédé à [[APKALLU WIKI-NOTES|Adapa]]. **Le dernier a vécu après le déluge.**"
 
-**Interprétation** : La mission d'enseignement civilisateur portée par[[APKALLU WIKI-NOTES|Adapa]]] et les[[APKALLU WIKI-NOTES|Apkallu]]] **se poursuit après le déluge**, probablement par le biais des survivants qui récupèrent les écrits à [[SIPPAR WIKI-NOTES|Sippar]].
+**Interprétation** : La mission d'enseignement civilisateur portée par [[APKALLU WIKI-NOTES|Adapa]] et les [[APKALLU WIKI-NOTES|Apkallu]] **se poursuit après le déluge**, probablement par le biais des survivants qui récupèrent les écrits à [[SIPPAR WIKI-NOTES|Sippar]].
 
 ### Groupe Serpent et déluge
 

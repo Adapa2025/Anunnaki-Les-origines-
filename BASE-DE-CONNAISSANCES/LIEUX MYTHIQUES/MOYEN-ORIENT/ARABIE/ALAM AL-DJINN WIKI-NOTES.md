@@ -83,5 +83,11 @@ Alam al-Djinn comme monde parallèle habité = structure cosmologique unique dan
 
 [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉRÔME]] (structure des mondes intermédiaires)
 
+[[TAPIS VOLANTS Analyse]] (les djinns au service de Salomon, le tapis porté par le vent)
+
+[[REINE DE SABA WIKI-NOTES|REINE DE SABA]] (le trône de la reine apporté à Salomon, Coran 27)
+
 **Placeholders :**
 [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/DJINN|DJINN]] · [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/HUBAL|HUBAL]] · [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/AL-UZZA|AL-UZZA]] · [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/MANAT|MANAT]] · [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/BAHAMUT|BAHAMUT]] · [[ORPHAN LINKS/MOYEN-ORIENT/ARABIE/GHOUL|GHÛL]]
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -169,7 +169,7 @@ La source liste des **exemples d'incohérences de préparation** observées :
 
 ## 9. ÉVALUATION DE PERTINENCE PAR RAPPORT AUX DEUX PASSAGES NIBIRU
 
-*(Évaluation Claude — croisement avec [[NIBIRU - Analyse Harmonyum]] et [[SURVIVALISME ET CATACLYSMES NIBIRU - Synthèse]])*
+*(Évaluation Claude — croisement avec [[NIBIRU (ALTERNATIF) Analyse]] et [[SURVIVALISME ET CATACLYSMES NIBIRU - Synthèse]])*
 
 ### Ce que le DOS prépare correctement pour les passages Nibiru
 
@@ -434,7 +434,7 @@ Matériel de bois de chauffage (hache, scie, hachette), papier aluminium, jerric
 - [[SURVIVALISME WIKI-NOTES]]
 - [[SURVIVALISME ET CATACLYSMES NIBIRU - Synthèse]]
 - [[CAL - Communautés Altruistes Locales - Analyse]]
-- [[NIBIRU - Analyse Harmonyum]]
+- [[NIBIRU (ALTERNATIF) Analyse]]
 - [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]]
 - [[VOL WEST WIKI-NOTES]]
 - [[PIERO SAN GIORGIO WIKI-NOTES]]

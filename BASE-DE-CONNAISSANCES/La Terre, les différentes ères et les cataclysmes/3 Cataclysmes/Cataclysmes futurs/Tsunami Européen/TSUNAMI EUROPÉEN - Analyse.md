@@ -14,11 +14,13 @@
 - [[POLE SHIFT WIKI-NOTES]]
 - [[NIBIRU WIKI-NOTES]]
 - [[NÉMÉSIS WIKI-NOTES]]
-- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]][[LANGUES ET ECRITURES/Les langues parlées/La langue Naga Chan Thomas Adam et Eve Story/Chan Thomas - Adam et Eve Story]]]]]
+- [[LES DIX PLAIES D'ÉGYPTE WIKI-NOTES]] · [[LANGUES ET ECRITURES/La langue Naga/Chan Thomas - Adam et Eve Story]]
 
 ---
 
-## SOURCE 1 : Arnaud Meunier — Site nathum.fr
+## ALTERNATIF
+
+### Arnaud Meunier — Site nathum.fr
 
 **URL :** http://arnaud.meunier.chez.aliceadsl.fr/fr/divers/surviv/nib0-1.htm
 **Page :** "Catastrophes naturelles avant le 1er passage de Nibiru"
@@ -27,7 +29,7 @@
 
 ---
 
-### 1.1 — La séquence géophysique complète (ordre des événements)
+#### 1.1 — La séquence géophysique complète (ordre des événements)
 
 AM établit une **file d'attente tectonique** précise — chaque plaque attend que l'autre se pousse :
 
@@ -55,7 +57,7 @@ Mécanisme détaillé :
 
 ---
 
-### 1.2 — Effets directs sur New Madrid
+#### 1.2 — Effets directs sur New Madrid
 
 La faille de New Madrid **joint les Açores au Mexique** selon AM — c'est une formulation importante : la faille est présentée comme une structure transatlantique, pas seulement régionale américaine → [[FAILLE DE NEW MADRID WIKI-NOTES]]
 
@@ -68,7 +70,7 @@ Effets en cascade du décollement NM :
 
 ---
 
-### 1.3 — Le tsunami atlantique — données précises AM
+#### 1.3 — Le tsunami atlantique — données précises AM
 
 **Mécanisme :** L'océan s'engouffre dans le vide du rift ouvert, **rebondit**, et génère des vagues sur toutes les côtes atlantiques.
 
@@ -95,7 +97,7 @@ Effets en cascade du décollement NM :
 
 ---
 
-### 1.4 — Danger nucléaire français spécifique
+#### 1.4 — Danger nucléaire français spécifique
 
 AM identifie les centrales nucléaires françaises côtières comme danger critique :
 - **Blayais** (Gironde — estuaire de la Gironde, 30 km de Bordeaux)
@@ -114,7 +116,7 @@ Sur la page suivante (1er passage), AM précise : "Au bout de 3 mois sans interv
 
 ---
 
-### 1.5 — Tsunamis sans séismes — mécanisme détaillé
+#### 1.5 — Tsunamis sans séismes — mécanisme détaillé
 
 AM distingue deux types de tsunamis atlantiques :
 
@@ -126,7 +128,7 @@ L'écartement actuel du rift (déjà en cours mais faible) peut produire des vag
 
 ---
 
-### 1.6 — Carte de sismicité France (AM)
+#### 1.6 — Carte de sismicité France (AM)
 
 ![Carte sismique France](http://arnaud.meunier.chez.aliceadsl.fr/im/div/nathum/2015/sismfr.jpg)
 
@@ -137,7 +139,7 @@ La chaîne des Puys se réveille. Éruption magmato-phréatique possible région
 
 ---
 
-### 1.7 — Contexte temporel AM
+#### 1.7 — Contexte temporel AM
 
 - Catastrophes croissantes depuis **1996** (visible au niveau température notamment)
 - Forte augmentation depuis **2003** (entrée de Nibiru dans le système solaire)
@@ -147,7 +149,7 @@ La chaîne des Puys se réveille. Éruption magmato-phréatique possible région
 
 ---
 
-### 1.8 — Tableau chronologique du 1er passage (AM)
+#### 1.8 — Tableau chronologique du 1er passage (AM)
 
 ![Tableau chronologique 1er passage Nibiru](http://arnaud.meunier.chez.aliceadsl.fr/im/div/surviv/nib1/cal.jpg)
 
@@ -155,7 +157,7 @@ La chaîne des Puys se réveille. Éruption magmato-phréatique possible région
 
 ---
 
-### 1.9 — Arrêt de la rotation terrestre et inondations (1er passage)
+#### 1.9 — Arrêt de la rotation terrestre et inondations (1er passage)
 
 Lors de l'**arrêt de la rotation terrestre** (3 jours avant le passage) :
 - L'eau plus haute à l'équateur (effet centrifuge) **reflue vers les pôles**
@@ -178,7 +180,7 @@ Carte des zones éclairées lors de l'arrêt :
 
 ---
 
-### 1.10 — Delta du Nil — tsunami méditerranéen secondaire
+#### 1.10 — Delta du Nil — tsunami méditerranéen secondaire
 
 AM signale un mécanisme distinct pour la Méditerranée :
 - Effondrement du **delta du Nil** (poids accumulé sur des millénaires → déstabilisation)
@@ -188,7 +190,7 @@ AM signale un mécanisme distinct pour la Méditerranée :
 
 ---
 
-### 1.11 — Prophéties citées par AM en convergence
+#### 1.11 — Prophéties citées par AM en convergence
 
 **Louis Famoso (NDE, 1963) :** Vision d'un grand tremblement de terre en Amérique, "dévastation de secteurs de New York", séisme 8,6 à "Eureka", oscillation de la Terre "comme une toupie", arrêt de la rotation, océans montant d'abord dans le Pacifique puis partout, terres s'enfonçant sous la pression des eaux.
 
@@ -202,7 +204,7 @@ AM signale un mécanisme distinct pour la Méditerranée :
 
 ---
 
-## SOURCE 2 : Harmonyum — à compléter
+### SOURCE 2 : Harmonyum — à compléter
 
 **Statut :** Section ouverte — à alimenter lors des sessions Harmonyum
 
@@ -221,21 +223,21 @@ AM signale un mécanisme distinct pour la Méditerranée :
 
 ---
 
-## SOURCE 3 : PDFs — à compléter
+### SOURCE 3 : PDFs — à compléter
 
 **Statut :** Section ouverte
 
 **PDFs disponibles :**
 - `harmo-integral3.pdf` — Harmonyum intégral (projet Claude séparé)
 - `Livret-Nibiru-Addendum-1.pdf` — statut à clarifier
-- Chan Thomas — *The Adam and Eve Story*[[LANGUES ET ECRITURES/Les langues parlées/La langue Naga Chan Thomas Adam et Eve Story/Chan Thomas - Adam et Eve Story]]]]]
+- Chan Thomas — *The Adam and Eve Story* [[LANGUES ET ECRITURES/La langue Naga/Chan Thomas - Adam et Eve Story]]
 - Velikovsky — *Mondes en Collision*, *Le désordre des siècles*, *Les grands bouleversements terrestres*
 
 ---
 
-## SYNTHÈSE PROVISOIRE — CE QU'ON SAIT (AM seul)
+### SYNTHÈSE PROVISOIRE — CE QU'ON SAIT (AM seul)
 
-### La séquence complète New Madrid → Tsunami Européen
+#### La séquence complète New Madrid → Tsunami Européen
 
 ```
 ASIE (déjà en cours depuis 2004)
@@ -265,11 +267,17 @@ NIBIRU PASSAGE (2-4 semaines après?)
     → Ouragan 350 km/h
 ```
 
-### Points de convergence multi-sources (à confirmer)
+#### Points de convergence multi-sources (à confirmer)
 - Fracture New Madrid → tsunami atlantique : **AM** + **Prophétie Frobert** + **NDE Famoso**
 - Inondation du nord de la France : **AM** + **Frobert** ("l'énorme vague balaiera le nord de la France")
 - Londres submergé : **AM** (50 m)
 - Centrales nucléaires françaises = danger post-tsunami : **AM** + **Harmonyum** (convergence)
+
+---
+
+### ZetaTalk (Nancy Lieder)
+
+Voir [[TSUNAMI EUROPEEN - ZETATALK]] (`ALTERNATIF/NIBIRU (ALTERNATIF)/LES EFFETS DE NIBIRU/`) et [[TSUNAMI EUROPEEN WIKI-NOTES]].
 
 ---
 

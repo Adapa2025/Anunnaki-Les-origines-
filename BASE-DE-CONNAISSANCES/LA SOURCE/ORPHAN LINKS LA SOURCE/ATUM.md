@@ -29,3 +29,7 @@ Plus tard syncrétisé avec **Rê** sous la forme **Atum-Rê** ou **Rê-Atoum**,
 
 - [[NUN WIKI-NOTES|NUN]] — océan primordial dont Atum émerge
 - [[LA SOURCE Analyse]] · [[LA SOURCE WIKI-NOTES]]
+
+## 🔗 Connexions dans le vault
+
+- [[ATOUM WIKI-NOTES|Atoum]] — dieu créateur d'Héliopolis, père de Shou et de Tefnout, tête de l'Ennéade

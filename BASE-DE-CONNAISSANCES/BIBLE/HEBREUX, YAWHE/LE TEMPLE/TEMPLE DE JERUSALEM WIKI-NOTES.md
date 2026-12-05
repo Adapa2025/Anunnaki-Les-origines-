@@ -1,4 +1,4 @@
-﻿# TEMPLE DE JÉRUSALEM
+# TEMPLE DE JÉRUSALEM
 
 <span style="color: #E65100;">**Source:** Connaissances de base de Claude (données d'entraînement jusqu'à janvier 2025)</span>
 
@@ -82,7 +82,7 @@ Cette connexion fait du Temple de Jérusalem un nœud symbolique reliant le yahv
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 - [[JERUSALEM WIKI-NOTES]] — lieu géographique
 - [[SALOMON WIKI-NOTES]] — constructeur
@@ -92,3 +92,10 @@ Cette connexion fait du Temple de Jérusalem un nœud symbolique reliant le yahv
 - [[DAJJAL WIKI-NOTES]] — connexion islamique
 - [[NWO WIKI-NOTES]] — projet de reconstruction pour le gouvernement mondial théocratique
 - [[Les élites WIKI-NOTES]] — illuminati et reconstruction du Temple
+- [[BIBLE/HEBREUX, YAWHE/L'EXIL à Babylone/L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — destruction du premier Temple (587/586) et exil, achèvement du second (516/515)
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau qui commande aux démons et aux djinns bâtisseurs du Temple
+- [[MÉNÉLIK IER Analyse]] — l'Arche emportée du Temple par le fils de Salomon (Kebra Nagast)
+- [[L'ARCHE D'ALLIANCE WIKI-NOTES|L'ARCHE D'ALLIANCE]] — l'Arche du Saint des saints et sa disparition
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[LE GRAND PRÊTRE WIKI-NOTES]] : le grand prêtre, le jour des Expiations et le Saint des saints

@@ -55,7 +55,7 @@ La coexistence entre le substrat tengriiste et la cosmologie judaïque dans l'em
 
 ## 🔗 Connexions dans le vault
 
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — cosmologie hébraïque adoptée par l'élite khazare
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — cosmologie hébraïque adoptée par l'élite khazare
 - [[LIEUX MYTHIQUES/HEBREUX/SEPT CIEUX D'HENOCH WIKI-NOTES|SEPT CIEUX D'HÉNOCH]] — domaine céleste hébreu introduit par la conversion
 - [[LIEUX MYTHIQUES/ASIE CENTRALE/YOURTE CELESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE]] — substrat tengriiste partagé avec les Kazakhs voisins
 - [[LIEUX MYTHIQUES/TIBET MONGOLIE/MONGOLIE/ERLEG KHAAN COSMOLOGIE MONGOLE WIKI-NOTES|ERLEG KHAAN]] — parallèle structural : souverain turcique du monde souterrain

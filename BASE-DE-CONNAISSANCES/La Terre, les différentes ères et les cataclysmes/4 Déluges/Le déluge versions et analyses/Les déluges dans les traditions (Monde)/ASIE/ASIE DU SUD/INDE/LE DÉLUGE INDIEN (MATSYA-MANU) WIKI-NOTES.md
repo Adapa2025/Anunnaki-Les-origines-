@@ -19,7 +19,7 @@ Le récit du déluge dans la tradition indienne se transmet à travers trois str
 
 ## 📜 Strate la plus ancienne — Shatapatha Brahmana (I.8.1)
 
-Le *Shatapatha Brahmana*, texte rattaché au Yajurveda, est le plus ancien témoin connu du récit. Sa version est dépouillée : [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/MANU/MANU WIKI-NOTES|Manu]] fait un jour une bonne action à un petit poisson, qui l'avertit en retour qu'un déluge va détruire l'humanité entière. Le poisson lui conseille de construire un bateau. Quand le déluge survient, Manu attache son bateau à la corne du poisson, qui le guide en sécurité jusqu'à un sommet montagneux. Une fois la décrue amorcée, Manu — seul survivant humain — accomplit un sacrifice, versant des oblations de beurre et de lait caillé dans les eaux. Un an plus tard naît des eaux une femme qui se présente comme « la fille de Manu » ; les deux deviennent les ancêtres d'une nouvelle humanité destinée à repeupler la terre.
+Le *Shatapatha Brahmana*, texte rattaché au Yajurveda, est le plus ancien témoin connu du récit. Sa version est dépouillée : [[MANU WIKI-NOTES|Manu]] fait un jour une bonne action à un petit poisson, qui l'avertit en retour qu'un déluge va détruire l'humanité entière. Le poisson lui conseille de construire un bateau. Quand le déluge survient, Manu attache son bateau à la corne du poisson, qui le guide en sécurité jusqu'à un sommet montagneux. Une fois la décrue amorcée, Manu — seul survivant humain — accomplit un sacrifice, versant des oblations de beurre et de lait caillé dans les eaux. Un an plus tard naît des eaux une femme qui se présente comme « la fille de Manu » ; les deux deviennent les ancêtres d'une nouvelle humanité destinée à repeupler la terre.
 
 Dans cette version la plus ancienne, il n'y a ni sept sages, ni bateau chargé de graines, ni identification du poisson à une divinité précise — ces éléments apparaissent dans les strates suivantes.
 
@@ -33,7 +33,7 @@ Dans le *Mahabharata*, le récit est repris et développé, avec un ajout notabl
 
 ## 🐟 La version puranique — Matsya, avatar de Vishnou
 
-C'est seulement dans les Puranas (*Matsya Purana*, *Bhagavata Purana*) que le poisson est identifié à **Matsya**, premier des dix avatars (*Dashavatara*) de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|Vishnou]] — déjà documenté dans la fiche Vishnou comme sauveur de Manu et récupérateur des Vedas volés par un démon. C'est également dans cette strate tardive que s'ajoutent les éléments les plus connus du grand public : le poisson demande à Manu de rassembler à bord du bateau les graines de toutes les plantes, un représentant de chaque espèce animale, et les **sept sages** — les [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Les sept sages/LES SEPT SAGES WIKI-NOTES|Saptarishi]], déjà documentés dans la fiche dédiée aux Sept Sages du vault, où l'épisode du déluge de Manu est déjà mentionné en résumé.
+C'est seulement dans les Puranas (*Matsya Purana*, *Bhagavata Purana*) que le poisson est identifié à **Matsya**, premier des dix avatars (*Dashavatara*) de [[VISHNU WIKI-NOTES|Vishnou]] — déjà documenté dans la fiche Vishnou comme sauveur de Manu et récupérateur des Vedas volés par un démon. C'est également dans cette strate tardive que s'ajoutent les éléments les plus connus du grand public : le poisson demande à Manu de rassembler à bord du bateau les graines de toutes les plantes, un représentant de chaque espèce animale, et les **sept sages** — les [[LES SEPT SAGES WIKI-NOTES|Saptarishi]], déjà documentés dans la fiche dédiée aux Sept Sages du vault, où l'épisode du déluge de Manu est déjà mentionné en résumé.
 
 ---
 
@@ -79,14 +79,14 @@ L'*Encyclopaedia Britannica* établit explicitement, dans son propre article, un
 
 ## 🔗 Connexions dans le vault
 
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/ASIE/ASIE DU SUD/INDE/MANU/MANU WIKI-NOTES|MANU WIKI-NOTES]] — fiche dédiée au personnage, déjà existante
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — avatar Matsya déjà documenté (avatar n°1)
-- [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/Les sept sages/LES SEPT SAGES WIKI-NOTES|LES SEPT SAGES WIKI-NOTES]] — Saptarishi, épisode du déluge déjà mentionné
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ZUISUDRA/ZIUSUDRA WIKI-NOTES|ZIUSUDRA WIKI-NOTES]] — déluge sumérien
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/UTA-NAPISHTIM/UTNAPISHTIM WIKI-NOTES|UTNAPISHTIM WIKI-NOTES]] — déluge babylonien (Épopée de Gilgamesh)
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ATHRA-HASIS/ATRAHASIS WIKI-NOTES|ATRAHASIS WIKI-NOTES]] — déluge babylonien (Atrahasis), déjà relié à Ziusudra/Utnapishtim/Noé
+- [[MANU WIKI-NOTES|MANU WIKI-NOTES]] — fiche dédiée au personnage, déjà existante
+- [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — avatar Matsya déjà documenté (avatar n°1)
+- [[LES SEPT SAGES WIKI-NOTES|LES SEPT SAGES WIKI-NOTES]] — Saptarishi, épisode du déluge déjà mentionné
+- [[ZIUSUDRA WIKI-NOTES|ZIUSUDRA WIKI-NOTES]] — déluge sumérien
+- [[UTNAPISHTIM WIKI-NOTES|UTNAPISHTIM WIKI-NOTES]] — déluge babylonien (Épopée de Gilgamesh)
+- [[ATRAHASIS WIKI-NOTES|ATRAHASIS WIKI-NOTES]] — déluge babylonien (Atrahasis), déjà relié à Ziusudra/Utnapishtim/Noé
 - [[BIBLE/PERSONNAGES BIBLIQUES/NOE version élargie/NOE/NOE WIKI-NOTES|NOE WIKI-NOTES]] — déluge biblique
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAN/YIMA/YIMA WIKI-NOTES|YIMA WIKI-NOTES]] — fiche créée le 20 juillet 2026 : catastrophe différente (hiver, pas déluge) et dispositif différent (Vara souterraine, pas bateau), mais même structure de sauvetage sélectif du vivant sur ordre divin
+- [[YIMA WIKI-NOTES|YIMA WIKI-NOTES]] — fiche créée le 20 juillet 2026 : catastrophe différente (hiver, pas déluge) et dispositif différent (Vara souterraine, pas bateau), mais même structure de sauvetage sélectif du vivant sur ordre divin
 
 📌 **Signalé à Marc :** aucun index BdC ne couvre actuellement la zone `Les déluges dans les traditions (Monde)`. Le dossier `ASIE/ASIE DU SUD/INDE` où cette fiche est déposée faisait partie du squelette de dossiers vides identifié cette nuit même (burst du 3 juin 2026) — cette fiche est donc la première à combler l'un de ces emplacements.
 

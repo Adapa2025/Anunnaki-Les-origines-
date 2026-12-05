@@ -68,4 +68,4 @@ Ce schéma — mort comme résultat d'une transgression ou d'un échec d'une mis
 - [[LIEUX MYTHIQUES/COREE/JEOSEUNG WIKI-NOTES|JEOSEUNG]] — parallèle structural : monde des morts coréen, accessible par le chamane
 - [[LIEUX MYTHIQUES/JAPON/YOMI WIKI-NOTES|YOMI]] — parallèle structural : monde souterrain des morts japonais
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural : domaine des morts nordique
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain mésopotamien
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle structural : monde souterrain mésopotamien

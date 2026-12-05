@@ -77,8 +77,8 @@ Après 1948, les grandes communautés séfarades du monde arabe émigrent massiv
 - [[JUDAÏSME WIKI-NOTES|Judaïsme]] — cadre général
 - [[KABBALE WIKI-NOTES|Kabbale]] — tradition mystique séfarade (Safed)
 - [[KHAZARS WIKI-NOTES|Khazars]] — distinction fondamentale avec les Ashkénazes
-- [[ORPHAN LINKS/JUIFS ASHKÉNAZES|Juifs Ashkénazes]] — branche parallèle
-- [[ORPHAN LINKS/JUIFS MIZRAHIM|Juifs Mizrahim]] — communautés orientales apparentées
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/ASHKÉNAZES/JUIFS ASHKÉNAZES WIKI-NOTES|Juifs Ashkénazes]] — branche parallèle
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/MIZRAHIM/JUIFS MIZRAHIM WIKI-NOTES|Juifs Mizrahim]] — communautés orientales apparentées
 - [[JACQUES ATTALI WIKI-NOTES|Jacques Attali]] — Séfarade d'Algérie, figure contemporaine
 - [[ORPHAN LINKS/GABRIEL ATTAL|Gabriel Attal]] — Séfarade de Tunisie (père)
 - [[SPINOZA|Spinoza]] — figure majeure de la communauté séfarade d'Amsterdam

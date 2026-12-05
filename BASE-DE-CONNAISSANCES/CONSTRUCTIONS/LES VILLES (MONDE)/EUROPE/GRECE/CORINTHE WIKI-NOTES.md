@@ -49,3 +49,5 @@ Fondés selon la tradition par **Sisyphe** (ou **Thésée** selon d'autres versi
 **Dieux tutélaires :**
 
 [[APHRODITE WIKI-NOTES|APHRODITE]] (patronne principale — temple sur l'Acrocorinthe) · [[POSÉIDON WIKI-NOTES|POSÉIDON]] (Jeux Isthmiques) · [[APOLLON WIKI-NOTES|APOLLON]] (temple dorique archaïque)
+- [[ATHÉNA WIKI-NOTES|Athéna]]
+- [[HÉLIOS WIKI-NOTES|Hélios]]

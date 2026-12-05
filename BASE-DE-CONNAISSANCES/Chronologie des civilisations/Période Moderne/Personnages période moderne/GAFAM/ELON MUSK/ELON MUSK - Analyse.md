@@ -4,7 +4,7 @@
 **Créé le :** 19 mars 2026
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM
 **Fiche encyclopédique associée :** [[ELON MUSK WIKI-NOTES]]
-**Fiches liées :** [[LE X - Analyse]] | [[NIBIRU - Analyse Harmonyum]] | [[DAJJAL WIKI-NOTES]] | [[ANTÉCHRIST WIKI-NOTES]]
+**Fiches liées :** [[LE X - Analyse]] | [[NIBIRU (ALTERNATIF) Analyse]] | [[DAJJAL WIKI-NOTES]] | [[ANTÉCHRIST WIKI-NOTES]]
 
 ---
 
@@ -115,4 +115,4 @@ En 2026, Musk construit point par point ce que le film décrit :
 
 ---
 
-**🔗 Liens vault :** [[ELON MUSK WIKI-NOTES]] | [[LE X - Analyse]] | [[NIBIRU - Analyse Harmonyum]] | [[DAJJAL WIKI-NOTES]] | [[ANTÉCHRIST WIKI-NOTES]] | [[AFTERTIME - Monde d'après - Analyse]]
+**🔗 Liens vault :** [[ELON MUSK WIKI-NOTES]] | [[LE X - Analyse]] | [[NIBIRU (ALTERNATIF) Analyse]] | [[DAJJAL WIKI-NOTES]] | [[ANTÉCHRIST WIKI-NOTES]] | [[AFTERTIME - Monde d'après - Analyse]]

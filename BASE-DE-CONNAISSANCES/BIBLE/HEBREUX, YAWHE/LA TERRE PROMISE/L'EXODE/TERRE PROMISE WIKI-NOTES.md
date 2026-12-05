@@ -110,8 +110,10 @@ Dans le cadre d'Arnaud Meunier, la Terre Promise est le théâtre de la confront
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le pays de Canaan et ses habitants
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES PALESTINIENS/PALESTINIENS WIKI-NOTES|LES PALESTINIENS]] — le nom *Palaestina* et les habitants d'aujourd'hui
 - [[ISRAEL WIKI-NOTES]] — peuple et État héritiers de la promesse
 - [[JERUSALEM WIKI-NOTES]] — cœur de la Terre Promise
 - [[TEMPLE DE JERUSALEM WIKI-NOTES]] — institution centrale du territoire
@@ -122,3 +124,7 @@ Dans le cadre d'Arnaud Meunier, la Terre Promise est le théâtre de la confront
 - [[ODIN WIKI-NOTES]] — identification AM, convoitise du territoire
 - [[ANTÉCHRIST WIKI-NOTES]] — s'empare du Temple selon l'eschatologie chrétienne
 - [[NWO WIKI-NOTES]] — Jérusalem comme capitale du gouvernement mondial théocratique
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

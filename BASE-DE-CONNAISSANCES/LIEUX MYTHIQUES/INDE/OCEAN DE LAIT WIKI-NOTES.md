@@ -23,7 +23,7 @@ tags: lieux-mythiques, inde, cosmogonie, barattage, ocean-primordial
 
 ## 🌊 Vishnu sur l'Océan de Lait
 
-Entre les cycles de création (*kalpa*), **Vishnu** ([[ORPHAN LINKS/INDE/VISHNU|Vishnu]]) repose en état de sommeil cosmique (*yoga nidra*) sur le dos de Shesha/Ananta, flottant sur l'Océan de Lait. De son nombril émerge un lotus sur lequel est assis **Brahma** ([[ORPHAN LINKS/INDE/BRAHMA|Brahma]]), qui crée l'univers au début du nouveau cycle.
+Entre les cycles de création (*kalpa*), **Vishnu** ([[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/VISHNU/VISHNU WIKI-NOTES|Vishnu]]) repose en état de sommeil cosmique (*yoga nidra*) sur le dos de Shesha/Ananta, flottant sur l'Océan de Lait. De son nombril émerge un lotus sur lequel est assis **Brahma** ([[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/BRAHMA/BRAHMA WIKI-NOTES|Brahma]]), qui crée l'univers au début du nouveau cycle.
 
 Cette image — Vishnu allongé, Shesha comme lit, lotus du nombril, Brahma créateur — est l'une des iconographies les plus fondamentales de l'hindouisme.
 
@@ -76,7 +76,7 @@ Vishnu trompe les Asuras pour réserver l'amrita aux Devas.
 |-----------|---------|--------------|
 | Hindoue | Océan de Lait | Océan primordial, création par barattage, nectar d'immortalité |
 | Nordique | [[GINNUNGAGAP WIKI-NOTES\|GINNUNGAGAP]] | Espace primordial entre deux forces opposées (feu/glace) |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux primordiales avant la création |
+| Mésopotamienne | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux primordiales avant la création |
 | Égyptienne | [[NUN WIKI-NOTES\|NUN]] | Océan primordial précréationnel |
 | Nord-américaine | [[TURTLE ISLAND WIKI-NOTES\|Turtle Island]] | Tortue cosmique supportant la création (Kurma ↔ Grande Tortue) |
 
@@ -90,7 +90,7 @@ Vishnu trompe les Asuras pour réserver l'amrita aux Devas.
 - [[PATALA WIKI-NOTES|PATALA]] — mondes souterrains sous l'Océan de Lait
 - [[NARAKA WIKI-NOTES|NARAKA]] — enfers sous les profondeurs
 - [[GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — parallèle nordique (espace primordial entre deux forces)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — parallèle mésopotamien (eaux primordiales)
+- [[APSÛ WIKI-NOTES|APSÛ]]/[[ABZU WIKI-NOTES|Abzû]] — parallèle mésopotamien (eaux primordiales)
 - [[NUN WIKI-NOTES|NUN]] — parallèle égyptien (océan primordial)
 - [[TURTLE ISLAND WIKI-NOTES|TURTLE ISLAND]] — parallèle nord-américain (tortue cosmique)
 - [[VISHNU WIKI-NOTES|VISHNU WIKI-NOTES]] — repose sur l'Océan de Lait, dirige le Samudra Manthan
@@ -98,3 +98,7 @@ Vishnu trompe les Asuras pour réserver l'amrita aux Devas.
 - [[ORPHAN LINKS/INDE/SHESHA ANANTA|SHESHA/ANANTA]] — serpent cosmique, lit de Vishnu sur l'Océan de Lait
 - [[BRAHMA WIKI-NOTES|BRAHMA WIKI-NOTES]] — émerge du lotus du nombril de Vishnu sur l'Océan
 - [[LAKSHMI WIKI-NOTES|LAKSHMI WIKI-NOTES]] — émerge du barattage de l'Océan de Lait
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

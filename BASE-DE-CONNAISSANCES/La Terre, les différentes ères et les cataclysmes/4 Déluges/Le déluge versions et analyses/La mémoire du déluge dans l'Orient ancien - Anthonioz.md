@@ -395,7 +395,7 @@ Cette fiche doit être mise en relation avec :
 - [[Genèse 6-9]] (version biblique)
 - [[Théologie de la royauté mésopotamienne]]
 - [[Ninurta]] (dieu guerrier et le déluge comme arme)
-- [[Enlil]] (instigateur du déluge)
+- [[ENLIL WIKI-NOTES|Enlil]] (instigateur du déluge)
 
 ---
 

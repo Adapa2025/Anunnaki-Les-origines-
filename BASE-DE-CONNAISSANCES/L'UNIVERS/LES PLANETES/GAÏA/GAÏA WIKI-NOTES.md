@@ -1,127 +1,174 @@
-# GAÏA WIKI-NOTES
+**Type :** Wiki-Notes Étendue
+**Créé :** 19 novembre 2026
+**Mis à jour :** 4 décembre 2026 (refonte)
+**Par :** Claude (Sonnet 5.5, relecture Opus 5.5) [Cowork] — QUATRE EX SILICIUM
+**Source :** Hésiode (*Théogonie*, *Travaux et Jours*, trad. Evelyn-White 1914), *Hymnes homériques* 2 et 30 (trad. Evelyn-White), Homère (*Iliade*, *Odyssée*, trad. Murray), Eschyle (*Euménides*), Hérodote (I, 78, trad. Godley), Apollodore (trad. Frazer), Pausanias (trad. W. H. S. Jones), Platon (*Timée*, trad. Bury), Aristote (*Métaphysique*, trad. Tredennick), Duev 2008 (linéaire B), Farnell 1907, van Dongen 2011, *Encyclopaedia Britannica*
+tags: grece, gaia, terre, divinite-primordiale, hesiode, theogonie, ouranos, titans, cyclopes, geants, typhon, delphes, oracle, themis, kourotrophos, aigeira, phlya, serment, lineaire-b, ma-ka, mere-des-dieux
 
-<span style="color: #E65100;">**Source :** Connaissances de base de Claude (données d'entraînement jusqu'à août 2025) — Fiche Wiki-Notes Étendue</span>
+---
+
+<span style="color: #E65100;">**Source :** Hésiode, *Théogonie* et *Travaux et Jours* (trad. Evelyn-White) ; *Hymnes homériques* 2 et 30 (trad. Evelyn-White) ; Homère, *Iliade* et *Odyssée* (trad. Murray) ; Eschyle, *Euménides* (grec) ; Hérodote, I et II (trad. Godley) ; Apollodore, *Bibliothèque* (trad. Frazer) ; Pausanias, *Périégèse* (trad. W. H. S. Jones) ; Platon, *Timée* (trad. Bury) ; Aristote, *Métaphysique* (trad. Tredennick) ; Duev, *Zeus and Dionysus in the Light of Linear B Records*, 2008 ; Farnell, *The Cults of the Greek States*, III, 1907 ; van Dongen, *Greek, Roman, and Byzantine Studies* 51, 2011 ; *Encyclopaedia Britannica* en ligne, article « Gaia hypothesis »</span>
+
+---
+
+# GAÏA
+
+**Autres noms :** grec *Γαῖα* (*Gaîa*) et *Γῆ* (*Gê*) ; « la Terre mère de tous », *Gê mētēr pántōn* (titre de l'*Hymne homérique* 30 : *Εἰς Γῆν Μητέρα Πάντων*, Evelyn-White : « To Earth the Mother of All » *(trad. : à la Terre, mère de tous)*) ; *gê pántōn mḗtēr* (Hésiode, *Travaux et Jours*, v. 563 : « Earth, the mother of all » *(trad. : la Terre, mère de tous)*) ; « au large sein », *eurústernos* (Hésiode, *Théogonie*, v. 117 : « wide-bosomed Earth » *(trad. : la Terre au large sein)*, trad. Evelyn-White) ; « Gaïa vaste », *pelṓrē* (v. 159, 173, 479 : « vast Earth » *(trad. : la vaste Terre)*) ; « la première prophétesse », *prōtómantis* (Eschyle, *Euménides*, v. 2-3) ; épiclèses cultuelles : *Eurústernos* (Aigeira, Pausanias VII, 25, 13 : « Earth surnamed Broad-bosomed » *(trad. : la Terre surnommée Au-large-sein)*), *Kourotróphos* (Athènes, Pausanias I, 22, 3 : « Earth, Nurse of Youth » *(trad. : la Terre, nourrice de la jeunesse)*), *Olympía* (Athènes, Pausanias I, 18, 7), « la Grande déesse » (Phlya, Pausanias I, 31, 4), *Gasépton* (Sparte, Pausanias III, 12, 8), *Karpophóros* (Athènes, Farnell 1907, III, p. 17) ; linéaire B : *ma-ka*, lecture *Mā Gā* « Mère Terre » proposée et contestée (Duev 2008, p. 224-225).
+
+**Rang :** 🌍 divinité primordiale : la deuxième à venir à l'être après Chaos chez Hésiode (v. 116-117) ; mère du Ciel, des Montagnes et de la Mer, puis des Titans, des Cyclopes et des Hécatonchires ; « la plus ancienne de tous les êtres » (*Hymne homérique* 30, v. 2)
+
+**Sphère :** terre, fécondité, nourriture des vivants ; serments ; oracle (Delphes avant Apollon, selon Eschyle et Pausanias) ; monde souterrain · **Lieux :** Delphes, Olympie, Athènes, Phlya, Marathon, Sparte, Aigeira, Patras, Thèbes, Mykonos · **Époux (Hésiode) :** Ouranos, Pontos, Tartare · **Enfants :** Ouranos, Ourea, Pontos, Titans et Titanides, Cyclopes, Hécatonchires, Érinyes, Géants, Mélies, Nérée, Thaumas, Phorcys, Cétô, Eurybie, Typhée
 
 ---
 
 ## Définition et étymologie
 
-**Gaïa** (grec *Γαῖα* / *Γῆ*, latin *Gaea* / *Terra*, sumérien **Ki** 𒆠) — la **Terre** personnifiée, à la fois divinité primordiale dans la cosmogonie grecque et planète dans la lecture cosmologique d'André Lefebvre (*La science secrète*). Gaïa est l'un des rares concepts mythologiques à traverser toutes les traditions sous des noms différents mais une identité fonctionnelle constante : **la Terre comme corps céleste vivant, matrice de toute vie**.
+Gaïa est, dans la *Théogonie* d'Hésiode, la Terre personnifiée : « In truth at first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundation of all the deathless ones who hold the peaks of snowy Olympus » *(trad. : À la vérité, d'abord vint à l'être Chaos, puis la Terre au large sein, assise toujours sûre de tous les immortels qui tiennent les sommets de l'Olympe neigeux)* (v. 116-118, trad. Evelyn-White ; le grec porte *ἦ τοι μὲν πρώτιστα Χάος γένετʼ, αὐτὰρ ἔπειτα Γαῖʼ εὐρύστερνος, πάντων ἕδος ἀσφαλὲς αἰεὶ ἀθανάτων*). Le mot sert à la fois de nom commun (la terre, le sol) et de nom de la déesse ; Homère emploie « Gaïa » pour la terre sur laquelle on prête serment (*Iliade* III, 103-104, trad. Murray : « a white ram and a black ewe, for Earth and Sun » *(trad. : un bélier blanc et une brebis noire, pour la Terre et le Soleil)*).
 
-Étymologie : du proto-indo-européen \**gʰéh₁wō* (terre, sol) — racine que l'on retrouve dans le latin *humus* (terre, sol), *homo* (l'homme, « celui fait de terre »), le grec *khthôn* (la terre profonde). Le sumérien **Ki** (𒆠) désigne simplement « la terre », opposé à **An** (𒀭, le ciel).
+L'*Hymne homérique* 30 la chante en ces termes : « I will sing of well-founded Earth, mother of all, eldest of all beings. She feeds all creatures that are in the world, all that go upon the goodly land, and all that are in the paths of the seas, and all that fly » *(trad. : Je chanterai la Terre aux solides assises, mère de tous, la plus ancienne de tous les êtres. Elle nourrit toutes les créatures qui sont dans le monde, tout ce qui marche sur la bonne terre, tout ce qui est dans les chemins des mers et tout ce qui vole)* (v. 1-4, trad. Evelyn-White) ; il la salue ensuite : « Hail, Mother of the gods, wife of starry Heaven » *(trad. : Salut, mère des dieux, épouse du Ciel étoilé)* (v. 17).
 
----
+Farnell (1907, III, p. 4-6) écrit que, chez Homère, Gaïa est invoquée avec Zeus, Hélios, les fleuves et les Érinyes dans les serments et qu'Homère ne lui prête nulle part d'activité personnelle expresse ; il l'y juge « the impalpable earth-spirit » *(trad. : l'esprit impalpable de la terre)* plus qu'une déesse au sens hellénique, et note qu'elle a « far more vitality and personal character » *(trad. : bien plus de vitalité et de caractère personnel)* dans les poèmes hésiodiques. C'est un jugement daté de 1907.
 
-## 📍 Gaïa comme planète — lecture Lefebvre
+*Étymologie.* Non documentée : ni Hésiode, ni Pausanias, ni Farnell ne proposent d'explication du mot *Gaïa*.
 
-Dans *La science secrète* d'André Lefebvre, les grandes divinités de la mythologie grecque et mésopotamienne sont des **corps célestes du système solaire**, et leurs noms sont des désignations planétaires codées transmises par les Anunnaki aux Sumériens.
+## 👑 Rang et statut
 
-Dans ce système :
-- **An / Anu** = le Soleil
-- **Ea / Enki** = Jupiter
-- **Gaïa / Ki** = la **Terre** elle-même — septième planète depuis l'extérieur du système solaire selon la numérotation Lefebvre/Sitchin
+- **Deuxième puissance de l'être chez Hésiode.** *Théogonie* v. 116-122 : Chaos d'abord, puis la Terre « the ever-sure foundation of all the deathless ones » *(trad. : l'assise toujours sûre de tous les immortels)*, le Tartare « in the depth of the wide-pathed Earth » *(trad. : au fond de la terre aux larges routes)* et Éros. Pausanias (IX, 27, 2) lit le même ordre : « Chaos was born first, and after Chaos, Earth, Tartarus and Love » *(trad. : Chaos naquit d'abord, et après Chaos la Terre, le Tartare et l'Amour)* (trad. W. H. S. Jones).
+- **La plus ancienne.** *Hymne homérique* 30, v. 2 : *presbístē* (« eldest of all beings » *(trad. : la plus ancienne de tous les êtres)*, trad. Evelyn-White). Platon (*Timée* 40c, trad. Bury) fait de la Terre, « our nurse » *(trad. : notre nourrice)*, la gardienne et l'ouvrière de la nuit et du jour : « she being the first and eldest of all the gods which have come into existence within the Heaven » *(trad. : elle étant la première et la plus ancienne de tous les dieux venus à l'être à l'intérieur du Ciel)*.
+- **Premier corps selon Hésiode, d'après Aristote.** *Métaphysique* A 8, 989a (trad. Tredennick) : « Hesiod too says that earth was generated first of corporeal things » *(trad. : Hésiode dit aussi que la terre fut engendrée la première des choses corporelles)*.
+- **Statut cultuel faible, selon Farnell.** Farnell (1907, III, p. 27-28) conclut que la divinité personnelle de Gaïa semble être restée « in the embryonic stage » *(trad. : au stade embryonnaire)*, parce que son nom était *Gê* et que la haute mythologie s'attachait difficilement à un nom si matériel ; il voit en elle la source de plusieurs figures plus individualisées : Thémis, Pandora, Aglauros, Rhéa-Cybèle et surtout Déméter (« the brightest of all Gaia's emanations » *(trad. : la plus brillante de toutes les émanations de Gaïa)*). C'est le jugement d'un auteur de 1907, non un fait établi par les textes anciens.
 
-La correspondance Gaïa = Terre est la plus directe de toutes : là où les autres équivalences demandent une démonstration, celle-ci s'impose — Gaïa *est* la Terre, dans la mythologie grecque comme dans l'astronomie. Elle est le point d'ancrage de toute la cosmologie comparée.
+## 🧬 Filiation
 
-**Position dans le système solaire Anunnaki** (numérotation depuis l'extérieur, selon Sitchin/Lefebvre) :
-- Nibiru (1) → Pluton (2) → Neptune (3) → Uranus/Ouranos (4) → Saturne (5) → Jupiter/Ea (6) → **Terre/Gaïa (7)** → Mars (8) → Ceinture d'astéroïdes/Tiamat détruite (9) → Vénus (10) → Mercure (11) → Soleil/An (12)
+- **Parents.** Chaos précède la Terre (v. 116-117) ; Hésiode ne lui donne ni père ni mère. Pausanias (IX, 27, 2) rapporte seulement l'ordre « Chaos, puis la Terre ».
+- **Enfants sans union (v. 126-132).** « Earth first bore starry Heaven, equal to herself, to cover her on every side, and to be an ever-sure abiding-place for the blessed gods » *(trad. : la Terre enfanta d'abord le Ciel étoilé, égal à elle-même, pour la couvrir de toutes parts et pour être une demeure toujours sûre aux dieux bienheureux)* ; elle fait naître les hautes Montagnes (*Oúrea*), « graceful haunts of the goddess Nymphs » *(trad. : séjours gracieux des déesses Nymphes)*, et Pontos, la mer stérile, « without sweet union of love » *(trad. : sans l'union douce de l'amour)* (trad. Evelyn-White).
+- **De son union avec Ouranos (v. 133-153).** Océanos, Coios, Crios, Hypérion, Japet, Théia, Rhéa, Thémis, Mnémosyne, Phœbé, Téthys, puis Cronos, « youngest and most terrible of her children » *(trad. : le plus jeune et le plus terrible de ses enfants)* ; les Cyclopes Brontès, Stéropès et Argès ; les trois Cent-bras, Cottos, Briarée et Gyès (voir [[OURANOS WIKI-NOTES|Ouranos]], [[LES TITANS WIKI-NOTES|les Titans]], [[LES TITANIDES WIKI-NOTES|les Titanides]], [[LES CYCLOPES WIKI-NOTES|les Cyclopes]], [[HÉCATONCHIRES WIKI-NOTES|les Hécatonchires]]). Platon (*Timée* 40e, trad. Bury) en donne une version abrégée : « Of Ge and Uranus were born the children Oceanus and Tethys; and of these, Phorkys, Cronos, Rhea, and all that go with them » *(trad. : De Gê et d'Ouranos naquirent Océanos et Téthys ; et d'eux, Phorcys, Cronos, Rhéa et tous ceux qui les accompagnent)*.
+- **Du sang d'Ouranos (v. 183-187).** « all the bloody drops that gushed forth Earth received, and as the seasons moved round she bore the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands and the Nymphs whom they call Meliae » *(trad. : toutes les gouttes de sang qui jaillirent, la Terre les reçut, et à mesure que les saisons tournaient elle enfanta les puissantes Érinyes, les grands Géants aux armes étincelantes tenant de longues lances, et les Nymphes qu'on appelle Mélies)* (trad. Evelyn-White). Voir [[LES GÉANTS WIKI-NOTES|les Géants]], [[ORPHAN LINKS/EUROPE/GRECE/ÉRINYES|les Érinyes]].
+- **De Pontos (v. 233-239).** Nérée, puis, « being mated with Earth » *(trad. : uni à la Terre)*, Thaumas, Phorcys, Cétô et Eurybie (trad. Evelyn-White ; le grec porte *Γαίῃ μισγόμενος*, v. 238) ; voir [[ORPHAN LINKS/EUROPE/GRECE/PONTOS|Pontos]].
+- **Du Tartare (v. 820-822).** « huge Earth bore her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite » *(trad. : la vaste Terre enfanta son plus jeune enfant, Typhée, de l'amour du Tartare, par l'aide d'Aphrodite d'or)* (trad. Evelyn-White) ; voir [[TARTARE WIKI-NOTES|Tartare]], [[TYPHON WIKI-NOTES|Typhon]].
+- **Autres fils.** Tityos est « son of glorious Gaea » *(trad. : fils de la glorieuse Gaïa)* (*Odyssée* XI, 576, trad. Murray). Apollodore (I, 6, 1 ; trad. Frazer) fait naître les Géants de la Terre, « vexed on account of the Titans » *(trad. : irritée à cause des Titans)* et de son union avec Ouranos ; Hésiode les fait naître du sang d'Ouranos (v. 185). Apollodore (I, 6, 3) la dit unie à Tartare pour engendrer Typhon en Cilicie.
+- **Fille.** Dans les *Euménides* (v. 1-8), la Pythie dit que la Terre a transmis son siège oraculaire à Thémis, sa fille (voir « Histoire du culte »).
 
-Gaïa est donc la **7e planète** dans ce décompte — chiffre qui n'est pas anodin dans les traditions sumériennes (7 tablettes de l'Enuma Elish, 7 grandes décisions divines, 7 Anunnaki suprêmes).
+## 🎯 Rôle et fonctions
 
----
+- **Mère nourricière.** *Hymne homérique* 30 (trad. Evelyn-White) : « Through you, O queen, men are blessed in their children and blessed in their harvests, and to you it belongs to give means of life to mortal men and to take it away » *(trad. : Par toi, ô reine, les hommes sont bénis en enfants et bénis en récoltes, et c'est à toi qu'il appartient de donner la vie aux mortels et de la reprendre)* (v. 5-7). Hésiode (*Travaux et Jours* v. 563) : « Earth, the mother of all, bears again her various fruit » *(trad. : la Terre, mère de tous, porte de nouveau ses fruits variés)* ; il conseille de prier « Zeus of the Earth and to pure Demeter » *(trad. : Zeus de la Terre et la pure Déméter)* (v. 465 ; grec *Διὶ χθονίῳ*, Zeus chthonien).
+- **Conseillère et instigatrice des changements de règne.** Elle machine la castration d'Ouranos (v. 154-182), conseille Cronos et le trompe (v. 463-465, 494 : « beguiled by the deep suggestions of Earth » *(trad. : abusé par les conseils profonds de la Terre)*, trad. Evelyn-White), recueille Zeus en Crète (v. 479-484), indique aux dieux de faire remonter les Cent-bras (v. 626 : « at Earth's advising » *(trad. : sur le conseil de la Terre)*) et pousse les dieux à faire régner Zeus (v. 884 : « by Earth's prompting » *(trad. : sur l'instigation de la Terre)*) ; avec le Ciel, elle conseille à Zeus d'engloutir Métis (v. 891, voir [[ZEUS WIKI-NOTES|Zeus]]). Van Dongen (2011, p. 191) lit dans ce rôle la mère irritée de l'emprisonnement de ses enfants, qui les incite à agir et fournit une arme à Cronos, le seul qui ose répondre.
+- **Témoin des serments.** *Iliade* III, 103-104 et 276-279 (trad. Murray) : Agamemnon invoque « Father Zeus … and thou Sun … and ye rivers and thou earth, and ye that in the world below take vengeance on men » *(trad. : Père Zeus … et toi Soleil … et vous fleuves, et toi terre, et vous qui, dans le monde d'en bas, châtiez les hommes)* ; XIX, 258-260 : « Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes » *(trad. : que Zeus d'abord soit mon témoin, le plus haut et le meilleur des dieux, puis la Terre, le Soleil et les Érinyes)* ; XV, 36-37 : Héra jure « be Earth my witness and the broad Heaven above, and the down-flowing water of Styx » *(trad. : que la Terre soit mon témoin, et le large Ciel au-dessus, et l'eau du Styx qui coule en bas)* ; *Odyssée* V, 184-186 (Calypso) : « let earth be witness to this, and the broad heaven above, and the down-flowing water of the Styx » *(trad. : que la terre en soit témoin, et le large ciel au-dessus, et l'eau du Styx qui coule en bas)* (Murray). Farnell (1907, III, p. 5-6) note que les enfers punissent les parjures par Hadès et Perséphone, formes plus concrètes que Gaïa (voir [[HADÈS WIKI-NOTES|Hadès]]).
+- **Oracle.** Voir « Histoire du culte » (Delphes, Olympie, Aigeira, Patras).
+- **Gardienne des morts, déesse de l'en-bas.** Farnell (1907, III, p. 23-25) : à Mykonos, sept agneaux noirs à Zeus Chthonios et à Gê Chthonia ; à Athènes, aux Genesia (5 Boédromion), sacrifice à la terre en même temps que les offrandes aux tombes, et dans les Anthestéries le jet de gâteaux d'orge et de miel dans la crevasse de Gê Olympia (voir « Lieux de culte »).
+- **Le narcisse du rapt de Perséphone.** *Hymne homérique* 2, v. 8-9 (trad. Evelyn-White) : le narcisse « which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare for the bloom-like girl » *(trad. : que la Terre fit pousser par la volonté de Zeus et pour plaire à l'Hôte de Beaucoup, comme un piège pour la jeune fille à la fleur)* ; puis « the wide-pathed earth yawned there in the plain of Nysa » *(trad. : la terre aux larges routes s'ouvrit là, dans la plaine de Nysa)* (v. 16-17). Voir [[DÉMÉTER WIKI-NOTES|Déméter]], [[PERSÉPHONE WIKI-NOTES|Perséphone]].
 
-## 🌐 Gaïa dans la cosmogonie grecque
+## 🏛️ Lieux de culte
 
-Chez **Hésiode** (*Théogonie* v. 116-117), Gaïa surgit quasi-simultanément avec Chaos comme **première forme**, premier support solide de l'existence :
+Farnell (1907, III, p. 7) écrit que le catalogue des cultes locaux dont il reste trace est « scanty » *(trad. : maigre)* et que seuls quelques-uns méritent un commentaire particulier.
 
-> *« Au commencement fut Chaos, puis Gaïa au large sein, séjour toujours sûr de tous les Immortels. »*
+- **Delphes.** Voir « Histoire du culte ». Farnell (III, p. 9) : Plutarque situe un temple de Gê au sud de celui d'Apollon, près de l'eau de Castalie ; il rapproche un *hieròn Eurústernon* cité par Mnaséas de Patras. Voir [[DELPHES WIKI-NOTES|Delphes]].
+- **Olympie.** Pausanias (V, 14, 10 ; trad. W. H. S. Jones) : « On what is called the Gaeum (sanctuary of Earth) is an altar of Earth; it too is of ashes. In more ancient days they say that there was an oracle also of Earth in this place. On what is called the Stomium (Mouth) the altar to Themis has been built. » *(trad. : Sur ce qu'on appelle le Gaion (sanctuaire de la Terre) se trouve un autel de la Terre, lui aussi de cendre. Dans les temps plus anciens, dit-on, il y avait aussi à cet endroit un oracle de la Terre. Sur ce qu'on appelle le Stomion (la Bouche), l'autel de Thémis a été bâti.)* Voir [[OLYMPIE WIKI-NOTES|Olympie]].
+- **Athènes.** Pausanias (I, 18, 7) : dans l'enceinte de Zeus Olympien, « an enclosure of Earth surnamed Olympian » *(trad. : une enceinte de la Terre surnommée Olympienne)* où le sol s'ouvre d'une coudée : par cette fente, dit-on, s'écoula l'eau du déluge de Deucalion, et l'on y jette chaque année de la farine de blé mêlée de miel. I, 22, 3 : « a sanctuary of Earth, Nurse of Youth, and of Demeter Chloe (Green) » *(trad. : un sanctuaire de la Terre, nourrice de la jeunesse, et de Déméter Chloé (la Verte))*, sur le chemin de l'Acropole. I, 24, 3 : « an image of Earth beseeching Zeus to rain upon her » *(trad. : une image de la Terre suppliant Zeus de faire pleuvoir sur elle)*. I, 28, 6 : à l'Aréopage, près du sanctuaire des Vénérables, des images de Pluton, d'Hermès et de la Terre, auxquelles sacrifient ceux qui ont obtenu un acquittement. Voir [[ATHÈNES WIKI-NOTES|Athènes]].
+- **Phlya.** Pausanias (I, 31, 4) : Phlya et Myrrhinonte ont des autels d'Apollon Dionysodotos, d'Artémis Porte-lumière, de Dionysos Anthios, des Nymphes isméniennes et de « Earth, whom they name the Great goddess » *(trad. : la Terre, qu'ils nomment la Grande déesse)*. Farnell (III, p. 16) juge l'épithète d'ordinaire réservée à la Mère des dieux et le culte de Phlya « very interesting but doubtful » *(trad. : très intéressant mais douteux)*.
+- **Marathon (Tétrapole).** Farnell (III, p. 16-17) : deux inscriptions prescrivent, au début de l'hiver, un bouc noir à « la déesse de la terre dans les champs », puis en Élaphébolion une vache pleine à Gê près du *manteîon*.
+- **Sparte.** Pausanias (III, 11, 9) : « a sanctuary of Earth and of Zeus of the Market-place » *(trad. : un sanctuaire de la Terre et de Zeus de l'Agora)* ; (III, 12, 8) : « a sanctuary, surnamed Gasepton, of Earth » *(trad. : un sanctuaire de la Terre, surnommé Gasépton)*. Voir [[SPARTE]].
+- **Tégée.** Pausanias (VIII, 48, 8) : « an altar of Earth » *(trad. : un autel de la Terre)*, près du sanctuaire d'Ilithyie.
+- **Aigeira (Achaïe).** Pausanias (VII, 25, 13) : « the Gaeus, a sanctuary of Earth surnamed Broad-bosomed, whose wooden image is one of the very oldest » *(trad. : le Gaion, sanctuaire de la Terre surnommée Au-large-sein, dont l'image de bois est l'une des plus anciennes)* ; la prêtresse reste chaste, et, avant son élection, ne doit pas avoir eu commerce avec plus d'un homme ; l'épreuve est de boire du sang de taureau, qui punit aussitôt celle qui ne dit pas la vérité ; en cas de plusieurs candidates, le sort décide.
+- **Patras.** Pausanias (VII, 21, 11) : dans le sanctuaire de Déméter voisin du bois du bord de mer, « the image of Earth is seated » *(trad. : l'image de la Terre est assise)*, tandis que Déméter et sa fille sont debout. Farnell (III, p. 12) y soupçonne un *manteîon* de Gê avec une divination par le miroir au bord d'une source.
+- **Thèbes.** Farnell (III, p. 8) : une inscription du Vᵉ s., d'après une restitution qu'il juge convaincante, atteste un temple de *Gaîa Makaira Telesphóros*, titres qui désignent la déesse de l'abondance qui mûrit les récoltes.
+- **Mykonos.** Farnell (III, p. 23) : inscription de sacrifice de sept agneaux noirs à Zeus Chthonios et à Gê Chthonia.
+- **Dodone.** Farnell (III, p. 8) cite la liturgie dodonéenne « Zeus was and is and will be, hail great Zeus: earth brings forth fruits, wherefore call on mother earth » *(trad. : Zeus fut, est et sera, salut grand Zeus : la terre porte des fruits, appelez donc la terre mère)* et suppose qu'un culte de la déesse-terre y fut associé au dieu du ciel.
+- **Byzance, Cyzique, Étolie.** Farnell (III, p. 8) : un temple de la Terre au bord de la mer à Byzance ; Gê Karpophoros à Cyzique ; en Étolie, formule d'affranchissement prenant à témoin « Zeus, la Terre et le Soleil ».
 
-Elle est **mère primordiale absolue** de la mythologie grecque — elle engendre seule (parthénogenèse) :
-- **Ouranos** (le Ciel étoilé) — dont elle fait son propre époux
-- **Pontos** (la Mer intérieure)
-- **Ourea** (les Montagnes)
+## 📅 Histoire du culte
 
-Par union avec Ouranos :
-- Les douze **Titans** — dont Cronos, père de Zeus
-- Les **Cyclopes** (Brontès, Stéropès, Argès)
-- Les **Hécatonchires** (Cottos, Briarée, Gygès)
+- **Première attestation connue dans les textes.** Linéaire B : *ma-ka* (tablette de Cnossos KN F 51 ; tablettes de Thèbes, série Fq). Ruijgh (« La déesse mère dans les textes mycéniens », cité par Duev) y lit *Mā Gā* « Mère Terre », et les éditeurs des tablettes de Thèbes (Aravantinos, Godart, Sacconi) y voient une triade divine *Mā Gā (Dēmētēr)*, *Opōrēs* (Zeus) et *Korwā* (Perséphone) ; Duev (2008, p. 224-225) rapporte que Chadwick, Melena, Palaima, Duhoux concluent au contraire à des anthroponymes, au même titre que d'autres noms propres recevant de l'orge, et que Duhoux doute même que *ma-ka* soit un théonyme (n. 6, p. 224). La lecture reste contestée. En littérature : *Iliade* III, 103-104 et 276-279 (Gaïa comme témoin de serment) et Hésiode, *Théogonie* v. 117. Hérodote (II, 53, 2) place Hésiode et Homère environ quatre cents ans avant lui (calcul d'Hérodote, non datation moderne).
+- **Delphes avant Apollon.** Eschyle, *Euménides* v. 1-8 : la Pythie dit qu'elle honore d'abord, parmi les dieux, la première prophétesse, Gaïa ; puis Thémis, qui s'assit en seconde sur le siège oraculaire de sa mère ; puis, en troisième, de plein gré, une autre Titanide, fille de Chthôn (la Terre), Phœbé, qui le donne comme présent de naissance à Phœbos (*πρῶτον μὲν εὐχῇ τῇδε πρεσβεύω θεῶν τὴν πρωτόμαντιν Γαῖαν· ἐκ δὲ τῆς Θέμιν, ἣ δὴ τὸ μητρὸς δευτέρα τόδʼ ἕζετο μαντεῖον*) (texte grec de Perseus, rendu ici par paraphrase). Pausanias (X, 5, 5 ; trad. W. H. S. Jones) : « in the earliest times the oracular seat belonged to Earth, who appointed as prophetess at it Daphnis, one of the nymphs of the mountain » *(trad. : aux plus anciens temps, le siège oraculaire appartenait à la Terre, qui y établit comme prophétesse Daphnis, l'une des nymphes de la montagne)* ; X, 5, 6, d'après le poème *Eumolpia*, attribué à Musée : l'oracle appartenait en commun à Poséidon et à la Terre, qui rendait ses oracles elle-même, tandis que Poséidon se servait de Pyrcon comme porte-voix ; « Earth gave her share to Themis, who gave it to Apollo as a gift » *(trad. : la Terre donna sa part à Thémis, qui la donna en présent à Apollon)*. X, 6, 6 : « The poets say that the victim of Apollo was a dragon posted by Earth to be a guard for the oracle » *(trad. : les poètes disent que la victime d'Apollon fut un dragon placé par la Terre pour garder l'oracle)*. Farnell (III, p. 9-10) tient ce récit pour accepté par le monde grec et le confirme par le rituel pythique ; il voit dans le serpent l'incarnation habituelle de la divinité terrienne. Hésiode place au « Pythô » la pierre vomie par Cronos (v. 497-500). Voir [[DELPHES WIKI-NOTES|Delphes]].
+- **Olympie.** Pausanias (V, 14, 10) : ancien oracle de la Terre ; l'autel de Thémis se trouve tout près. Farnell (III, p. 11) : l'autel de cendres porte le nom du dieu (*Gaîos*), signe d'une pensée rituelle primitive.
+- **Aigeira, Patras.** Voir « Lieux de culte » ; Farnell (III, p. 11-12) rapproche de la pratique d'Aigeira l'usage argien du sang de taureau pour la prêtresse d'Apollon Pythien.
+- **Gê-Thémis.** Farnell (III, p. 12-15) soutient que Thémis fut à l'origine une émanation de Gê (thèse qu'il dit non encore examinée systématiquement) ; il note que la nourrice de Zeus est Gaïa chez Hésiode, Thémis chez « Musée », et que le *Prométhée enchaîné* (v. 209) accepte l'affinité des deux déesses.
+- **Athènes.** Farnell (III, p. 15-18) : aux Genesia, sacrifice à la terre (Boédromion) ; offrande de gâteaux de miel à Gê avant la cueillette d'une herbe médicinale ; inscription de l'époque d'Hadrien sur un service en l'honneur de Gê Karpophoros « conformément à l'oracle » ; sanctuaire de la Kourotrophos sur l'Acropole (*Kourotrophion*), que Suidas attribue à Érichthonios ; Farnell juge probable une origine commune de Gê et de la Kourotrophos, mais précise qu'aucun document ancien ne les identifie et que dans la Tétrapole elles sont distinguées.
+- **Survie tardive.** Plutarque, cité par Farnell (III, p. 7) : « the name of Ge is dear and precious to every Hellene, and it is our tradition to honour her like any other god » *(trad. : le nom de Gê est cher et précieux à tout Hellène, et la tradition veut qu'on l'honore comme n'importe quel dieu)* ; Porphyre : la terre est « the common household hearth of gods and men » *(trad. : le foyer commun des dieux et des hommes)* (même page). Ces deux citations sont rapportées en anglais par Farnell, qui les a traduites.
 
-Par union avec Tartare :
-- **Typhon** — le monstre cosmique ultime
+## ⚔️ Mythes et récits
 
-Gaïa est aussi celle qui **fomente les grandes rébellions** : c'est elle qui conseille à Cronos de castrer Ouranos, puis à Zeus de vaincre Cronos. Elle détient la sagesse des profondeurs de la terre — les oracles de Delphes lui appartenaient avant Apollon.
+- **La castration d'Ouranos.** Hésiode (v. 154-210). Ouranos cache ses enfants dès leur naissance « in a secret place of Earth » *(trad. : dans un lieu secret de la Terre)* (v. 157-158, *Γαίης ἐν κευθμῶνι*) ; la « vast Earth groaned within, being straitened » *(trad. : la vaste Terre gémit au-dedans, à l'étroit)* (v. 159-160). Elle produit « the element of grey flint » *(trad. : l'élément du silex gris)* (*γένος πολιοῦ ἀδάμαντος*, v. 161), façonne une grande faucille et expose son plan à ses fils ; seul Cronos répond (v. 168-170). Gaïa le cache en embuscade et lui met en main « a jagged sickle » *(trad. : une faucille dentelée)* ; Ouranos vient « bringing on night and longing for love » *(trad. : amenant la nuit et le désir d'amour)*, s'étend sur la Terre, et Cronos le mutile (v. 173-182). Naissent du sang les Érinyes, les Géants et les Mélies ; de l'écume, Aphrodite (v. 188-206). Apollodore (I, 1, 4, trad. Frazer) : « Earth, grieved at the destruction of her children, who had been cast into Tartarus, persuaded the Titans to attack their father and gave Cronus an adamantine sickle » *(trad. : la Terre, affligée de la destruction de ses enfants jetés dans le Tartare, persuada les Titans d'attaquer leur père et donna à Cronos une faucille d'adamant)*. Pausanias (VII, 23, 4) : Cronos jeta la faucille dans la mer au cap de Drépanon, en Achaïe. Voir [[KRONOS WIKI-NOTES|Cronos]].
+- **La naissance de Zeus.** Hésiode (v. 463-500) : Rhéa demande à la Terre et au Ciel étoilé d'imaginer un moyen de cacher l'enfant ; ils l'envoient à Lyctos ; « Him did vast Earth receive from Rhea in wide Crete to nourish and to bring up » *(trad. : la vaste Terre le reçut de Rhéa dans la vaste Crète pour le nourrir et l'élever)* ; elle le cache dans une grotte du mont Aigaion ; Cronos avale à sa place la pierre emmaillotée, puis, « beguiled by the deep suggestions of Earth » *(trad. : abusé par les conseils profonds de la Terre)* (v. 494), la vomit. Les foudres que Zeus reçoit des Cyclopes, « huge Earth had hidden » *(trad. : la vaste Terre avait caché)* auparavant (v. 505). Voir [[ZEUS WIKI-NOTES|Zeus]].
+- **La Titanomachie.** Hésiode (v. 617-735) : les Cent-bras remontent au jour « at Earth's advising » *(trad. : sur le conseil de la Terre)* (v. 626) ; dans la mêlée, « the life-giving earth crashed around in burning » *(trad. : la terre nourricière craquait tout autour dans l'incendie)* (v. 693-694) ; les Titans sont jetés « beneath the wide-pathed earth » *(trad. : sous la terre aux larges routes)*, aussi loin de la terre que le ciel l'est de la terre (v. 717-720) ; au Tartare « grow the roots of the earth and unfruitful sea » *(trad. : poussent les racines de la terre et de la mer stérile)* (v. 727-728).
+- **La Gigantomachie.** Apollodore (I, 6, 1, trad. Frazer) : « Earth, vexed on account of the Titans, brought forth the giants, whom she had by Sky » *(trad. : la Terre, irritée à cause des Titans, enfanta les géants qu'elle avait eus du Ciel)* ; ils sont « matchless in the bulk of their bodies and invincible in their might; terrible of aspect did they appear, with long locks drooping from their head and chin, and with the scales of dragons for feet » *(trad. : sans égaux par la masse de leur corps et invincibles en force ; terribles à voir, de longues boucles pendant de leur tête et de leur menton, et avec des écailles de dragons pour pieds)* ; les dieux ont un oracle selon lequel aucun Géant ne peut périr de la main des dieux, mais seulement avec l'aide d'un mortel ; la Terre « sought for a simple to prevent the giants from being destroyed even by a mortal » *(trad. : chercha une herbe pour empêcher que les géants soient détruits même par un mortel)*, mais Zeus cueille lui-même l'herbe et appelle Héraclès (I, 6, 1). Voir [[LES GÉANTS WIKI-NOTES|les Géants]].
+- **Typhon.** Hésiode (v. 820-880) et Apollodore (I, 6, 3) : dernier enfant de la Terre, avec le Tartare ; voir [[TYPHON WIKI-NOTES|Typhon]].
+- **L'accession de Zeus.** Hésiode (v. 881-885) : les dieux, ayant réglé par la force leur lutte d'honneurs avec les Titans, pressent Zeus de régner « by Earth's prompting » *(trad. : sur l'instigation de la Terre)*.
+- **Le rapt de Perséphone.** *Hymne homérique* 2, v. 1-20 : voir « Rôle et fonctions ».
+- **Python.** Pausanias (X, 6, 6) : le dragon placé par la Terre pour garder l'oracle. Hérodote (I, 78, trad. Godley) rapporte que les interprètes de Telmessos, consultés sur un serpent, dirent que « the snake … was the offspring of the land » *(trad. : le serpent … était l'enfant du pays)* (grec *γῆς παῖδα*), cité par Farnell (III, p. 10, note) à l'appui du lien entre le serpent et la terre.
+- **Érichthonios.** Farnell (III, p. 27) : l'art classique a figuré Gaïa dans deux scènes seulement : la naissance d'Érichthonios et le combat des Géants et des dieux.
 
----
+## 🐍 Symboles, iconographie, morphologie
 
-## 👁️ Gaïa / Ki dans la tradition sumérienne
+- **Le serpent.** Farnell (1907, III, p. 10) : « the serpent was the familiar animal, sometimes the actual embodiment, of the earth-deity » *(trad. : le serpent était l'animal familier, parfois l'incarnation même, de la divinité terrestre)*. Pausanias (X, 6, 6) : le dragon gardien de l'oracle placé par la Terre.
+- **Le taureau.** Farnell (III, p. 11, 14) : « one of the animals specially sacred to the earth-deity and to the divinities of agriculture » *(trad. : l'un des animaux spécialement sacrés pour la divinité de la terre et pour les divinités de l'agriculture)* ; sang de taureau bu par la prêtresse d'Aigeira (Pausanias VII, 25, 13) ; Farnell rapproche une Thémis chevauchant un taureau à Boucheta (Épire) et Europe.
+- **L'offrande de miel.** Gâteaux de miel à Athènes (Farnell III, p. 15), farine de blé mêlée de miel jetée dans la crevasse d'Athènes (Pausanias I, 18, 7).
+- **Le bélier ou l'agneau noir.** *Iliade* III, 103-104 (agneaux pour la Terre et le Soleil) ; sept agneaux noirs à Mykonos (Farnell III, p. 23) ; bouc noir à Marathon (III, p. 16).
+- **Les pierres et les mains levées.** Farnell (III, p. 17) imagine « the beautiful form of the mother-goddess emerging raising her face and her hands to heaven » *(trad. : la belle forme de la déesse-mère émergeant, levant le visage et les mains vers le ciel)*, telle qu'on la voit sur les vases de la Gigantomachie et sur la frise de Pergame, où elle plaide pour ses enfants.
 
-Dans le panthéon sumérien, la Terre est **Ki** (𒆠) — divinité féminine, épouse d'**An** (le ciel), mère d'**Enlil** (seigneur du vent) par leur union primordiale. Avant la séparation du ciel et de la terre, An et Ki formaient un seul corps cosmique indifférencié.
+## 🎨 Représentation physique
 
-La séparation d'An et Ki — du ciel et de la terre — est le geste cosmogonique premier dans la tradition sumérienne, équivalent à la séparation d'Ouranos et Gaïa en Grèce.
+- **1. Corps.** Forme humaine, féminine, d'âge mûr : Farnell (1907, III, p. 27) écrit que l'art hellénique, pour les deux scènes où elle est requise (la naissance d'Érichthonios et le combat des Géants), a inventé « a type of full matronly form, luxuriant beauty » *(trad. : un type de forme pleinement matronale, d'une beauté luxuriante)*. Hésiode l'appelle *pelṓrē* (« vast » *(trad. : vaste)*, v. 159, 173) et *eurústernos* (« wide-bosomed » *(trad. : au large sein)*, v. 117) ; à Aigeira, Pausanias (VII, 25, 13) dit qu'elle est honorée sous ce dernier nom. Corpulence, taille, couleur de peau, pilosité : non documenté.
+- **2. Visage et tête.** Farnell (III, p. 27) : le type matronal porte parfois « the added charm of pathetic expression » *(trad. : le charme ajouté d'une expression pathétique)* ; (III, p. 17) elle lève le visage vers le ciel, en suppliante. Pausanias (I, 24, 3) : sur l'Acropole, une image de la Terre « beseeching Zeus to rain upon her » *(trad. : suppliant Zeus de faire pleuvoir sur elle)*. Forme du visage, couleur des yeux, coiffe : non documenté.
+- **3. Vêtements et parure.** Non documenté.
+- **4. Attributs tenus.** Farnell (III, p. 27) : le type de la Kourotrophos, « the goddess holding children in her arms » *(trad. : la déesse tenant des enfants dans ses bras)*, remonte à l'époque mycénienne, mais Farnell précise que cela n'atteste pas la personnification de Gaïa elle-même. Sur le relief carthaginois, figure hellénistique, elle porte des enfants sur les genoux et des bovins l'entourent (même page). Hésiode ne lui prête aucun attribut tenu, hors la faucille qu'elle donne (v. 173-175).
+- **5. Armes.** Non documenté pour la déesse. Elle fournit la faucille à Cronos (Hésiode, v. 161-162, 175) ; ses fils les Géants portent « long spears » *(trad. : de longues lances)* et des armes brillantes (v. 185-186).
+- **6. Moyens de locomotion.** Non documenté. Hésiode (v. 480-481) la montre portant l'enfant Zeus « through the black night » *(trad. : à travers la nuit noire)* jusqu'à Lyctos, sans préciser le mode de déplacement.
+- **7. Posture et pose.** Trois attitudes sont attestées : assise (Pausanias VII, 21, 11, à Patras : « the image of Earth is seated » *(trad. : l'image de la Terre est assise)*) ; en suppliante, le visage et les mains levés (Pausanias I, 24, 3 ; Farnell III, p. 17) ; émergeant du sol (Farnell III, p. 17 et 27, sur des vases et sur la frise de Pergame).
+- **8. Rayonnement et aura.** Non documenté.
+- **9. Longévité.** Immortelle : « eldest of all beings » *(trad. : la plus ancienne de tous les êtres)* (*Hymne homérique* 30, v. 2) ; Platon (*Timée* 40c) la dit « first and eldest of all the gods » *(trad. : la première et la plus ancienne de tous les dieux)* venus à l'être dans le Ciel. Mort, tombeau : non documenté.
+- **10. Formes secondaires.** Gaïa Kourotrophos, Gaïa Olympia, Gaïa Karpophoros, Gaïa Thémis (Farnell III, p. 13, 17) ; le serpent comme incarnation (Farnell III, p. 10) ; Python, dragon de la Terre (Pausanias X, 6, 6).
+- **11. Ressemblances ou confusions.** Farnell (III, p. 27) estime que la déesse émergeant du sol sur le relief mélien « was probably not called Ge, but Pandora or sometimes Persephone » *(trad. : n'était probablement pas appelée Gê, mais Pandora ou parfois Perséphone)* ; il relie Thémis (III, p. 12-15), Aglauros (p. 19), Pandora, Rhéa-Cybèle et Déméter à Gaïa comme à une source (p. 28). Voir [[PANDORE WIKI-NOTES|Pandore]], [[DÉMÉTER WIKI-NOTES|Déméter]], [[THÉMIS WIKI-NOTES|Thémis]].
+- **12. Variantes selon les périodes et les lieux.** Farnell (III, p. 27) : la première représentation personnelle certaine conservée est le relief de terre cuite « mélien » ; il dit qu'il est impossible de dire quand Gaïa fut figurée sous son propre nom ; le type de la Kourotrophos remonte à l'époque mycénienne ; les personnifications hellénistiques de la Terre ont « less reality and no cult-significance » *(trad. : moins de réalité et aucune portée cultuelle)*. À Aigeira, l'image est de bois, « one of the very oldest » *(trad. : l'une des plus anciennes)* (Pausanias VII, 25, 13).
+- **13. Mode de représentation.** Image de bois à Aigeira (Pausanias VII, 25, 13) ; image assise à Patras (VII, 21, 11) ; groupe de la Terre suppliant Zeus sur l'Acropole d'Athènes (I, 24, 3) ; images de la Terre à l'Aréopage, parmi celles de Pluton et d'Hermès (I, 28, 6) ; autel de cendres à Olympie (V, 14, 10) ; relief de terre cuite mélien, vases de la Gigantomachie, frise de Pergame (Farnell III, p. 17 et 27).
 
-**Correspondances directes :**
-| Grec | Sumérien | Fonction |
-|---|---|---|
-| Gaïa | Ki | La Terre |
-| Ouranos | An | Le Ciel |
-| Séparation Ouranos/Gaïa | Séparation An/Ki | Acte cosmogonique premier |
-| Cronos castrant Ouranos | Enlil séparant An et Ki | La génération suivante impose sa rupture |
+## 🌍 Parallèles et réception
 
----
+- **Aristote et Platon.** Voir « Rang et statut » (*Métaphysique* A 4, 984b, trad. Tredennick, cite Hésiode : « First of all things was Chaos made, and then / Broad-bosomed Earth … / And Love, the foremost of immortal beings » *(trad. : Avant toute chose fut fait Chaos, puis la Terre au large sein … et l'Amour, le premier des êtres immortels)*).
+- **Euripide, Sophocle (cités par Farnell).** Farnell (III, p. 6-7) relève dans le *Chrysippe* d'Euripide la Terre « rightly … deemed the All-mother » *(trad. : à juste titre tenue pour la Mère de tous)* recevant la pluie de l'Éther, et chez Sophocle (*Antigone*) la « Earth, the supreme divinity » *(trad. : la Terre, divinité suprême)* que le laboureur épuise (traductions de Farnell).
+- **L'hypothèse Gaïa.** L'*Encyclopaedia Britannica* (article « Gaia hypothesis ») date des années 1970 l'hypothèse, développée vers 1972 surtout par le chimiste britannique James E. Lovelock et la biologiste américaine Lynn Margulis, et précise qu'elle a été nommée par Lovelock d'après la déesse grecque de la Terre. Le contenu scientifique de l'hypothèse n'est pas traité ici.
 
-## 🔬 Gaïa — l'hypothèse Lovelock (lecture moderne)
+## 🪐 Dieux planètes
 
-En 1972, le chimiste britannique **James Lovelock** propose l'**hypothèse Gaïa** : la biosphère terrestre fonctionne comme un **système autorégulé**, maintenant les conditions favorables à la vie (température, composition atmosphérique, salinité des océans) par des rétroactions complexes entre organismes vivants et environnement physique.
+Planète : [[ORPHAN LINKS/TERRE (PLANÈTE)|Terre (planète)]] (fiche à créer). Le *Timée* (40b-c, trad. Bury) décrit la Terre comme « globed around the pole that stretches through all » *(trad. : enroulée autour de l'axe qui traverse le tout)*, que le démiurge a fait « the wardress and fashioner of night and day, she being the first and eldest of all the gods which have come into existence within the Heaven » *(trad. : la gardienne et l'ouvrière de la nuit et du jour, première et plus ancienne de tous les dieux venus à l'être dans le Ciel)* ; une note de l'édition Bury (Loeb) juge préférable de comprendre que Platon conçoit ici la Terre comme immobile. Aucune des sources citées ne rattache Gaïa à un astre de la série des planètes.
 
-Cette hypothèse — qui emprunte volontairement le nom de la déesse grecque — réintroduit l'intuition ancienne d'une **Terre vivante** dans un cadre scientifique. Elle a été d'abord rejetée par la biologie académique (trop téléologique), partiellement réhabilitée depuis.
+## 📚 Sources primaires
 
-Pour le corpus ADAPA, cette lecture est pertinente : la tradition antique qui personnifie la Terre comme entité vivante et consciente anticipe d'une certaine façon ce que Lovelock formalise scientifiquement.
+- Hésiode, *Théogonie* v. 106-107, 116-138, 139-210, 233-239, 453-506, 617-735, 820-822, 881-891 ; *Travaux et Jours* v. 465, 563 (trad. Evelyn-White, 1914).
+- *Hymne homérique* 30, v. 1-17 ; *Hymne homérique* 2, v. 1-20 (trad. Evelyn-White).
+- Homère, *Iliade* III, 103-104 et 276-279 ; XV, 36-37 ; XIX, 258-260 ; *Odyssée* V, 184-186 ; XI, 576 (trad. Murray, scans de 1924, 1925 et 1919).
+- Eschyle, *Euménides* v. 1-8 (grec, Perseus).
+- Hérodote, I, 78, 3 ; II, 53, 2 (trad. Godley).
+- Apollodore, *Bibliothèque* I, 1, 1-4 ; I, 6, 1-3 (trad. Frazer, 1921).
+- Pausanias, *Périégèse* I, 18, 7 ; I, 22, 3 ; I, 24, 3 ; I, 28, 6 ; I, 31, 4 ; III, 11, 9 ; III, 12, 8 ; V, 14, 10 ; VII, 21, 11 ; VII, 23, 4 ; VII, 25, 13 ; VIII, 48, 8 ; IX, 27, 2 ; X, 5, 5-6 ; X, 6, 6 (trad. W. H. S. Jones).
+- Platon (*Timée* 40b-e, trad. Bury) ; Aristote (*Métaphysique* A 4, 984b ; A 8, 989a, trad. Tredennick).
+- Linéaire B : KN F 51 ; tablettes de Thèbes Fq (via Duev 2008).
 
----
+## 📖 Références consultées
 
-## 📅 Sources primaires
+- Duev, R., « Zeus and Dionysus in the Light of Linear B Records », dans A. Sacconi, M. Del Freo, L. Godart, M. Negri (éd.), *Colloquium Romanum, Atti del XII Colloquio Internazionale di Micenologia, Roma, 20-25 febbraio 2006*, vol. I (*Pasiphae* I), Pise-Rome, Fabrizio Serra, 2008, p. 223-230 (p. 224-225 citées).
+- Farnell, L. R., *The Cults of the Greek States*, vol. III, Oxford, Clarendon Press, 1907, chap. I, « Cult of Ge », p. 1-28.
+- van Dongen, E., « The “Kingship in Heaven”-Theme of the Hesiodic *Theogony* : Origin, Function, Composition », *Greek, Roman, and Byzantine Studies* 51, 2011, p. 180-201 (p. 191 cité).
+- *Encyclopaedia Britannica* en ligne, article « Gaia hypothesis » (consulté le 4 décembre 2026).
 
-- **Hésiode, *Théogonie*** (~VIIIe-VIIe s. av. J.-C.) — v. 116-117, 126-210 : naissance et généalogie de Gaïa
-- **Hymne homérique à la Terre** (*Hymne XXX*) — invocation à Gaïa comme mère universelle
-- **Textes sumériens** — cosmogonie An/Ki, séparation ciel/terre (*Gilgamesh, Enkidu et le Monde infernal*)
-- **André Lefebvre, *La science secrète*** — identification Gaïa/Ki = 7e planète, système solaire Anunnaki
-- **James Lovelock, *Gaia : A New Look at Life on Earth*** (1979) — hypothèse Gaïa scientifique
-
----
-
-## 🌍 Parallèles transverses — la Terre comme divinité
-
-| Tradition | Nom | Nature |
-|---|---|---|
-| Grèce | **Gaïa** | Terre primordiale, mère des dieux |
-| Sumer | **Ki** | La Terre, épouse d'An |
-| Égypte | **Geb** (masculin) | Dieu de la Terre, époux de Nout |
-| Inde védique | **Prithvi** | La Terre personnifiée, déesse mère |
-| Nordique | **Jörð** | La Terre, mère de Thor |
-| Rome | **Terra / Tellus** | Déesse de la Terre fertile |
-| Amérindiennes | **Pachamama** | Terre-mère, tradition andine |
-
-La quasi-universalité de la **Terre personnifiée comme divinité féminine** est l'un des archétypes les plus stables de toutes les traditions humaines — et l'une des questions ouvertes du corpus ADAPA : cette convergence reflète-t-elle une transmission commune (anunnaki ?), un archétype anthropologique universel, ou les deux ?
-
----
+**Fiabilité.** La fiche repose sur les textes antiques cités dans une traduction publiée (Evelyn-White, Murray d'après les scans, Frazer, W. H. S. Jones, Bury, Tredennick) et, pour Eschyle, sur le grec. Les notes de bas de page de Frazer dans l'Apollodore de Perseus ne sont pas d'Apollodore. Farnell (1907) est un jugement daté de son époque ; ses citations de Plutarque, Porphyre, Euripide et Sophocle sont de seconde main. Les lexiques grecs, le *LIMC* (*Lexicon Iconographicum Mythologiae Classicae*), Hygin (*Préface*), les fragments orphiques, Burkert et West n'ont pas été consultés ; l'étymologie du nom n'est pas documentée. Aucun ouvrage de Lovelock n'a été lu : seule l'*Encyclopaedia Britannica* est citée sur ce point.
 
 ## 🔗 Connexions dans le vault
 
-**Fiches directement liées :**
-- [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — Chaos dont Gaïa émerge
-- [[TARTARE WIKI-NOTES|TARTARE]] — co-émergent, partenaire de Gaïa pour Typhon
-- [[NYX WIKI-NOTES|NYX]] — co-émergente hésiodique
-- [[L'UNIVERS/LES PLANETES/URANUS OURANOS|OURANOS]] — fils et époux de Gaïa, le Ciel
-- [[L'UNIVERS/LES PLANETES/TIAMAT|TIAMAT]] — parallèle mésopotamien (eaux primordiales, corps céleste détruit)
-- [[L'UNIVERS/LES PLANETES/NIBIRU|NIBIRU WIKI-NOTES]] — contexte cosmologique Anunnaki
-- [[LA SOURCE WIKI-NOTES]] — Gaïa dans les cosmogonies transverses
-- [[LA SOURCE Analyse]] — Source 1 §1.1 : cosmogonie grecque selon Kern
-- [[AN - ANU WIKI-NOTES]] — An/Anu = le Soleil, époux cosmique de Ki/Gaïa
-- [[ENKI WIKI-NOTES]] — Enki/Ea = Jupiter, fils de An et Ki
+- [[CHAOS PRIMORDIAL WIKI-NOTES|Chaos]] · [[TARTARE WIKI-NOTES|Tartare]] · [[ÉROS WIKI-NOTES|Éros]] · [[NYX WIKI-NOTES|Nyx]] · [[ÉRÈBE WIKI-NOTES|Érèbe]] · [[OURANOS WIKI-NOTES|Ouranos]]
+- [[KRONOS WIKI-NOTES|Cronos]] · [[LES TITANS WIKI-NOTES|Les Titans]] · [[LES TITANIDES WIKI-NOTES|Les Titanides]] · [[OCÉANOS WIKI-NOTES|Océanos]] · [[LES CYCLOPES WIKI-NOTES|Les Cyclopes]] · [[HÉCATONCHIRES WIKI-NOTES|Hécatonchires]] · [[LES GÉANTS WIKI-NOTES|Les Géants]] · [[TYPHON WIKI-NOTES|Typhon]] · [[APHRODITE WIKI-NOTES|Aphrodite]]
+- [[ZEUS WIKI-NOTES|Zeus]] · [[DÉMÉTER WIKI-NOTES|Déméter]] · [[PERSÉPHONE WIKI-NOTES|Perséphone]] · [[PANDORE WIKI-NOTES|Pandore]] · [[HADÈS WIKI-NOTES|Hadès]]
+- [[DELPHES WIKI-NOTES|Delphes]] · [[OLYMPIE WIKI-NOTES|Olympie]] · [[ATHÈNES WIKI-NOTES|Athènes]] · [[SPARTE]] · [[HESIODE|Hésiode]] · [[PLATON]]
+- [[ORPHAN LINKS/EUROPE/GRECE/PONTOS|Pontos]] — fils de Gaïa sans union (Hésiode, v. 131-132)
+- [[ORPHAN LINKS/EUROPE/GRECE/ÉRINYES|Érinyes]] — nées du sang d'Ouranos (Hésiode, v. 185)
+- [[THÉMIS WIKI-NOTES|Thémis]] — fille de Gaïa et d'Ouranos (Hésiode, v. 135), héritière de l'oracle de Delphes (Eschyle, *Euménides*, v. 2-4)
+- [[ORPHAN LINKS/TERRE (PLANÈTE)|Terre (planète)]] — fiche de la planète, à créer
+- [[LA SOURCE WIKI-NOTES|La Source]] · [[LA SOURCE Analyse]] — dossier des cosmogonies transverses
+- **Autres traditions dans le vault :** [[TIAMAT - WIKI-NOTES|Tiamat]] · [[AN - ANU WIKI-NOTES|An - Anu]] · [[ENKI WIKI-NOTES|Enki]] · [[ALALU Analyse|Alalu (Analyse)]] · [[NIBIRU WIKI-NOTES|Nibiru]]
+- **Lecture planétaire d'André Lefebvre :** [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre|La science secrète — André Lefebvre]]
+- [[OCÉANOS WIKI-NOTES|Océanos]] · [[HYPÉRION WIKI-NOTES|Hypérion]] · [[JAPET WIKI-NOTES|Japet]] · [[RHÉA WIKI-NOTES|Rhéa]] · [[THÉMIS WIKI-NOTES|Thémis]] · [[MNÉMOSYNE WIKI-NOTES|Mnémosyne]]
+- [[APOLLON WIKI-NOTES|Apollon]] — Python né de la Terre (Ovide, *Métamorphoses* I)
 
-**Lecture Lefebvre :**
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/1 Parallèles entre les dieux/La science secrète - André Lefebvre|La science secrète — André Lefebvre]] — système planétaire complet
+---
 
-**Fiches à créer :**
-- [[ORPHAN LINKS LA SOURCE/HESIODE|HÉSIODE]] — auteur de la *Théogonie*
-- [[HADÈS WIKI-NOTES|HADÈS]] — dieu du monde souterrain, fils de Cronos et Gaïa (via Rhéa)
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

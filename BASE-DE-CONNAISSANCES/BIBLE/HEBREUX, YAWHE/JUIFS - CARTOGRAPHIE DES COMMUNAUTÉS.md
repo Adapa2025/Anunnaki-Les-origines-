@@ -30,11 +30,11 @@ PEUPLE HÉBREU (origines bibliques)
 
 | Communauté | Origine | Fiche |
 |---|---|---|
-| Juifs de Babylone | Exil 586 av. J.-C., Mésopotamie | [[COMMUNAUTÉS JUIVES ANCIENNES/JUIFS DE BABYLONE WIKI-NOTES\|Juifs de Babylone]] |
+| Juifs de Babylone | Exil 586 av. J.-C., Mésopotamie | [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS DE BABYLONE/JUIFS DE BABYLONE WIKI-NOTES\|Juifs de Babylone]] |
 | Juifs Persans | Exil babylonien → Perse, dès Cyrus 538 av. J.-C. | [[JUIFS PERSANS WIKI-NOTES\|Juifs Persans]] |
-| Juifs Samaritains | Schisme royaume du Nord, VIIIe s. av. J.-C. | [[COMMUNAUTÉS JUIVES ANCIENNES/JUIFS SAMARITAINS WIKI-NOTES\|Juifs Samaritains]] |
-| Juifs Éthiopiens — Bêta Israël | Séparation pré-talmudique, tribu de Dan | [[COMMUNAUTÉS JUIVES ANCIENNES/JUIFS ÉTHIOPIENS WIKI-NOTES\|Juifs Éthiopiens]] |
-| Juifs d'Irak | Continuité directe de Babylone | [[COMMUNAUTÉS JUIVES ANCIENNES/JUIFS D'IRAK WIKI-NOTES\|Juifs d'Irak]] |
+| Juifs Samaritains | Schisme royaume du Nord, VIIIe s. av. J.-C. | [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS SAMARITAINS/JUIFS SAMARITAINS WIKI-NOTES\|Juifs Samaritains]] |
+| Juifs Éthiopiens — Bêta Israël | Séparation pré-talmudique, tribu de Dan | [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS ÉTHIOPIENS/JUIFS ÉTHIOPIENS WIKI-NOTES\|Juifs Éthiopiens]] |
+| Juifs d'Irak | Continuité directe de Babylone | [[BIBLE/HEBREUX, YAWHE/JUIFS/COMMUNAUTÉS JUIVES ANCIENNES/JUIFS D'IRAK/JUIFS D'IRAK WIKI-NOTES\|Juifs d'Irak]] |
 
 ---
 
@@ -46,21 +46,21 @@ PEUPLE HÉBREU (origines bibliques)
 
 | Communauté | Origine géographique | Langue propre | Fiche |
 |---|---|---|---|
-| Séfarades | Espagne → expulsion 1492 | Ladino/Judézmo | [[DIASPORA JUIVE/JUIFS SÉFARADES WIKI-NOTES\|Séfarades]] |
-| Ashkénazes | Europe centrale et orientale | Yiddish | [[DIASPORA JUIVE/JUIFS ASHKÉNAZES WIKI-NOTES\|Ashkénazes]] |
-| Mizrahim | Moyen-Orient et Afrique du Nord | Judéo-arabe | [[DIASPORA JUIVE/JUIFS MIZRAHIM WIKI-NOTES\|Mizrahim]] |
-| Karaïtes | Schisme VIIIe s. ap. J.-C., Crimée/Lituanie | Hébreu/turc | [[DIASPORA JUIVE/JUIFS KARAÏTES WIKI-NOTES\|Karaïtes]] |
+| Séfarades | Espagne → expulsion 1492 | Ladino/Judézmo | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/SÉFARADES/JUIFS SÉFARADES WIKI-NOTES\|Séfarades]] |
+| Ashkénazes | Europe centrale et orientale | Yiddish | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/ASHKÉNAZES/JUIFS ASHKÉNAZES WIKI-NOTES\|Ashkénazes]] |
+| Mizrahim | Moyen-Orient et Afrique du Nord | Judéo-arabe | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/MIZRAHIM/JUIFS MIZRAHIM WIKI-NOTES\|Mizrahim]] |
+| Karaïtes | Schisme VIIIe s. ap. J.-C., Crimée/Lituanie | Hébreu/turc | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS KARAÏTES/JUIFS KARAÏTES WIKI-NOTES\|Karaïtes]] |
 
 ### Communautés géographiques issues de la diaspora
 
 | Communauté | Lien branche | Fiche |
 |---|---|---|
-| Juifs de Pologne | Ashkénazes — plus grande concentration mondiale XVIe-XXe s. | [[DIASPORA JUIVE/JUIFS DE POLOGNE WIKI-NOTES\|Juifs de Pologne]] |
-| Juifs des Pays-Bas | Séfarades — refuge Amsterdam post-1492 | [[DIASPORA JUIVE/JUIFS DES PAYS-BAS WIKI-NOTES\|Juifs des Pays-Bas]] |
-| Juifs d'Italie | Mélange Séfarades/Rome antique | [[DIASPORA JUIVE/JUIFS D'ITALIE WIKI-NOTES\|Juifs d'Italie]] |
-| Juifs du Yémen | Mizrahim — tradition très ancienne | [[DIASPORA JUIVE/JUIFS DU YÉMEN WIKI-NOTES\|Juifs du Yémen]] |
-| Juifs d'Amérique | Ashkénazes majoritaires — immigration 1880–1924 | [[DIASPORA JUIVE/JUIFS D'AMÉRIQUE WIKI-NOTES\|Juifs d'Amérique]] |
-| Juifs de Russie | Ashkénazes — Pale of Settlement, révolution, URSS | [[DIASPORA JUIVE/JUIFS DE RUSSIE WIKI-NOTES\|Juifs de Russie]] |
+| Juifs de Pologne | Ashkénazes — plus grande concentration mondiale XVIe-XXe s. | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS DE POLOGNE/JUIFS DE POLOGNE WIKI-NOTES\|Juifs de Pologne]] |
+| Juifs des Pays-Bas | Séfarades — refuge Amsterdam post-1492 | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS DES PAYS-BAS/JUIFS DES PAYS-BAS WIKI-NOTES\|Juifs des Pays-Bas]] |
+| Juifs d'Italie | Mélange Séfarades/Rome antique | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS D'ITALIE/JUIFS D'ITALIE WIKI-NOTES\|Juifs d'Italie]] |
+| Juifs du Yémen | Mizrahim — tradition très ancienne | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/MIZRAHIM/JUIFS DU YÉMEN WIKI-NOTES\|Juifs du Yémen]] |
+| Juifs d'Amérique | Ashkénazes majoritaires — immigration 1880–1924 | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS D'AMÉRIQUE/JUIFS D'AMÉRIQUE WIKI-NOTES\|Juifs d'Amérique]] |
+| Juifs de Russie | Ashkénazes — Pale of Settlement, révolution, URSS | [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/JUIFS DE RUSSIE/JUIFS DE RUSSIE WIKI-NOTES\|Juifs de Russie]] |
 
 ---
 

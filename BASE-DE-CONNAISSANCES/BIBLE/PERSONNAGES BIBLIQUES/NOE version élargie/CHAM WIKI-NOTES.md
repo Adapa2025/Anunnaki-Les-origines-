@@ -73,10 +73,11 @@ L'« **hypothèse hamitique** », formulée au XIXᵉ par des ethnologues coloni
 
 ---
 
-## 🔗 Connexions vault
+## 🔗 Connexions dans le vault
 
 - [[NOE WIKI-NOTES]] — père
 - [[DÉLUGE WIKI-NOTES]] — contexte
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — descendants de Canaan, fils de Cham
 
 **Personnages et entités mentionnés sans fiche BdC dédiée :**
 - CANAAN — fils maudit
@@ -86,5 +87,7 @@ L'« **hypothèse hamitique** », formulée au XIXᵉ par des ethnologues coloni
 - HYPOTHÈSE HAMITIQUE — construction ethnologique du XIXᵉ-XXᵉ siècle
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *© ADAPA Academia — CC BY-NC-SA 4.0*

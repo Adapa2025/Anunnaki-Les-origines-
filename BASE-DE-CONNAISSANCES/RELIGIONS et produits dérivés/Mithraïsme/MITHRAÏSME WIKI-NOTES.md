@@ -12,7 +12,7 @@ tags: [wiki-note, mithraisme, mithra, mysteres, rome, tauroctonie, soleil]
 **Créé le :** 18 avril 2026  
 **Par :** Marc (IN) + Claude (IA) — QUATRE EX SILICIUM  
 **Vault :** Base de Connaissances — RELIGIONS et produits dérivés\Mithraïsme\  
-**Liens :** [[CHRISTIANISME WIKI-NOTES]] · [[ZOROASTRISME WIKI-NOTES]] · [[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]
+**Liens :** [[CHRISTIANISME WIKI-NOTES]] · [[ZOROASTRISME WIKI-NOTES]] · [[SHAMASH WIKI-NOTES|SHAMASH WIKI-NOTES]]
 
 <span style="color: #E65100;">**Source :** Connaissances d'entraînement Claude (Anthropic) — données consolidées au 18 avril 2026. Fiabilité estimée : ~80% (le mithraïsme romain est mal documenté — pas de textes canoniques, sources exclusivement iconographiques et épigraphiques).</span>
 
@@ -79,9 +79,13 @@ Les *mithraea* ont été découverts dans tout l'Empire romain : Rome et l'Itali
 
 - [[CHRISTIANISME WIKI-NOTES]] — parallèles structurels identifiés par Cumont, révisés par Beck et Ulansey — à documenter dans une fiche Analyse dédiée
 - [[ZOROASTRISME WIKI-NOTES]] — Mithra iranien, racines communes, intégration dans le panthéon mazdéen
-- [[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]] — dieu solaire mésopotamien, parallèle fonctionnel avec Mithra *Sol Invictus*
+- [[SHAMASH WIKI-NOTES|SHAMASH WIKI-NOTES]] — dieu solaire mésopotamien, parallèle fonctionnel avec Mithra *Sol Invictus*
 - [[L'UNIVERS]] — cosmologie des sphères planétaires, âme montant à travers les planètes
 
 **Fiches à créer :**
 - MYSTÈRES (RELIGIONS À) WIKI-NOTES — cadre général des cultes à mystères gréco-romains
 - SOL INVICTUS WIKI-NOTES — culte solaire romain, superposition avec Mithra et avec Noël chrétien
+- [[MITHRA Analyse]] — fiche Analyse (Eden Saga : Sol Invictus, Mitra l'Ancien)
+- [[HORUS WIKI-NOTES|Horus]] — dieu faucon, fils d'Isis et d'Osiris
+- [[CHAUDRON DE GUNDESTRUP WIKI-NOTES|LE CHAUDRON DE GUNDESTRUP]] : la comparaison de la plaque de fond avec les reliefs de mise à mort du taureau (de Laet et Lambrechts, Falkenstein)
+

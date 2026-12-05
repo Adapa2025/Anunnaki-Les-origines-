@@ -137,3 +137,11 @@ Le Coran nomme et vénère de nombreux prophètes partagés avec les traditions 
 - [[MAHDI WIKI-NOTES]] — figure eschatologique islamique liée aux prophéties coraniques
 - [[DÉRIVES RELIGIEUSES - ANALYSE]] — perspectives comparées sur les dérives de transmission textuelle dans les religions abrahamiques
 - [[RELIGIONS CORROMPUES - Analyse Harmonyum]] — analyse de la dérive expansionniste post-Mahomet et de la transmission coranique (source Harmonyum, fiabilité 60%)
+- [[SCEAU DE SALOMON WIKI-NOTES]] — Sulaymān, les djinns et l'épreuve du trône (sourate 38)
+- [[TAPIS VOLANTS Analyse]] — le vent soumis à Salomon (sourates 21, 34 et 38)
+- [[CHAR DE SALOMON Analyse]] — le trône de la reine apporté à Salomon (sourate 27)
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[LES NOMS DE DIEU WIKI-NOTES]] — Coran 7, 180 ; 17, 110 ; 20, 8 ; 59, 22-24
+- [[LES NOMS DU CHRIST WIKI-NOTES]] : ʿĪsā, al-Masīḥ, kalima, rūḥ minhu, ʿabd Allāh, nabī, rasūl
+- [[FILS DE DIEU WIKI-NOTES|FILS DE DIEU]] : refus du titre (19,35 ; 112)

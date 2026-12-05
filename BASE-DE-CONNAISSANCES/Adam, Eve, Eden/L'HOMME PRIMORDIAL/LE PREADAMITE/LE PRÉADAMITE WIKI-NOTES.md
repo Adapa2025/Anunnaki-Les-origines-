@@ -46,7 +46,7 @@ Le thème d'une humanité ou d'une civilisation antérieure à l'humanité actue
 
 ## 🔗 Connexions dans le vault
 
-[[ADAM WIKI-NOTES|ADAM]] · [[EVE WIKI-NOTES|EVE]] · [[ADAMA WIKI-NOTES|ADAMA]] · [[NEPHILIM WIKI-NOTES|NEPHILIM]] · [[KABBALE WIKI-NOTES|Kabbale]] · [[ZOHAR WIKI-NOTES|Zohar]] · [[GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES|Généalogie Adapa et hommes-poissons]]
+[[ADAM WIKI-NOTES|ADAM]] · [[EVE WIKI-NOTES|EVE]] · [[ADAMA WIKI-NOTES|ADAMA]] · [[NEPHILIM WIKI-NOTES|NEPHILIM]] · [[KABBALE WIKI-NOTES|Kabbale]] · [[ZOHAR WIKI-NOTES|Zohar]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|Arbre des Séfirot]] · [[GÉNÉALOGIE ADAPA ET SUIVI CHRONOLOGIQUE DES HOMMES POISSONS WIKI-NOTES|Généalogie Adapa et hommes-poissons]]
 
 **Concepts sans fiche BdC existante à ce jour** (liens placés en `ORPHAN LINKS/`, non créés de ma propre initiative) : Isaac de La Peyrère, Alexander Winchell, Thomas Chalmers, théorie de la brèche (Gap Theory).
 
@@ -54,6 +54,8 @@ Le thème d'une humanité ou d'une civilisation antérieure à l'humanité actue
 - [[ORPHAN LINKS/ALEXANDER WINCHELL|Alexander Winchell]]
 - [[ORPHAN LINKS/THOMAS CHALMERS|Thomas Chalmers]]
 - [[ORPHAN LINKS/THÉORIE DE LA BRÈCHE|Théorie de la brèche (Gap Theory)]]
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 ---
 

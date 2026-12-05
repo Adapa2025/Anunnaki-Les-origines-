@@ -35,7 +35,7 @@ Svarga n'est **pas le séjour définitif** — c'est un lieu de repos et de joui
 
 ## 🌸 Les habitants de Svarga
 
-**[[ORPHAN LINKS/INDE/INDRA|Indra]]** — roi des dieux (*Devaraj*), maître de la foudre (*Vajra*), gouverneur de Svarga. Équivalent structural de Zeus/Jupiter dans le panthéon védique.
+**[[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|Indra]]** — roi des dieux (*Devaraj*), maître de la foudre (*Vajra*), gouverneur de Svarga. Équivalent structural de Zeus/Jupiter dans le panthéon védique.
 
 **Apsaras** ([[ORPHAN LINKS/INDE/APSARAS|Apsaras]]) — nymphes célestes, danseuses et musiciennes des dieux. Elles accueillent les guerriers morts au combat — motif analogue aux Valkyries nordiques.
 
@@ -82,5 +82,5 @@ Comme Valhalla nordique et le Paradis du Soleil aztèque, Svarga accorde une pla
 - [[QUDLIVUN WIKI-NOTES|QUDLIVUN]] — parallèle inuit
 - [[PENGLAI WIKI-NOTES|PENGLAI]] — parallèle chinois
 - [[OLYMPE WIKI-NOTES|OLYMPE]] — parallèle grec (demeure des dieux)
-- [[ORPHAN LINKS/INDE/INDRA|INDRA]] — roi des dieux, gouverneur de Svarga
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE DU SUD/INDE/INDRA/INDRA WIKI-NOTES|INDRA]] — roi des dieux, gouverneur de Svarga
 - [[ORPHAN LINKS/INDE/APSARAS|APSARAS]] — danseuses célestes de Svarga

@@ -94,7 +94,7 @@ Arbre planté  →   Accès fermé     →   Accès rouvert
 
 ## 🌿 L'Arbre de Vie dans la Kabbale — L'Arbre des Séfirot
 
-Dans la **Kabbale** juive médiévale (XIIe-XIIIe siècles, principalement), l'Arbre de Vie (*Etz haHayyim*) désigne le diagramme central de la cosmologie kabbalistique — les **dix Séfirot** (émanations divines) disposées en trois colonnes formant un arbre :
+Dans la **Kabbale** juive, l'Arbre de Vie (*Etz haHayyim*) désigne le diagramme central de la cosmologie kabbalistique — les **dix Séfirot** (émanations divines) disposées en trois colonnes formant un arbre. La doctrine des séfirot se forme du *Sefer Yetsirah* au *Bahir* (XIIe siècle) puis au Zohar (Castille, fin du XIIIe siècle) ; la figure de l'arbre apparaît au XIVe siècle, et le nom *Etz Chaim* s'attache à l'ouvrage où Haïm Vital a consigné l'enseignement d'Isaac Louria (Safed, XVIe siècle). L'expression vient des Proverbes (3, 18), où la Sagesse — *Hokhmah*, la deuxième séfirah — est « un arbre de vie pour ceux qui la saisissent » :
 
 | Séfirah | Signification | Position |
 |---------|---------------|----------|
@@ -111,9 +111,9 @@ Dans la **Kabbale** juive médiévale (XIIe-XIIIe siècles, principalement), l'A
 
 Les dix Séfirot sont reliées par **22 chemins** (correspondant aux 22 lettres de l'alphabet hébreu). L'arbre entier est une **carte de l'être** — de Dieu (Kether) jusqu'à la matière (Malkuth) — et simultanément une carte de l'ascension spirituelle en sens inverse.
 
-**Connexion avec l'Arbre de Vie de la Genèse :** certains commentateurs kabbalistiques identifient l'Arbre de Vie édénique avec cet arbre des Séfirot — l'immortalité offerte par l'Arbre serait la connaissance/union avec la structure divine elle-même. L'Arbre de la Connaissance serait alors une version dégradée de cette même réalité — le *Qliphoth* (écorces/revers des Séfirot), le côté obscur du même arbre.
+**Connexion avec les arbres de la Genèse :** dans le Zohar, l'Arbre de Vie édénique est rapporté à **Tiferet** (*Zeir Anpin*), au centre de l'arbre, là où le bien et le mal ne sont pas séparés ; l'[[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/ARBRE DE LA CONNAISSANCE WIKI-NOTES|Arbre de la Connaissance du bien et du mal]] est rapporté à **Malkuth**, la Shekhinah (*Nukva*), qui puise aux deux côtés. Une source Habad le formule ainsi : l'arbre de la connaissance, ce sont les dix séfirot vues depuis Malkuth ; l'arbre de vie, les mêmes vues depuis Tiferet. Les deux arbres d'Éden sont donc lus comme deux regards sur une même structure. **Daat** (« connaissance »), placée sous Hokhma et Binah, porte le nom du second arbre. Les *Qliphoth* (« écorces ») désignent, eux, le revers de l'arbre — voir la fiche de l'Arbre des Séfirot.
 
-**Voir aussi :** [[RELIGIONS et produits dérivés/LA KABBALE/KABBALE WIKI-NOTES|KABBALE WIKI-NOTES]]
+**Voir aussi :** [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/KABBALE WIKI-NOTES|KABBALE WIKI-NOTES]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]]
 
 ---
 
@@ -126,7 +126,7 @@ Le **Kiskanu** (*GIŠ.KÁN.NA* en sumérien) est l'arbre sacré babylonien d'Eri
 
 **Caractéristiques du Kiskanu :**
 - Pousse à **Eridu** — la ville sacrée d'Enki, la plus ancienne des villes sumériennes, centre cosmologique de la tradition mésopotamienne
-- Ses racines plongent dans l'**Apsû** (abîme aquatique souterrain) — [[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]]
+- Ses racines plongent dans l'**Apsû** (abîme aquatique souterrain) — [[ABZU WIKI-NOTES|APSU ABZÛ]]
 - Son sommet atteint le ciel — axis mundi parfait
 - Il est le **siège du culte d'Enki** — arbre divin par excellence
 - Ses vertus sont **thérapeutiques** — parallèle avec les feuilles guérissantes de l'Apocalypse
@@ -221,7 +221,7 @@ Sa localisation **au centre** du jardin ou de la ville (Éden → Jérusalem Cé
 - **Proverbes 3:18 ; 11:30 ; 13:12 ; 15:4** — l'Arbre de Vie comme métaphore de Sagesse
 - **1 Hénoch 24-25** — le jardin des Justes avec l'Arbre de Vie cosmique
 - **Bhagavad-Gita 15:1-3 ; Katha Upanishad 2.3.1** — l'Ashvattha inversé
-- **Incantation babylonienne d'Eridu** — le Kiskanu (trad. Dhorme, 1881)
+- **Incantation babylonienne d'Eridu** — le Kiskanu (trad. Dhorme, *Choix de textes religieux assyro-babyloniens*, 1907, p. 98)
 - **Mircea Eliade**, *Traité d'histoire des religions*, Paris, Payot, 1949 — analyse de l'axis mundi et des arbres cosmiques
 - **Gershom Scholem**, *La Kabbale et sa symbolique*, Paris, Payot, 1966 — l'Arbre des Séfirot
 
@@ -247,9 +247,11 @@ Sa localisation **au centre** du jardin ou de la ville (Éden → Jérusalem Cé
 
 ## 🔗 Connexions dans le vault
 
+- [[ARBRE DE VIE Analyse]] — Dhorme 1907 : le *giš-ti*, « arbre de vie », identifié au kiškanû d'Eridu
+
 **Dans l'Éden — fiches directement liées :**
 
-[[Adam, Eve, Eden/L'Eden/LE SERPENT/SERPENT WIKI-NOTES|SERPENT]] · [[BIBLE/PERSONNAGES BIBLIQUES/ADAM/ADAM WIKI-NOTES|ADAM]] · [[BIBLE/PERSONNAGES BIBLIQUES/EVE/EVE WIKI-NOTES|ÈVE]]
+[[Adam, Eve, Eden/L'Eden/LE SERPENT/SERPENT WIKI-NOTES|SERPENT]] · [[Adam, Eve, Eden/ADAM et EVE/ADAM/ADAM WIKI-NOTES|ADAM]] · [[Adam, Eve, Eden/ADAM et EVE/EVE/EVE WIKI-NOTES|ÈVE]] · [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/ARBRE DE LA CONNAISSANCE WIKI-NOTES|ARBRE DE LA CONNAISSANCE]]
 
 **Lieu de destination eschatologique :**
 
@@ -261,11 +263,11 @@ Sa localisation **au centre** du jardin ou de la ville (Éden → Jérusalem Cé
 
 **Parallèles mésopotamiens directs :**
 
-[[LIEUX MYTHIQUES/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[APKALLU WIKI-NOTES|ADAPA]] (refus de l'immortalité) · [[GILGAMESH synthèse|GILGAMESH]] (quête de l'immortalité/herbe de vie)
+[[ABZU WIKI-NOTES|APSU ABZÛ]] (racines du Kiskanu) · [[APKALLU WIKI-NOTES|ADAPA]] (refus de l'immortalité) · [[GILGAMESH WIKI-NOTES|GILGAMESH]] (quête de l'immortalité/herbe de vie)
 
 **Kabbale :**
 
-[[RELIGIONS et produits dérivés/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] · [[RELIGIONS et produits dérivés/LE ZOHAR/ZOHAR WIKI-NOTES|ZOHAR]]
+[[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] · [[RELIGIONS et produits dérivés/Judaïsme/LE ZOHAR/ZOHAR WIKI-NOTES|ZOHAR]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]]
 
 **Livre d'Hénoch :**
 
@@ -273,4 +275,6 @@ Sa localisation **au centre** du jardin ou de la ville (Éden → Jérusalem Cé
 
 **Figures associées et orphan links :**
 
-[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU NORD/EGYPTE/OSIRIS|OSIRIS]] · [[ORPHAN LINKS/ARBRE DE VIE/KISKANU|KISKANU]] · [[ORPHAN LINKS/ARBRE DE VIE/ASHVATTHA|ASHVATTHA]] · [[ORPHAN LINKS/ARBRE DE VIE/HAOMA|HAOMA]] · [[ORPHAN LINKS/ARBRE DE VIE/SOMA|SOMA]] · [[ORPHAN LINKS/ARBRE DE VIE/CRANN BETHADH|CRANN BETHADH]] · [[ORPHAN LINKS/ARBRE DE VIE/MESU|MESU]] · [[ORPHAN LINKS/ARBRE DE VIE/MENORAH|MENORAH]]
+[[OSIRIS WIKI-NOTES|OSIRIS]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/KISKANU/KISKANU WIKI-NOTES|KISKANU]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/ASHVATTHA/ASHVATTHA WIKI-NOTES|ASHVATTHA]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/HAOMA/HAOMA WIKI-NOTES|HAOMA]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/SOMA/SOMA WIKI-NOTES|SOMA]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/CRANN BETHADH/CRANN BETHADH WIKI-NOTES|CRANN BETHADH]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/MESU/MESU WIKI-NOTES|MESU]] · [[MENORAH WIKI-NOTES|MENORAH]]
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

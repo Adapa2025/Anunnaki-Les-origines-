@@ -3,7 +3,7 @@
 **Par :** Claude Chat — QUATRE EX SILICIUM
 **Validé par :** Marc (IN)
 **Source :** Données d'entraînement Claude (jusqu'à août 2025)
-**Lien index :** [[ORPHAN LINKS/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
+**Lien index :** [[SPIRITUALITÉ et produits dérivés/INDEX SPIRITUALITÉ|INDEX SPIRITUALITÉ]]
 tags: claude-chat
 
 ---
@@ -149,6 +149,6 @@ Enjeux du conflit : autorité du canon scripturaire, rôle du clergé (inutile s
 - [[ORPHAN LINKS/SOPHIA|SOPHIA]]
 - [[DÉMIURGE|DÉMIURGE]]
 - [[ORPHAN LINKS/VALENTINISME|VALENTINISME]]
-- [[ORPHAN LINKS/MANICHÉISME|MANICHÉISME]]
+- [[RELIGIONS et produits dérivés/Manichéisme/MANICHÉISME WIKI-NOTES|MANICHÉISME]]
 - [[ORPHAN LINKS/CATHARISME|CATHARISME]]
 - [[ORPHAN LINKS/NAG HAMMADI|NAG HAMMADI]]

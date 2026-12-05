@@ -65,7 +65,7 @@ Avec **Échidna** (mi-femme, mi-serpente), Typhon engendre la plupart des monstr
 
 Dès Hécatee de Milet (~550 av. J.-C.) et Hérodote (~484-425 av. J.-C.), des auteurs anciens identifient Typhon au dieu égyptien **Seth** — même fonction de puissance chaotique et destructrice opposée à l'ordre cosmique (Zeus/Horus).
 
-[[Adam, Eve, Eden/ADAM et EVE/SETH/SETH WIKI-NOTES|SETH]] (équivalent égyptien de Typhon selon Hérodote — même archétype chaos/désordre)
+[[SETH FILS D'ADAM WIKI-NOTES|SETH]] (équivalent égyptien de Typhon selon Hérodote — même archétype chaos/désordre)
 
 ---
 
@@ -103,7 +103,7 @@ Dès Hécatee de Milet (~550 av. J.-C.) et Hérodote (~484-425 av. J.-C.), des a
 
 **Mésopotamie — parallèles directs :**
 
-[[L'UNIVERS/LES PLANETES/TIAMAT/TIAMAT - WIKI-NOTES|TIAMAT]] (même archétype — puissance primordiale du chaos vaincue pour créer l'ordre cosmique)
+[[TIAMAT - WIKI-NOTES|TIAMAT]] (même archétype — puissance primordiale du chaos vaincue pour créer l'ordre cosmique)
 
 [[MARDUK WIKI-NOTES|MARDUK]] (parallèle direct de Zeus — champion des dieux, vainqueur du chaos primordial)
 
@@ -115,4 +115,11 @@ Dès Hécatee de Milet (~550 av. J.-C.) et Hérodote (~484-425 av. J.-C.), des a
 
 [[NINURTA WIKI-NOTES|NINURTA]] (précurseur de Marduk dans le combat contre les monstres cosmiques — vainqueur d'Anzû)
 
-[[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/L'Apsu, l'Abzû/APSU ABZÛ WIKI-NOTES|APSU / ABZÛ]] (parallèle du Tartare — abîme primordial géniteur de la puissance cosmique)
+[[APSÛ WIKI-NOTES|APSU]] / [[ABZU WIKI-NOTES|ABZÛ]] (parallèle du Tartare — abîme primordial géniteur de la puissance cosmique)
+- [[HÉRA WIKI-NOTES|Héra]] — Typhaon, *Hymne homérique* 3
+- [[ATHÉNA WIKI-NOTES|Athéna]]
+- [[GAÏA WIKI-NOTES|Gaïa]] — mère de Typhée, de l'amour du Tartare (Hésiode v. 820-822)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

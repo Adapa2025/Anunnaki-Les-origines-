@@ -58,6 +58,6 @@ Le Coran décrit Jahannam avec des images de feu, de chaleur extrême et de souf
 - [[JANNA WIKI-NOTES|JANNA]] — espace opposé, paradis islamique
 - [[BARZAKH WIKI-NOTES|BARZAKH]] — espace intermédiaire avant le Jugement
 - [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/GÉHENNE WIKI-NOTES|GÉHENNE]] — source directe du terme Jahannam, même racine hébraïque
-- [[LIEUX MYTHIQUES/GRECE/TARTARE WIKI-NOTES|TARTARE]] — parallèle structural : abîme de punition le plus profond
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/TARTARE WIKI-NOTES|TARTARE]] — parallèle structural : abîme de punition le plus profond
 - [[LIEUX MYTHIQUES/EUROPE/CHRISTIANISME MEDIEVAL/DIVINE COMEDIE DANTE WIKI-NOTES|ENFER DE DANTE]] — parallèle structural : enfer en niveaux de gravité croissante
 - [[LIEUX MYTHIQUES/ASIE CENTRALE/ANAGRA RAOCHA ANAGRA TEMAH WIKI-NOTES|ANAGRA TEMAH]] — parallèle structural : espace des ténèbres, influence zoroastrienne sur l'eschatologie islamique

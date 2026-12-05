@@ -51,6 +51,10 @@ Voir [[BRAHMAN]] · [[UPANISHADS]] · [[ADVAITA VEDANTA]] · [[SHANKARA]].
 
 <span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Le motif de la mer primordiale (les *tehom* hébraïques au pluriel, étymologiquement apparentés à Tiamat) est attesté de manière transparente dans la philologie sémitique comparée. Voir Mark S. Smith, *The Origins of Biblical Monotheism*, OUP, 2001 — déjà référencé dans [[YHWH SOURCES A EXPLORER]].</span>
 
+<span style="color: #6A1B9A;">Marc (IN) : l'Apsû, l'océan primordial, c'est « la soupe d'où le vivant a émergé ».</span>
+
+Voir [[APSÛ WIKI-NOTES|APSÛ]] · [[APSU ABZÛ Analyse]].
+
 ---
 
 ### 1.2 Thalès et l'archē — première formulation philosophique occidentale
@@ -95,7 +99,7 @@ Voir [[SPINOZA|SPINOZA]] et le stub [[SPINOZA ETHIQUE LIVRE I - SOURCES A EXPLOR
 
 <span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Kern ne distingue pas systématiquement les couches doctrinales internes à chacune de ces traditions. Il prend la formulation la plus apophatique de chacune (Brahman nirguṇa de Śaṅkara, le Tout hermétique, *Deus sive Natura*, Source gnostique de Valentin ou des Séthiens) et établit l'équivalence. Cette lecture est typique de la *philosophia perennis*. Position académique majoritaire : prudence — convergence des structures formelles oui ; identité métaphysique sous-jacente à démontrer.</span>
 
-Voir [[PERENNIALISME]] · [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]] · [[LA SOURCE WIKI-NOTES]] section "Réceptions contemporaines".
+Voir [[PERENNIALISME]] · [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]] · section 5.6 ci-dessous (pérennialisme et réceptions, données d'entraînement de Claude à contrôler). La [[LA SOURCE WIKI-NOTES]] refondue ne traite plus cette réception.
 
 ---
 
@@ -169,7 +173,7 @@ Position personnelle de Kern :
 
 <span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Cette distinction rejoint analytiquement deux distinctions classiques : (a) Maître Eckhart entre **Gott** (Dieu personnel des religions) et **Gottheit** (la Déité au-delà des religions) — Sermons 52 (*Beati pauperes spiritu*) et 83 (*Renovamini spiritu*) ; (b) le védanta entre **Brahman saguṇa** (avec attributs, objet de dévotion) et **Brahman nirguṇa** (sans attribut, objet de connaissance). Kern n'opère pas explicitement ce parallèle terminologique mais le geste structural est identique.</span>
 
-Voir [[SPINOZA|SPINOZA]] · [[MONOLATRIE|MONOLATRIE]] · [[HAMMURABI|HAMMURABI]] (modèle d'alliance trône/temple antique).
+Voir [[SPINOZA|SPINOZA]] · [[MONOLATRIE|MONOLATRIE]] · [[HAMMURABI WIKI-NOTES|HAMMURABI]] (modèle d'alliance trône/temple antique).
 
 ---
 
@@ -281,7 +285,7 @@ Quatre points constitutifs :
 
 Lecture : la beauté comme critère opérationnel de discernement — ce qui rayonne de la Source produit du beau ; la pulsion de destruction du beau diagnostique la désafférentation du destructeur d'avec la Source.
 
-<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Ce registre opératoire n'est pas un système doctrinal mais un usage pratique. Il rejoint structurellement la dimension expérientielle des traditions de la Source (voir [[LA SOURCE WIKI-NOTES]] section "Voie expérientielle"). Une fiche Analyse dédiée approfondira ce registre — il déborde la portée de la présente fiche.</span>
+<span style="color: #0D47A1;">🔵 [OBSERVATION IA] : Ce registre opératoire n'est pas un système doctrinal mais un usage pratique. Il rejoint structurellement la dimension expérientielle que les traditions attribuent à leur approche de la Source (voir la section 5.5 ci-dessous, données d'entraînement de Claude à contrôler). Une fiche Analyse dédiée approfondira ce registre — il déborde la portée de la présente fiche.</span>
 
 ---
 
@@ -306,10 +310,10 @@ Voir [[ÂME - Analyse Harmonyum]] pour le développement complet.
 ## ❓ QUESTIONS OUVERTES
 
 ❓ La convergence apophatique transverse (Brahman, l'Un, Ein Sof, Tao, Source gnostique, Gottheit) procède-t-elle d'une transmission historique en partie reconstruite, ou d'une convergence indépendante autour d'une réalité commune ? Le pérennialisme tranche pour l'identité ; l'académie pour la convergence structurelle sans identité postulée.
-*Source qui la pose :* [[LA SOURCE WIKI-NOTES]] section "Pérennialisme", débat académique en cours.
+*Source qui la pose :* débat sur le pérennialisme (voir la section 5.6 ci-dessous, données d'entraînement de Claude à contrôler) ; la [[LA SOURCE WIKI-NOTES]] refondue ne retient pas ce regroupement comme une catégorie donnée.
 
 ❓ Le passage Atman → Brahman selon Lefebvre (giration → force centrifuge → 4 bras) est-il un schéma personnel ou trouve-t-il un appui dans le védanta classique ? Y a-t-il un parallèle possible avec le *tzimtzum* lourianique ou avec la dynamique de manifestation des sefirot ?
-*Source qui la pose :* lecture comparative interne, à confirmer par traitement des autres chapitres de Lefebvre et des sources kabbalistiques. Voir [[EIN SOF]] · [[TZIMTZUM]] · [[SEFIROT]].
+*Source qui la pose :* lecture comparative interne, à confirmer par traitement des autres chapitres de Lefebvre et des sources kabbalistiques. Voir [[EIN SOF]] · [[TZIMTZUM]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|SEFIROT]].
 
 ❓ Le Qi de Harmonyum est-il, dans d'autres sessions du corpus, articulé à une réalité plus fondamentale — une Source au-delà du Qi — ou bien le Qi est-il pour H l'ultime référence ontologique ?
 *Source qui la pose :* Session #23 — corpus restant à désosser.
@@ -342,6 +346,79 @@ Voir [[ÂME - Analyse Harmonyum]] pour le développement complet.
 
 ---
 
+## SOURCE 5 — Passages retirés de la Wiki-Notes (refonte du 5 décembre 2026) — partie 1
+
+<span style="color:#0D47A1">🔵 **Données d'entraînement de Claude, à contrôler.** Ces passages figuraient dans l'ancienne LA SOURCE WIKI-NOTES (24 mai 2026) sans source identifiée. Ils ne sont ni confirmés ni écartés : ils sont reportés ici pour contrôle. La Wiki-Notes refondue ne garde que ce que les sources croisées établissent.</span>
+
+### 5.1 Cadrage : « La Source » comme catégorie
+
+<span style="color:#0D47A1">Ancienne définition : « La Source » désignerait, dans un large éventail de traditions, le principe premier dont procède toute manifestation, antérieur à toute distinction ; le concept « traverse » néoplatonisme, védanta, taoïsme, kabbale, théologie apophatique chrétienne, gnose, soufisme, certaines lignées mahayana, mystique allemande et philosophie moderne.</span>
+
+<span style="color:#0D47A1">Liste de dénominations rapprochées : l'Un (néoplatonisme) ; Brahman (védanta) ; le Tao ; Ein Sof (« sans fin ») ; la Théarchie suressentielle / Hypertheos (pseudo-Denys) ; Gottheit, Grund, Ungrund (mystique allemande) ; Al-Haqq (« le Réel », soufisme) ; Bythos (« la Profondeur », gnose valentinienne) ; Dharmakaya, Tathatā, Sunyata (mahayana) ; Apeiron (Anaximandre) ; la Substance (Spinoza) ; l'Ungrund (Boehme, Schelling).</span>
+
+<span style="color:#0D47A1">Remarque de l'ancienne fiche : leur identification mutuelle relève d'une lecture comparatiste (notamment pérennialiste), non du témoignage interne des traditions, qui ne se considèrent pas équivalentes. C'est ce constat qui a conduit la Wiki-Notes refondue à ne plus présenter « La Source » comme une catégorie donnée.</span>
+
+### 5.2 Caractéristiques transversales (ancienne section de synthèse)
+
+<span style="color:#0D47A1">L'ancienne fiche affirmait que plusieurs prédicats reviennent dans des traditions « sans contact historique direct attesté » et que cette convergence est un objet d'étude majeur de la philosophie comparée. Les sept caractéristiques suivantes sont des regroupements de Claude, non attribués à un auteur :</span>
+
+- <span style="color:#0D47A1">**Antériorité ontologique absolue** : antérieure à la distinction être / non-être. Plotin : *epekeina tēs ousias*, reprise de Platon, *République* VI, 509b. Kabbale : l'Ein Sof précède Keter. Tao Te King ch. 1 : le Tao qui peut être dit n'est pas le Tao éternel.</span>
+- <span style="color:#0D47A1">**Ineffabilité** : le langage prédicatif suppose la composition, la Source est simple. Citation attribuée à Plotin, *Ennéade* V.5.6, sur le fait de parler de ce qui ne peut être dit (traduction française non identifiée). Le nom *Ein Sof* comme « description par défaut ».</span>
+- <span style="color:#0D47A1">**Méthode apophatique** : *neti neti* (*Bṛhadāraṇyaka Upaniṣad* 2.3.6 ; 4.4.22) ; pseudo-Denys, Érigène, Maxime le Confesseur, Eckhart ; tétralemme (*catuṣkoṭi*) de Nāgārjuna.</span>
+- <span style="color:#0D47A1">**Simplicité absolue** : *haplosis* chez Plotin ; toute composition appartient à la manifestation ; impossibilité de la prédication.</span>
+- <span style="color:#0D47A1">**Émanation sans appauvrissement** : soleil qui rayonne, source qui jaillit, feu qui chauffe (Plotin, *Ennéade* V.1.6) ; variante kabbalistique du *tzimtzum* louriane (retrait plutôt que rayonnement).</span>
+- <span style="color:#0D47A1">**Non-personnalité ou supra-personnalité** : distinction Gott / Gottheit chez Eckhart ; Brahman saguṇa / nirguṇa.</span>
+- <span style="color:#0D47A1">**Coïncidence des opposés** : Nicolas de Cues, *coincidentia oppositorum*, *De docta ignorantia* (1440) ; pseudo-Denys, « ténèbre suressentielle plus que lumineuse » (*hyperphōtos gnophos*) ; Bythos uni à Sigê en première syzygie ; Madhyamaka et coproduction conditionnée.</span>
+
+### 5.3 Traditions — éléments retirés ou non sourcés
+
+<span style="color:#0D47A1">**Néoplatonisme.** Structure en quatre niveaux (Un/Bien ; Intellect ; Âme ; monde sensible). Citation française de *Ennéade* V.3.13 (cf. V.4.1) sans édition identifiée. *Aphairesis* (« retranchement »), *henōsis*. Porphyre (c. 234 – c. 305), Jamblique (c. 245 – c. 325), Proclus (412 – 485, *Éléments de théologie*, « complexité scolastique remarquable »), Damascius (c. 458 – c. 538, dernier scholarque, nie qu'on puisse nommer l'Un « Un »). École fermée par décret de Justinien en 529 ; derniers maîtres réfugiés à la cour sassanide ; transmission du concept aux trois monothéismes (pseudo-Denys et Augustin, kabbale médiévale, philosophie arabe et soufisme).</span>
+
+<span style="color:#0D47A1">**Védanta.** Distinction Brahman neutre / Brahmā masculin. Śaṅkara daté « c. 788 – 820 » (les dates sont disputées, voir la Wiki-Notes). Mahāvākyas : *Tat tvam asi* (*Chāndogya* 6.8.7), *Aham brahmāsmi* (*Bṛhadāraṇyaka* 1.4.10), *Ayam ātmā brahma* (*Māṇḍūkya* 2), *Prajñānam brahma* (*Aitareya* 3.3). Yājñavalkya et Maitreyī. *Māṇḍūkya* : quatre états de conscience, *turīya*. Rāmānuja (1017 – 1137, Vishishtadvaita), Madhva (1238 – 1317, Dvaita).</span>
+
+<span style="color:#0D47A1">**Taoïsme.** Texte chinois et traduction française du ch. 1 ; citation française du ch. 25 sans édition identifiée. Datation académique « entre IVᵉ et IIIᵉ siècle av. J.-C. ». Zhuangzi (IVᵉ – IIIᵉ siècle av. J.-C.). Guo Xiang (252 – 312). Influence sur le Chan.</span>
+
+<span style="color:#0D47A1">**Kabbale.** Salomon ibn Gabirol (c. 1021 – c. 1070) parlerait déjà de l'« Endless One » (*she-ein lo tiklâ*) dans la *Mekor Hayyim* : cette origine n'est pas établie. Azriel de Gérone (c. 1160 – c. 1238) « sous l'influence directe du néoplatonisme transmis par la philosophie arabe ». Structure Ein Sof / *Ayin* / Or Ein Sof / dix sefirot. Citation française attribuée au Zohar (« Avant que le Roi des rois eût émané les sefirot… »), sans édition. YHWH n'est pas l'Ein Sof. Isaac Louria (1534 – 1572), Safed : *tzimtzum* et *halal*. Moïse Cordovéro (1522 – 1570), *Pardes Rimmonim*. Les sefirot comme « vêtements » ou « instruments ».</span>
+
+<span style="color:#0D47A1">**Théologie apophatique chrétienne.** Pseudo-Denys « probablement syrien », longtemps confondu avec le converti d'Actes 17:34. Termes *hypertheos*, *hyperousios*, *hyperphōs*. Ascension de Moïse au Sinaï (*Théologie mystique*, ch. 1). Érigène (c. 815 – c. 877) : Dieu « le Néant par excellence » (*nihil per excellentiam*). Maxime le Confesseur (c. 580 – 662) : essence inaccessible (*akatalēptos*), énergies participables.</span>
+
+<span style="color:#0D47A1">**Mystique rhénane.** Eckhart (c. 1260 – c. 1328), Cologne et Strasbourg ; distinction Gott / Gottheit ; Sermon 52 *Beati pauperes spiritu* et formule « libre de Dieu » (*ledig Gottes*) avec citation française sans édition ; citation française sur le Grund (« Le fond de Dieu et le fond de l'âme sont un seul et même fond »). Procès à Cologne puis Avignon. Tauler (c. 1300 – 1361), Suso (c. 1295 – 1366), *Theologia Deutsch* (éditée par Luther en 1516 et 1518). Angelus Silesius (1624 – 1677), *Pèlerin chérubinique* (1675), « plus de 1 600 distiques », deux distiques cités en français (I.289, I.25) sans édition. Reprise de l'*Ungrund* par Schelling (*Recherches sur la liberté humaine*, 1809) : la SEP, dans la lecture qui en a été faite pour la refonte, ne mentionne ni l'*Ungrund* ni Böhme à propos de cette œuvre ; le lien reste à sourcer.</span>
+
+<span style="color:#0D47A1">**Soufisme.** Al-Haqq ; Ibn ʿArabī (1165 – 1240), *Futūḥāt* (« plus de 500 chapitres »), *Fuṣūṣ* (27 chapitres) ; doctrine de la *waḥdat al-wujūd* (terme forgé par ses successeurs) ; *tajallī*, *aʿyān thābita* ; ʿAbd al-Karīm al-Jīlī (c. 1366 – c. 1424) ; al-Ḥallāj (858 – 922) et « *anā al-Ḥaqq* » ; Rumi (1207 – 1273), Hafez (c. 1325 – c. 1390), Shabistari (c. 1288 – c. 1340).</span>
+
+<span style="color:#0D47A1">**Gnose valentinienne.** Valentin (c. 100 – c. 175), Alexandrie puis Rome. Plérôme de 30 Aeons : Ogdoade, Décade, Dodécade ; syzygies (Bythos-Sigê, Nous-Aletheia, Logos-Zoé, Anthropos-Ekklesia) ; Bythos aussi nommé Propator ; chute de Sophia ; Démiurge souvent identifié à YHWH. Sources : Irénée (*Adversus Haereses* I, c. 180), Hippolyte (*Refutatio*) ; Nag Hammadi (1945, 13 codex coptes du IVᵉ siècle) : *Évangile de Vérité* (NHC I,3 et XII,2), *Évangile de Philippe* (NHC II,3), *Exposé valentinien* (NHC XI,2), *Traité tripartite* (NHC I,5).</span>
+
+<span style="color:#0D47A1">**Bouddhisme mahayana.** Refus bouddhique originel de toute spéculation sur un absolu (questions *avyākata*). Mahayana « à partir du Iᵉʳ siècle av. J.-C. – Iᵉʳ siècle ap. J.-C. ». Nāgārjuna : tétralemme appliqué à l'ultime ; *śūnyatā-śūnyatā*. Doctrine des trois corps (*nirmāṇakāya*, *saṃbhogakāya*, *dharmakāya*), le dharmakāya « parfois identifié à la śūnyatā » (Yogācāra). Tathāgatagarbha : *Tathāgatagarbha-sūtra*, *Śrīmālā*, *Mahāparinirvāṇa*, *Ratnagotravibhāga* ; rapprochement structurel avec le védanta ; critique de la lecture substantialiste par l'école Prāsaṅgika (non vérifiée). *Tathatā* (« ainsité ») comme réalité sans ajout interprétatif.</span>
+
+<span style="color:#0D47A1">**Anaximandre.** Dates (c. 610 – c. 546 av. J.-C.) ; élève de Thalès ; rejet de l'eau, l'air, le feu comme *archē* ; citation française du fragment (via Simplicius) sans édition et dont les limites sont discutées ; apeiron « sans qualité déterminée, inépuisable, immortel » ; « enveloppe et gouverne » (Aristote, *Physique* III, 4, 203b).</span>
+
+<span style="color:#0D47A1">**Philosophie moderne.** Spinoza : citations françaises de la définition III et des propositions XIV et XV de l'*Éthique* I sans édition ; *Natura naturans* / *naturata* ; accusation de panthéisme. Schelling : *Philosophie de la mythologie*, *Philosophie de la révélation*. Hegel : *Geist*, *Phénoménologie de l'Esprit* (1807), *Science de la Logique* (1812 – 1816). Théologie du procès : Whitehead (*Process and Reality*, 1929), Hartshorne (1897 – 2000) ; Dieu di-polaire.</span>
+## SOURCE 5 — Passages retirés de la Wiki-Notes (refonte du 5 décembre 2026) — partie 2
+
+<span style="color:#0D47A1">🔵 **Données d'entraînement de Claude, à contrôler.** Suite : distinctions, méthodes, réceptions. Ce sont des positions de synthèse de Claude, non attribuées à des auteurs ; elles n'ont pas leur place dans une Wiki-Notes.</span>
+
+### 5.4 Distinctions critiques
+
+- <span style="color:#0D47A1">**La Source n'est pas un Dieu créateur personnel** : non-personnalité (ni volonté distincte, ni intention discriminante), antériorité (émanation continue et nécessaire plutôt que création *ex nihilo*), non-providentialité. Les traditions qui maintiennent les deux registres les superposent : saguṇa / nirguṇa, Gott / Gottheit, sefirot / Ein Sof, *al-asmāʾ wa al-ṣifāt* / *al-Dhāt*.</span>
+- <span style="color:#0D47A1">**La Source n'est pas le Démiurge** : dans la gnose, la Source (Bythos, Monade, Père inconnaissable) est étrangère au monde matériel ; le Démiurge, ignorant de la Source, est souvent identifié à YHWH (gnoses sethiennes et valentiniennes) ; le monde résulte d'une chute. Distinction jugée « centrale » et parallèle à Gottheit / Gott chez Eckhart et à Ein Sof / YHWH dans certaines lectures kabbalistiques. Voir [[YHWH WIKI-NOTES]] et [[YHWH Analyse]].</span>
+- <span style="color:#0D47A1">**La Source n'est pas le Premier Moteur d'Aristote** : acte pur (donc déterminé), pensée de la pensée (*Métaphysique* Λ), cause finale par attraction ; la Source apophatique est sans détermination, sans intellect, sans relation. La distinction serait faite par Plotin contre Aristote « dans plusieurs passages » (non précisés).</span>
+- <span style="color:#0D47A1">**La Source n'est pas l'Idée du Bien de Platon, ou l'inclut et la dépasse** : *République* VI, 505a – 509c ; l'Idée du Bien reste intelligible, l'Un plotinien est au-delà de l'intelligible ; Plotin identifie l'Un et le Bien (*Ennéade* VI.9).</span>
+
+### 5.5 Méthodes d'approche
+
+- <span style="color:#0D47A1">**Voie apophatique** : *neti neti*, *epekeina* / *hyper-*, *aphairesis*, *via negativa* / *via remotionis*, *bi-lā kayf* (formule théologique sunnite). « Pas un agnosticisme » : elle suppose que la Source *est* ; « méthode kénotique de l'intellect ».</span>
+- <span style="color:#0D47A1">**Voie cataphatique, limitée** : noms divins comme métaphores (roi, soleil, source, feu chez Plotin), analogies (*analogia entis*), « doigts qui montrent la lune » (image bouddhique). Pseudo-Denys hiérarchise : cataphatique pour l'enseignement, apophatique pour la perfection.</span>
+- <span style="color:#0D47A1">**Voie expérientielle** : *hénōsis*, *theosis*, *mokṣa* / *samādhi* / *kaivalya*, *fanāʾ* / *baqāʾ*, *devekut*, *nirvāṇa*. Le statut épistémique de ces expériences serait un objet doctrinal interne à chaque tradition.</span>
+- <span style="color:#0D47A1">**Voie discursive philosophique** : présocratiques, Platon, Plotin, Proclus, Spinoza, Schelling, Hegel ; les *Éléments de théologie* de Proclus comme déduction *more geometrico*.</span>
+
+### 5.6 Réceptions contemporaines
+
+- <span style="color:#0D47A1">**Pérennialisme (*philosophia perennis*)** : courant du XXᵉ siècle posant une sagesse primordiale commune. Figures citées : René Guénon (1886 – 1951 ; *La crise du monde moderne*, 1927 ; *Les états multiples de l'être*, 1932 ; *Le règne de la quantité*, 1945 ; converti à l'islam en 1912, mort au Caire), Ananda Coomaraswamy (1877 – 1947), Frithjof Schuon (1907 – 1998 ; *De l'unité transcendante des religions*, 1948), Henry Corbin (1903 – 1978), Titus Burckhardt (1908 – 1984), Seyyed Hossein Nasr (né en 1933). Critique attribuée à Wouter Hanegraaff (*Western Esotericism and the Science of Religion*) : harmonisation forcée ; réponse des défenseurs : l'irréductibilité de surface n'invalide pas l'identité de fond. Dates et titres à contrôler. Liens : [[RENÉ GUÉNON WIKI-NOTES]].</span>
+- <span style="color:#0D47A1">**Théologie comparée académique** : Robert Forman, Bernard McGinn (*The Presence of God*, « 4 vol., 1991-2017 » : la série compte davantage de volumes), Dominique Bourg, Loriliai Biernacki, Jeffrey Kripal, Jean-Yves Lacoste ; décrit des structures formelles communes sans postuler une Source unique.</span>
+- <span style="color:#0D47A1">**Théologie du procès** : Whitehead, Hartshorne, John Cobb ; pôle primordial et pôle conséquent ; influente dans les théologies chrétiennes libérales et écologiques.</span>
+- <span style="color:#0D47A1">**Réceptions New Age** : à partir des années 1960-1970, vocabulaire (Source, Conscience cosmique, Champ unifié, Soi supérieur, Tout-Un) diffusé par syncrétisme ; étude attribuée à Hanegraaff (*New Age Religion and Western Culture*, 1996) ; statut académique distinct des traditions sources.</span>
+- <span style="color:#0D47A1">**Dialogue avec la physique contemporaine** : David Bohm (ordre impliqué), Bernard d'Espagnat (réel voilé), Basarab Nicolescu, Trinh Xuan Thuan, Michel Bitbol ; statut des rapprochements débattu (analogie heuristique, convergence métaphysique, projection rétroactive). Noms et rattachements non vérifiés.</span>
+
 ## 🔗 Connexions du vault
 
 **Wiki-Note de référence :**
@@ -359,17 +436,17 @@ Voir [[ÂME - Analyse Harmonyum]] pour le développement complet.
 **Cluster apophatique local `LA SOURCE\ORPHAN LINKS LA SOURCE\` :**
 - [[PLOTIN]] · [[ENNEADES]] · [[NEOPLATONISME]] · [[PROCLUS]] · [[PSEUDO DENYS]] · [[THEOLOGIE APOPHATIQUE]] · [[HENOSIS]] · [[COINCIDENTIA OPPOSITORUM]]
 - [[MAITRE ECKHART]] · [[JAKOB BOEHME]] · [[ANGELUS SILESIUS]] · [[UNGRUND]] · [[SCHELLING]]
-- [[EIN SOF]] · [[TZIMTZUM]] · [[SEFIROT]]
+- [[EIN SOF]] · [[TZIMTZUM]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|SEFIROT]]
 - [[ATMAN]] · [[BRAHMAN]] · [[ADVAITA VEDANTA]] · [[SHANKARA]] · [[UPANISHADS]]
 - [[TAO]] · [[LAOZI]] · [[TAO TE KING]]
 - [[IBN ARABI]] · [[WAHDAT AL WUJUD]]
-- [[BYTHOS]] · [[VALENTIN]] · [[PLEROME]]
+- [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES|BYTHOS]] · [[VALENTIN]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLEROME]]
 - [[SUNYATA]] · [[DHARMAKAYA]] · [[TATHATA]] · [[NAGARJUNA]]
 - [[APEIRON]] · [[ANAXIMANDRE]]
 - [[RENÉ GUÉNON WIKI-NOTES|RENÉ GUÉNON]] · [[PERENNIALISME]]
 
 **Nouveaux placeholders introduits par cette Analyse (cluster local) :**
-- [[THALES DE MILET]] · [[NUN]] · [[ATUM]] · [[HESIODE]] · [[CHAOS PRIMORDIAL]] · [[GAIA]] · [[HERMETISME]] · [[CORPUS HERMETICUM]] · [[HERMES TRISMEGISTE]] · [[ASTRAL LIGHT]] · [[GNOSTICISME PERATIQUE]]
+- [[THALES DE MILET]] · [[NUN WIKI-NOTES|NUN]] · [[ATUM]] · [[HESIODE]] · [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] · [[GAÏA WIKI-NOTES|GAIA]] · [[HERMETISME]] · [[CORPUS HERMETICUM]] · [[HERMES TRISMEGISTE]] · [[ASTRAL LIGHT]] · [[GNOSTICISME PERATIQUE]]
 
 **Racine BdC `ORPHAN LINKS\` (croisements pertinents) :**
 - [[SPINOZA|SPINOZA]] — *Deus sive Natura*
@@ -385,6 +462,7 @@ Voir [[ÂME - Analyse Harmonyum]] pour le développement complet.
 - [[ANUNNAKI WIKI-NOTES]] — intermédiaires, non créateurs ultimes selon Kern
 - [[ELOHIM WIKI-NOTES]] — pluriel sémitique, panthéon primordial
 - [[Mythos WIKI-NOTES]] · [[Logos et Création - Analyse]] — Logos comme principe d'émergence
+- [[APSÛ WIKI-NOTES|APSÛ]] — le couple primordial avec Tiamat
 
 ---
 

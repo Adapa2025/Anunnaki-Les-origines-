@@ -229,4 +229,8 @@ Les constellations ont été utilisées comme système de navigation depuis l'An
 - [[NIBIRU WIKI-NOTES]]
 - [[TAUREAU WIKI-NOTES]]
 - [[NÉMÉSIS WIKI-NOTES]]
--[[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]]
+-[[SHAMASH WIKI-NOTES|SHAMASH WIKI-NOTES]]]
+
+## 🔗 Connexions dans le vault
+
+- [[TAOURET WIKI-NOTES|Taouret]] — êtres protecteurs retrouvés « as constellations » (Erman)

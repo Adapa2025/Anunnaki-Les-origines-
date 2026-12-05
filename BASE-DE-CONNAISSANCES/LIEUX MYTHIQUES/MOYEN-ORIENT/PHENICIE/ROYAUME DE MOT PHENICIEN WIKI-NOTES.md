@@ -75,10 +75,10 @@ Dans la Bible hébraïque, les Rephaïm (רְפָאִים) désignent à la fois
 ## 🔗 Connexions dans le vault
 
 - [[LIEUX MYTHIQUES/MOYEN-ORIENT/CANAAN OUGARIT/ARETZ MOT WIKI-NOTES|ARETZ MOT]] — version ougaritique du même domaine, mieux documentée
-- [[LIEUX MYTHIQUES/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle hébreu direct, même tradition sémitique occidentale
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|SHEOL]] — parallèle hébreu direct, même tradition sémitique occidentale
 - [[ORPHAN LINKS/PHENICIE/REPHAIM|REPHAÏM]] — habitants du domaine de Mot, esprits des morts
 - [[ORPHAN LINKS/PHENICIE/BAAL SHAMEM|BAAL SHAMEM]] — divinité céleste phénicienne, opposé structural de Mot
 - [[ORPHAN LINKS/PHENICIE/SANCHONIATON|SANCHONIATON]] — source légendaire transmise par Philon de Byblos
 - [[ORPHAN LINKS/PHENICIE/PHILON DE BYBLOS|PHILON DE BYBLOS]] — transmetteur tardif des traditions phéniciennes
-- [[LIEUX MYTHIQUES/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien : monde souterrain des morts
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec : monde souterrain organisé
+- [[LIEUX MYTHIQUES/MOYEN-ORIENT/MESOPOTAMIE/KUR WIKI-NOTES|KUR]] — parallèle mésopotamien : monde souterrain des morts
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — parallèle grec : monde souterrain organisé

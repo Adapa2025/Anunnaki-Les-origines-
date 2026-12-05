@@ -1,4 +1,4 @@
-# AFRIQUE - Culte solaire WIKIPEDIA
+# AFRIQUE - Culte solaire
 
 <span style="color:#E65100">**Source:**</span> Recherches web exhaustives (janvier 2026)
 
@@ -140,6 +140,14 @@ Les recherches n'ont révélé aucun culte solaire majeur comparable à ceux d'a
 
 ---
 
+## 🔗 Connexions dans le vault
+
+- [[📑 INDEX - Cultes Solaires]] — l'index des cultes solaires
+- [[ASIE Mesopotamie Culte solaire WIKI-NOTES]] · [[CHINE Culte solaire WIKI-NOTES]] · [[AMÉRIQUE Culte solaire WIKI-NOTES]]
+- [[RÂ WIKI-NOTES|RÊ]] · [[ENNÉADE WIKI-NOTES|ENNÉADE]]
+- [[REINE DE SABA WIKI-NOTES|REINE DE SABA]] · [[MÉNÉLIK IER WIKI-NOTES|MÉNÉLIK IER]] — la légende éthiopienne de la reine et de son fils
+- [[ATON WIKI-NOTES|Aton]] — disque solaire, dieu d'Akhenaton
+
 ## Concepts importants mentionnés (non encore documentés)
 
 - Maât (ordre cosmique égyptien)
@@ -154,3 +162,7 @@ Les recherches n'ont révélé aucun culte solaire majeur comparable à ceux d'a
 - Tuatha Dé Danann (dieux irlandais)
 - Sidh (tertres irlandais)
 - Ragnarök (fin du monde nordique)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

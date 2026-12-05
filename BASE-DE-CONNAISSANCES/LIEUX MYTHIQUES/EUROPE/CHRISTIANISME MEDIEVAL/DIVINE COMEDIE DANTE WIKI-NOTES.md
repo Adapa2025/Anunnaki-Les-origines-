@@ -129,8 +129,8 @@ La *Divine Comédie* et le cycle du Graal partagent le contexte chrétien médi�
 - [[ORPHAN LINKS/EUROPE/CHRISTIANISME MEDIEVAL/BEATRICE|BÉATRICE]] — guide de Dante dans le Paradis
 - [[ORPHAN LINKS/EUROPE/CHRISTIANISME MEDIEVAL/LUCIFER DANTE|LUCIFER]] — prisonnier au centre de l'Enfer
 - [[LIEUX MYTHIQUES/EUROPE/GRAAL/CORBENIC WIKI-NOTES|CORBENIC]] — espace arthurien médiéval contemporain, même contexte chrétien
-- [[LIEUX MYTHIQUES/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — source hébraïque de l'Empyrée dantesque
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — source antique de la géographie infernale (Virgile comme intermédiaire)
-- [[LIEUX MYTHIQUES/ROME/AVERNE WIKI-NOTES|AVERNE]] — source romaine directe : descente d'Enée dans l'Averne (*Énéide* VI) que Dante connaissait et admirait
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — source hébraïque de l'Empyrée dantesque
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|ROYAUME D'HADÈS]] — source antique de la géographie infernale (Virgile comme intermédiaire)
+- [[LIEUX MYTHIQUES/EUROPE/ROME/AVERNE WIKI-NOTES|AVERNE]] — source romaine directe : descente d'Enée dans l'Averne (*Énéide* VI) que Dante connaissait et admirait
 - [[LIEUX MYTHIQUES/EUROPE/ESOTERISME OCCIDENTAL/DEVACHAN WIKI-NOTES|DEVACHAN]] — parallèle structural moderne : sphères célestes étagées selon le degré de développement
 - [[LIEUX MYTHIQUES/HEBREUX/SEPT CIEUX D'HENOCH WIKI-NOTES|SEPT CIEUX D'HÉNOCH]] — parallèle structural : cieux hiérarchisés avec êtres spirituels à chaque niveau

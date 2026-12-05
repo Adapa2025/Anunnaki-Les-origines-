@@ -91,3 +91,4 @@ Lors de la mort de **Baldr**, le dieu bien-aimé, Hel accepte de le relâcher à
 - [[UKHU PACHA WIKI-NOTES|UKHU PACHA]] — parallèle andin
 - [[HEL WIKI-NOTES|HEL]] — gouvernante du domaine
 - [[ODIN WIKI-NOTES|ODIN]] — qui place Hel comme gouvernante et visite Helheim pour consulter les morts
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|L'AUTRE MONDE CELTIQUE]] : autre lieu de l'au-delà, celtique ; les sources consultées divergent sur son caractère de pays des morts

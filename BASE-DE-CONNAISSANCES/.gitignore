@@ -135,3 +135,11 @@ __pycache__/
 /ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/ETHIOPIE  le coffre fort interdit de l’Histoire ancienne.md
 /PROPHETIES/Le Grand Monarque Est DÉJÀ NÉ ! Les Prophéties Françaises Qui S'Accomplissent en 2026.md
 /RELIGIONS et produits dérivés/Jansénisme/LE JANSÉNISME  CE POISON QUI A DÉTRUIT LA FRANCE SACRÉE  MARION SIGAUT  GÉOPOLITIQUE PROFONDE.md
+
+# Corpus alternatifs (Harmonyum, Eden Saga, etc.) — jamais publics (décision du 2 décembre 2026)
+ALTERNATIF/
+
+# Sources brutes : transcriptions, PDF, Word (jamais publics)
+*.txt
+*.pdf
+*.docx

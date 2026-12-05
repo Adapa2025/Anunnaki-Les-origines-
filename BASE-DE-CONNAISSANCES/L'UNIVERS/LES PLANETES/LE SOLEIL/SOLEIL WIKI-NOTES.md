@@ -188,7 +188,7 @@ Effondrement gravitationnel d'un nuage moléculaire → proto-étoile → alluma
 
 | Culture | Nom de l'astre | Divinité principale |
 |---|---|---|
-| Mésopotamie | Shamash / Utu |[[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]] |
+| Mésopotamie | Shamash / Utu |[[SHAMASH WIKI-NOTES\|SHAMASH WIKI-NOTES]]] |
 | Égypte | Rê / Râ | Rê, Aton, Amon-Rê, Khépri, Atoum |
 | Grèce | Hélios | Hélios, Apollon |
 | Rome | Sol | Sol Invictus |
@@ -218,5 +218,10 @@ Effondrement gravitationnel d'un nuage moléculaire → proto-étoile → alluma
 
 - [[NÉMÉSIS WIKI-NOTES]]
 - [[NIBIRU WIKI-NOTES]]
--[[L'UNIVERS/LES PLANETES/SHAMASH/SHAMASH WIKI-NOTES]]]
+-[[SHAMASH WIKI-NOTES|SHAMASH WIKI-NOTES]]]
 - [[SVASTIKA WIKI-NOTES]]
+
+## 🔗 Connexions dans le vault
+
+- [[KHEPRI WIKI-NOTES|Khepri]] — soleil levant sous forme de scarabée
+- [[HÉLIOS WIKI-NOTES|Hélios]] · [[SÉLÉNÉ WIKI-NOTES|Séléné]]

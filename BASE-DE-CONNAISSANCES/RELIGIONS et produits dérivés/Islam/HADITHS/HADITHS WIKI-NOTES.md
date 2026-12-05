@@ -142,3 +142,4 @@ Parmi les hadiths les plus cités dans les contextes prophétiques et eschatolog
 - [[ALLAH WIKI-NOTES]] — les hadiths qudsī transmettent la parole divine hors Coran
 - [[MAHDI WIKI-NOTES]] — figure eschatologique dont les signes sont décrits dans les hadiths
 - [[ISSA WIKI-NOTES]] — descente de Jésus à la fin des temps, enseignée par les hadiths
+- [[LES NOMS DE DIEU WIKI-NOTES]] — hadith des quatre-vingt-dix-neuf noms (Bukhari, Muslim, al-Tirmidhi, Ibn Mâja)

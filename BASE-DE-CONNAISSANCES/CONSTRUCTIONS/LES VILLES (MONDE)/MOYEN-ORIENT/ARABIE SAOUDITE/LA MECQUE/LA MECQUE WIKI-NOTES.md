@@ -136,3 +136,8 @@ Le contrôle du Hajj est stratégiquement fondamental : des États comme l'Iran 
 - [[HADITHS WIKI-NOTES]] — transmettent les rites du Hajj en détail
 - [[RAMADAN WIKI-NOTES]] — le Ramadan et le Hajj sont les deux piliers qui concentrent le plus de pèlerins à La Mecque
 - [[MÉDINE WIKI-NOTES]] — deuxième ville sainte, destination après La Mecque pour beaucoup de pèlerins
+- [[LES PUITS SACRÉS WIKI-NOTES|LES PUITS SACRÉS]] — le puits de Zamzam parmi les puits sacrés d'autres cultures
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -238,17 +238,19 @@ Cette lecture est documentée comme thèse de source dans la fiche Analyse (dist
 
 ## 🔗 Connexions dans le vault
 
+- [[ARBRE DE LA CONNAISSANCE Analyse]] — Dhorme 1907 : l'« arbre de vérité » (*giš-zi-da*) de Ningišzida, juxtaposé à l'arbre de la science
+
 **Dans l'Éden — fiches directement liées :**
 
-[[Adam, Eve, Eden/L'Eden/L'arbre de vie/ARBRE DE VIE WIKI-NOTES|ARBRE DE VIE]] · [[Adam, Eve, Eden/L'Eden/LE SERPENT/SERPENT WIKI-NOTES|SERPENT]] · [[BIBLE/PERSONNAGES BIBLIQUES/ADAM/ADAM WIKI-NOTES|ADAM]] · [[BIBLE/PERSONNAGES BIBLIQUES/EVE/EVE WIKI-NOTES|ÈVE]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]]
+[[Adam, Eve, Eden/L'Eden/L'arbre de vie/ARBRE DE VIE WIKI-NOTES|ARBRE DE VIE]] · [[Adam, Eve, Eden/L'Eden/LE SERPENT/SERPENT WIKI-NOTES|SERPENT]] · [[Adam, Eve, Eden/ADAM et EVE/ADAM/ADAM WIKI-NOTES|ADAM]] · [[Adam, Eve, Eden/ADAM et EVE/EVE/EVE WIKI-NOTES|ÈVE]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]]
 
 **Parallèles mésopotamiens directs :**
 
-[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH synthèse|GILGAMESH]] · [[ORPHAN LINKS/ARBRE DE VIE/MESU|MESU]]
+[[APKALLU WIKI-NOTES|ADAPA]] · [[GILGAMESH WIKI-NOTES|GILGAMESH]] · [[Adam, Eve, Eden/L'Eden/L'arbre de vie/MESU/MESU WIKI-NOTES|MESU]]
 
 **Réceptions et lectures :**
 
-[[RELIGIONS et produits dérivés/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] (Sophia = figure de la connaissance chutée)
+[[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/KABBALE WIKI-NOTES|KABBALE]] · [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] · [[RELIGIONS et produits dérivés/Judaïsme/LE ZOHAR/ZOHAR WIKI-NOTES|ZOHAR]] · [[LIEUX MYTHIQUES/GNOSE/PLEROME WIKI-NOTES|PLÉROME]] (Sophia = figure de la connaissance chutée)
 
 **Arbre de Vie — dyade essentielle :**
 
@@ -256,8 +258,13 @@ Cette lecture est documentée comme thèse de source dans la fiche Analyse (dist
 
 **Figures et concepts associés :**
 
-[[ORPHAN LINKS/ARBRE CONNAISSANCE/PECHE ORIGINEL|PÉCHÉ ORIGINEL]] · [[ORPHAN LINKS/ARBRE CONNAISSANCE/PELAGE|PÉLAGE]] · [[ORPHAN LINKS/ARBRE CONNAISSANCE/PROMÉTHÉE|PROMÉTHÉE]] · [[ORPHAN LINKS/ARBRE CONNAISSANCE/MIMIRSBRUNNR|MÍMISBRUNNR]]
+[[Adam, Eve, Eden/Péché originel/PÉCHE ORIGINEL WIKI-NOTES|PÉCHÉ ORIGINEL]] · [[RELIGIONS et produits dérivés/Pélagianisme/PÉLAGE WIKI-NOTES|PÉLAGE]] · [[LES ORIGINES/LES ANUNNAKI/Les géants/LES TITANS/GÉNÉRATION 2 - DESCENDANTS DES TITANS/PROMÉTHÉE WIKI-NOTES|PROMÉTHÉE]] · [[LIEUX MYTHIQUES/PAYS NORDIQUES/MÍMISBRUNNR WIKI-NOTES|MÍMISBRUNNR]]
 
 **Source Analyse BdC :**
 
 [[Adam, Eve, Eden/L'Eden/L'arbre de la connaissance/La science secrète - André Lefebvre.md|La science secrète — André Lefebvre]]
+
+**Renvoi vers le vault IN IA (lien cliquable) :** [SUPRACONSCIENCE - Analyse](obsidian://open?vault=OBSIDIAN%20IN%20IA&file=L%27HUMAIN%2FCONSCIENCE%20HUMAINE%2FSUPRA%20CONSCIENCE%2FSUPRACONSCIENCE%20-%20Analyse) — l'arbre des séphiroth lu comme échelle de conscience ; Daath, « connaissance ».
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[PROMÉTHÉE WIKI-NOTES|Prométhée]]

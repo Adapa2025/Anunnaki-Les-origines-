@@ -113,8 +113,9 @@ Le saumon comme axe cosmique aquatique — reliant les profondeurs (monde souter
 
 - [[ORPHAN LINKS/EUROPE/PICTES/SELKIES|SELKIES]] — créatures frontière mi-humaines mi-phoques, habitants de Tìr fo Thuinn
 - [[ORPHAN LINKS/EUROPE/PICTES/BRADAN FEASA|BRADÁN FEASA]] — saumon de la connaissance, axe cosmique aquatique
-- [[LIEUX MYTHIQUES/EUROPE/CELTES/AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — tradition irlandaise/galloise partiellement connexe, absorbée par les Pictes lors de la fusion des royaumes
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — tradition irlandaise/galloise partiellement connexe, absorbée par les Pictes lors de la fusion des royaumes
 - [[LIEUX MYTHIQUES/EUROPE/CELTES/AVALON WIKI-NOTES|AVALON]] — parallèle structural : île/espace insulaire des esprits dans l'Atlantique Nord
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/HELHEIM WIKI-NOTES|HELHEIM]] — parallèle structural nordique voisin
 - [[LIEUX MYTHIQUES/AMERIQUES/AMERIQUE NORD/MONDE DU SAUMON WIKI-NOTES|MONDE DU SAUMON]] — parallèle structural : saumon comme figure cosmologique dans les traditions du Pacifique Nord
 - [[LIEUX MYTHIQUES/EUROPE/FINNO-OUGRIENS/TUONELA WIKI-NOTES|TUONELA]] — parallèle structural : rivière/eau comme frontière entre les mondes
+- [[LES CELTES WIKI-NOTES|LES CELTES]] : langues celtiques (Sims-Williams cite le picte parmi les langues possiblement remplacées par le celtique)

@@ -63,3 +63,7 @@ La **Pythie** est la prêtresse d'Apollon qui rend les oracles. Assise sur un tr
 **Lieux mythiques liés :**
 
 [[LIEUX MYTHIQUES/EUROPE/GRECE/OLYMPE WIKI-NOTES|OLYMPE]]
+- [[KRONOS WIKI-NOTES|Cronos]] — pierre avalée et vomie (Pausanias X, 24, 6)
+- [[GAÏA WIKI-NOTES|Gaïa]] — première occupante de l'oracle (Eschyle, *Euménides* v. 1-8 ; Pausanias X, 5, 5)
+- [[RHÉA WIKI-NOTES|Rhéa]] · [[THÉMIS WIKI-NOTES|Thémis]]
+- [[LES CELTES WIKI-NOTES|LES CELTES]] : l'armée celte de Brennos menace Delphes en 279 av. J.-C. (Kaenel, DHS ; Pausanias X, 19-23)

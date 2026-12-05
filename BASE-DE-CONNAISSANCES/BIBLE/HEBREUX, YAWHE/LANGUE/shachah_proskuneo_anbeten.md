@@ -153,7 +153,8 @@ Ouvrage de référence : *La Bible n'est pas un livre sacré* (PDF dans biblioth
 - [[nelli]] — personne pour qui cette analyse a été produite
 - [[YAWHE/]] — fiches YHWH à développer
 - [[LANGUE/]] — contexte linguistique hébreu/akkadien/sumérien
-- Vault roman : [[Yahvé]] · [[Enki]] · [[Anunnaki]] (protocoles de cour documentés)
+- Vault roman : [[Yahvé]] · [[ENKI WIKI-NOTES|Enki]] · [[LES ORIGINES/LES ANUNNAKI/ANUNNAKI/ANUNNAKI WIKI-NOTES|Anunnaki]] (protocoles de cour documentés)
+- [[MAURO BIGLINO Analyse|MAURO BIGLINO]] — fiche Analyse de l'auteur (voir section VIII)
 
 ---
 

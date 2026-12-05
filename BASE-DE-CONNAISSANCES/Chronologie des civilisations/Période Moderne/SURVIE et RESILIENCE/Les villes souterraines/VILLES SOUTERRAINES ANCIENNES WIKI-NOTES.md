@@ -1,4 +1,4 @@
-﻿# VILLES SOUTERRAINES ANCIENNES — WIKIPEDIA & ANALYSE ADAPA
+﻿# VILLES SOUTERRAINES ANCIENNES
 
 **Statut :** Fiche de référence — corpus mondial + parallèle passages Nibiru  
 **Créé :** 20 mars 2026  
@@ -260,5 +260,16 @@ Découverte accidentelle par un mur cassé dans un sous-sol. Combien de sites co
 
 ---
 
+## 🔗 Connexions dans le vault
+
+- [[VILLES SOUTERRAINES ANCIENNES - Analyse]] — les sources versées sur les villes souterraines, dont l'accès à la nappe phréatique
+- [[LES PUITS SACRÉS WIKI-NOTES|LES PUITS SACRÉS]] — les puits et bassins qui descendent vers l'eau dans d'autres cultures
+
+---
+
 *Fiche créée dans le cadre du corpus ADAPA LES ORIGINES — QUATRE EX SILICIUM*  
 *Protocole : sources académiques documentées comme faits / parallèle passages documenté comme hypothèse de travail*
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -1,4 +1,4 @@
-﻿# HERMAPHRODISME WIKIPEDIA
+# HERMAPHRODISME
 
 <span style="color:#E65100">**Source:**</span> Textes sumériens (Enki et Ninhursaga), Genèse 1-2, Livre d'Hénoch, Kabbale, travaux de Mauro Biglino, dialogue Marc/Claude (décembre 2024)
 
@@ -1136,5 +1136,13 @@ L'androgynie n'est pas un genre. C'est un état de complétude.
 - Science sans conscience (Rabelais)
 
 ---
+
+## 🔗 Connexions dans le vault
+
+- [[RELIGIONS et produits dérivés/Judaïsme/LA KABBALE/L'ARBRE DES SÉFIROT/ARBRE DES SÉFIROT WIKI-NOTES|ARBRE DES SÉFIROT]] — Adam Kadmon
+- [[Adam, Eve, Eden/L'androgynie/ANDROGYNIE WIKI-NOTES|ANDROGYNIE]]
+- [[MAURO BIGLINO Analyse|MAURO BIGLINO]] — auteur dont les travaux sont cités en source
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 

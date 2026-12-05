@@ -54,7 +54,7 @@ La communauté séfarade d'Amsterdam joue un rôle central dans le développemen
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUIFS SÉFARADES WIKI-NOTES|Juifs Séfarades]] — origine principale de la communauté
 - [[SPINOZA|Spinoza]] — figure centrale, excommunié
-- [[ORPHAN LINKS/NWO|NWO]] — rôle dans l'émergence du capitalisme financier
+- [[Chronologie des civilisations/Période Moderne/NWO/NWO WIKI-NOTES|NWO]] — rôle dans l'émergence du capitalisme financier
 
 ---
 

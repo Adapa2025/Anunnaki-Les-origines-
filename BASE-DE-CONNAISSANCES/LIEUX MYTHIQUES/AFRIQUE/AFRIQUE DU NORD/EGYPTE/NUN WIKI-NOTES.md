@@ -74,13 +74,13 @@ Nun est l'un des rares dieux égyptiens à ne pas avoir eu de temple qui lui soi
 
 | Tradition | Équivalent | Nature |
 |---|---|---|
-| Mésopotamie | [[APSU ABZÛ WIKI-NOTES\|Apsû/Abzû]] | Eaux douces souterraines primordiales |
+| Mésopotamie | [[APSÛ WIKI-NOTES\|Apsû]]/[[ABZU WIKI-NOTES\|Abzû]] | Eaux douces souterraines primordiales |
 | Mésopotamie | [[TIAMAT - WIKI-NOTES\|Tiamat]] | Eaux salées primordiales (mer) |
 | Hébreux | *Tehom* (תְּהוֹם) | L'abîsse de Genèse 1:2, *tohu-bohu* |
 | Grèce | [[CHAOS PRIMORDIAL WIKI-NOTES\|Chaos primordial]] | Béance originelle hésiodique |
 | Grèce | [[L'UNIVERS/LES PLANETES/GAÏA/GAÏA WIKI-NOTES\|Gaïa]] | Première forme émergente |
 | Inde védique | *Apas* / *Salila* | Eaux primordiales des hymnes du Rig-Véda |
-| Gnose | [[ORPHAN LINKS LA SOURCE/BYTHOS\|Bythos]] | Profondeur abyssale valentinienne |
+| Gnose | [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES\|Bythos]] | Profondeur abyssale valentinienne |
 
 La question posée par [[LA SOURCE WIKI-NOTES]] est précisément celle-ci : ces traditions décrivent-elles indépendamment le même substrat cosmique — physique, cosmologique ou ontologique ?
 
@@ -91,7 +91,7 @@ La question posée par [[LA SOURCE WIKI-NOTES]] est précisément celle-ci : ces
 **Fiches directement liées :**
 - [[LA SOURCE WIKI-NOTES]] — Nun comme paradigme des eaux primordiales transverses
 - [[LA SOURCE Analyse]] — Source 1 §1.1 : cosmogonie héliopolitaine selon Kern
-- [[APSU ABZÛ WIKI-NOTES]] — parallèle mésopotamien direct (eaux douces souterraines)
+- [[ABZU WIKI-NOTES]] — parallèle mésopotamien direct (eaux douces souterraines)
 - [[TIAMAT - WIKI-NOTES]] — parallèle mésopotamien (eaux salées primordiales)
 - [[ATOUM WIKI-NOTES]] — première divinité auto-créée émergente de Nun
 - [[AMON WIKI-NOTES]] — Amoun comme aspect caché de Nun dans l'Ogdoade hermopolitaine
@@ -99,9 +99,22 @@ La question posée par [[LA SOURCE WIKI-NOTES]] est précisément celle-ci : ces
 - [[ISIS WIKI-NOTES]] — idem
 
 **Lieux mythiques en dialogue :**
-- [[APSU ABZÛ WIKI-NOTES\|Apsû-Abzû]] — parallèle géographique/cosmologique mésopotamien
+- [[APSÛ WIKI-NOTES\|Apsû]]-[[ABZU WIKI-NOTES\|Abzû]] — parallèle géographique/cosmologique mésopotamien
 - [[CHAOS PRIMORDIAL WIKI-NOTES|CHAOS PRIMORDIAL]] — parallèle grec
-- [[ORPHAN LINKS LA SOURCE/BYTHOS\|Bythos]] — parallèle gnostique
+- [[LIEUX MYTHIQUES/GNOSE/BYTHOS WIKI-NOTES\|Bythos]] — parallèle gnostique
+
+**Ennéade :**
+- [[ENNÉADE WIKI-NOTES\|ENNÉADE]] — la Grande Ennéade héliopolitaine, issue de Nun
 
 **Fiches à créer :**
 - [[ORPHAN LINKS LA SOURCE/ATUM\|ATUM]] — premier dieu auto-créé, émergence de Nun
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[HAPI WIKI-NOTES|Hapi]] — assimilation d'Amon au Noun et à Hâpy
+- [[HEH WIKI-NOTES|Heh]] — Heh, élément du Noun primordial
+- [[NOUN WIKI-NOTES|Noun]] — les eaux primordiales d'où naît Atoum
+- [[NOUT WIKI-NOTES|Nout]] — déesse du ciel, mère d'Osiris, d'Isis, de Seth et de Nephtys
+- [[PTAH WIKI-NOTES|Ptah]] — dieu de Memphis
+- [[RÂ WIKI-NOTES|Râ]] — dieu-soleil d'Héliopolis, créateur et roi des dieux
+- [[SHOU WIKI-NOTES|Shou]] — dieu de l'air et du souffle de vie, qui sépare et soutient le ciel
+

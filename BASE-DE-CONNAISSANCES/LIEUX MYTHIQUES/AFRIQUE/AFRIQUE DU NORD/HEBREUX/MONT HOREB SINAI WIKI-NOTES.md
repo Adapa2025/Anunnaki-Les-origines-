@@ -19,7 +19,7 @@ tags: lieux-mythiques, hebreux, revelation, montagne-sacree, alliance
 
 **Horeb** (הֹרֵב, *Horev*) — utilisé principalement dans les sources Deutéronomiste (D) et Élohiste (E). Étymologie : "désert", "sécheresse", "désolation".
 
-**Sinaï** (סִינַי, *Sinai*) — utilisé dans les sources Yahviste (J) et Sacerdotale (P). Étymologie incertaine : rattaché à *Sin* (dieu lunaire mésopotamien [[ORPHAN LINKS/MESOPOTAMIE/NERGAL|NANNA/SIN]]) ou à *seneh* (le buisson).
+**Sinaï** (סִינַי, *Sinai*) — utilisé dans les sources Yahviste (J) et Sacerdotale (P). Étymologie incertaine : rattaché à *Sin* (dieu lunaire mésopotamien [[NERGAL WIKI-NOTES|NANNA/SIN]]) ou à *seneh* (le buisson).
 
 ---
 
@@ -89,3 +89,7 @@ Voir [[YHWH Analyse|YHWH Analyse]] pour l'analyse du contexte politique et théo
 - [[MONT MERU WIKI-NOTES|MONT MERU]] — parallèle hindou
 - [[TAKHT-E SOLEYMAN WIKI-NOTES|TAKHT-E SOLEYMAN]] — parallèle iranien
 - [[MOISE|MOÏSE]] — principal interlocuteur de YHWH sur le Sinaï
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

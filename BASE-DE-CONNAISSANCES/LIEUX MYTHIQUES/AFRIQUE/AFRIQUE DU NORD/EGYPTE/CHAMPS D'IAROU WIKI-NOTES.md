@@ -73,7 +73,7 @@ C'est pourquoi les tombes égyptiennes contenaient des **Chaouabtis** (*shawabti
 | Inca | [[UKHU PACHA WIKI-NOTES\|UKHU PACHA]] | Les morts continuent leurs activités terrestres |
 | Inuit | [[QUDLIVUN WIKI-NOTES\|Qudlivun]] | Activités perpétuelles dans le monde céleste |
 | Grecque | Élysée (futur lieu) | Séjour paradisiaque des âmes élues |
-| Mésopotamienne | [[APSU ABZÛ WIKI-NOTES\|Dilmun]] | Jardin paradisiaque de vie parfaite |
+| Mésopotamienne | [[DILMUN WIKI-NOTES\|Dilmun]] | Jardin paradisiaque de vie parfaite |
 
 **Le paradis comme miroir de la terre** : Les Champs d'Iarou, Ukhu Pacha et le Pays des Âmes algonquin partagent une conception remarquable — le paradis n'est pas un autre monde radicalement différent mais une version **améliorée et perpétuelle** du monde connu. Cette vision s'oppose à la conception platonicienne d'un paradis immatériel et contemplatif.
 
@@ -88,6 +88,10 @@ C'est pourquoi les tombes égyptiennes contenaient des **Chaouabtis** (*shawabti
 - [[SVARGA WIKI-NOTES|SVARGA]] — parallèle hindou (paradis céleste temporaire)
 - [[UKHU PACHA WIKI-NOTES|UKHU PACHA]] — parallèle andin (continuation des activités terrestres)
 - [[PAYS DES AMES WIKI-NOTES|PAYS DES AMES]] — parallèle algonquin (monde miroir)
-- [[APSU ABZÛ WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
-- [[OSIRIS|OSIRIS]] — dieu des morts, présent dans les Champs d'Iarou
-- [[RE|RÊ]] — dieu solaire dont la présence illumine les Champs d'Iarou
+- [[ABZU WIKI-NOTES|APSÛ/Abzû]] — Dilmun comme parallèle mésopotamien
+- [[OSIRIS WIKI-NOTES|OSIRIS]] — dieu des morts, présent dans les Champs d'Iarou
+- [[RÂ WIKI-NOTES|RÊ]] — dieu solaire dont la présence illumine les Champs d'Iarou
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

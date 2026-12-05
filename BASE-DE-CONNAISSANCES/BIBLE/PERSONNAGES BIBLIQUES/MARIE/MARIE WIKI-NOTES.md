@@ -508,3 +508,11 @@ Des milliers de villes, églises, cathédrales portent le nom de Marie :
 - Nestorius (hérésie nestorienne)
 - Élisabeth (cousine de Marie, mère de Jean-Baptiste)
 - Jean (apôtre, "fils adoptif" de Marie)
+
+---
+
+## 🔗 Connexions dans le vault
+
+-[[HORUS WIKI-NOTES|HORUS]]] ·[[HORUS Analyse|HORUS Analyse]]] — Isis allaitant Horus et la Vierge allaitant (Tran Tam Tinh, Higgins 2012)
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

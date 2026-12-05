@@ -161,11 +161,17 @@ La question des sacrifices d'enfants associés au culte de Baal (et de Moloch) �
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — le panthéon cananéen
 - [[MOLOCH WIKI-NOTES]] — divinité cananéenne connexe, sacrifices d'enfants, lien tophet
 - [[TAUREAU WIKI-NOTES]] — Baal systématiquement représenté sous forme de taureau ou monté sur taureau
 - [[MITHRA WIKI-NOTES]] — parallèle sacrificiel, tauroctonie comme rite cosmologique
 - [[SVASTIKA WIKI-NOTES]] — symbolisme anunnaki récupéré, connexion service occulte
 - [[NIBIRU WIKI-NOTES]] — contexte anunnaki originel
 - [[YHWH Analyse]] — YHWH hérite de Baal l'épithète « chevaucheur des nuées » et l'imagerie de l'orage (Psaumes 29 et 68) ; Baal pour la fertilité, YHWH pour la guerre selon Lucas M. Kern. *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[SETH WIKI-NOTES|Seth]] — dieu du désordre, frère et meurtrier d'Osiris
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -62,8 +62,8 @@ Le Coran décrit Janna avec des images de jardins, de fleuves et d'abondance :
 - [[JAHANNAM WIKI-NOTES|JAHANNAM]] — espace opposé à Janna, enfer islamique
 - [[BARZAKH WIKI-NOTES|BARZAKH]] — espace intermédiaire avant le Jugement
 - [[ORPHAN LINKS/MOYEN-ORIENT/ISLAM/SIRAT|SIRAT]] — pont menant à Janna ou Jahannam après le Jugement
-- [[LIEUX MYTHIQUES/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]] — même terme *janna*, même racine sémitique
-- [[LIEUX MYTHIQUES/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité/espace divin eschatologique
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JARDIN D'EDEN WIKI-NOTES|JARDIN D'ÉDEN]] — même terme *janna*, même racine sémitique
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité/espace divin eschatologique
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/VALHALLA WIKI-NOTES|VALHALLA]] — parallèle structural : séjour des élus après la mort
-- [[LIEUX MYTHIQUES/EGYPTE/CHAMPS D'IAROU WIKI-NOTES|CHAMPS D'IAROU]] — parallèle structural : espace d'abondance perpétuelle pour les morts justes
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/CHAMPS D'IAROU WIKI-NOTES|CHAMPS D'IAROU]] — parallèle structural : espace d'abondance perpétuelle pour les morts justes
 - [[LIEUX MYTHIQUES/ASIE CENTRALE/ANAGRA RAOCHA ANAGRA TEMAH WIKI-NOTES|ANAGRA RAOCHA]] — parallèle structural : lumière divine comme espace ontologique suprême (influence zoroastrienne sur l'eschatologie islamique documentée)

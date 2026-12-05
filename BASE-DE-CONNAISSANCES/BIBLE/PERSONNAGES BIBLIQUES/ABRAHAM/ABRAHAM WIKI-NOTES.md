@@ -1,4 +1,4 @@
-# ABRAHAM - WIKIPEDIA
+# ABRAHAM
 
 ## Définition
 
@@ -250,10 +250,15 @@ Zimran, Yokshan, Medan, **Madian**, Yishbak, Shouah
 - "Dans le sein d'Abraham" : paradis, repos des justes
 - "Fils d'Abraham" : descendants spirituels ou physiques
 
-## Notes de corrélation
+## 🔗 Connexions dans le vault
 
 - [[YHWH Analyse]] — YHWH inconnu des patriarches selon Lucas M. Kern ; Madian, fils d'Abraham et de Ketura, dans l'hypothèse madianite de l'origine de YHWH ; la visite de YHWH à Mamré et la destruction de Sodome lues par Lucas M. Kern (2023). *(Lien ajouté le 9 octobre 2026 — densification, aucun contenu encyclopédique modifié.)*
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — les habitants du pays de Canaan où Abraham s'installe
+- [[MELCHISÉDECH WIKI-NOTES|MELCHISÉDECH]] — roi de Salem et prêtre du Dieu Très-Haut, qui bénit Abram (Genèse 14)
+- [[ÉLYON WIKI-NOTES|ÉLYON]] — *El ʿElyôn*, le Dieu Très-Haut par lequel Abram est béni et jure (Genèse 14)
 
 ---
 
 **Source** : Synthèse basée sur la Bible (Genèse), traditions juive, chrétienne et islamique, et recherches historiques contemporaines.
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

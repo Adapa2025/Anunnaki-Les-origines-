@@ -16,3 +16,4 @@ Char divin d'Ézéchiel (Ez 1 et 10) — quadrige de chérubins portant le trôn
 - [[YHWH WIKI-NOTES]] — fiche-mère qui a généré ce placeholder
 - [[ORPHAN LINKS YHWH/SHEKHINAH|SHEKHINAH]] — Présence divine liée au trône
 - [[KABBALE WIKI-NOTES]] — héritage direct de la mystique Merkabah
+- [[LES VISIONS D'ÉZÉCHIEL WIKI-NOTES|LES VISIONS D'ÉZÉCHIEL]] — la vision elle-même (Ez 1 et 10)

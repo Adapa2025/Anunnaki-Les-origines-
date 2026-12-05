@@ -90,4 +90,4 @@ L'introduction du bouddhisme en Chine (~Ier s. ap. J.-C.) a superposé à Huangq
 - [[ADLIVUN WIKI-NOTES|ADLIVUN]] — parallèle inuit (monde sous-terrain des morts)
 - [[UKHU PACHA WIKI-NOTES|UKHU PACHA]] — parallèle andin
 - [[PAYS DES AMES WIKI-NOTES|PAYS DES AMES]] — parallèle algonquin
-- [[SHEOL|Sheol]] — parallèle hébreu (séjour obscur universel des morts, sans jugement)
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/SHEOL WIKI-NOTES|Sheol]] — parallèle hébreu (séjour obscur universel des morts, sans jugement)

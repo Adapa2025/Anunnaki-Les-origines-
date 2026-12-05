@@ -78,12 +78,14 @@ Le mythe sumérien **Enki et Ninmah**, autre récit mésopotamien de fabrication
 
 - [[Adam, Eve, Eden/Les différentes versions de la création/1 Création de l'humain/La fabrication du Lulu — argile et sang d'un dieu tué (Atrahasis)|La fabrication du Lulu — argile et sang d'un dieu tué (Atrahasis)]] — récit parallèle déjà documenté, lien réciproque ajouté
 - [[Adam, Eve, Eden/ADAM et EVE/ADAM/ADAM WIKI-NOTES|ADAM WIKI-NOTES]] — parallèle structurel argile + substance divine, lien réciproque ajouté
-- [[LES ORIGINES/Les Anunnakis/Autres personnages/MOYEN-ORIENT/IRAK/MESOPOTAMIE/ATHRA-HASIS/ATRAHASIS WIKI-NOTES|ATRAHASIS WIKI-NOTES]] — fiche complète sur l'épopée, dont est tiré le récit parallèle de la fabrication humaine
-- [[LES ORIGINES/Les Anunnakis/ADAPA, Apkkalu, Abgals/ENKI WIKI-NOTES|ENKI WIKI-NOTES]] — concepteur du protocole dans Atrahasis
+- [[ATRAHASIS WIKI-NOTES|ATRAHASIS WIKI-NOTES]] — fiche complète sur l'épopée, dont est tiré le récit parallèle de la fabrication humaine
+- [[ENKI WIKI-NOTES|ENKI WIKI-NOTES]] — concepteur du protocole dans Atrahasis
 - [[ANZÛ Analyse|ANZÛ — Analyse]] — comparaison déjà établie entre le mode de conception des Apkallu/Anzu/Marduk (sans mélange) et celui de l'humain (par mélange)
 
 📌 **Signalé à Marc :** aucun index BdC ne couvre actuellement la zone `Adam, Eve, Eden/Les différentes versions de la création` — à créer si cette zone continue de s'enrichir. Piste non développée ce soir : la question de la reduplication sumérienne (*lu* = « homme », doublé en *lu-lu*) comme origine possible du terme akkadien *lullû* — mentionnée dans une source non académique, non vérifiée dans un dictionnaire de référence, non reprise ici en conséquence.
 
 ---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
 
 *© ADAPA Academia — CC BY-NC-SA 4.0*

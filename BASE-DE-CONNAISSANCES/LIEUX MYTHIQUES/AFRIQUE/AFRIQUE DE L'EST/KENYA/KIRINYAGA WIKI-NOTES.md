@@ -17,7 +17,7 @@ tags: cowork, lieux-mythiques, afrique, kenya, kikuyu, montagne-sacree, ngai, cr
 
 ## 📍 Identification
 
-**Kirinyaga** (Gĩkũyũ : *kĩrĩnyaga* — "montagne de la blancheur" ou "montagne de la luminosité" ; aussi *Kere-Nyaga* ou *Kirinyaga*) est le nom sacré du **Mont Kenya** dans la cosmologie Kikuyu — la montagne-demeure de **Ngai** (le dieu créateur suprême), axe cosmique de toute la spiritualité des peuples des hautes terres du Kenya central (Kikuyu, Embu, Meru, Kamba). C'est à la fois un lieu géographique réel (le deuxième plus haut sommet d'Afrique — 5 199 m), un espace théologique (trône de Ngai), et le point d'origine de la civilisation kikuyu.
+**Kirinyaga** (Gĩkũyũ : *kĩrĩnyaga* — "montagne de la blancheur" ou "montagne de la luminosité" ; aussi *Kere-Nyaga* ou *Kirinyaga*) est le nom sacré du **Mont Kenya** dans la cosmologie Kikuyu — la montagne-demeure de **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/KENYA/NGAI MWENE NYAGA|Ngai]]** (le dieu créateur suprême), axe cosmique de toute la spiritualité des peuples des hautes terres du Kenya central (Kikuyu, Embu, Meru, Kamba). C'est à la fois un lieu géographique réel (le deuxième plus haut sommet d'Afrique — 5 199 m), un espace théologique (trône de Ngai), et le point d'origine de la civilisation kikuyu.
 
 **Aire culturelle :** Peuple Gĩkũyũ (Kikuyu) — plus grand groupe ethnique du Kenya (~22% de la population), plus les peuples Embu, Meru, Kamba. Groupes Bantu des hautes terres centrales du Kenya. Ngai est aussi le nom du dieu suprême des Maasai (Nilotiques) — démontrant un fonds cosmologique commun entre peuples d'origines différentes autour du même massif montagneux.
 
@@ -43,7 +43,7 @@ tags: cowork, lieux-mythiques, afrique, kenya, kikuyu, montagne-sacree, ngai, cr
 
 **Mukurwe wa Gathanga** (aussi *Mukurwe wa Nyagathanga*) est le lieu précis où Ngai a créé les premiers humains et établi le premier foyer kikuyu — situé dans la région de Murang'a, au sud-ouest du Mont Kenya :
 
-**Le mythe de Gikuyu et Mumbi :**
+**Le mythe de [[ORPHAN LINKS/AFRIQUE/AFRIQUE DE L'EST/KENYA/GIKUYU ET MUMBI|Gikuyu et Mumbi]] :**
 1. Ngai crée **Gikuyu** — le premier homme, fondateur de la nation kikuyu
 2. Il l'amène au sommet de Kirinyaga pour lui montrer les terres fertiles
 3. Il lui accorde une portion de terre au sud-ouest de la montagne
@@ -140,7 +140,7 @@ Tous les grands **rites de passage** kikuyu sont liés à Kirinyaga :
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DE L'EST/ETHIOPIE/WALAABU WIKI-NOTES\|WALAABU]] | Oromo | Dieu créateur du ciel (Waaqa), pluie, monothéisme |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU SUD/SOTHO TSWANA/LEHONO LA MODIMO WIKI-NOTES\|LEHONO LA MODIMO]] | Sotho/Tswana | Dieu transcendant + ancêtres intermédiaires |
 | [[LIEUX MYTHIQUES/PAYS NORDIQUES/YGGDRASIL WIKI-NOTES\|YGGDRASIL]] | Nordique | Arbre sacré comme axe cosmique entre les mondes |
-| [[APSU ABZÛ WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Demeure divine dans un élément naturel primordial (eau souterraine/montagne) — Enki dans l'Abzû, Ngai sur Kirinyaga |
+| [[ABZU WIKI-NOTES\|APSU ABZÛ]] | Sumérien | Demeure divine dans un élément naturel primordial (eau souterraine/montagne) — Enki dans l'Abzû, Ngai sur Kirinyaga |
 | [[OLYMPE WIKI-NOTES\|OLYMPE]] | Grec | Montagne-résidence de passage des dieux — Zeus descend sur Terre comme Ngai |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES\|TEHOM]] | Hébreu | Genèse 1:6-10 — Élohim sépare la terre et les eaux, même acte cosmogonique |
 | [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/MONT HOREB SINAI WIKI-NOTES\|MONT HOREB SINAÏ]] | Hébreu | Montagne comme lieu de manifestation divine, YHWH descend — même structure |
@@ -168,7 +168,7 @@ Tous les grands **rites de passage** kikuyu sont liés à Kirinyaga :
 
 **Séparation des eaux — acte cosmogonique universel :**
 
-[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[APSU ABZÛ WIKI-NOTES|APSU ABZÛ]]
+[[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/TEHOM WIKI-NOTES|TEHOM]] · [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/EGYPTE/NUN WIKI-NOTES|NUN]] · [[ABZU WIKI-NOTES|APSU ABZÛ]]
 
 **Dieux transcendants / ancêtres intermédiaires :**
 

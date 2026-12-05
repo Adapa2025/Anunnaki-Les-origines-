@@ -97,8 +97,8 @@ Source qui la pose : session #21 (H)
 ## À COMPLÉTER
 
 - Chercher si H précise l'angle de PS dans des sessions ultérieures (Tome 3 ou Tome 4)
-- Croiser avec [[PREPARATION NIBIRU - Analyse Harmonyum]] — phase semi-finale (New Madrid) et finale (3-6 mois avant PS)
-- Croiser avec [[NEW MADRID Harmonyum Analyse]] — séismes précurseurs, verrou chinois
+- Croiser avec [[PRÉPARATION NIBIRU Analyse]] — phase semi-finale (New Madrid) et finale (3-6 mois avant PS)
+- Croiser avec [[NEW MADRID Analyse]] — séismes précurseurs, verrou chinois
 - Croiser avec [[AFTERTIME - Monde d'après - Analyse]] — géographie et survie post-PS
-- Sources académiques sur la théorie du glissement crustal (Hapgood, [[LANGUES ET ECRITURES/Les langues parlées/La langue Naga Chan Thomas Adam et Eve Story/Chan Thomas - Adam et Eve Story]]) — à intégrer dans [[POLE SHIFT WIKI-NOTES]]
-- Croiser avec [[NIBIRU - Analyse Harmonyum]] — mécanisme du passage de Nibiru comme déclencheur du PS
+- Sources académiques sur la théorie du glissement crustal (Hapgood, [[LANGUES ET ECRITURES/La langue Naga/Chan Thomas - Adam et Eve Story]]) — à intégrer dans [[POLE SHIFT WIKI-NOTES]]
+- Croiser avec [[NIBIRU (ALTERNATIF) Analyse]] — mécanisme du passage de Nibiru comme déclencheur du PS

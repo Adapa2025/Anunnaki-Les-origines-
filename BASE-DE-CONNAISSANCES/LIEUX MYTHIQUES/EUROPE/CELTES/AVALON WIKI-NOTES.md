@@ -15,7 +15,7 @@ tags: lieux-mythiques, europe, celtes, avalon, arthurien, ile-des-bienheureux
 
 ## Définition et étymologie
 
-**Avalon** (latin médiéval : *Insula Avallonis*, "Île d'Avalon" ou "Île des Pommiers") — île mythique de la tradition arthurienne, lieu de guérison et de séjour des morts héroïques. Distincte de l'[[AUTRE MONDE CELTIQUE WIKI-NOTES|Autre Monde celtique]] générique par son ancrage dans le cycle arthurien spécifique et ses caractéristiques propres.
+**Avalon** (latin médiéval : *Insula Avallonis*, "Île d'Avalon" ou "Île des Pommiers") — île mythique de la tradition arthurienne, lieu de guérison et de séjour des morts héroïques. Distincte de l'[[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|Autre Monde celtique]] générique par son ancrage dans le cycle arthurien spécifique et ses caractéristiques propres.
 
 Étymologie : *abal* (pomme en vieux gallois/breton) — "Île des Pommiers". Connexion directe avec **Emain Ablach** irlandais ("Emain des Pommiers", résidence de Manannán mac Lir) — même racine celtique, même motif des pommiers immortels.
 
@@ -69,8 +69,10 @@ Les pommiers d'Avalon sont chargés de sens dans la tradition celtique :
 
 ## 🔗 Connexions dans le vault
 
-- [[AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — substrat direct : Avalon comme version arthurienne de l'Autre Monde irlandais/gallois
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|AUTRE MONDE CELTIQUE]] — substrat direct : Avalon comme version arthurienne de l'Autre Monde irlandais/gallois
 - [[ORPHAN LINKS/EUROPE/CELTES/MORGANE|MORGANE]] — gouvernante d'Avalon, fée guérisseuse
-- [[LIEUX MYTHIQUES/GRECE/ROYAUME D'HADÈS WIKI-NOTES|CHAMPS ÉLYSÉES]] — parallèle structural : île/espace des héros après la mort
+- [[LIEUX MYTHIQUES/EUROPE/GRECE/ROYAUME D'HADÈS WIKI-NOTES|CHAMPS ÉLYSÉES]] — parallèle structural : île/espace des héros après la mort
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/VALHALLA WIKI-NOTES|VALHALLA]] — parallèle structural : séjour des héros morts, attente du retour (Ragnarök)
 - [[LIEUX MYTHIQUES/EUROPE/GRAAL/CORBENIC WIKI-NOTES|CORBENIC]] — espace arthurien complémentaire : château du Graal, même cycle
+- [[YS WIKI-NOTES|Ys]] : autre lieu mythique celtique, ville engloutie de Bretagne.
+- [[LES CELTES WIKI-NOTES|LES CELTES]] : cadre général des Celtes et des sources insulaires médiévales

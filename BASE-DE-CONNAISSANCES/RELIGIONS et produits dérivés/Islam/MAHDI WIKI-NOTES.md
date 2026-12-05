@@ -81,3 +81,5 @@ Dans les traditions prophétiques chrétiennes médiévales (notamment les Proph
 - [[ISLAM WIKI-NOTES]] — cadre religieux général
 - [[ISSA WIKI-NOTES]] — figure qui revient aux côtés du Mahdi
 - [[NANNA - SIN WIKI-NOTES]] — substrat symbolique lunaire
+
+**Voir aussi (ALTERNATIF — Harmonyum) :** [[MAHDI Harmonyum Analyse]] · [[PROPHÉTIES ISLAMIQUES Harmonyum Analyse]]

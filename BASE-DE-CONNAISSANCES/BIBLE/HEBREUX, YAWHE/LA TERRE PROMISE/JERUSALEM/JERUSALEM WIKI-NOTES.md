@@ -101,7 +101,7 @@ Dans le cadre analytique d'Arnaud Meunier, Jérusalem est identifiée comme le l
 
 ---
 
-## Liens internes
+## 🔗 Connexions dans le vault
 
 - [[ISRAEL WIKI-NOTES]] — État et peuple
 - [[SALOMON WIKI-NOTES]] — constructeur du Temple
@@ -112,3 +112,10 @@ Dans le cadre analytique d'Arnaud Meunier, Jérusalem est identifiée comme le l
 - [[DAJJAL WIKI-NOTES]] — Odin/Dajjāl veut s'emparer de Jérusalem
 - [[ODIN WIKI-NOTES]] — identification AM, objectif Sceau de Salomon
 - [[ISLAM WIKI-NOTES]] — al-Quds, troisième lieu saint
+- [[BIBLE/HEBREUX, YAWHE/L'EXIL à Babylone/L'EXIL À BABYLONE WIKI-NOTES|L'exil à Babylone]] — chute de Jérusalem et déportations (597-582), retour sous Cyrus
+- [[BIBLE/HEBREUX, YAWHE/AUTRES PEUPLES/LES CANANEENS/CANANÉENS WIKI-NOTES|LES CANANÉENS]] — *Urusalim*, ville cananéenne des lettres d'Amarna
+- [[SCEAU DE SALOMON WIKI-NOTES]] — l'anneau légendaire de Salomon
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

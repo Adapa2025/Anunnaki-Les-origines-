@@ -41,7 +41,7 @@ Le bélier (*Ovis aries* mâle adulte) est le mouton mâle non castré, reproduc
 
 ### Khnoum — Le bélier potier
 
-[[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] est un dieu égyptien distinct d'Amon, également représenté avec une tête de bélier, mais de race différente (cornes horizontales torsadées, bélier de race domestique *Ovis platyura*).
+[[KHNOUM WIKI-NOTES|KHNOUM]] est un dieu égyptien distinct d'Amon, également représenté avec une tête de bélier, mais de race différente (cornes horizontales torsadées, bélier de race domestique *Ovis platyura*).
 
 **Fonctions spécifiques :**
 - Dieu créateur : modèle les corps des humains et leur *ka* (double spirituel) sur son tour de potier
@@ -53,7 +53,7 @@ Le bélier (*Ovis aries* mâle adulte) est le mouton mâle non castré, reproduc
 
 ### Banebdjedet — Le bélier de Mendès
 
-[[ORPHAN LINKS/EUROPE/GRECE/BANEBDJEDET|BANEBDJEDET]] (littéralement "Âme du Seigneur de Djédet") est le dieu bélier de la ville de Mendès (delta du Nil). Représenté comme un bélier à quatre têtes (symbolisant les quatre âmes divines : Rê, Chou, Geb, Osiris), il incarne la puissance génératrice absolue.
+[[BANEBDJEDET WIKI-NOTES|BANEBDJEDET]] (littéralement "Âme du Seigneur de Djédet") est le dieu bélier de la ville de Mendès (delta du Nil). Représenté comme un bélier à quatre têtes (symbolisant les quatre âmes divines : Rê, Chou, Geb, Osiris), il incarne la puissance génératrice absolue.
 
 Son rôle dans la mythologie osirisienne : il est l'arbitre dans le conflit Horus/Seth, recommandant de consulter Neith la Sage. Il symbolise la continuité dynastique et la légitimité royale.
 
@@ -77,7 +77,7 @@ Dans les textes funéraires égyptiens (*Livre des Morts*, *Amdouat*), Rê trave
 
 ### Dumuzi/Tammuz — Le berger divin
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]] est le dieu-berger mésopotamien, époux d'Inanna. Son troupeau de béliers et de brebis est au cœur de son identité divine. Dans les textes sumériens, Inanna choisit Dumuzi le berger plutôt que Enkimdu l'agriculteur — le bélier/troupeau prime symboliquement sur le champ cultivé. La mort saisonnière de Dumuzi (descente aux Enfers) et sa résurrection sont directement liées au cycle du troupeau et de la végétation.
+[[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]] est le dieu-berger mésopotamien, époux d'Inanna. Son troupeau de béliers et de brebis est au cœur de son identité divine. Dans les textes sumériens, Inanna choisit Dumuzi le berger plutôt que Enkimdu l'agriculteur — le bélier/troupeau prime symboliquement sur le champ cultivé. La mort saisonnière de Dumuzi (descente aux Enfers) et sa résurrection sont directement liées au cycle du troupeau et de la végétation.
 
 ---
 
@@ -286,15 +286,15 @@ L'ère des Poissons qui suit (~0 – 2000 apr. J.-C.) voit précisément l'émer
 - [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — dieu du Bélier zodiacal babylonien
 - [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, synthèse gréco-égyptienne
 - [[AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — dieu du feu védique, monture bélier
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]] — dieu-berger mésopotamien
+- [[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]] — dieu-berger mésopotamien
 
 ### Placeholders à créer (voir section dédiée)
 - [[ORPHAN LINKS/EUROPE/GRECE/CHRYSOMALLOS|CHRYSOMALLOS]] — bélier ailé à toison d'or
 - [[ORPHAN LINKS/EUROPE/GRECE/JASON|JASON]] — quête de la Toison d'Or
 - [[ORPHAN LINKS/EUROPE/GRECE/ZEUS AMMON|ZEUS AMMON]] — syncrétisme gréco-égyptien
 - [[ORPHAN LINKS/EUROPE/GRECE/HERMÈS CRIOPHORE|HERMÈS CRIOPHORE]] — précurseur du Bon Pasteur
-- [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] — dieu bélier potier
-- [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/BANEBDJEDET|BANEBDJEDET]] — bélier à quatre têtes de Mendès
+- [[KHNOUM WIKI-NOTES|KHNOUM]] — dieu bélier potier
+- [[BANEBDJEDET WIKI-NOTES|BANEBDJEDET]] — bélier à quatre têtes de Mendès
 
 ---
 
@@ -319,3 +319,17 @@ L'ère des Poissons qui suit (~0 – 2000 apr. J.-C.) voit précisément l'émer
 **Fiche créée :** 2026-06-07
 **Par :** Claude Sonnet 4.6 [Claude Chat]
 **Statut :** Wiki-Note Étendue — encyclopédique, fermée
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]]
+- [[APIS WIKI-NOTES|Apis]] — bélier de Mendès rapproché d'Apis par Budge
+- [[HATMEHIT WIKI-NOTES|Hatmehit]] — déesse-poisson du nome de Mendès
+- [[RÂ WIKI-NOTES|Râ]] — dieu-soleil d'Héliopolis, créateur et roi des dieux
+- [[CHAUDRON DE GUNDESTRUP Analyse]] — serpent criocéphale du chaudron de Gundestrup (Abreu, 2021)
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

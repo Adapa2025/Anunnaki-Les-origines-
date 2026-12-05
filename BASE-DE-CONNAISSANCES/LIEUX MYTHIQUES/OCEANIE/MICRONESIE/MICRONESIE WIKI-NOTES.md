@@ -88,7 +88,7 @@ Les navigateurs caroliniens effectuent régulièrement des voyages de **150-500 
 ## 🌍 Connexions dans le vault
 
 **Nan Madol — fiche existante :**
-[[ORPHAN LINKS/CIVILISATIONS DISPARUES/NAN MADOL|NAN MADOL]] · [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/MU/MU Analyse Couvreur|MU Analyse Couvreur]] (correction factuelle Nan Madol)
+[[ORPHAN LINKS/CIVILISATIONS DISPARUES/NAN MADOL|NAN MADOL]] · [[MU Analyse Couvreur|MU Analyse Couvreur]] (correction factuelle Nan Madol)
 
 **Navigation polynésienne comparée :**
 [[LIEUX MYTHIQUES/OCEANIE/ANTARCTIQUE MAORI/TE TAI-UKA-A-PIA WIKI-NOTES|TE TAI-UKA-A-PIA]] (Hui te Rangiora, navigation vers l'Antarctique) · [[LIEUX MYTHIQUES/OCEANIE/RAPA NUI/RAPA NUI WIKI-NOTES|RAPA NUI]]

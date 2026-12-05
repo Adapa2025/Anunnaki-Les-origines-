@@ -170,7 +170,7 @@ Dans la mystique soufie, l'agneau apparaît comme symbole de l'âme soumise à D
 
 ## ÉGYPTE ANCIENNE
 
-L'agneau en tant que jeune de l'animal sacré hérite du symbolisme du bélier égyptien. Voir [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] pour le détail d'[[AMON WIKI-NOTES|AMON]], de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] et de [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/BANEBDJEDET|BANEBDJEDET]].
+L'agneau en tant que jeune de l'animal sacré hérite du symbolisme du bélier égyptien. Voir [[Parallèles entre les civilisations, traditions/Les animaux sacrés/Le bélier/LE BÉLIER WIKI-NOTES|LE BÉLIER WIKI-NOTES]] pour le détail d'[[AMON WIKI-NOTES|AMON]], de [[KHNOUM WIKI-NOTES|KHNOUM]] et de [[BANEBDJEDET WIKI-NOTES|BANEBDJEDET]].
 
 **L'agneau dans les textes funéraires :** Le *Livre des Morts* et l'*Amdouat* mentionnent des agneaux parmi les offrandes funéraires. Les béliers momifiés retrouvés à Karnak et Mendès témoignent du caractère sacré de l'animal à tous les stades de sa vie.
 
@@ -186,7 +186,7 @@ Les sacrifices d'agneaux sont omniprésents dans la liturgie mésopotamienne. Le
 
 ### Dumuzi/Tammuz — Le berger et ses agneaux
 
-[[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]], dieu-berger mésopotamien, époux d'Inanna, est le gardien des agneaux et des brebis. Les textes sumériens de lamentation sur sa mort saisonnière utilisent l'agneau comme métaphore de l'innocence perdue. Le cycle mort/résurrection de Dumuzi est directement lié au sort du troupeau et à la fertilité saisonnière.
+[[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]], dieu-berger mésopotamien, époux d'Inanna, est le gardien des agneaux et des brebis. Les textes sumériens de lamentation sur sa mort saisonnière utilisent l'agneau comme métaphore de l'innocence perdue. Le cycle mort/résurrection de Dumuzi est directement lié au sort du troupeau et à la fertilité saisonnière.
 
 ### L'agneau dans la divination
 
@@ -198,7 +198,7 @@ La *haruspicine* mésopotamienne (divination par les entrailles) utilise princip
 
 ### Agni et le bélier/agneau
 
-[[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI ANALYSE]] — Le dieu védique du feu a pour monture (*vahana*) le bélier, et les agneaux/moutons sont parmi les victimes sacrificielles fréquentes du *yajna* (sacrifice védique). Agni transporte les offrandes vers les dieux — l'agneau consumé par le feu rejoint le monde divin via Agni.
+[[AGNI, l'agneau ANALYSE|AGNI ANALYSE]] — Le dieu védique du feu a pour monture (*vahana*) le bélier, et les agneaux/moutons sont parmi les victimes sacrificielles fréquentes du *yajna* (sacrifice védique). Agni transporte les offrandes vers les dieux — l'agneau consumé par le feu rejoint le monde divin via Agni.
 
 **Prajapati et l'agneau primordial :** Dans les *Shatapatha Brahmana*, Prajapati (Seigneur des créatures) crée les animaux domestiques en premier, parmi lesquels le mouton occupe une place centrale dans les rituels de fondation cosmique.
 
@@ -323,16 +323,16 @@ L'évolution symbolique de l'agneau à travers les traditions suit une trajectoi
 - [[AMON WIKI-NOTES|AMON WIKI-NOTES]] — dieu bélier égyptien, animal sacré
 - [[MARDUK WIKI-NOTES|MARDUK WIKI-NOTES]] — Akitu, sacrifices d'agneaux babyloniens
 - [[ZEUS WIKI-NOTES|ZEUS WIKI-NOTES]] — Zeus Ammon, Chrysomallos
-- [[BIBLE/PERSONNAGES BIBLIQUES/Jésus, le Messie, Emmanuel/L'AGNEAU/AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — plan comparatif étendu
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/MOYEN-ORIENT/IRAK/MESOPOTAMIE/DUMUZI|DUMUZI]] — dieu-berger mésopotamien
+- [[AGNI, l'agneau ANALYSE|AGNI, l'agneau ANALYSE]] — plan comparatif étendu
+- [[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]] — dieu-berger mésopotamien
 
 ### Placeholders liés
 - [[ORPHAN LINKS/EUROPE/GRECE/CHRYSOMALLOS|CHRYSOMALLOS]] — toison d'or, agneau sacrifié
 - [[ORPHAN LINKS/EUROPE/GRECE/JASON|JASON]] — quête de la Toison d'Or
 - [[ORPHAN LINKS/EUROPE/GRECE/HERMÈS CRIOPHORE|HERMÈS CRIOPHORE]] — précurseur iconographique du Bon Pasteur
-- [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/KHNOUM|KHNOUM]] — dieu bélier potier égyptien
-- [[ORPHAN LINKS/MOYEN-ORIENT/MESOPOTAMIE/BANEBDJEDET|BANEBDJEDET]] — bélier à quatre têtes de Mendès
-- [[ORPHAN LINKS/MOYEN-ORIENT/PERSE/AHURA MAZDA|AHURA MAZDA]] — sacrifices zoroastriens
+- [[KHNOUM WIKI-NOTES|KHNOUM]] — dieu bélier potier égyptien
+- [[BANEBDJEDET WIKI-NOTES|BANEBDJEDET]] — bélier à quatre têtes de Mendès
+- [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/MOYEN-ORIENT/IRAN/AHURA MAZDA/AHURA MAZDA WIKI-NOTES|AHURA MAZDA]] — sacrifices zoroastriens
 
 ---
 
@@ -354,3 +354,14 @@ L'évolution symbolique de l'agneau à travers les traditions suit une trajectoi
 **Fiche créée :** 2024-12-28 (original)
 **Refonte format actuel :** 2026-06-07 [Claude Chat]
 **Statut :** Wiki-Note Étendue — encyclopédique, fermée
+
+---
+
+## 🔗 Connexions dans le vault
+
+- [[DUMUZI - TAMMUZ WIKI-NOTES|DUMUZI]]
+- [[LE LION DE JUDA WIKI-NOTES|LE LION DE JUDA]] : le lion d'Apocalypse 5, 5, annoncé avant l'agneau de 5, 6.
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

@@ -103,7 +103,7 @@ Le Servis Kabaré est la **confluence de quatre traditions ancestrales** reconna
 **Héritage catholique** :
 - Statues de la Vierge sur l'autel aux côtés des ancêtres
 - Pratique du "double registre" — être catholique et faire le servis kabaré simultanément
-- Les saints catholiques coexistent avec les *gayar* (esprits ancestraux) sans contradiction
+- Les saints catholiques coexistent avec les *[[ORPHAN LINKS/AFRIQUE/REUNION/GAYAR|gayar]]* (esprits ancestraux) sans contradiction
 
 ---
 
@@ -137,7 +137,7 @@ Le Maloya et le Servis Kabaré ont une dimension **politique et de résistance**
 - **HAL-SHS**, Françoise Dumas-Champion, *Le servis kabaré de Gramoun Baba* (2012)
 - **HAL Univ. Réunion**, Sudel Fuma, *Origines ethno-historiques du maloya* — Prosper Eve citation
 - **Portail-esclavage-reunion.fr**, *Séga, maloya, héritages musicaux issus de l'esclavage*
-- **Cairn.info**, *Le Maloya* — distinction maloya roulé/pilé, Gramoun Lélé
+- **Cairn.info**, *Le Maloya* — distinction maloya roulé/pilé, [[ORPHAN LINKS/AFRIQUE/REUNION/GRAMOUN LELE|Gramoun Lélé]]
 - **Temoignages.re**, Yu-Sion Live, *Le servis kabaré, une création réunionnaise* (2017)
 
 ---

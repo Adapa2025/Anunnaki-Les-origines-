@@ -49,6 +49,8 @@ Dans les incantations, les vents sont parfois invoqués comme gardiens ; un text
 ## 🔗 Connexions dans le vault
 
 [[LES QUATRE VENTS WIKI-NOTES|LES QUATRE VENTS]] · [[LE VENT DU SUD WIKI-NOTES|LE VENT DU SUD]] · [[LE VENT DE L'EST WIKI-NOTES|LE VENT DE L'EST]] · [[LE VENT DE L'OUEST WIKI-NOTES|LE VENT DE L'OUEST]] · [[NINURTA WIKI-NOTES|NINURTA]] · [[IMHULLU le vent mauvais WIKI-NOTES|IMHULLU]] · [[The_Four_Winds_and_the_Origins_of_Pazuzu|Wiggermann 2007, texte intégral]]
+- [[SHOU WIKI-NOTES|Shou]] — dieu de l'air et du souffle de vie, qui sépare et soutient le ciel
+- [[TEFNOUT WIKI-NOTES|Tefnout]] — déesse sœur-épouse de Shou, fille d'Atoum
 
 ---
 

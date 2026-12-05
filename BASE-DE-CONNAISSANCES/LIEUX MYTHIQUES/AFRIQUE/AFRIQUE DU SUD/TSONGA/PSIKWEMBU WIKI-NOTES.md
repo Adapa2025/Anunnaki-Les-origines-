@@ -70,7 +70,7 @@ Les **Swikwembu** (sing. *swikwembu* — esprits ancestraux) sont les *moya* des
 
 ## 🌿 Nwambi — Le dieu suprême inaccessible
 
-**Nwambi** (aussi *Leza* dans certains groupes Tsonga) est le dieu créateur suprême tsonga — **inaccessible directement** :
+**[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/TSONGA/NWAMBI LEZA|Nwambi]]** (aussi *Leza* dans certains groupes Tsonga) est le dieu créateur suprême tsonga — **inaccessible directement** :
 
 - Créateur de l'univers, omnipotent
 - Si transcendant qu'il n'est pas prié ni approché directement par les humains ordinaires
@@ -83,7 +83,7 @@ Pattern universel en Afrique australe : Modimo/Badimo (Sotho), Mwari/Mhondoro (S
 
 ## 🥁 Le N'anga — Intermédiaire entre les mondes
 
-Le **N'anga** est le thérapeute-devin traditionnel tsonga — l'interface institutionnelle entre Psikwembu et le monde des vivants :
+Le **[[ORPHAN LINKS/AFRIQUE/AFRIQUE DU SUD/TSONGA/N'ANGA|N'anga]]** est le thérapeute-devin traditionnel tsonga — l'interface institutionnelle entre Psikwembu et le monde des vivants :
 
 - Diagnostique les maladies causées par des esprits ancestraux offensés
 - Communique avec les Swikwembu pour obtenir guidance et prescriptions

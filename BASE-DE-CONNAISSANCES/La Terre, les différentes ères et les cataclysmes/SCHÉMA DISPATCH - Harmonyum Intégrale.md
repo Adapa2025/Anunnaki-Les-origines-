@@ -24,7 +24,7 @@ Ce document cartographie cette distribution pour la section `La Terre, les diff�
 
 ## SOURCE CENTRALE (HARMONYUM/)
 
-- [[NIBIRU - Analyse Harmonyum]] ✅ 100% (32 sessions, complet)
+- [[NIBIRU (ALTERNATIF) Analyse]] ✅ 100% (32 sessions, complet)
 - [[HARMONYUM_PROGRESSION_TOME_2]] ✅ Tome 2 terminé (15 blocs, 13 086 lignes)
 - [[HARMONYUM_PROGRESSION_TOME_3]] 🟡 Bloc 3 terminé, reprise session #29
 
@@ -41,7 +41,7 @@ Attendu de Harmonyum :
 
 État actuel :
 - ⬜ Aucune fiche Wiki-Notes ou Analyse créée dans ce dossier
-- 🔗 Matériau disponible dans [[NIBIRU - Analyse Harmonyum]] (section sur la collision et les origines)
+- 🔗 Matériau disponible dans [[NIBIRU (ALTERNATIF) Analyse]] (section sur la collision et les origines)
 
 Reste à faire : créer fiche **Bataille céleste — Version Sitchin/Harmonyum** (Analyse) si Marc estime que le matériau mérite un emplacement dédié hors NIBIRU Harmonyum Analyse.
 
@@ -76,7 +76,7 @@ Attendu de Harmonyum :
 - ✅ [[FAILLE DE SAN ANDREAS WIKI-NOTES]]
 - ✅ [[TSUNAMI EUROPÉEN - Analyse]] (sous-dossier `Tsunami Européen/`)
 - ⚠️ **Dispersion** avec `6 Effets de NIBIRU/TSUNAMI EUROPEEN/` qui contient la Wiki-Notes + ZETATALK
-- 🔗 Matériau H détaillé dans [[NIBIRU - Analyse Harmonyum]] + [[NEW MADRID Harmonyum Analyse]]
+- 🔗 Matériau H détaillé dans [[NIBIRU (ALTERNATIF) Analyse]] + [[NEW MADRID Analyse]]
 
 Reste à faire :
 - ⬜ Fiches dédiées **Nibiru — 1er passage 2027** et **Nibiru — 2ème passage ~2034** (distinctes de `6 Effets de NIBIRU/`)
@@ -94,7 +94,7 @@ Attendu de Harmonyum :
 
 État actuel :
 - ⬜ Dossier contient uniquement `Chan Thomas - Adam et Eve Story.md` (pointeur source)
-- ✅ Fiches déjà existantes dans `HARMONYUM/` : [[CAL - Communautés Altruistes Locales - Analyse]], [[PRINCIPES ALTRUISTES - Analyse]], [[PREPARATION NIBIRU - Analyse Harmonyum]]
+- ✅ Fiches déjà existantes dans `HARMONYUM/` : [[CAL - Communautés Altruistes Locales - Analyse]], [[PRINCIPES ALTRUISTES - Analyse]], [[PRÉPARATION NIBIRU Analyse]]
 - 🔗 [[PROTOCOLE DE SURVIE FACE AUX ANUNNAKI]] (racine BdC) si toujours en place
 
 Décision Marc : doit-on créer un pointeur dans `3 Cataclysmes/Guides de survie/` vers les fiches HARMONYUM, ou laisser les survivalistes lire directement dans `HARMONYUM/` ?
@@ -148,7 +148,7 @@ Attendu de Harmonyum :
 - ✅ [[DÉLUGE - Analyse]] (racine `4 Déluge/`)
 - ✅ [[DÉLUGE WIKI-NOTES]] (`Le déluge versions et analyses/`)
 - ✅ [[La mémoire du déluge dans l'Orient ancien - Anthonioz]]
-- ✅[[La Terre, les différentes ères et les cataclysmes/Les ères ZODIACALES/La science secrète - André Lefebvre]]]
+- ✅ [[La Terre, les différentes ères et les cataclysmes/Les ères ZODIACALES/La science secrète - André Lefebvre]]
 - ✅ [[Le Déluge de Noah - Chan Thomas]]
 - ✅ [[Le mystère sumérien - André Lefebvre]]
 - ✅ [[BOSPHORE WIKI-NOTES]] (`LE BOSPHORE/`) — attribué à Ninurta plutôt que Nibiru direct
@@ -178,7 +178,7 @@ Deux actions à envisager si Marc le souhaite :
 ## LIENS
 
 - [[INDEX - Terre Ères Cataclysmes]] — index maître de cette section (refondu 19 avril 2026)
-- [[NIBIRU - Analyse Harmonyum]] — source centrale (complète à 100%)
+- [[NIBIRU (ALTERNATIF) Analyse]] — source centrale (complète à 100%)
 - [[HARMONYUM INDEX]] — suivi global du désossage Harmonyum
 - [[HARMONYUM_PROGRESSION_TOME_3]] — détail par session
 - [[NIBIRU WIKI-NOTES]] — fiche encyclopédique Nibiru (`L'UNIVERS/LES PLANETES/NIBIRU/`)

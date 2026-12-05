@@ -80,4 +80,4 @@ Cette structure prophétique — royaume caché qui interviendra lors d'une cris
 - [[LIEUX MYTHIQUES/L'AGARTHA/AGARTHA WIKI-NOTES|AGARTHA]] — version ésotérique occidentale XIXe s. du même motif, distincte de Shambhala
 - [[LIEUX MYTHIQUES/EUROPE/CELTES/AVALON WIKI-NOTES|AVALON]] — parallèle structural : royaume caché, attente d'un retour lors d'une crise finale
 - [[LIEUX MYTHIQUES/PAYS NORDIQUES/ASGARD WIKI-NOTES|ASGARD]] — parallèle structural : domaine divin préservant l'ordre cosmique
-- [[LIEUX MYTHIQUES/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité parfaite qui descendra lors des temps finaux
+- [[LIEUX MYTHIQUES/AFRIQUE/AFRIQUE DU NORD/HEBREUX/JERUSALEM CELESTE WIKI-NOTES|JÉRUSALEM CÉLESTE]] — parallèle structural : cité parfaite qui descendra lors des temps finaux

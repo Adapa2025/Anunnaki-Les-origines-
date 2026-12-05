@@ -481,3 +481,13 @@ Grèce classique = moins d'onctions rituelles que Mésopotamie/Égypte.
 
 **Fiche créée :** 28 décembre 2024  
 **Dernière mise à jour :** 28 décembre 2024
+
+---
+
+## 🔗 Connexions dans le vault
+
+-[[HORUS WIKI-NOTES|HORUS]]] — le pharaon, Horus vivant, et l'onction royale
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)
+- [[LES BAPTÊMES WIKI-NOTES|Les Baptêmes]] — le baptisé « oint » dans le Catéchisme (§1241).
+- [[LE GRAND PRÊTRE WIKI-NOTES]] : onction d'Aaron et du grand prêtre, « prêtre oint » (Lévitique 4, 3)

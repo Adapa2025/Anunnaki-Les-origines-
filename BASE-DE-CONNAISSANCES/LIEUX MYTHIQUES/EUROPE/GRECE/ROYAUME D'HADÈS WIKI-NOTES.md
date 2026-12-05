@@ -107,10 +107,14 @@ Le parallèle **Kur mésopotamien / Royaume d'Hadès** est particulièrement for
 - [[LA SOURCE WIKI-NOTES]] — le monde des morts dans les cosmogonies transverses
 
 **Lieux mythiques en dialogue :**
-- [[LIEUX MYTHIQUES/ORPHAN LINKS LIEUX MYTHIQUES/GINNUNGAGAP|GINNUNGAGAP]] — parallèle nordique (abîsse cosmique)
-- [[LIEUX MYTHIQUES/ORPHAN LINKS LIEUX MYTHIQUES/NIFLHEIM|NIFLHEIM]] — parallèle nordique (monde des morts froid)
+- [[LIEUX MYTHIQUES/PAYS NORDIQUES/GINNUNGAGAP WIKI-NOTES|GINNUNGAGAP]] — parallèle nordique (abîsse cosmique)
+- [[LIEUX MYTHIQUES/PAYS NORDIQUES/NIFLHEIM WIKI-NOTES|NIFLHEIM]] — parallèle nordique (monde des morts froid)
 
 **Fiches à créer :**
 - [[TYPHON WIKI-NOTES|TYPHON WIKI-NOTES]] — monstre né de Gaïa et Tartare, vaincu et emprisonné
 - [[HYPNOS WIKI-NOTES|HYPNOS WIKI-NOTES]] — fils de Nyx, habite aux confins du Royaume
 - [[THANATOS WIKI-NOTES|THANATOS WIKI-NOTES]] — fils de Nyx, la Mort qui conduit au Royaume
+- [[HADÈS WIKI-NOTES|Hadès]] — fiche étendue du dieu (refonte du 4 décembre 2026)
+- [[APHRODITE WIKI-NOTES|Aphrodite]]
+- [[PERSÉPHONE WIKI-NOTES|Perséphone]] — reine des morts · [[THANATOS WIKI-NOTES|Thanatos]] · [[HYPNOS WIKI-NOTES|Hypnos]] — frères, maison de la Nuit
+- [[TÍR N-AILL - AUTRE MONDE CELTIQUE WIKI-NOTES|L'AUTRE MONDE CELTIQUE]] : autre lieu de l'au-delà, celtique ; Lady Guest (1848) glose *Annwvyn* par « Hades »

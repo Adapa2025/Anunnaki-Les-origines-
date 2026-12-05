@@ -59,10 +59,14 @@ La mort = perte de ces âmes. La maladie peut entraîner le chamane dans l'au-de
 [[LIEUX MYTHIQUES/LE GRAND NORD/SIBERIENS/TAMAG WIKI-NOTES|ERLIK/ÜLGEN — Tengrisme]] · [[LIEUX MYTHIQUES/LE GRAND NORD/SIBERIENS/TROIS MONDES YAKOUTES WIKI-NOTES|AIYY/ABAAHY — Yakoutes]]
 
 **Mythe de la plongée primordiale :**
-[[LIEUX MYTHIQUES/OCEANIE/POLYNESIE/POLYNESIE WIKI-NOTES|TAGALOA — émerge des profondeurs]]
+[[LIEUX MYTHIQUES/OCEANIE/POLYNESIE/POLYNESIE WIKI-NOTES|TAGALOA — émerge des profondeurs]] · [[L'OIE WIKI-NOTES|L'OIE — les oies plongeuses de Num]]
 
 **Hyperborée — même espace géographique :**
 [[Chronologie des civilisations/ANCIENNNES CIVILISATIONS/CIVILISATIONS DISPARUES/HYPERBOREE/HYPERBOREE WIKI-NOTES|HYPERBORÉE]]
 
 **Placeholders :**
 [[ORPHAN LINKS/GRAND NORD/SIBERIENS/NUM|NUM]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/NGA|NGA]] · [[ORPHAN LINKS/GRAND NORD/SIBERIENS/YA NEBYA|YA-NEBYA]]
+
+---
+
+**Type :** Fiche encyclopédique Wiki-Notes (connaissances Claude)

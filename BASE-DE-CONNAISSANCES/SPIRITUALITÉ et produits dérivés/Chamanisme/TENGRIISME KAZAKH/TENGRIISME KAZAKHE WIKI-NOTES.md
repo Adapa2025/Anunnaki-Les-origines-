@@ -27,7 +27,7 @@ La spécificité kazakhe par rapport au tengriisme mongol tient à trois facteur
 
 Identique à la structure mongole, avec les noms kazakhs :
 
-- **Monde supérieur (*Jogargy Alem*)** — domaine de [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI]] et des esprits célestes
+- **Monde supérieur (*Jogargy Alem*)** — domaine de [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/KÖK TENGRI/KÖK TENGRI WIKI-NOTES|KÖK TENGRI]] et des esprits célestes
 - **Monde médian (*Orta Alem*)** — terre des humains, des animaux, des esprits de la nature (*ru*)
 - **Monde inférieur (*Tomengi Alem*)** — domaine d'[[ERLIK WIKI-NOTES|ERLIK]]
 
@@ -37,9 +37,9 @@ Identique à la structure mongole, avec les noms kazakhs :
 
 | Figure | Nature | Fiche |
 |--------|--------|-------|
-| Kök Tengri | Ciel Bleu Éternel | [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\KÖK TENGRI\KÖK TENGRI WIKI-NOTES|KÖK TENGRI WIKI-NOTES]] |
-| Umai Ana | Déesse-mère, naissances | [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN\UMAI ANA\UMAI ANA WIKI-NOTES|UMAI ANA WIKI-NOTES]] |
-| Erlik | Souverain monde souterrain | [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] |
+| Kök Tengri | Ciel Bleu Éternel | [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/KÖK TENGRI/KÖK TENGRI WIKI-NOTES|KÖK TENGRI WIKI-NOTES]] |
+| Umai Ana | Déesse-mère, naissances | [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/UMAI ANA/UMAI ANA WIKI-NOTES|UMAI ANA WIKI-NOTES]] |
+| Erlik | Souverain monde souterrain | [[LES ORIGINES/LES ANUNNAKI/Les Grands Dieux/ASIE/ASIE CENTRALE/KAZAKHSTAN/ERLIK/ERLIK WIKI-NOTES|ERLIK WIKI-NOTES]] |
 
 ---
 
@@ -71,10 +71,10 @@ Les *ovoo* (cairns de pierres) marquent ces lieux — les voyageurs y déposent 
 
 ## CONNEXIONS DANS LA BdC
 
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRIISME/TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — forme mongole
-- [[LES ORIGINES/Les Anunnakis/Les Grands Dieux/ASIE/ASIE CENTRALE/MONGOLIE/TENGRIISME/CHAMANISME MONGOL WIKI-NOTES|CHAMANISME MONGOL WIKI-NOTES]]
-- [[LIEUX MYTHIQUES/TIBET MONGOLIE/YOURTE CÉLESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
-- [[ORPHAN LINKS/TIBET MONGOLIE/BARDO|BARDO]]
+- [[SPIRITUALITÉ et produits dérivés/Chamanisme/TENGRIISME/TENGRIISME WIKI-NOTES|TENGRIISME WIKI-NOTES]] — forme mongole
+- [[SPIRITUALITÉ et produits dérivés/Chamanisme/Chamanisme mongol/CHAMANISME MONGOL WIKI-NOTES|CHAMANISME MONGOL WIKI-NOTES]]
+- [[LIEUX MYTHIQUES/ASIE CENTRALE/YOURTE CELESTE KAZAKHE WIKI-NOTES|YOURTE CÉLESTE KAZAKHE WIKI-NOTES]]
+- [[LIEUX MYTHIQUES/TIBET MONGOLIE/TIBET/BARDO WIKI-NOTES|BARDO]]
 
 ### Fiche à créer (même dossier)
 - CHAMANISME KAZAKHE WIKI-NOTES — le *baqsy* et le *kobyz*

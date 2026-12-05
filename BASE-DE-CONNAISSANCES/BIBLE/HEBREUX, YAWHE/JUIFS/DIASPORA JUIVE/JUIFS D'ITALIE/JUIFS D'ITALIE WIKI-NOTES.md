@@ -54,7 +54,7 @@ La communauté juive d'Italie est l'une des plus anciennes d'Europe — présenc
 
 - [[JUIFS - CARTOGRAPHIE DES COMMUNAUTÉS]] — index central
 - [[JUIFS SÉFARADES WIKI-NOTES|Juifs Séfarades]] — apport séfarade massif post-1492, Livourne
-- [[ORPHAN LINKS/JUIFS ASHKÉNAZES|Juifs Ashkénazes]] — distinction rituelle
+- [[BIBLE/HEBREUX, YAWHE/JUIFS/DIASPORA JUIVE/ASHKÉNAZES/JUIFS ASHKÉNAZES WIKI-NOTES|Juifs Ashkénazes]] — distinction rituelle
 - [[CHAPELLE SANSEVERO WIKI-NOTES|Chapelle Sansevero]] — Naples, contexte ésotérique et maçonnique italien
 
 ---
